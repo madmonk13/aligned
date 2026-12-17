@@ -1,0 +1,385 @@
+{
+  "_note": "Outlet bias ratings from two independent raters, read from each outlet's page on 2026-12-16. ratings.py converts both to one -2..+2 scale and averages them. Re-check periodically; raters update scores.",
+  "retrieved": "2026-12-16",
+  "outlets": {
+    "The Guardian": {
+      "mbfc": {
+        "label": "Left-Center",
+        "score": -3.6,
+        "url": "https://mediabiasfactcheck.com/the-guardian/"
+      },
+      "adfontes": {
+        "label": "Skews Left",
+        "score": -8.53,
+        "url": "https://adfontesmedia.com/the-guardian-bias-and-reliability/"
+      }
+    },
+    "HuffPost": {
+      "mbfc": {
+        "label": "Left",
+        "score": -6.4,
+        "url": "https://mediabiasfactcheck.com/huffington-post/"
+      },
+      "adfontes": {
+        "label": "Skews Left",
+        "score": -10.82,
+        "url": "https://adfontesmedia.com/huffpost-bias-and-reliability/"
+      }
+    },
+    "Mother Jones": {
+      "mbfc": {
+        "label": "Left-Center",
+        "score": -4.4,
+        "url": "https://mediabiasfactcheck.com/mother-jones/"
+      },
+      "adfontes": {
+        "label": "Strong Left",
+        "score": -15.05,
+        "url": "https://adfontesmedia.com/mother-jones-bias-and-reliability/"
+      }
+    },
+    "Salon": {
+      "mbfc": {
+        "label": "Left",
+        "score": -6.7,
+        "url": "https://mediabiasfactcheck.com/salon/"
+      },
+      "adfontes": {
+        "label": "Strong Left",
+        "score": -13.83,
+        "url": "https://adfontesmedia.com/salon-bias-and-reliability/"
+      }
+    },
+    "Vox": {
+      "mbfc": {
+        "label": "Left",
+        "score": -6.4,
+        "url": "https://mediabiasfactcheck.com/vox/"
+      },
+      "adfontes": {
+        "label": "Skews Left",
+        "score": -10.04,
+        "url": "https://adfontesmedia.com/vox-bias-and-reliability/"
+      }
+    },
+    "The Atlantic": {
+      "mbfc": {
+        "label": "Left-Center",
+        "score": -3.3,
+        "url": "https://mediabiasfactcheck.com/the-atlantic/"
+      },
+      "adfontes": {
+        "label": "Skews Left",
+        "score": -9.35,
+        "url": "https://adfontesmedia.com/the-atlantic-bias-and-reliability/"
+      }
+    },
+    "New York Times": {
+      "mbfc": {
+        "label": "Left-Center",
+        "score": -4.1,
+        "url": "https://mediabiasfactcheck.com/new-york-times/"
+      },
+      "adfontes": {
+        "label": "Skews Left",
+        "score": -7.81,
+        "url": "https://adfontesmedia.com/new-york-times-bias-and-reliability/"
+      }
+    },
+    "Washington Post": {
+      "mbfc": {
+        "label": "Left-Center",
+        "score": -3.6,
+        "url": "https://mediabiasfactcheck.com/washington-post/"
+      },
+      "adfontes": {
+        "label": "Skews Left",
+        "score": -6.95,
+        "url": "https://adfontesmedia.com/washington-post-bias-and-reliability/"
+      }
+    },
+    "NPR": {
+      "mbfc": {
+        "label": "Left-Center",
+        "score": -2.8,
+        "url": "https://mediabiasfactcheck.com/npr/"
+      },
+      "adfontes": {
+        "label": "Middle",
+        "score": -4.38,
+        "url": "https://adfontesmedia.com/npr-bias-and-reliability/"
+      }
+    },
+    "CBS News": {
+      "mbfc": {
+        "label": "Right-Center",
+        "score": 2.2,
+        "url": "https://mediabiasfactcheck.com/cbs-news/"
+      },
+      "adfontes": {
+        "label": "Middle",
+        "score": -2.55,
+        "url": "https://adfontesmedia.com/cbs-bias-and-reliability/"
+      }
+    },
+    "NBC News": {
+      "mbfc": {
+        "label": "Left-Center",
+        "score": -3.6,
+        "url": "https://mediabiasfactcheck.com/nbc-news/"
+      },
+      "adfontes": {
+        "label": "Middle",
+        "score": -4.72,
+        "url": "https://adfontesmedia.com/nbc-bias-and-reliability/"
+      }
+    },
+    "ABC News": {
+      "mbfc": {
+        "label": "Left-Center",
+        "score": -3.3,
+        "url": "https://mediabiasfactcheck.com/abc-news/"
+      },
+      "adfontes": {
+        "label": "Middle",
+        "score": -2.54,
+        "url": "https://adfontesmedia.com/abc-news-bias-and-reliability/"
+      }
+    },
+    "Politico": {
+      "mbfc": {
+        "label": "Left-Center",
+        "score": -2.8,
+        "url": "https://mediabiasfactcheck.com/politico/"
+      },
+      "adfontes": {
+        "label": "Middle",
+        "score": -5.52,
+        "url": "https://adfontesmedia.com/politico-bias-and-reliability/"
+      }
+    },
+    "BBC News": {
+      "mbfc": {
+        "label": "Least Biased",
+        "score": 1.5,
+        "url": "https://mediabiasfactcheck.com/bbc/"
+      },
+      "adfontes": {
+        "label": "Middle",
+        "score": -1.27,
+        "url": "https://adfontesmedia.com/bbc-bias-and-reliability/"
+      }
+    },
+    "Axios": {
+      "mbfc": {
+        "label": "Left-Center",
+        "score": -2.8,
+        "url": "https://mediabiasfactcheck.com/axios/"
+      },
+      "adfontes": {
+        "label": "Middle",
+        "score": -3.33,
+        "url": "https://adfontesmedia.com/axios-bias-and-reliability/"
+      }
+    },
+    "The Hill": {
+      "mbfc": {
+        "label": "Least Biased",
+        "score": 0.4,
+        "url": "https://mediabiasfactcheck.com/the-hill/"
+      },
+      "adfontes": {
+        "label": "Middle",
+        "score": -1.6,
+        "url": "https://adfontesmedia.com/hill-bias-and-reliability/"
+      }
+    },
+    "Newsweek": {
+      "mbfc": {
+        "label": "Right-Center",
+        "score": 2.8,
+        "url": "https://mediabiasfactcheck.com/newsweek/"
+      },
+      "adfontes": {
+        "label": "Middle",
+        "score": -1.77,
+        "url": "https://adfontesmedia.com/newsweek-bias-and-reliability/"
+      }
+    },
+    "Christian Science Monitor": {
+      "mbfc": {
+        "label": "Least Biased",
+        "score": -0.7,
+        "url": "https://mediabiasfactcheck.com/christian-science-monitor/"
+      },
+      "adfontes": {
+        "label": "Middle",
+        "score": -2.52,
+        "url": "https://adfontesmedia.com/christian-science-monitor-bias-and-reliability/"
+      }
+    },
+    "Al Jazeera": {
+      "mbfc": {
+        "label": "Left-Center",
+        "score": -3.2,
+        "url": "https://mediabiasfactcheck.com/al-jazeera/"
+      },
+      "adfontes": {
+        "label": "Skews Left",
+        "score": -7.29,
+        "url": "https://adfontesmedia.com/al-jazeera-bias-and-reliability/"
+      }
+    },
+    "Deutsche Welle": {
+      "mbfc": {
+        "label": "Left-Center",
+        "score": -2.5,
+        "url": "https://mediabiasfactcheck.com/dw-news/"
+      }
+    },
+    "Wall Street Journal": {
+      "mbfc": {
+        "label": "Right-Center",
+        "score": 4.2,
+        "url": "https://mediabiasfactcheck.com/wall-street-journal/"
+      },
+      "adfontes": {
+        "label": "Middle",
+        "score": 4.24,
+        "url": "https://adfontesmedia.com/wall-street-journal-bias-and-reliability/"
+      }
+    },
+    "Reason": {
+      "mbfc": {
+        "label": "Right-Center",
+        "score": 3.8,
+        "url": "https://mediabiasfactcheck.com/reason/"
+      },
+      "adfontes": {
+        "label": "Middle",
+        "score": 4.31,
+        "url": "https://adfontesmedia.com/reason-bias-and-reliability/"
+      }
+    },
+    "Washington Times": {
+      "mbfc": {
+        "label": "Right-Center",
+        "score": 4.2,
+        "url": "https://mediabiasfactcheck.com/washington-times/"
+      },
+      "adfontes": {
+        "label": "Skews Right",
+        "score": 11.6,
+        "url": "https://adfontesmedia.com/washington-times-bias-and-reliability/"
+      }
+    },
+    "New York Post": {
+      "mbfc": {
+        "label": "Right-Center",
+        "score": 4.9,
+        "url": "https://mediabiasfactcheck.com/new-york-post/"
+      },
+      "adfontes": {
+        "label": "Skews Right",
+        "score": 9.55,
+        "url": "https://adfontesmedia.com/new-york-post-bias-and-reliability/"
+      }
+    },
+    "Washington Examiner": {
+      "mbfc": {
+        "label": "Right-Center",
+        "score": 3.8,
+        "url": "https://mediabiasfactcheck.com/washington-examiner/"
+      },
+      "adfontes": {
+        "label": "Skews Right",
+        "score": 11.28,
+        "url": "https://adfontesmedia.com/washington-examiner-bias-and-reliability/"
+      }
+    },
+    "Fox News": {
+      "mbfc": {
+        "label": "Right",
+        "score": 7.8,
+        "url": "https://mediabiasfactcheck.com/fox-news/"
+      },
+      "adfontes": {
+        "label": "Skews Right",
+        "score": 11.42,
+        "url": "https://adfontesmedia.com/fox-news-bias-and-reliability/"
+      }
+    },
+    "National Review": {
+      "mbfc": {
+        "label": "Right",
+        "score": 6.6,
+        "url": "https://mediabiasfactcheck.com/national-review/"
+      },
+      "adfontes": {
+        "label": "Strong Right",
+        "score": 12.62,
+        "url": "https://adfontesmedia.com/national-review-bias-and-reliability/"
+      }
+    },
+    "The Federalist": {
+      "mbfc": {
+        "label": "Right",
+        "score": 7.8,
+        "url": "https://mediabiasfactcheck.com/the-federalist/"
+      },
+      "adfontes": {
+        "label": "Hyper-Partisan Right",
+        "score": 18.49,
+        "url": "https://adfontesmedia.com/federalist-bias-and-reliability/"
+      }
+    },
+    "Daily Caller": {
+      "mbfc": {
+        "label": "Right",
+        "score": 6.6,
+        "url": "https://mediabiasfactcheck.com/daily-caller/"
+      },
+      "adfontes": {
+        "label": "Strong Right",
+        "score": 12.76,
+        "url": "https://adfontesmedia.com/daily-caller-bias-and-reliability/"
+      }
+    },
+    "Breitbart": {
+      "mbfc": {
+        "label": "Right",
+        "score": 8.1,
+        "url": "https://mediabiasfactcheck.com/breitbart/"
+      },
+      "adfontes": {
+        "label": "Strong Right",
+        "score": 13.56,
+        "url": "https://adfontesmedia.com/breitbart-bias-and-reliability/"
+      }
+    },
+    "Newsmax": {
+      "mbfc": {
+        "label": "Right",
+        "score": 7.4,
+        "url": "https://mediabiasfactcheck.com/newsmax/"
+      },
+      "adfontes": {
+        "label": "Strong Right",
+        "score": 13.42,
+        "url": "https://adfontesmedia.com/newsmax-bias-and-reliability/"
+      }
+    },
+    "The Daily Wire": {
+      "mbfc": {
+        "label": "Right",
+        "score": 7.2,
+        "url": "https://mediabiasfactcheck.com/the-daily-wire/"
+      },
+      "adfontes": {
+        "label": "Strong Right",
+        "score": 13.24,
+        "url": "https://adfontesmedia.com/daily-wire-bias-and-reliability/"
+      }
+    }
+  }
+}

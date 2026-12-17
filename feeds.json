@@ -1,0 +1,142 @@
+{
+  "_note": "Outlets and their RSS feeds. Bias comes from ratings.json (MBFC + Ad Fontes), not from here. Set \"enabled\": false to skip a feed.",
+  "feeds": [
+    {
+      "outlet": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "outlet": "HuffPost",
+      "url": "https://www.huffpost.com/section/front-page/feed",
+      "enabled": false
+    },
+    {
+      "outlet": "Mother Jones",
+      "url": "https://www.motherjones.com/feed/"
+    },
+    {
+      "outlet": "Salon",
+      "url": "https://www.salon.com/feed/"
+    },
+    {
+      "outlet": "Vox",
+      "url": "https://www.vox.com/rss/index.xml"
+    },
+    {
+      "outlet": "The Atlantic",
+      "url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "outlet": "New York Times",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "outlet": "Washington Post",
+      "url": "https://feeds.washingtonpost.com/rss/national"
+    },
+    {
+      "outlet": "NPR",
+      "url": "https://feeds.npr.org/1001/rss.xml"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://www.cbsnews.com/latest/rss/main"
+    },
+    {
+      "outlet": "NBC News",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/news"
+    },
+    {
+      "outlet": "ABC News",
+      "url": "https://feeds.abcnews.com/abcnews/topstories"
+    },
+    {
+      "outlet": "Politico",
+      "url": "https://rss.politico.com/politics-news.xml"
+    },
+    {
+      "outlet": "BBC News",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml"
+    },
+    {
+      "outlet": "BBC News",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+    },
+    {
+      "outlet": "Axios",
+      "url": "https://api.axios.com/feed/"
+    },
+    {
+      "outlet": "The Hill",
+      "url": "https://thehill.com/feed/"
+    },
+    {
+      "outlet": "Newsweek",
+      "url": "https://www.newsweek.com/rss"
+    },
+    {
+      "outlet": "Christian Science Monitor",
+      "url": "https://rss.csmonitor.com/feeds/all"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml"
+    },
+    {
+      "outlet": "Deutsche Welle",
+      "url": "https://rss.dw.com/rdf/rss-en-all"
+    },
+    {
+      "outlet": "Wall Street Journal",
+      "url": "https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    },
+    {
+      "outlet": "Reason",
+      "url": "https://reason.com/feed/"
+    },
+    {
+      "outlet": "Washington Times",
+      "url": "https://www.washingtontimes.com/rss/headlines/news/"
+    },
+    {
+      "outlet": "New York Post",
+      "url": "https://nypost.com/feed/"
+    },
+    {
+      "outlet": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/feed/"
+    },
+    {
+      "outlet": "Fox News",
+      "url": "https://moxie.foxnews.com/google-publisher/latest.xml"
+    },
+    {
+      "outlet": "Fox News",
+      "url": "https://moxie.foxnews.com/google-publisher/politics.xml"
+    },
+    {
+      "outlet": "National Review",
+      "url": "https://www.nationalreview.com/feed/"
+    },
+    {
+      "outlet": "The Federalist",
+      "url": "https://thefederalist.com/feed/"
+    },
+    {
+      "outlet": "Daily Caller",
+      "url": "https://dailycaller.com/feed/"
+    },
+    {
+      "outlet": "Breitbart",
+      "url": "https://feeds.feedburner.com/breitbart"
+    },
+    {
+      "outlet": "Newsmax",
+      "url": "https://www.newsmax.com/rss/Newsfront/16/"
+    },
+    {
+      "outlet": "The Daily Wire",
+      "url": "https://www.dailywire.com/feeds/rss.xml"
+    }
+  ]
+}

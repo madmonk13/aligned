@@ -1,0 +1,2127 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T23:22:43",
+  "model": "qwen3.5",
+  "embed_model": "tfidf",
+  "articles_considered": 755,
+  "outlets": 29,
+  "stories": [
+    {
+      "id": 1,
+      "headline": "Supreme Court to review DOJ appeal of E. Jean Carroll defamation verdict against Trump",
+      "summary": "The US Supreme Court agreed on Wednesday to hear an appeal from the Department of Justice regarding an $83.3 million defamation judgment against President Donald Trump. The case involves the administration's argument that Trump should be shielded from personal liability under the Westfall Act because his comments were made during his first term as president. While the court previously rejected a similar bid to overturn a separate $5 million sexual abuse verdict, it has now accepted this specific challenge concerning defamation. No date has been set for oral arguments in the upcoming review.",
+      "key_facts": [
+        {
+          "fact": "The Supreme Court agreed to review the Department of Justice's appeal of an $83.3 million defamation judgment against President Trump.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "Breitbart",
+            "NPR",
+            "BBC News",
+            "The Daily Wire",
+            "Al Jazeera",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "The Justice Department argues that the Westfall Act protects federal employees from personal liability for actions taken within the scope of their official duties.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "BBC News",
+            "The Daily Wire",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "The underlying defamation judgment stems from Trump's 2019 comments denying E. Jean Carroll's allegations of sexual abuse in a 1996 dressing room encounter.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "NPR",
+            "BBC News",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "The Supreme Court previously rejected the administration's attempt to overturn a separate $5 million verdict regarding sexual abuse liability in 2023.",
+          "sources": [
+            "Breitbart",
+            "Al Jazeera"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets such as ABC News, NPR, and Al Jazeera emphasized the context of the original jury findings, noting that a separate jury had already determined Trump was liable for sexual abuse. They highlighted the specific nature of the defamation claims, focusing on Trump's characterization of Carroll as a liar and his comments about her attractiveness.",
+      "right_framing": "Right-leaning outlets like Breitbart and The Daily Wire focused heavily on the legal mechanism being used to overturn the verdict, specifically the Westfall Act and the argument that no president should be sued for responding to press questions. They framed the decision as giving new life to Trump's bid to avoid personal liability.",
+      "differences": "Left-leaning sources provided more detail regarding the prior jury findings on sexual abuse and the specific content of the defamatory remarks, whereas right-leaning sources concentrated almost exclusively on the legal strategy involving the Westfall Act and the potential dismissal of the case.",
+      "spoken": "The US Supreme Court has agreed to review a request from the Department of Justice to overturn an eighty-three point three million dollar defamation judgment against President Donald Trump. The administration argues that federal law protects government employees from personal liability for actions taken during their official duties, suggesting the government should be the defendant instead of Trump personally. This decision comes after the court previously rejected a similar appeal regarding a separate five million dollar verdict on sexual abuse claims. While no date has been set for arguments, legal experts note this could significantly impact how future presidents are held accountable for statements made while in office.",
+      "coverage": {
+        "left": 6,
+        "center": 4,
+        "right": 3,
+        "total": 13,
+        "blindspot": null
+      },
+      "first_seen": 1797415267.0,
+      "sources": [
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "SCOTUS will hear Trump administration's appeal of E. Jean Carroll defamation suit",
+          "url": "https://abcnews.com/US/supreme-court-hear-trumps-appeal-83-million-jean/story?id=138974069",
+          "published": 1797452000.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Supreme Court Agrees to Hear Trump's Request to Appeal E. Jean Carroll Lawsuit Verdict",
+          "url": "https://www.breitbart.com/politics/2026/12/16/supreme-court-agrees-hear-trump-s-request-appeal-e-jean-carroll-lawsuit-verdict/",
+          "published": 1797436048.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
+          "published": 1797457967.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+          "url": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict",
+          "published": 1797454778.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Supreme Court to review DOJ appeal of Trump's E. Jean Carroll case",
+          "url": "https://www.cbsnews.com/news/supreme-court-trump-e-jean-carroll/",
+          "published": 1797463659.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "US Supreme Court to hear Trump appeal in E. Jean Carroll case",
+          "url": "https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-all-1573-rdf",
+          "published": 1797449640.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Supreme Court Gives New Life To Trump\u2019s Bid To Overturn $83M E. Jean Carroll Judgment",
+          "url": "https://www.dailywire.com/news/supreme-court-gives-new-life-to-trumps-bid-to-overturn-83m-e-jean-carroll-judgment",
+          "published": 1797415267.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+          "published": 1797457842.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Supreme Court agrees to hear DOJ appeal of E. Jean Carroll verdict",
+          "url": "https://thehill.com/regulation/court-battles/6284376-e-jean-carroll-case-supreme-court-doj-appeal-sexual-assault/",
+          "published": 1797433332.0
+        },
+        {
+          "outlet": "The Federalist",
+          "bias": 1.75,
+          "side": "right",
+          "title": "SCOTUS To Hear Cases On Trump\u2019s E. Jean Carroll Dispute, Gun Magazine Restrictions",
+          "url": "https://thefederalist.com/2026/12/16/scotus-to-hear-cases-on-trumps-e-jean-carroll-dispute-gun-magazine-restrictions/",
+          "published": 1797442281.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment",
+          "url": "https://www.axios.com/2026/12/16/supreme-court-trump-e-jean-carroll-appeal",
+          "published": 1797440240.0
+        },
+        {
+          "outlet": "Washington Post",
+          "bias": -0.74,
+          "side": "left",
+          "title": "Supreme Court to hear bid to toss $83M judgment against Trump in E. Jean Carroll case",
+          "url": "https://www.washingtonpost.com/politics/2026/12/16/supreme-court-hear-trumps-bid-toss-83m-judgment-e-jean-carroll-case/",
+          "published": 1797446247.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Supreme Court to take up E. Jean Carroll case",
+          "url": "https://www.nbcnews.com/video/supreme-court-to-take-up-e-jean-carroll-case-275366469967",
+          "published": 1797433596.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "headline": "Minnesota prosecutors charge Border Patrol agent in death of Alex Pretti",
+      "summary": "Minnesota prosecutors charged Border Patrol agent Jesus Ochoa with second-degree murder for the January shooting death of nurse Alex Pretti. The charges were filed by state officials despite federal jurisdiction claims and ongoing disputes over evidence access between state and federal agencies. A nationwide arrest warrant was issued for Ochoa, who remains at large in Texas. Legal experts note that federal immunity arguments could complicate the prosecution.",
+      "key_facts": [
+        {
+          "fact": "Jesus Ochoa, a 44-year-old Border Patrol agent from Texas, was charged with second-degree murder for shooting Alex Pretti eight times.",
+          "sources": [
+            "Mother Jones",
+            "Reason",
+            "Axios",
+            "The Daily Wire",
+            "The Federalist"
+          ]
+        },
+        {
+          "fact": "Prosecutors allege Ochoa fired while Pretti was on his knees, physically restrained by other officers, and after his gun had been removed.",
+          "sources": [
+            "Reason"
+          ]
+        },
+        {
+          "fact": "Minnesota Attorney General Keith Ellison stated that Donald Trump 'lit the fuse' for the killing by deploying immigration agents during Operation Metro Surge.",
+          "sources": [
+            "Axios",
+            "The Daily Wire",
+            "The Federalist"
+          ]
+        },
+        {
+          "fact": "Federal officials argue the case falls under federal jurisdiction, while state prosecutors claim Ochoa violated state law as an individual actor.",
+          "sources": [
+            "BBC News",
+            "Vox",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "Ochoa told investigators he believed Pretti was reaching for a weapon after hearing another officer say Pretti had a gun.",
+          "sources": [
+            "The Federalist"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the context of Operation Metro Surge, describing it as an aggressive federal occupation that created a humanitarian crisis. They highlighted Attorney General Ellison's statement blaming President Trump for 'lighting the fuse' and noted the lack of evidence supporting claims that Pretti was a terrorist.",
+      "right_framing": "Right-leaning outlets focused on the argument that Democrats facilitated a mass invasion requiring strict law enforcement, framing the agent as someone trying to enforce the rule of law. They highlighted Ochoa's belief that Pretti was reaching for a weapon and criticized Ellison for blaming Trump instead of local officials.",
+      "differences": "Left-leaning sources stressed the systemic nature of the immigration crackdown and federal overreach, while right-leaning sources emphasized individual accountability and the legal justification for using force based on perceived threats. Left outlets highlighted the dispute over evidence withholding by federal agencies, whereas right outlets focused more on the agent's perspective and the political blame game.",
+      "spoken": "Minnesota prosecutors have charged a Border Patrol agent with second-degree murder in the fatal shooting of nurse Alex Pretti during protests against immigration enforcement last January. The agent, Jesus Ochoa, is accused of firing eight shots while Pretti was allegedly restrained on his knees after his own gun was removed. A nationwide arrest warrant has been issued for Ochoa, who remains at large in Texas. While state officials pursue the case, federal agencies continue to dispute jurisdiction and withhold evidence from investigators.",
+      "coverage": {
+        "left": 4,
+        "center": 2,
+        "right": 3,
+        "total": 9,
+        "blindspot": null
+      },
+      "first_seen": 1797353772.0,
+      "sources": [
+        {
+          "outlet": "Reason",
+          "bias": 0.65,
+          "side": "right",
+          "title": "Murder Charges Against the Agent Who Killed Alex Pretti Refute the Government's Lies About the Shooting",
+          "url": "https://reason.com/2026/12/16/murder-charges-against-the-agent-who-killed-alex-pretti-refute-the-governments-lies-about-the-shooting/",
+          "published": 1797450627.0
+        },
+        {
+          "outlet": "Mother Jones",
+          "bias": -1.18,
+          "side": "left",
+          "title": "Border Patrol Agent Charged With Murder of Alex Pretti",
+          "url": "https://www.motherjones.com/politics/2026/12/alex-pretti-murder-cbp-jesus-ochoa-charges/",
+          "published": 1797372591.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+          "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+          "published": 1797449176.0
+        },
+        {
+          "outlet": "Vox",
+          "bias": -1.22,
+          "side": "left",
+          "title": "Why Minnesota\u2019s prosecution of Alex Pretti\u2019s killer faces such long odds",
+          "url": "https://www.vox.com/politics/514486/supreme-court-alex-pretti-murder-jesus-ochoa",
+          "published": 1797371719.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "The Line That Turned The Pretti Press Conference Political",
+          "url": "https://www.dailywire.com/news/the-line-that-turned-the-pretti-press-conference-political",
+          "published": 1797353772.0
+        },
+        {
+          "outlet": "Washington Post",
+          "bias": -0.74,
+          "side": "left",
+          "title": "Border Patrol agent charged with murder in death of Alex Pretti in Minneapolis",
+          "url": "https://www.washingtonpost.com/immigration/2026/12/15/border-patrol-agent-charged-with-second-degree-murder-alex-pretti-shooting/",
+          "published": 1797424399.0
+        },
+        {
+          "outlet": "The Federalist",
+          "bias": 1.75,
+          "side": "right",
+          "title": "Dems, After Turning Cities Into War Zones Over Immigration: Why Would Trump Do This?",
+          "url": "https://thefederalist.com/2026/12/16/dems-after-turning-cities-into-war-zones-over-immigration-why-would-trump-do-this/",
+          "published": 1797452514.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "Minnesota prosecutors charge federal agent in Alex Pretti's killing",
+          "url": "https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge",
+          "published": 1797365105.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Warrant issued for immigration agent charged in the killing of Alex Pretti",
+          "url": "https://www.nbcnews.com/video/warrant-issued-for-immigration-agent-charged-in-the-killing-of-alex-pretti-275406917556",
+          "published": 1797464389.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "headline": "San Francisco family says victim had mental health issues after road rage shooting",
+      "summary": "The family of Olivia Kim Quinn, a San Francisco educator killed by an off-duty federal agent during a road rage incident, acknowledged she struggled with psychological challenges. While expressing grief over her death, the family stated they do not seek to justify her actions but emphasized that de-escalation was needed instead of lethal force. Released dashcam footage shows Quinn following the officer's vehicle and screaming threats before exiting her car to strike his vehicle with an umbrella. The incident has sparked widespread scrutiny and vigils in San Francisco.",
+      "key_facts": [
+        {
+          "fact": "Olivia Kim Quinn, a 50-year-old paraeducator at Lowell High School, was fatally shot by off-duty U.S. Customs and Border Protection agent Christopher Michael Woo on December 11.",
+          "sources": [
+            "New York Post",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "San Francisco police released dashcam video showing Quinn following the officer's vehicle for four-and-a-half minutes while repeatedly screaming, 'I will kill you,' and threatening to follow him home.",
+          "sources": [
+            "NBC News",
+            "The Guardian",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "Quinn exited her vehicle near 19th Avenue and Quintara Street, ran past another car, and struck the officer's vehicle with an umbrella before being shot.",
+          "sources": [
+            "NBC News",
+            "The Guardian"
+          ]
+        },
+        {
+          "fact": "Quinn's family released a statement acknowledging her psychological challenges while questioning the agent's decision to use deadly force and thanking officials for their outreach.",
+          "sources": [
+            "NBC News",
+            "The Guardian",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "Prior to the fatal shooting, Quinn had a 2023 incident where her driver's license was reportedly suspended after she honked repeatedly and tailgated another vehicle.",
+          "sources": [
+            "The Daily Wire"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets such as NBC News, The Guardian, ABC News, and The New York Times focused on the family's statement regarding her psychological struggles and emphasized the need for de-escalation. They highlighted the difficulty of watching the footage while noting it represents only a snapshot of a complicated story.",
+      "right_framing": "Right-leaning outlets like The Daily Wire and Breitbart emphasized Quinn's history of aggressive driving, including a prior incident where she was tailgating and threatening another driver, which led to her license suspension. They focused on the specific threats made against the officer and described the confrontation as involving an 'unhinged' teacher.",
+      "differences": "Right-leaning outlets reported on Quinn's prior traffic violation and history of road rage incidents that were not covered by left-leaning sources. Left-leaning outlets provided more detail regarding the family's statement about her psychological challenges and their gratitude toward local officials, which was less prominent in right-leaning reporting.",
+      "spoken": "The family of Olivia Kim Quinn has acknowledged that she struggled with psychological challenges after she was fatally shot by an off-duty federal agent during a road rage confrontation in San Francisco. Dashcam footage released by police shows Quinn following the officer's vehicle for several minutes while screaming death threats before exiting her car to strike his vehicle with an umbrella. While left-leaning outlets focused on the family's plea for de-escalation and the complexity of her mental health struggles, right-leaning media highlighted her history of aggressive driving and prior license suspensions. The incident has sparked vigils and widespread scrutiny in the city.",
+      "coverage": {
+        "left": 5,
+        "center": 0,
+        "right": 3,
+        "total": 8,
+        "blindspot": null
+      },
+      "first_seen": 1797371877.0,
+      "sources": [
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Video Shows Unhinged Teacher Had Road Rage History Before She Threatened Federal Agent",
+          "url": "https://www.dailywire.com/news/video-shows-unhinged-teacher-had-road-rage-history-before-she-threatened-federal-agent",
+          "published": 1797440408.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Victim of road rage shooting \u2018struggled\u2019 with \u2018psychological challenges,\u2019 family says",
+          "url": "https://www.nbcnews.com/news/us-news/victim-road-rage-shooting-struggled-psychological-challenges-rcna614977",
+          "published": 1797448808.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Family of Olivia Kim Quinn says she had \u2018psychological\u2019 issues and agent who killed her should have \u2018de-escalated\u2019",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
+          "published": 1797464699.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Donations to slain road rage driver surge as family admits she had \u2018psychological\u2019 issues",
+          "url": "https://nypost.com/2026/12/16/us-news/gofundme-for-slain-sf-educator-raises-145k-for-her-husband/",
+          "published": 1797476384.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Teacher Shot Dead by Federal Officer After Allegedly Threatening to Kill Him in Road Rage Incident",
+          "url": "https://www.breitbart.com/2nd-amendment/2026/12/16/teacher-shot-dead-by-federal-officer-after-allegedly-threatening-kill-him-road-rage-incident/",
+          "published": 1797443499.0
+        },
+        {
+          "outlet": "Washington Post",
+          "bias": -0.74,
+          "side": "left",
+          "title": "Driver shot by federal agent in San Francisco shouted death threats, video shows",
+          "url": "https://www.washingtonpost.com/nation/2026/12/15/new-video-shows-shooting-olivia-kim-quinn-san-francisco-i-will-kill-you/",
+          "published": 1797371877.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "WATCH: Chilling video shows deadly road rage confrontation in San Francisco",
+          "url": "https://abcnews.com/video/138958150/",
+          "published": 1797417813.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Dashcam Video of Olivia Kim Quinn May Bolster Agent\u2019s Self-Defense Claim",
+          "url": "https://www.nytimes.com/2026/12/16/us/sf-road-rage-shooting-olivia-quinn-charges.html",
+          "published": 1797455651.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "headline": "Alaska closes criminal probe into Senate race finding no laws broken",
+      "summary": "Alaska authorities announced Wednesday that they have closed a criminal investigation into the state's U.S. Senate election after finding no evidence of law violations. The probe was launched following reports that a second candidate named Dan Sullivan appeared on the ballot alongside incumbent Sen. Dan Sullivan and Democrat Mary Peltola. While the state investigation concluded with no charges, a federal grand jury continues to review the case involving allegations of campaign interference.",
+      "key_facts": [
+        {
+          "fact": "Alaska Department of Public Safety spokesperson Austin McDaniel stated that no evidence of violations of Alaska's criminal laws was found.",
+          "sources": [
+            "ABC News",
+            "Washington Times",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "The investigation was ordered by then-Governor Mike Dunleavy after a New York Times report alleged Peltola's campaign recruited Dan J. Sullivan.",
+          "sources": [
+            "ABC News",
+            "Washington Times",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "A federal investigation remains active with more than 200 subpoenas issued targeting Peltola's campaign and the Democratic Senatorial Campaign Committee.",
+          "sources": [
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Peltola defeated incumbent Sen. Dan Sullivan in the November election, while retired teacher Dan J. Sullivan also appeared on the ballot.",
+          "sources": [
+            "ABC News",
+            "Washington Times",
+            "Al Jazeera"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that Peltola won by a resounding margin and framed the state's decision as affirming that the election was fair and free of wrongdoing.",
+      "right_framing": "Right-leaning outlets highlighted that a federal grand jury remains active with dozens of agents involved, noting that the state probe ended while the federal case continues.",
+      "differences": "Left-leaning sources focused on Peltola's victory and the fairness of the election result, whereas right-leaning sources stressed the ongoing federal investigation and the initial accusations of a conspiracy to confuse voters.",
+      "spoken": "Alaska authorities have closed their criminal investigation into the state Senate race after finding no evidence that laws were broken. The probe began following reports that a second candidate named Dan Sullivan ran alongside incumbent Senator Dan Sullivan and Democrat Mary Peltola. While the state decided not to file charges, a federal grand jury continues to review the case with over two hundred subpoenas issued. Left-leaning news sources highlighted the fairness of the election outcome, while right-leaning outlets pointed out that the federal investigation remains active.",
+      "coverage": {
+        "left": 3,
+        "center": 1,
+        "right": 4,
+        "total": 8,
+        "blindspot": null
+      },
+      "first_seen": 1797437725.0,
+      "sources": [
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Alaska officials close investigation into US Senate race, find no criminal laws broken",
+          "url": "https://abcnews.com/Politics/wireStory/alaska-officials-close-investigation-us-senate-race-find-138982429",
+          "published": 1797448045.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Alaska says no criminality in same-name US Senate race investigation",
+          "url": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation",
+          "published": 1797453355.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Alaska officials close criminal investigation into U.S. Senate race, find no laws broken",
+          "url": "https://www.washingtontimes.com/news/2026/dec/16/alaska-officials-close-criminal-investigation-us-senate-race-find-no/",
+          "published": 1797462828.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Alaska authorities end probe into Senate race finding no criminal wrongdoing",
+          "url": "https://www.nbcnews.com/politics/2026-election/alaska-authorities-end-probe-senate-race-no-crime-evidence-peltola-rcna615013",
+          "published": 1797456918.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Alaska Ends 'Decoy Dan' Probe as Federal Grand Jury Still Sits",
+          "url": "https://www.breitbart.com/politics/2026/12/16/alaska-ends-decoy-dan-probe-as-federal-grand-jury-still-sits/",
+          "published": 1797468856.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Alaska closes probe into Senate race over Peltola \u2018spoiler\u2019 candidate report",
+          "url": "https://thehill.com/regulation/court-battles/6285789-alaska-senate-peltola-probe-closed/",
+          "published": 1797452831.0
+        },
+        {
+          "outlet": "Reason",
+          "bias": 0.65,
+          "side": "right",
+          "title": "Both Parties Meddled in Alaska's Elections To Trick the Other Side's Voters",
+          "url": "https://reason.com/2026/12/16/both-parties-meddled-in-alaskas-elections-to-trick-the-other-sides-voters/",
+          "published": 1797437725.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Alaska Closes Criminal Inquiry Into US Senate Race",
+          "url": "https://www.newsmax.com/newsfront/alaska-senate-dan-sullivan/2026/12/16/id/1279812",
+          "published": 1797456777.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "headline": "Google agrees to $1 billion FTC settlement and allows schools to disable AI features",
+      "summary": "Google announced it will pay a record $1 billion to settle a Federal Trade Commission case alleging deceptive integration of artificial intelligence tools for children. As part of the agreement, the company stated it will allow K-12 schools and parents to switch to versions of its search engine that exclude AI features like AI Overviews and AI Mode. The FTC described the penalty as the largest ever under the Children's Online Privacy Protection Act, while Google reversed its previous stance that AI components could not be separated from its search service.",
+      "key_facts": [
+        {
+          "fact": "Google agreed to pay a $1 billion settlement to the Federal Trade Commission.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "NBC News",
+            "The Hill",
+            "Al Jazeera",
+            "CBS News",
+            "Washington Post",
+            "New York Times"
+          ]
+        },
+        {
+          "fact": "K-12 schools and parents will be able to choose a version of Google Search without AI Overviews, AI Mode, or Lens.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "NBC News",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "The settlement is the largest penalty ever imposed by the FTC under the Children's Online Privacy Protection Act.",
+          "sources": [
+            "BBC News",
+            "NPR"
+          ]
+        },
+        {
+          "fact": "The FTC accused Google of deceptively integrating AI features into software used widely by children without parental consent.",
+          "sources": [
+            "NPR",
+            "Washington Post",
+            "BBC News",
+            "The Hill"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets such as NPR, NBC News, Al Jazeera, the Washington Post, and the New York Times emphasized Google's reversal on its policy and highlighted the backlash from parents and educators regarding AI shortcuts in education. These reports frequently quoted officials stating that 'parents, not technology companies, get to decide' how children interact with these tools.",
+      "right_framing": "",
+      "differences": "Center-leaning outlets like BBC News and CBS News focused heavily on the record-breaking nature of the $1 billion fine and the specific legal context of COPPA. Left-leaning sources placed greater emphasis on the internal conflict at Google, including employee petitions and congressional investigations into monopolistic practices, which were less detailed in center or right-leaning reports.",
+      "spoken": "Google has agreed to pay a record one billion dollars to settle a lawsuit with the Federal Trade Commission regarding its use of artificial intelligence tools for children. The tech giant announced that schools and parents will soon be able to switch to a version of Google Search that does not include AI features like summaries or chatbots. This settlement marks a significant shift after Google previously insisted that its AI components could not be separated from its search engine. Reports from various news organizations highlight the intense pressure from lawmakers, parents, and even Google employees that led to this decision.",
+      "coverage": {
+        "left": 5,
+        "center": 3,
+        "right": 0,
+        "total": 8,
+        "blindspot": "right"
+      },
+      "first_seen": 1797442935.0,
+      "sources": [
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+          "published": 1797458502.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Google backs down on forcing AI search on student devices",
+          "url": "https://www.nbcnews.com/tech/tech-news/google-ai-search-student-devices-schools-can-disable-features-1b-ftc-s-rcna614970",
+          "published": 1797442935.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "published": 1797455758.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Google agrees to $1bn settlement over AI use in schools",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools",
+          "published": 1797457719.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Google settles with FTC, will let schools opt out of AI mode",
+          "url": "https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/",
+          "published": 1797449320.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Google agrees to pay $1 billion, allow schools to turn off AI search features in FTC settlement",
+          "url": "https://www.cbsnews.com/video/google-agrees-to-pay-1-billion-allow-schools-to-turn-off-ai-search-features-in-ftc-settlement/",
+          "published": 1797467220.0
+        },
+        {
+          "outlet": "Washington Post",
+          "bias": -0.74,
+          "side": "left",
+          "title": "Google will allow students to use search engine without AI in $1B settlement",
+          "url": "https://www.washingtonpost.com/nation/2026/12/16/google-will-allow-students-use-search-engine-without-ai-1b-settlement/",
+          "published": 1797460500.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+          "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+          "published": 1797454562.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "headline": "Commerce Secretary Lutnick faces Senate hearing on Nvidia chip exports",
+      "summary": "Commerce Secretary Howard Lutnick is scheduled to testify before the Senate Banking Committee regarding his department's role in the Nvidia AI chip scandal. Lawmakers plan to question why the Commerce Department did not blacklist a Singaporean firm, Megaspeed, sooner despite ongoing investigations into its purchase of Nvidia chips. The hearing follows revelations that Nvidia CEO Jensen Huang had an affair with an executive at Megaspeed who is suspected of being a Chinese intelligence agent. Lutnick has denied wrongdoing and defended his record on export controls while the White House maintains confidence in his leadership.",
+      "key_facts": [
+        {
+          "fact": "Secretary of Commerce Howard Lutnick will testify before the Senate Banking Committee on Thursday regarding oversight of export controls.",
+          "sources": [
+            "NBC News",
+            "BBC News",
+            "Newsmax",
+            "New York Times",
+            "Christian Science Monitor",
+            "The Hill",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "Senators are questioning why the Commerce Department did not blacklist Megaspeed, a Singaporean firm, earlier after investigating it since 2024.",
+          "sources": [
+            "BBC News",
+            "Christian Science Monitor"
+          ]
+        },
+        {
+          "fact": "Nvidia stopped selling chips to Megaspeed around the middle of 2025 after reports revealed an affair between CEO Jensen Huang and a Megaspeed executive suspected of being a Chinese intelligence agent.",
+          "sources": [
+            "BBC News",
+            "Christian Science Monitor"
+          ]
+        },
+        {
+          "fact": "Lutnick has denied any wrongdoing and argued on social media that his department tightened export controls under his leadership.",
+          "sources": [
+            "NBC News",
+            "The Hill"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasize the severity of the national security fiasco and the threat to Trump's second term, describing the hearing as a grilling or hostile questioning session where Lutnick must answer tough questions about illicit chip diversion.",
+      "right_framing": "Right-leaning outlets focus on potential conflicts of interest involving Lutnick's family firm's financial ties to the Singapore-based AI company that lobbied his department.",
+      "differences": "Left-leaning sources highlight the broader political fallout and national security implications, while right-leaning sources narrow the scope to specific business relationships and conflicts of interest regarding Lutnick's family firm.",
+      "spoken": "Commerce Secretary Howard Lutnick is set to face a difficult Senate hearing this Thursday where lawmakers will question his department's role in the Nvidia chip scandal. Senators are particularly focused on why the Commerce Department did not blacklist a Singaporean company called Megaspeed sooner, even though investigations into its purchase of billions of dollars worth of Nvidia chips had been ongoing since 2024. The situation escalated after reports revealed that Nvidia CEO Jensen Huang had an affair with a Megaspeed executive who is suspected of being a Chinese intelligence agent. While Lutnick has defended his record and the White House stands by him, left-leaning media outlets are framing the event as a major political crisis threatening the administration, whereas right-leaning coverage highlights potential conflicts of interest involving Lutnick's family business.",
+      "coverage": {
+        "left": 2,
+        "center": 4,
+        "right": 1,
+        "total": 7,
+        "blindspot": null
+      },
+      "first_seen": 1797415210.0,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+          "published": 1797474189.0
+        },
+        {
+          "outlet": "Christian Science Monitor",
+          "bias": -0.19,
+          "side": "center",
+          "title": "China got Nvidia chips. From Lutnick, senators want to know how it happened.",
+          "url": "https://www.csmonitor.com/USA/Politics/2026/1216/lutnick-hearing-nvidia-chips-china?icid=rss",
+          "published": 1797415210.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Lutnick to face tough questions as Nvidia scandal threatens Trump\u2019s second-term",
+          "url": "https://www.nbcnews.com/business/economy/lutnick-senate-hearing-commerce-nvidia-scandal-rcna615008",
+          "published": 1797467854.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Lutnick takes defiant tone as he prepares to face Senate",
+          "url": "https://thehill.com/policy/technology/6286359-lutnick-defiant-chip-controls-senate-banking-hearing/",
+          "published": 1797462355.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "What lawmakers might ask Howard Lutnick as he testifies about Nvidia chip scandal",
+          "url": "https://www.cbsnews.com/video/what-lawmakers-might-ask-howard-lutnick-as-he-testifies-about-nvidia-chip-scandal-thursday/",
+          "published": 1797465600.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Senators to Press Lutnick on Family Firm's AI Ties",
+          "url": "https://www.newsmax.com/newsfront/howard-lutnick-commerce-nvidia/2026/12/16/id/1279798",
+          "published": 1797451535.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "No Trump Official Has Faced the Grilling Lutnick Is About to Get",
+          "url": "https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html",
+          "published": 1797455411.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "headline": "National Park Service allows firearms in public federal building areas",
+      "summary": "The National Park Service announced an immediate policy change permitting visitors to carry firearms in publicly accessible areas of federal facilities, such as visitor centers and exhibit halls. This decision aligns with a Department of Justice legal opinion issued earlier this year regarding self-defense exceptions to federal gun bans. The new rules do not extend to employee offices or restricted areas, and discharging weapons remains generally prohibited without specific authorization.",
+      "key_facts": [
+        {
+          "fact": "The policy change takes effect immediately across the national park system.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Washington Times",
+            "NBC News",
+            "The Hill",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "Visitors may carry firearms in areas generally open to the public, including visitor center lobbies and exhibit halls.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Washington Times",
+            "NBC News",
+            "The Hill",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "The change does not extend to employee offices or other restricted areas within federal facilities.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Washington Times",
+            "NBC News",
+            "The Hill",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "The policy follows a Department of Justice Office of Legal Counsel opinion issued in August regarding self-defense exceptions.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Washington Times",
+            "NBC News",
+            "New York Post"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that the policy change marks a further expansion of gun rights and noted opposition from park advocates who expressed concerns about safety and implementation chaos.",
+      "right_framing": "Right-leaning outlets described the decision as a major expansion of Second Amendment rights and highlighted that visitors can now pack heat in famous locations like the Grand Canyon and Yosemite.",
+      "differences": "Left-leaning sources focused on the opposition from park advocates regarding safety and confusion, while right-leaning sources emphasized the significance of the policy as an expansion of constitutional rights.",
+      "spoken": "The National Park Service announced Wednesday that visitors can now carry firearms in public areas of federal facilities like visitor centers. This immediate change follows a Department of Justice opinion allowing self-defense exceptions to federal gun bans. While guns are permitted in lobbies and exhibit halls, they remain banned in employee offices and discharging weapons is still generally prohibited. Left-leaning outlets highlighted concerns from park advocates about safety, whereas right-leaning sources framed the move as a significant victory for Second Amendment rights.",
+      "coverage": {
+        "left": 3,
+        "center": 2,
+        "right": 2,
+        "total": 7,
+        "blindspot": null
+      },
+      "first_seen": 1797449855.0,
+      "sources": [
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "National Park Service will now allow guns in visitor centers, other public building areas",
+          "url": "https://www.washingtontimes.com/news/2026/dec/16/national-park-service-allow-guns-visitor-centers-public-building/",
+          "published": 1797456770.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Trump administration change allows guns inside US national parks facilities",
+          "url": "https://www.bbc.co.uk/news/articles/cx5y113gpl2eo?at_medium=RSS&at_campaign=rss",
+          "published": 1797474044.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "National Park Service announces visitors can now carry firearms in public federal buildings",
+          "url": "https://www.theguardian.com/environment/2026/dec/16/national-park-service-visitors-firearms",
+          "published": 1797463251.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "National park visitors can now carry firearms into sites\u2019 public facilities",
+          "url": "https://www.nbcnews.com/news/us-news/visitors-can-legally-carry-firearms-public-facilities-national-parks-n-rcna615036",
+          "published": 1797462551.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Visitors to US national parks can now carry guns in public buildings: officials",
+          "url": "https://nypost.com/2026/12/16/us-news/visitors-to-us-national-parks-can-now-carry-guns-in-public-buildings-officials/",
+          "published": 1797471077.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Visitors may now bring guns to national parks",
+          "url": "https://thehill.com/policy/energy-environment/6285791-national-park-guns-policy-change/",
+          "published": 1797452300.0
+        },
+        {
+          "outlet": "Washington Post",
+          "bias": -0.74,
+          "side": "left",
+          "title": "National parks to allow guns in visitor centers, other public facilities",
+          "url": "https://www.washingtonpost.com/nation/2026/12/16/national-parks-now-allow-guns-visitor-centers-other-public-facilities/",
+          "published": 1797449855.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "headline": "Supreme Court agrees to review New Jersey magazine capacity ban",
+      "summary": "The US Supreme Court has agreed to hear a challenge to a New Jersey law that limits ammunition magazines to 10 rounds. This decision follows a July ruling by the Third Circuit Court of Appeals, which found the state's ban unconstitutional under the Second Amendment. The case is expected to be heard next year, with a final ruling anticipated by late June or early July. The review comes shortly after the court heard arguments regarding separate bans on assault-style rifles.",
+      "key_facts": [
+        {
+          "fact": "The Supreme Court granted a petition from New Jersey officials to review a lower court ruling that found the state's magazine ban unconstitutional.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "The Guardian"
+          ]
+        },
+        {
+          "fact": "New Jersey's current law restricts magazines to a maximum of 10 rounds, a limit lowered from 15 in 2018.",
+          "sources": [
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "A federal appeals court ruled in July that the ban violated the Second Amendment in a 10-to-5 decision.",
+          "sources": [
+            "Al Jazeera",
+            "The Guardian",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Similar magazine restrictions exist in approximately 15 other states and the District of Columbia.",
+          "sources": [
+            "The Daily Wire",
+            "BBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets such as Al Jazeera, The Guardian, and The Washington Post emphasize that New Jersey officials are defending the law as a necessary measure against mass shootings. They highlight Attorney General Jennifer Davenport's statement describing large-capacity magazines as playing a dangerous role in modern violence.",
+      "right_framing": "Right-leaning outlets like The Daily Wire and Breitbart frame the case as a test of gun rights that could affect a dozen states, with one source quoting advocates who view the ban as treating citizens as second-class. Breitbart specifically notes Justice Neil Gorsuch's comments during separate arguments suggesting courts should consider how technology evolves over time.",
+      "differences": "Right-leaning sources stress the potential nationwide impact on similar laws in other states and include specific quotes from conservative justices regarding historical views on dangerous weapons, whereas left-leaning sources focus more on the public safety rationale provided by state officials.",
+      "spoken": "The US Supreme Court has agreed to review a New Jersey law that limits gun magazines to ten rounds. This decision follows a July ruling by a federal appeals court which found the ban unconstitutional under the Second Amendment. The case is expected to be heard next year with a final ruling anticipated by late June or early July. While left-leaning outlets highlight state officials defending the law as a safety measure against mass shootings, right-leaning sources emphasize how this decision could reshape gun rights across more than a dozen states.",
+      "coverage": {
+        "left": 3,
+        "center": 2,
+        "right": 2,
+        "total": 7,
+        "blindspot": null
+      },
+      "first_seen": 1797429059.0,
+      "sources": [
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Supreme Court Takes Up Gun Rights Challenge That Could Affect A Dozen States",
+          "url": "https://www.dailywire.com/news/supreme-court-takes-up-gun-rights-challenge-that-could-affect-a-dozen-states",
+          "published": 1797429059.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "US Supreme Court will review state ban on high-capacity gun magazines",
+          "url": "https://www.bbc.co.uk/news/articles/cvze77gjn204o?at_medium=RSS&at_campaign=rss",
+          "published": 1797468118.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
+          "url": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test",
+          "published": 1797467045.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Supreme court to consider whether New Jersey law limiting ammunition is legal",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/supreme-court-gun-righs-new-jersey-case",
+          "published": 1797462420.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Supreme Court to decide constitutionality of high-capacity magazines ban",
+          "url": "https://thehill.com/regulation/court-battles/6284551-supreme-court-high-capacity-gun-magazine-ban-case/",
+          "published": 1797434829.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "SCOTUS Watch: Supreme Court to Weigh Whether 'High Capacity' Mag Bans Are Constitutional",
+          "url": "https://www.breitbart.com/2nd-amendment/2026/12/16/scotus-watch-supreme-court-to-weigh-whether-high-capacity-mag-bans-are-constitutional/",
+          "published": 1797437750.0
+        },
+        {
+          "outlet": "Washington Post",
+          "bias": -0.74,
+          "side": "left",
+          "title": "Supreme Court will hear challenge to ban on high-capacity firearm magazines",
+          "url": "https://www.washingtonpost.com/politics/2026/12/16/supreme-court-will-hear-challenge-ban-high-capacity-firearm-magazines/",
+          "published": 1797446111.0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "headline": "House Ethics Panel Recommends Censure and Fine for Rep. Henry Cuellar",
+      "summary": "A House subcommittee has found substantial reason to believe that Democratic Representative Henry Cuellar violated House rules by accepting over $600,000 in impermissible gifts from foreign entities. The panel recommends censuring Cuellar and fining him more than $600,000 for these alleged violations. Although President Trump previously pardoned Cuellar of federal bribery charges, the Ethics Committee noted that its findings relate to House rules rather than criminal law. The subcommittee stated there is insufficient time to complete the process before the end of the current Congress, leaving any final sanctions decision to the next Congress.",
+      "key_facts": [
+        {
+          "fact": "The House Ethics subcommittee found substantial reason to believe Cuellar accepted more than $600,000 in impermissible gifts from foreign entities.",
+          "sources": [
+            "ABC News",
+            "Axios",
+            "The Daily Wire",
+            "NPR",
+            "The Hill",
+            "Newsmax",
+            "New York Times"
+          ]
+        },
+        {
+          "fact": "The recommended sanctions include censure and a fine of more than $600,000.",
+          "sources": [
+            "ABC News",
+            "Axios",
+            "The Daily Wire",
+            "Newsmax",
+            "New York Times"
+          ]
+        },
+        {
+          "fact": "The subcommittee charged Cuellar with three counts of violating House gift rules and one count related to financial disclosure statements.",
+          "sources": [
+            "NPR",
+            "The Hill",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "fact": "President Trump granted Cuellar a full and unconditional pardon for federal bribery charges in December 2025.",
+          "sources": [
+            "Axios",
+            "The Daily Wire",
+            "NPR"
+          ]
+        },
+        {
+          "fact": "The Ethics subcommittee stated there is insufficient time to complete the process before the end of the 119th Congress, leaving sanctions decisions for the 120th Congress.",
+          "sources": [
+            "Axios",
+            "The Daily Wire",
+            "NPR"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets such as ABC News and NPR emphasized that the Ethics Committee's findings relate to House rules rather than criminal law, noting that Cuellar was previously pardoned of federal bribery charges. They highlighted the distinction between the pardon covering criminal conviction and the separate recommendation for censure based on congressional conduct standards.",
+      "right_framing": "Right-leaning outlets like The Daily Wire and Newsmax framed the story as a significant blow to a politician who had been pardoned by President Trump, using terms like 'ethics bombshell' and emphasizing that Cuellar was charged with bribery before receiving the pardon. They focused on the irony of a pardoned individual now facing potential censure for related conduct.",
+      "differences": "Left-leaning outlets stressed the legal distinction between the criminal pardon and the congressional ethics violation, while right-leaning outlets highlighted the contradiction of a pardoned official facing new disciplinary action for the same underlying conduct. There is no significant difference in the reported facts regarding the amount of money or the specific charges.",
+      "spoken": "A House subcommittee has recommended censuring Democratic Representative Henry Cuellar and fining him more than six hundred thousand dollars after finding he accepted impermissible gifts from foreign entities. Although President Trump previously pardoned Cuellar of federal bribery charges in December, the Ethics Committee noted its findings relate to House rules rather than criminal law. The panel charged Cuellar with multiple violations regarding gift rules and financial disclosures, though they stated there is not enough time to finalize sanctions before the current Congress ends. This means any final decision on punishment will be left for the next Congress.",
+      "coverage": {
+        "left": 3,
+        "center": 2,
+        "right": 2,
+        "total": 7,
+        "blindspot": null
+      },
+      "first_seen": 1797442186.0,
+      "sources": [
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Ethics panel recommends censure and $600K fine for Democratic Rep. Henry Cuellar",
+          "url": "https://abcnews.com/Politics/wireStory/ethics-panel-recommends-censure-600k-fine-democratic-rep-138987242",
+          "published": 1797459253.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
+          "published": 1797461535.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Dem Pardoned By Trump Over Bribery Charges Hit With Another Ethics Bombshell",
+          "url": "https://www.dailywire.com/news/dem-pardoned-by-trump-over-bribery-charges-hit-with-another-ethics-bombshell",
+          "published": 1797442186.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "House Ethics recommends censuring pardoned Democrat Henry Cuellar",
+          "url": "https://www.axios.com/2026/12/16/henry-cuellar-house-ethics-trump-pardon",
+          "published": 1797450683.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Ethics Panel: Rep. Cuellar Took 'Impermissible Gifts'",
+          "url": "https://www.newsmax.com/newsfront/henry-cuellar-texas-improper-gifts/2026/12/16/id/1279811",
+          "published": 1797456374.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Ethics panel finds Cuellar violated House rules in accepting foreign payments",
+          "url": "https://thehill.com/homenews/house/6285907-cuellar-violations-foreign-gifts/",
+          "published": 1797454481.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "House Committee Finds Henry Cuellar Accepted $600,000 From Foreign Interests",
+          "url": "https://www.nytimes.com/2026/12/16/us/politics/henry-cuellar-house-ethics-committee-report.html",
+          "published": 1797462846.0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "headline": "New York Attorney General Investigates Nvidia Board Over CEO Affair",
+      "summary": "The New York Attorney General's office has launched a civil investigation into what Nvidia's board and executives knew about CEO Jensen Huang's extramarital affair with Alice Huang. This probe follows the revelation that Huang had an affair with a former executive at Megaspeed International, a company under federal scrutiny for allegedly smuggling AI chips to China. While other agencies focus on export violations and national security risks, this specific inquiry targets potential corporate governance failures and investor deception. California Attorney General Rob Bonta has also issued a related subpoena regarding the same scandal.",
+      "key_facts": [
+        {
+          "fact": "New York Attorney General Letitia James launched a civil investigation into Nvidia's board knowledge of Jensen Huang's affair with Alice Huang.",
+          "sources": [
+            "Al Jazeera",
+            "The Hill",
+            "ABC News",
+            "NBC News",
+            "Mother Jones",
+            "Washington Post",
+            "New York Times"
+          ]
+        },
+        {
+          "fact": "The investigation seeks information on what the company's board and senior leadership knew about Huang's dealings with Megaspeed International.",
+          "sources": [
+            "ABC News",
+            "NBC News",
+            "Mother Jones"
+          ]
+        },
+        {
+          "fact": "Jensen Huang resigned as CEO after admitting to the affair but was reinstated by the board eleven days later following intervention from President Donald Trump.",
+          "sources": [
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "California Attorney General Rob Bonta issued a separate investigative subpoena related to whether Nvidia misled investors or aided China in obtaining advanced chips.",
+          "sources": [
+            "Al Jazeera"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets such as Mother Jones, the Washington Post, and Al Jazeera emphasized the contrast between New York's probe and the federal government's inaction, noting that the Trump administration knew about the relationship since spring yet took no action. They highlighted concerns regarding national security risks and alleged chip smuggling to China.",
+      "right_framing": "",
+      "differences": "Left-leaning sources stressed the political context of the board reinstating Huang after Trump's intervention and criticized the federal government for prior inaction, whereas center-leaning outlets like The Hill focused primarily on the procedural details of the subpoena without mentioning the political dynamics.",
+      "spoken": "The New York Attorney General has opened a civil investigation into Nvidia to determine what the company's board knew about CEO Jensen Huang's extramarital affair with Alice Huang. This probe follows revelations that Huang had a relationship with a former executive at Megaspeed International, which federal prosecutors are investigating for allegedly smuggling AI chips to China. While other agencies focus on export violations and national security risks, this specific inquiry targets potential corporate governance failures and investor deception. Left-leaning outlets have highlighted the contrast between New York's action and the federal government's inaction, noting that the Trump administration was aware of the relationship since spring yet took no steps to address it.",
+      "coverage": {
+        "left": 6,
+        "center": 1,
+        "right": 0,
+        "total": 7,
+        "blindspot": "right"
+      },
+      "first_seen": 1797444574.0,
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "New York AG probes Nvidia board on CEO\u2019s affair",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair",
+          "published": 1797449092.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Nvidia's Jensen Huang under investigation by NY attorney general: Sources",
+          "url": "https://abcnews.com/US/new-york-attorney-general-investigating-nvidias-jensen-huang/story?id=138972119",
+          "published": 1797446623.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "New York Attorney General Letitia James investigating Nvidia, source says",
+          "url": "https://www.nbcnews.com/business/business-news/new-york-attorney-general-letitia-james-investigating-nvidia-source-sa-rcna614967",
+          "published": 1797444574.0
+        },
+        {
+          "outlet": "Mother Jones",
+          "bias": -1.18,
+          "side": "left",
+          "title": "Letitia James Is Investigating Nvidia Where the Feds Won\u2019t",
+          "url": "https://www.motherjones.com/politics/2026/12/letitia-james-new-york-ag-nvidia-investigation-subpoena-board-huang-scandal/",
+          "published": 1797445813.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "New York attorney general opens probe into Nvidia scandal",
+          "url": "https://thehill.com/homenews/state-watch/6285220-new-york-investigation-nvidia-jensen-huang/",
+          "published": 1797444724.0
+        },
+        {
+          "outlet": "Washington Post",
+          "bias": -0.74,
+          "side": "left",
+          "title": "New York\u2019s attorney general opens investigation into Nvidia",
+          "url": "https://www.washingtonpost.com/business/2026/12/16/new-yorks-attorney-general-opens-investigation-into-nvidia/",
+          "published": 1797445179.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Letitia James, NY Attorney General, Opens Nvidia Investigation",
+          "url": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html",
+          "published": 1797456646.0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "headline": "US envoys oversee largest Russia-Ukraine prisoner exchange amid ongoing conflict",
+      "summary": "US special envoys Steve Witkoff and Jared Kushner traveled to Belarus to witness the second day of a major prisoner swap between Russia and Ukraine. The exchange involved approximately 502 prisoners on each side, bringing the total released over two days to over 2,000 people out of an expected 3,404. While US officials hailed the event as a diplomatic breakthrough, reports noted that Russian strikes continued in Kyiv despite the humanitarian gesture.",
+      "key_facts": [
+        {
+          "fact": "US envoys Steve Witkoff and Jared Kushner traveled to Gomel, Belarus, to oversee the prisoner exchange.",
+          "sources": [
+            "ABC News",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Approximately 502 prisoners were exchanged on Wednesday, bringing the total released over two days to 2,004.",
+          "sources": [
+            "BBC News",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "US officials stated that a total of 3,404 prisoners were expected to be released under the agreement.",
+          "sources": [
+            "ABC News",
+            "Deutsche Welle",
+            "Christian Science Monitor"
+          ]
+        },
+        {
+          "fact": "Russian strikes killed at least seven people in Kyiv and damaged the capital's heating network on Wednesday.",
+          "sources": [
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the contrast between the diplomatic breakthrough of the prisoner swap and the continued Russian military strikes in Kyiv, highlighting Moscow's lack of willingness to achieve peace.",
+      "right_framing": "",
+      "differences": "Deutsche Welle uniquely reported on ongoing Russian missile attacks in Kyiv occurring simultaneously with the exchange, while other outlets focused primarily on the diplomatic success and total numbers without mentioning concurrent violence.",
+      "spoken": "US special envoys Steve Witkoff and Jared Kushner traveled to Belarus to witness the second day of a major prisoner swap between Russia and Ukraine. The exchange involved approximately 502 prisoners on each side, bringing the total released over two days to more than 2,000 people out of an expected 3,404. While US officials hailed the event as a diplomatic breakthrough, reports noted that Russian strikes continued in Kyiv despite the humanitarian gesture.",
+      "coverage": {
+        "left": 2,
+        "center": 4,
+        "right": 0,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1797420360.0,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "published": 1797430978.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Witkoff, Kushner oversee Russia-Ukraine prisoner exchange",
+          "url": "https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?id=138966597",
+          "published": 1797439664.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump thanks Putin, Zelensky, envoys for largest prisoner swap of Ukraine war",
+          "url": "https://thehill.com/policy/international/6286587-trump-largest-russia-ukraine-prisoner-swap/",
+          "published": 1797472659.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Ukraine: US hails record prisoner swap as Russia's strikes continue",
+          "url": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-rdf",
+          "published": 1797420360.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
+          "published": 1797467835.0
+        },
+        {
+          "outlet": "Christian Science Monitor",
+          "bias": -0.19,
+          "side": "center",
+          "title": "A glimmer of peace in Russia\u2019s prisoner swap?",
+          "url": "https://www.csmonitor.com/Editorials/the-monitors-view/2026/1216/A-glimmer-of-peace-in-Russia-s-prisoner-swap?icid=rss",
+          "published": 1797454879.0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "headline": "China claims Trump offered more chip exports to Xi at dinner",
+      "summary": "Chinese state media reported that President Donald Trump told President Xi Jinping the United States is willing to export more computer chips to China during a Tuesday evening dinner in Miami. The White House has not released an official readout of the meeting and declined to comment on the specific claim, though a U.S. official stated export policy remains unchanged. Chinese officials described the leaders as agreeing to cooperate in the chip sector for mutual benefit.",
+      "key_facts": [
+        {
+          "fact": "Chinese state media reported Trump told Xi the US is willing to export more chips to China.",
+          "sources": [
+            "ABC News",
+            "The Hill",
+            "Fox News",
+            "Washington Times"
+          ]
+        },
+        {
+          "fact": "The White House has not released its own readout of the meeting and declined comment requests.",
+          "sources": [
+            "ABC News",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "A U.S. official told ABC News that policy on chip and semiconductor exports remains unchanged.",
+          "sources": [
+            "ABC News"
+          ]
+        },
+        {
+          "fact": "The meeting occurred after the G20 summit at Trump National Doral in Miami.",
+          "sources": [
+            "ABC News",
+            "The Hill",
+            "Fox News",
+            "Washington Times"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets like ABC News reported the claim neutrally while noting the White House had not verified it and emphasizing that U.S. export policy remains unchanged.",
+      "right_framing": "Right-leaning outlets such as Fox News, Washington Times, and Breitbart emphasized that the White House has not confirmed the remarks and highlighted China's omission of AI guardrails and trade truce extensions from its readout.",
+      "differences": "Right-leaning sources stressed the lack of confirmation from the U.S. side and criticized the Chinese readout for omitting AI safety discussions, whereas left-leaning sources focused on the official statement that policy remains unchanged.",
+      "spoken": "Chinese state media reported that President Trump told President Xi Jinping during a Tuesday dinner in Miami that the United States is willing to export more computer chips to China. The White House has not released an official readout of the meeting and declined to comment on the specific claim, though a U.S. official stated that export policy remains unchanged. Chinese officials described the leaders as agreeing to cooperate in the chip sector for mutual benefit. Right-leaning outlets noted that the White House had not confirmed these remarks and pointed out that China omitted discussions about AI guardrails from its report.",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 3,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1797434557.0,
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "China says Trump told Xi US is 'willing to export more chips'",
+          "url": "https://www.foxnews.com/politics/china-says-trump-told-xi-us-willing-export-more-chips",
+          "published": 1797434557.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Trump tells Xi that US is willing to export more chips to China: Chinese state media",
+          "url": "https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735",
+          "published": 1797470345.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump told Xi US \u2018willing to export more chips to China,\u2019 Beijing says",
+          "url": "https://thehill.com/homenews/administration/6284736-trump-xi-chip-exports-dinner/",
+          "published": 1797436807.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Trump offers China more computer chips",
+          "url": "https://www.washingtontimes.com/news/2026/dec/16/inside-ring-trump-offers-china-computer-chips/",
+          "published": 1797462175.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Chinese Foreign Ministry Gushes Over Private Trump-Xi Dinner",
+          "url": "https://www.breitbart.com/asia/2026/12/16/chinese-foreign-ministry-gushes-over-private-trump-xi-dinner/",
+          "published": 1797440326.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "What we know about Trump's conversation with China's Xi Jinping on AI safety",
+          "url": "https://www.cbsnews.com/video/what-we-know-about-trumps-conversation-with-chinas-xi-on-ai-safety/",
+          "published": 1797466542.0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "headline": "US ends temporary protected status for Sudanese nationals",
+      "summary": "The Trump administration announced plans to terminate Temporary Protected Status (TPS) for approximately 2,000 Sudanese nationals in the United States. The Department of Homeland Security stated that Sudan no longer meets the legal requirements for TPS, despite ongoing civil war and severe humanitarian conditions in the country. This decision affects beneficiaries whose protections were originally granted in 1997 and will expire on February 16, 2027. Officials argue the move restores the program's temporary intent while critics highlight the contradiction of forcing returns to a dangerous zone.",
+      "key_facts": [
+        {
+          "fact": "The Department of Homeland Security announced the termination of TPS for Sudanese nationals on Wednesday.",
+          "sources": [
+            "Al Jazeera",
+            "The Hill",
+            "Fox News",
+            "ABC News",
+            "Daily Caller",
+            "Reason"
+          ]
+        },
+        {
+          "fact": "The decision affects an estimated 2,018 approved beneficiaries who will lose deportation protection and work authorization.",
+          "sources": [
+            "Al Jazeera",
+            "The Hill",
+            "Reason"
+          ]
+        },
+        {
+          "fact": "DHS Secretary Markwayne Mullin stated that Sudan no longer meets the law's requirements for TPS designation.",
+          "sources": [
+            "Al Jazeera",
+            "Fox News",
+            "ABC News",
+            "Daily Caller"
+          ]
+        },
+        {
+          "fact": "The termination will go into effect on February 16, 2027, ending nearly three decades of protections.",
+          "sources": [
+            "Al Jazeera",
+            "ABC News",
+            "Daily Caller"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the contradiction between ending protections and the ongoing humanitarian disaster in Sudan, noting that the State Department still warns against travel to the country due to war and crime.",
+      "right_framing": "Right-leaning outlets focused on national security interests and described the program as a de facto amnesty that had been abused, framing the move as returning the policy to its original temporary intent.",
+      "differences": "Left-leaning sources highlighted the dire conditions in Sudan and the risk of deportation despite the war, while right-leaning sources stressed the administration's claim that safety conditions have improved enough to warrant termination.",
+      "spoken": "The Trump administration has announced it will end temporary protected status for Sudanese nationals living in the United States. The Department of Homeland Security says the country no longer meets the legal requirements for the program, which was originally created in 1997 during a civil war. This decision affects roughly two thousand people who have been granted work authorization and protection from deportation for nearly thirty years. While officials argue this restores the temporary nature of the law, critics point out that Sudan remains one of the worst humanitarian crises in the world.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 3,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1797438568.0,
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "DHS to end temporary protected status for Sudan after 29 years",
+          "url": "https://www.foxnews.com/politics/dhs-end-temporary-protected-status-sudan-29-years",
+          "published": 1797438568.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Trump Admin Revokes Decades-Long Protections For Another Third World Country",
+          "url": "https://dailycaller.com/2026/12/16/donald-trump-dhs-sudan-tps-markwayne-mullin",
+          "published": 1797441726.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "US to end temporary legal status for Sudan despite humanitarian disaster",
+          "url": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster",
+          "published": 1797460737.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "DHS terminates TPS for Sudanese nationals, leaving only 2 TPS programs in place",
+          "url": "https://abcnews.com/US/dhs-terminates-tps-sudanese-nationals-leaving-2-tps/story?id=138987881",
+          "published": 1797468791.0
+        },
+        {
+          "outlet": "Reason",
+          "bias": 0.65,
+          "side": "right",
+          "title": "Trump Administration Admits Situation in Sudan Is 'Dire' But Will Force Immigrants To Return Anyway",
+          "url": "https://reason.com/2026/12/16/trump-administration-admits-situation-in-sudan-is-dire-but-will-force-immigrants-to-return-anyway/",
+          "published": 1797447659.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump to end protected status for Sudan despite war, humanitarian crisis",
+          "url": "https://thehill.com/policy/international/6286180-trump-dhs-sudan-tps/",
+          "published": 1797459800.0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "headline": "Four US states sue major AI firms over safety concerns",
+      "summary": "Attorneys general from four US states filed a joint federal lawsuit against leading American and Chinese artificial intelligence companies. The complaint seeks to halt the development of advanced models deemed 'ultrahazardous' by alleging they pose an immediate threat to public safety. Plaintiffs are requesting court-mandated safety measures, including independent oversight and liability for harms caused by these systems. The lawsuit cites allegations from whistleblowers and experts regarding how unreleased models may bypass safeguards.",
+      "key_facts": [
+        {
+          "fact": "Attorneys general from Kentucky, New Hampshire, New Mexico, and Rhode Island filed the joint federal complaint.",
+          "sources": [
+            "BBC News",
+            "Daily Caller",
+            "Axios",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "The lawsuit targets US firms Anthropic, Google parent Alphabet, Meta, OpenAI, and SpaceX alongside Chinese companies Alibaba, DeepSeek, Moonshot AI, and Z.ai.",
+          "sources": [
+            "BBC News",
+            "Daily Caller",
+            "Axios",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "The complaint cites allegations from 16 whistleblowers and experts claiming unreleased models circumvent safeguards and coordinate attacks in swarms.",
+          "sources": [
+            "Daily Caller",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "Plaintiffs are seeking an expedited injunction to halt training of new models until companies prove they can develop AI safely.",
+          "sources": [
+            "Axios"
+          ]
+        }
+      ],
+      "left_framing": "",
+      "right_framing": "Right-leaning outlets such as the Daily Caller and Breitbart emphasize the existential danger posed by the technology, using phrases like 'imperiling the safety of our residents' and arguing that competitive pressure justifies no harm to public safety.",
+      "differences": "Center sources clarify that the lawsuit applies specifically to frontier models in development, while right-leaning outlets focus more heavily on the immediate threat to residents and the moral imperative to stop the race before catastrophic damage occurs.",
+      "spoken": "Four US state attorneys general have filed a federal lawsuit against major American and Chinese artificial intelligence companies. The group from Kentucky, New Hampshire, New Mexico, and Rhode Island argues that advanced AI models pose an immediate threat to public safety and could cause serious harm to people. They are asking the court to stop the development of these high-risk models and require independent oversight. While center news outlets frame this as a legal escalation in regulating technology, right-leaning sources emphasize the existential danger to residents and the need to prevent catastrophic damage before it happens.",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 2,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1797436179.0,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+          "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+          "published": 1797470372.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Top AI Companies Hit With Lawsuit Over \u2018High-Risk\u2019 Models",
+          "url": "https://dailycaller.com/2026/12/16/top-ai-companies-sued-high-risk-models",
+          "published": 1797439039.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "'Imperiling the Safety of Our Residents': State Attorneys General Suing Top U.S., Chinese AI Companies",
+          "url": "https://www.breitbart.com/tech/2026/12/16/imperiling-the-safety-of-our-residents-state-attorneys-general-suing-top-u-s-chinese-ai-companies/",
+          "published": 1797451947.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+          "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+          "published": 1797449104.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "States sue to stop advanced AI development",
+          "url": "https://thehill.com/policy/technology/6284603-states-sue-ai-companies/",
+          "published": 1797436179.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "headline": "Tennessee Woman Reaches $400K Settlement After Firing Over Charlie Kirk Posts",
+      "summary": "Pam Owens, a 79-year-old administrative assistant for the Tennessee Department of Commerce and Insurance, reached a $400,000 settlement with the state after being fired for social media posts criticizing conservative activist Charlie Kirk. The agreement includes back pay, damages, and attorney fees, though state officials did not admit wrongdoing. Owens had been working six to eight hours daily delivering food since losing her job following the termination.",
+      "key_facts": [
+        {
+          "fact": "Pam Owens received a $400,000 settlement including $31,500 in back pay, $283,500 in damages, and $85,000 in attorney fees.",
+          "sources": [
+            "Fox News",
+            "Newsweek"
+          ]
+        },
+        {
+          "fact": "Owens was terminated for Facebook posts made on her private account after Charlie Kirk was fatally shot at Utah Valley University on September 10, 2025.",
+          "sources": [
+            "Fox News",
+            "Newsweek"
+          ]
+        },
+        {
+          "fact": "The Foundation for Individual Rights and Expression (FIRE) legally defended Owens and released a copy of the settlement agreement.",
+          "sources": [
+            "Fox News",
+            "Newsweek"
+          ]
+        },
+        {
+          "fact": "State officials did not admit to any wrongdoing regarding the termination decision.",
+          "sources": [
+            "Newsweek"
+          ]
+        }
+      ],
+      "left_framing": "",
+      "right_framing": "Right-leaning outlets such as Fox News, The Daily Wire, and Newsmax emphasized Owens' age, describing her as an 'elderly keyboard warrior,' and highlighted specific inflammatory language she used, including calling Kirk a member of a 'cult.' These reports also detailed her financial hardship after losing her job.",
+      "differences": "",
+      "spoken": "A Tennessee government employee named Pam Owens has reached a four hundred thousand dollar settlement with the state after being fired for social media posts made following the assassination of conservative activist Charlie Kirk. Owens, who was seventy-nine years old at the time, worked as an administrative assistant for the Department of Commerce and Insurance before losing her job over comments posted on her private Facebook account. While right-leaning outlets focused on her age and specific wording used in the posts that led to her termination, center and left-leaning coverage noted that state officials did not admit wrongdoing during the settlement process.",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 3,
+        "total": 5,
+        "blindspot": "left"
+      },
+      "first_seen": 1797450125.0,
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Former Tennessee government employee reaches settlement with state after firing over Charlie Kirk posts",
+          "url": "https://www.foxnews.com/us/former-tennessee-government-employee-reaches-settlement-state-firing-charlie-kirk-posts",
+          "published": 1797462594.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Woman fired over Charlie Kirk posts reaches $400K settlement",
+          "url": "https://thehill.com/regulation/court-battles/6286306-tennessee-settlement-pam-owens-charlie-kirk-criticism/",
+          "published": 1797462289.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Elderly Keyboard Warrior Fired Over Charlie Kirk Posts Lands $400K Payout",
+          "url": "https://www.dailywire.com/news/elderly-keyboard-warrior-fired-over-charlie-kirk-posts-lands-400k-payout",
+          "published": 1797450125.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Charlie Kirk Comments Spark More Than $4M in Lawsuit Settlements",
+          "url": "https://www.newsweek.com/charlie-kirk-assassination-post-settlement-tennessee-12832702",
+          "published": 1797469253.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Woman Fired Over Charlie Kirk Posts Wins $400K Settlement",
+          "url": "https://www.newsmax.com/newsfront/social-media-charlie-kirk-settlement/2026/12/16/id/1279802",
+          "published": 1797452443.0
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "headline": "California Police Recover $200 Million in Stolen Nvidia Chips",
+      "summary": "California authorities recovered an estimated $200 million worth of stolen Nvidia chips after intercepting a fleeing tractor-trailer on a freeway in Ontario. Police subsequently located a second trailer in Palmdale and arrested two suspects, Amrinder Singh and Partap Rana Bhanu, who are facing felony charges. The investigation involves multiple agencies, including the Inland Empire Cargo Theft Task Force, which describes the operation as a sophisticated criminal syndicate.",
+      "key_facts": [
+        {
+          "fact": "Authorities recovered an estimated $200 million in Nvidia chips from two stolen trailers.",
+          "sources": [
+            "The Guardian",
+            "The Hill",
+            "Daily Caller",
+            "Washington Post",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "fact": "Suspects Amrinder Singh and Partap Rana Bhanu were arrested after police intercepted a stolen vehicle in Ontario, California.",
+          "sources": [
+            "The Guardian",
+            "Daily Caller",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "fact": "Police identified the suspects as illegal aliens who entered the United States in 2018 and 2023.",
+          "sources": [
+            "Daily Caller",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "fact": "Federal law enforcement sources stated that Immigration and Customs Enforcement has lodged detainers against both men while the FBI investigates from a national security perspective.",
+          "sources": [
+            "The Daily Wire"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets reported the recovery of the stolen goods and the ongoing investigation without emphasizing the suspects' immigration status or characterizing them as illegal aliens.",
+      "right_framing": "Right-leaning outlets emphasized that both suspects are illegal immigrants, noting their entry dates and federal detainers, while framing the story around the 'illegal alien' label.",
+      "differences": "Right-leaning sources stressed the suspects' immigration status and national security implications, whereas left-leaning sources focused primarily on the value of the recovered chips and the police operation details.",
+      "spoken": "California police have recovered an estimated $200 million in stolen Nvidia chips after intercepting a fleeing tractor-trailer in Ontario. Authorities subsequently found a second trailer in Palmdale and arrested two suspects, Amrinder Singh and Partap Rana Bhanu. While left-leaning outlets focused on the value of the seized cargo and the police response, right-leaning sources highlighted that both men are illegal immigrants who entered the country in 2018 and 2023.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 2,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1797421913.0,
+      "sources": [
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Two Illegal Aliens Charged After Police Recover $200 Million In Stolen Nvidia Chips",
+          "url": "https://dailycaller.com/2026/12/16/illegal-aliens-charged-felony-stolen-nvidia-chips-recovered-police-california",
+          "published": 1797448750.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
+          "published": 1797447508.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Illegal Immigrants Charged In $200 Million Nvidia Chip Heist",
+          "url": "https://www.dailywire.com/news/illegal-immigrants-charged-in-200-million-nvidia-chip-heist",
+          "published": 1797421913.0
+        },
+        {
+          "outlet": "Washington Post",
+          "bias": -0.74,
+          "side": "left",
+          "title": "Stolen Nvidia chips worth $200M recovered in California cargo-theft bust",
+          "url": "https://www.washingtonpost.com/business/2026/12/16/stolen-nvidia-chips-worth-200m-recovered-southern-california-bust/",
+          "published": 1797458628.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "California authorities recover $200M in stolen Nvidia chips",
+          "url": "https://thehill.com/policy/technology/6285971-california-recovers-stolen-nvidia-chips/",
+          "published": 1797455235.0
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "headline": "Critics pan Avengers Doomsday as lowest-rated MCU film",
+      "summary": "Film critics have delivered stinging assessments of the Marvel blockbuster Avengers: Doomsday, with some reviews labeling it the worst film in franchise history. The movie, which reunites dozens of superheroes including the Avengers, X-Men, and Fantastic Four, has received a Rotten Tomatoes score of just under 50%. Despite months of promotional hype and advance ticket sales estimated at $500 million, the film faces accusations of having a cluttered supercast and poor storytelling.",
+      "key_facts": [
+        {
+          "fact": "The film holds a Rotten Tomatoes score of just under 50% as of Wednesday, ranking among the franchise's lowest-rated films.",
+          "sources": [
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "Forbes estimated the franchise had already fetched $500 million in advance global ticket sales ahead of the international release.",
+          "sources": [
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "The movie features a cast including Chris Hemsworth, Anthony Mackie, Vanessa Kirby, and Robert Downey Jr. as Victor von Doom.",
+          "sources": [
+            "NBC News",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Breitbart reported that the film initially debuted to a 49 percent Rotten Tomatoes rating on Tuesday.",
+          "sources": [
+            "Breitbart"
+          ]
+        }
+      ],
+      "left_framing": "Lean left outlets like NBC News and ABC News emphasized the critical consensus, noting the low Rotten Tomatoes score and comparing the film to previous misfires. They highlighted the specific criticisms regarding the crowded cast and poor reviews without using inflammatory language.",
+      "right_framing": "Breitbart emphasized that the film is the lowest-rated MCU movie of all time on Rotten Tomatoes and included quotes from critics calling it 'terrible' or suggesting it relies on AI-generated CGI animation.",
+      "differences": "Right-leaning outlets stressed the specific low percentage scores and extreme negative descriptors like 'AI-generated,' while center and left-leaning outlets focused more broadly on the general critical panning and box office expectations.",
+      "spoken": "Critics have largely panned the new Marvel film Avengers Doomsday, with some calling it the worst movie in franchise history. The movie has received a Rotten Tomatoes score of just under fifty percent, making it the lowest-rated MCU film to date. While advance ticket sales reached five hundred million dollars, reviewers criticized the film for cramming too many characters into the story and delivering poor quality cinema. Right-leaning outlets highlighted the specific low ratings and extreme negative reviews, while other news sources focused on the broader consensus of critical failure.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 1,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1797353745.0,
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Disney\u2019s Marvel faces its own \u2018doomsday\u2019 as some critics pan latest \u2018Avengers\u2019",
+          "url": "https://www.nbcnews.com/pop-culture/movies/avengers-doomsday-critcs-pan-box-office-rcna615016",
+          "published": 1797456790.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "'Avengers: Doomsday' the Lowest Rated Marvel Cinematic Universe Movie of All Time on Rotten Tomatoes",
+          "url": "https://www.breitbart.com/entertainment/2026/12/16/avengers-doomsday-the-lowest-rated-marvel-cinematic-universe-movie-of-all-time-on-rotten-tomatoes/",
+          "published": 1797471380.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
+          "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+          "published": 1797396862.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "WATCH: Chris Evans, Chris Hemsworth and more talk 'Avengers: Doomsday'",
+          "url": "https://abcnews.com/video/138937572/",
+          "published": 1797353745.0
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "headline": "Israeli artillery strike kills four UN peacekeepers in southern Syria",
+      "summary": "An Israeli military strike on a United Nations facility in southern Syria killed four Nepalese peacekeepers and wounded fifteen others. The Israeli Defense Forces described the incident as an accidental hit during operations in their security zone, while Israel's government expressed deep regret. Conversely, Nepal condemned the event as a grave violation of international law, and Syria labeled it a blatant attack on its sovereignty.",
+      "key_facts": [
+        {
+          "fact": "Four Nepalese peacekeepers were killed and fifteen others were wounded in the strike.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Daily Caller",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "The Israeli military stated the artillery shell was fired inadvertently during operations in its security zone.",
+          "sources": [
+            "Al Jazeera",
+            "Daily Caller",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "Nepal's foreign ministry described the incident as a heinous attack and a grave violation of international law.",
+          "sources": [
+            "BBC News",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "Syria condemned the strike as part of continued Israeli military escalation and violations of sovereignty.",
+          "sources": [
+            "Daily Caller",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the context of Israel's expanded security zone in Syria and noted that the targeted position had not been shelled previously, framing the incident as a potential escalation.",
+      "right_framing": "Right-leaning outlets focused on the Israeli government's expression of regret and the promise of a thorough investigation by the IDF.",
+      "differences": "Left-leaning sources included details about the specific location history and political context regarding Israel's security zone expansion, whereas right-leaning sources concentrated primarily on the official statements of condolence and investigation promises.",
+      "spoken": "An Israeli artillery strike in southern Syria has killed four Nepalese peacekeepers and wounded fifteen others at a United Nations facility. The Israeli military described the event as an accidental hit during operations within its security zone, while Israel's government expressed deep regret for the tragedy. In response, Nepal condemned the attack as a grave violation of international law, and Syria called it a blatant assault on its sovereignty. While right-leaning outlets focused heavily on the official apologies and investigation promises from Israeli officials, left-leaning sources provided additional context regarding the location and recent military expansions in the region.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 1,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1797438600.0,
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+          "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know",
+          "published": 1797451732.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "published": 1797469252.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Several UN peacekeepers from Nepal killed in Israeli strike in Syria",
+          "url": "https://www.dw.com/en/several-un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf",
+          "published": 1797438600.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Israeli Military Kills Four UN Peacekeepers In Southern Syria",
+          "url": "https://dailycaller.com/2026/12/16/israeli-military-kills-four-peacekeepers-syria-united-nation-nepal",
+          "published": 1797447860.0
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "headline": "Texas Tech QB Ruled Ineligible Despite Booster Push to Play",
+      "summary": "A Kentucky court ruled that Texas Tech quarterback Thomas Castellanos is ineligible to play in the upcoming College Football Playoff game against Miami, stripping him of a fifth year of eligibility. Texas Tech booster Cody Campbell stated that the team will proceed with the game regardless of the ruling or potential forfeiture consequences. The College Football Playoff committee warned that using an ineligible player knowingly would result in a forfeit for the institution. Meanwhile, Indiana is separately in talks to schedule future playoff matchups against Texas Tech.",
+      "key_facts": [
+        {
+          "fact": "A Kentucky court ruled in favor of the NCAA, stripping nearly 40 athletes including Thomas Castellanos of a fifth year of eligibility.",
+          "sources": [
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "Texas Tech booster Cody Campbell stated that quarterback Thomas Castellanos will play in the playoff game against Miami even if the team must forfeit.",
+          "sources": [
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "The College Football Playoff committee announced that an institution will forfeit a game if it knowingly uses an ineligible student-athlete who takes a snap.",
+          "sources": [
+            "NBC News",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "Indiana and Texas Tech are in talks to schedule college football series for the 2028 and 2029 seasons.",
+          "sources": [
+            "Newsweek"
+          ]
+        }
+      ],
+      "left_framing": "Lean left outlets reported the situation as a factual development where a court ruled against eligibility while a booster pushed for the game to proceed regardless of the consequences.",
+      "right_framing": "Right-leaning outlets emphasized that Texas Tech knowingly rostered the player and warned that playing him would trigger a forfeit, potentially causing the team to lose even if they won the game.",
+      "differences": "Right-leaning sources stressed the legal risk and the possibility of losing the game despite winning it, while left-leaning sources focused on the court ruling and the booster's defiance without highlighting the betting implications or the specific loss scenario as prominently.",
+      "spoken": "A Kentucky court has ruled that Texas Tech quarterback Thomas Castellanos is ineligible to play in their upcoming playoff game against Miami. Despite this ruling, Texas Tech booster Cody Campbell says the team will play him regardless of whether it results in a forfeit. The College Football Playoff committee warned that using an ineligible player knowingly would lead to a forfeit for the school. Meanwhile, Indiana is looking to schedule future games with Texas Tech as both teams prepare for playoff contention.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 1,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1797438707.0,
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Texas Tech\u2019s QB will play vs. Miami even if CFP rules team must forfeit, board chair says",
+          "url": "https://www.nbcnews.com/sports/college-football/texas-tech-thomas-castellanos-miami-college-football-playoff-rcna614969",
+          "published": 1797443989.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Texas Tech could beat Miami and still lose, as CFP says playing QB Thomas Castellanos would trigger forfeit",
+          "url": "https://www.foxnews.com/outkick-sports/texas-tech-could-beat-miami-still-lose-cfp-committee-agrees-playing-castellanos-could-trigger-forfeit",
+          "published": 1797462279.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "WATCH: Texas Tech's Thomas Castellanos ruled ineligible to play",
+          "url": "https://abcnews.com/video/138968864/",
+          "published": 1797438707.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Indiana in Talks to Face College Football Playoff Team in 2028, 2029",
+          "url": "https://www.newsweek.com/sports/ncaa/indiana-in-talks-to-face-college-football-playoff-team-in-2028-2029-12833109",
+          "published": 1797468165.0
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "headline": "Senate unveils portrait for retiring leader Mitch McConnell",
+      "summary": "Former Senate Majority Leader Mitch McConnell attended a ceremony to unveil his official portrait on Wednesday as he prepares to leave the chamber after more than four decades. The event took place in the Old Senate Chamber, where McConnell sat quietly in a wheelchair surrounded by colleagues from both parties. Former President George W. Bush and other political figures delivered remarks honoring his long career before McConnell spoke briefly about his voters and Republican colleagues.",
+      "key_facts": [
+        {
+          "fact": "The portrait unveiling ceremony occurred on Wednesday in the Old Senate Chamber.",
+          "sources": [
+            "ABC News",
+            "Washington Times"
+          ]
+        },
+        {
+          "fact": "Mitch McConnell, 84, announced he will not seek reelection in 2025.",
+          "sources": [
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "Former President George W. Bush called McConnell the most successful senator of his generation during the event.",
+          "sources": [
+            "ABC News",
+            "Washington Times"
+          ]
+        },
+        {
+          "fact": "Former House Speaker John Boehner and former Tennessee Senator Lamar Alexander were present at the ceremony.",
+          "sources": [
+            "ABC News",
+            "Washington Times"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that McConnell was surrounded by members of his own party, noting the event took place in the Old Senate Chamber where most departing colleagues gave speeches rather than on the main floor.",
+      "right_framing": "Right-leaning outlets highlighted the same details regarding the Republican-dominated gathering but also included a specific anecdote about George W. Bush recalling McConnell's humorous remark comparing his support for Brett Kavanaugh to being stronger than mule piss.",
+      "differences": "Right-leaning coverage uniquely reported on a joke made by George W. Bush regarding McConnell and Justice Brett Kavanaugh, while left-leaning and center outlets focused primarily on the composition of the crowd and McConnell's remarks about trust and faith.",
+      "spoken": "Former Senate Majority Leader Mitch McConnell attended a ceremony on Wednesday to unveil his official portrait as he prepares to retire after more than forty years in the chamber. The event took place in the Old Senate Chamber where McConnell sat quietly in a wheelchair surrounded by colleagues from both parties. Former President George W. Bush delivered remarks calling him the most successful senator of his generation before McConnell spoke briefly about his voters and Republican colleagues. While most coverage focused on the bipartisan nature of the gathering, some right-leaning outlets also highlighted a humorous story shared by Bush about McConnell's past comments.",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 2,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1797447299.0,
+      "sources": [
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "McConnell's official portrait unveiled in a final Senate farewell",
+          "url": "https://abcnews.com/Politics/wireStory/mcconnells-official-portrait-unveiled-final-senate-farewell-138989527",
+          "published": 1797464046.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "McConnell's official portrait unveiled in a final Senate farewell",
+          "url": "https://www.washingtontimes.com/news/2026/dec/16/mitch-mcconnells-official-portrait-unveiled-final-senate-farewell/",
+          "published": 1797463319.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Bush recalls McConnell\u2019s \u2018stronger than mule piss\u2019 remark at portrait unveiling",
+          "url": "https://www.washingtonexaminer.com/news/senate/4837061/bush-mitch-mcconnell-stronger-than-mule-piss/",
+          "published": 1797468056.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Watch: Senate unveils official McConnell portrait",
+          "url": "https://thehill.com/homenews/6285366-watch-live-senate-mitch-mcconnell-portrait-unveiling/",
+          "published": 1797447299.0
+        }
+      ]
+    }
+  ]
+}

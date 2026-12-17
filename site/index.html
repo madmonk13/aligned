@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>aligned</title><style>
+:root{color-scheme:light;--bg:#fbfaf8;--fg:#1d1d1f;--muted:#6e6e73;--card:#fff;--line:#e6e4e0;--accent:#1d1d1f;
+--left:#2f6fdf;--center:#8a8a8f;--right:#d8423b;--warn:#b26b00}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#141416;--fg:#ececef;--muted:#9a9aa1;--card:#1d1d20;--line:#2e2e33;--accent:#ececef;
+--left:#5b8ff0;--center:#77777e;--right:#ec6a63;--warn:#e0a040}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#141416;--fg:#ececef;--muted:#9a9aa1;--card:#1d1d20;--line:#2e2e33;--accent:#ececef;
+--left:#5b8ff0;--center:#77777e;--right:#ec6a63;--warn:#e0a040}
+.theme{background:none;border:1px solid var(--line);border-radius:99px;color:var(--muted);font:inherit;font-size:13px;padding:3px 10px;cursor:pointer}
+.theme:hover{color:var(--fg);border-color:var(--muted)}
+details.srcs{margin-top:16px}
+details.srcs summary{display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-size:14px;font-weight:600;color:var(--fg);
+padding:6px 12px;border:1px solid var(--fg);border-radius:8px;list-style:none}
+details.srcs summary::-webkit-details-marker{display:none}
+details.srcs summary::before{content:"▸";transition:transform .15s}
+details.srcs[open] summary::before{transform:rotate(90deg)}
+details.srcs summary:hover{background:var(--fg);color:var(--bg)}
+details.srcs .srcgrid{margin-top:12px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit}
+main{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.topnav{display:flex;align-items:center;gap:18px;padding:10px 0 14px;border-bottom:1px solid var(--line);font-size:14px}
+.topnav .brand{font:700 17px Georgia,serif;text-decoration:none;margin-right:auto}
+.topnav a{text-decoration:none;color:var(--muted)}.topnav a:hover{color:var(--fg)}
+.topnav .here{color:var(--fg);font-weight:600}
+header{margin:26px 0 8px}
+header h1{font:700 30px/1.2 Georgia,serif;margin:0 0 4px}
+header p{margin:0;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin:18px 0}
+.story h2{font:700 22px/1.3 Georgia,serif;margin:6px 0 12px}
+.meta{font-size:13px;color:var(--muted)}
+.bar{display:flex;height:22px;border-radius:6px;overflow:hidden;font-size:11px;font-weight:600;color:#fff;margin-bottom:14px}
+.bar.mini{height:6px;width:72px;margin:0;flex:none;border-radius:3px}
+.seg{display:flex;align-items:center;justify-content:center;white-space:nowrap}
+.bar:not(.mini) .seg{min-width:34px}
+.seg.left{background:var(--left)}.seg.center{background:var(--center)}.seg.right{background:var(--right)}
+.tag{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:99px;font-size:12px;white-space:nowrap}
+.tag.blind{color:var(--warn);border:1px solid var(--warn)}
+.facts{padding-left:20px}.facts li{margin:6px 0}
+.cite{font-size:12px;color:var(--muted)}
+.cite a{color:var(--muted);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:2px}
+.cite a:hover{color:var(--fg)}
+.frames{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}
+@media (max-width:600px){.frames{grid-template-columns:1fr}}
+.frame{padding:10px 12px;border-radius:8px;border-left:4px solid}
+.frame.left{border-color:var(--left)}.frame.right{border-color:var(--right)}
+.frame h4{margin:0 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.frame p{margin:0;font-size:15px}
+.diff{font-size:15px}
+.muted{color:var(--muted)}
+h3.label{margin:18px 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.srcgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px 14px;font-size:14px}
+@media (max-width:600px){.srcgrid{grid-template-columns:1fr}}
+.srccol h5{margin:0 0 4px;font-size:12px;color:var(--muted);font-weight:600}
+.srccol ul{list-style:none;padding:0;margin:0}.srccol li{margin:0 0 7px;line-height:1.35}
+.srccol a{text-decoration:none}.srccol a:hover .t{text-decoration:underline}
+.srccol .o{font-weight:600;display:block}.srccol .t{color:var(--muted);font-size:13px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.dot.left{background:var(--left)}.dot.center{background:var(--center)}.dot.right{background:var(--right)}
+.toc{list-style:none;padding:0;margin:0;counter-reset:t}
+.toc li{display:flex;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);counter-increment:t}
+.toc li:last-child{border-bottom:0}
+.toc li::before{content:counter(t);color:var(--muted);font-size:13px;width:18px;text-align:right;flex:none}
+.toc a{text-decoration:none;flex:1;min-width:0}.toc a:hover{text-decoration:underline}
+@media (max-width:600px){
+.toc li{flex-wrap:wrap;gap:4px 10px}
+.toc a{flex:1 1 calc(100% - 30px)}
+.toc .n{margin-left:28px}
+.card{padding:16px}
+.story h2{font-size:20px}
+.hero h1{font-size:34px}
+.topnav{gap:12px}
+}
+.story,.prose{overflow-wrap:anywhere}
+.toc .n{font-size:12px;color:var(--muted);white-space:nowrap}
+.pager{display:flex;justify-content:space-between;margin-top:28px;font-size:14px}
+.pager a{text-decoration:none;color:var(--muted)}.pager a:hover{color:var(--fg)}
+.hero h1{font:700 40px/1.15 Georgia,serif;margin:0 0 8px}
+.hero p.lede{font-size:19px;color:var(--muted);margin:0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0;padding:0;list-style:none}
+@media (max-width:640px){.steps{grid-template-columns:1fr 1fr}}
+.steps li{font-size:14px}.steps b{display:block;font-size:15px;margin-bottom:2px}
+.legend{display:flex;gap:16px;font-size:13px;color:var(--muted);flex-wrap:wrap}
+.btn{display:inline-block;margin-top:12px;padding:8px 14px;border-radius:8px;background:var(--accent);color:var(--bg);text-decoration:none;font-size:14px;font-weight:600}
+.month h2{font:700 20px Georgia,serif;margin:28px 0 6px}
+.arch{list-style:none;padding:0;margin:0}
+.arch li{padding:12px 0;border-bottom:1px solid var(--line)}
+.arch a.d{font-weight:600;text-decoration:none}.arch a.d:hover{text-decoration:underline}
+.arch .heads{font-size:14px;color:var(--muted);margin-top:2px}
+.badge{font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--bg);background:var(--fg);border-radius:4px;padding:1px 6px;margin-left:6px}
+footer{margin-top:40px;font-size:13px;color:var(--muted)}
+.prose h2{font:700 21px/1.3 Georgia,serif;margin:30px 0 8px}
+.prose p,.prose li{font-size:16px}.prose li{margin:5px 0}
+.prose .num{display:inline-block;width:26px;height:26px;border-radius:50%;background:var(--fg);color:var(--bg);
+text-align:center;font:600 14px/26px -apple-system,sans-serif;margin-right:8px;vertical-align:2px}
+code{font:13px ui-monospace,Menlo,monospace;background:var(--line);padding:1px 5px;border-radius:4px}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:14px 0;border:1px solid var(--line);border-radius:10px}
+table.ratings{border-collapse:collapse;width:100%;font-size:14px}
+.ratings td,.ratings thead th{white-space:nowrap}
+.ratings th,.ratings td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.ratings thead th{font-size:12px;color:var(--muted);font-weight:600;background:var(--card);position:sticky;top:0}
+.ratings tbody th{font-weight:600;white-space:nowrap}
+.ratings tr:last-child th,.ratings tr:last-child td{border-bottom:0}
+.ratings a{text-decoration:none}.ratings a:hover{text-decoration:underline}
+.ratings .sc{display:block;font-size:12px;color:var(--muted)}
+.ratings tbody th,.ratings thead th:first-child{position:sticky;left:0;background:var(--card);z-index:1;box-shadow:1px 0 0 var(--line)}
+.ratings thead th:first-child{z-index:2}
+.tablewrap{background:var(--card)}
+</style>
+<script>var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;</script></head>
+<body><main>
+<nav class="topnav"><a class="brand" href="index.html">aligned</a><a href="index.html" class="here">Today</a><a href="archive.html" class="">Archive</a><a href="about.html" class="">About</a><button class="theme" id="theme" type="button">◐ Auto</button></nav>
+<script>(function(){var b=document.getElementById('theme'),order=['auto','light','dark'],
+names={auto:'◐ Auto',light:'☀︎ Light',dark:'☾ Dark'};
+function cur(){return localStorage.getItem('theme')||'auto'}
+function show(){b.textContent=names[cur()];b.title='Theme: '+cur()+' (click to change)'}
+b.onclick=function(){var n=order[(order.indexOf(cur())+1)%3];
+if(n==='auto'){localStorage.removeItem('theme');delete document.documentElement.dataset.theme}
+else{localStorage.setItem('theme',n);document.documentElement.dataset.theme=n}show()};show()})();</script>
+
+<section class="hero" style="margin:34px 0 10px">
+  <h1>aligned</h1>
+  <p class="lede">The day&#x27;s news from every side, summarised by a model that runs locally.</p>
+</section>
+<div class="card">
+  <p style="margin-top:0">Every morning this pulls the latest stories from about thirty news outlets, from left to right,
+  groups articles that cover the same event, and shows how much of the coverage came from each side. A language model
+  running locally writes a neutral summary of each story, lists the key facts with the outlets that
+  report them, and compares how left- and right-leaning outlets framed it. Stories one side mostly ignored are
+  flagged as <b>blindspots</b>. Nothing is sent to a cloud service.</p>
+  <ol class="steps">
+    <li><b>Collect</b>Headlines and full text from ~30 RSS feeds.</li>
+    <li><b>Group</b>Articles about the same event become one story.</li>
+    <li><b>Measure</b>Left / center / right share of coverage.</li>
+    <li><b>Summarise</b>Neutral summary, cited facts, and framing.</li>
+  </ol>
+  <p style="margin:14px 0 0;font-size:14px"><a href="about.html">How it works, in detail →</a></p>
+  <div class="legend" style="margin-top:14px"><span><span class="dot left"></span>Left-leaning</span>
+  <span><span class="dot center"></span>Center</span><span><span class="dot right"></span>Right-leaning</span></div>
+</div>
+<header><h1>Wednesday, December 16, 2026</h1>
+<p>20 stories from 29 outlets</p></header>
+<div class="card"><ol class="toc"><li><a href="reports/2026-12-16.html#s1">Supreme Court to review DOJ appeal of E. Jean Carroll defamation verdict against Trump</a><span class="n">13 outlets</span><div class="bar mini"><span class="seg left" style="flex:6" title="Left: 6"></span><span class="seg center" style="flex:4" title="Center: 4"></span><span class="seg right" style="flex:3" title="Right: 3"></span></div></li><li><a href="reports/2026-12-16.html#s2">Minnesota prosecutors charge Border Patrol agent in death of Alex Pretti</a><span class="n">9 outlets</span><div class="bar mini"><span class="seg left" style="flex:4" title="Left: 4"></span><span class="seg center" style="flex:2" title="Center: 2"></span><span class="seg right" style="flex:3" title="Right: 3"></span></div></li><li><a href="reports/2026-12-16.html#s3">San Francisco family says victim had mental health issues after road rage shooting</a><span class="n">8 outlets</span><div class="bar mini"><span class="seg left" style="flex:5" title="Left: 5"></span><span class="seg right" style="flex:3" title="Right: 3"></span></div></li><li><a href="reports/2026-12-16.html#s4">Alaska closes criminal probe into Senate race finding no laws broken</a><span class="n">8 outlets</span><div class="bar mini"><span class="seg left" style="flex:3" title="Left: 3"></span><span class="seg center" style="flex:1" title="Center: 1"></span><span class="seg right" style="flex:4" title="Right: 4"></span></div></li><li><a href="reports/2026-12-16.html#s5">Google agrees to $1 billion FTC settlement and allows schools to disable AI features</a> <span class="tag blind">Blindspot</span><span class="n">8 outlets</span><div class="bar mini"><span class="seg left" style="flex:5" title="Left: 5"></span><span class="seg center" style="flex:3" title="Center: 3"></span></div></li><li><a href="reports/2026-12-16.html#s6">Commerce Secretary Lutnick faces Senate hearing on Nvidia chip exports</a><span class="n">7 outlets</span><div class="bar mini"><span class="seg left" style="flex:2" title="Left: 2"></span><span class="seg center" style="flex:4" title="Center: 4"></span><span class="seg right" style="flex:1" title="Right: 1"></span></div></li><li><a href="reports/2026-12-16.html#s7">National Park Service allows firearms in public federal building areas</a><span class="n">7 outlets</span><div class="bar mini"><span class="seg left" style="flex:3" title="Left: 3"></span><span class="seg center" style="flex:2" title="Center: 2"></span><span class="seg right" style="flex:2" title="Right: 2"></span></div></li><li><a href="reports/2026-12-16.html#s8">Supreme Court agrees to review New Jersey magazine capacity ban</a><span class="n">7 outlets</span><div class="bar mini"><span class="seg left" style="flex:3" title="Left: 3"></span><span class="seg center" style="flex:2" title="Center: 2"></span><span class="seg right" style="flex:2" title="Right: 2"></span></div></li><li><a href="reports/2026-12-16.html#s9">House Ethics Panel Recommends Censure and Fine for Rep. Henry Cuellar</a><span class="n">7 outlets</span><div class="bar mini"><span class="seg left" style="flex:3" title="Left: 3"></span><span class="seg center" style="flex:2" title="Center: 2"></span><span class="seg right" style="flex:2" title="Right: 2"></span></div></li><li><a href="reports/2026-12-16.html#s10">New York Attorney General Investigates Nvidia Board Over CEO Affair</a> <span class="tag blind">Blindspot</span><span class="n">7 outlets</span><div class="bar mini"><span class="seg left" style="flex:6" title="Left: 6"></span><span class="seg center" style="flex:1" title="Center: 1"></span></div></li><li><a href="reports/2026-12-16.html#s11">US envoys oversee largest Russia-Ukraine prisoner exchange amid ongoing conflict</a><span class="n">6 outlets</span><div class="bar mini"><span class="seg left" style="flex:2" title="Left: 2"></span><span class="seg center" style="flex:4" title="Center: 4"></span></div></li><li><a href="reports/2026-12-16.html#s12">China claims Trump offered more chip exports to Xi at dinner</a><span class="n">6 outlets</span><div class="bar mini"><span class="seg left" style="flex:1" title="Left: 1"></span><span class="seg center" style="flex:2" title="Center: 2"></span><span class="seg right" style="flex:3" title="Right: 3"></span></div></li><li><a href="reports/2026-12-16.html#s13">US ends temporary protected status for Sudanese nationals</a><span class="n">6 outlets</span><div class="bar mini"><span class="seg left" style="flex:2" title="Left: 2"></span><span class="seg center" style="flex:1" title="Center: 1"></span><span class="seg right" style="flex:3" title="Right: 3"></span></div></li><li><a href="reports/2026-12-16.html#s14">Four US states sue major AI firms over safety concerns</a><span class="n">5 outlets</span><div class="bar mini"><span class="seg center" style="flex:3" title="Center: 3"></span><span class="seg right" style="flex:2" title="Right: 2"></span></div></li><li><a href="reports/2026-12-16.html#s15">Tennessee Woman Reaches $400K Settlement After Firing Over Charlie Kirk Posts</a> <span class="tag blind">Blindspot</span><span class="n">5 outlets</span><div class="bar mini"><span class="seg center" style="flex:2" title="Center: 2"></span><span class="seg right" style="flex:3" title="Right: 3"></span></div></li><li><a href="reports/2026-12-16.html#s16">California Police Recover $200 Million in Stolen Nvidia Chips</a><span class="n">5 outlets</span><div class="bar mini"><span class="seg left" style="flex:2" title="Left: 2"></span><span class="seg center" style="flex:1" title="Center: 1"></span><span class="seg right" style="flex:2" title="Right: 2"></span></div></li><li><a href="reports/2026-12-16.html#s17">Critics pan Avengers Doomsday as lowest-rated MCU film</a><span class="n">4 outlets</span><div class="bar mini"><span class="seg left" style="flex:2" title="Left: 2"></span><span class="seg center" style="flex:1" title="Center: 1"></span><span class="seg right" style="flex:1" title="Right: 1"></span></div></li><li><a href="reports/2026-12-16.html#s18">Israeli artillery strike kills four UN peacekeepers in southern Syria</a><span class="n">4 outlets</span><div class="bar mini"><span class="seg left" style="flex:2" title="Left: 2"></span><span class="seg center" style="flex:1" title="Center: 1"></span><span class="seg right" style="flex:1" title="Right: 1"></span></div></li><li><a href="reports/2026-12-16.html#s19">Texas Tech QB Ruled Ineligible Despite Booster Push to Play</a><span class="n">4 outlets</span><div class="bar mini"><span class="seg left" style="flex:2" title="Left: 2"></span><span class="seg center" style="flex:1" title="Center: 1"></span><span class="seg right" style="flex:1" title="Right: 1"></span></div></li><li><a href="reports/2026-12-16.html#s20">Senate unveils portrait for retiring leader Mitch McConnell</a><span class="n">4 outlets</span><div class="bar mini"><span class="seg left" style="flex:1" title="Left: 1"></span><span class="seg center" style="flex:1" title="Center: 1"></span><span class="seg right" style="flex:2" title="Right: 2"></span></div></li></ol>
+<a class="btn" href="reports/2026-12-16.html">Read the full report →</a></div>
+</main></body></html>
