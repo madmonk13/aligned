@@ -49,6 +49,10 @@ header p{margin:0;color:var(--muted)}
 .frame h4{margin:0 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
 .frame p{margin:0;font-size:15px}
 .diff{font-size:15px}
+.ground{margin:12px 0;padding:10px 12px 10px 16px;border-radius:8px;position:relative;background:color-mix(in srgb,var(--fg) 4%,transparent)}
+.ground::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;border-radius:8px 0 0 8px;background:linear-gradient(var(--left),var(--center),var(--right))}
+.ground h4{margin:0 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.ground ul{margin:0;padding-left:18px}.ground li{font-size:15px;margin:2px 0}
 .muted{color:var(--muted)}
 h3.label{margin:18px 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
 .srcgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px 14px;font-size:14px}
@@ -165,7 +169,7 @@ same thing. A clustering method then joins the closest articles step by step, an
 group it isn't similar enough to. Each resulting group is one story.</p>
 <p>A story needs at least three different outlets to qualify. If one outlet ran several articles on it, only the
 most representative one counts, so an outlet that publishes ten pieces doesn't count ten times. Stories are ranked
-by how many outlets covered them, and the top twenty make the report.</p>
+by how many outlets covered them, and the top fifteen make the report.</p>
 
 <h2><span class="num">4</span>Measuring coverage and finding blindspots</h2>
 <p>For each story the program counts outlets on the left, center and right. That count is the colored bar on
@@ -179,6 +183,8 @@ of each, labeled with the outlet's name and lean. It's instructed to use only th
 background knowledge, and to write in neutral language. It returns, in a fixed format:</p>
 <ul>
 <li>a plain, neutral <b>headline</b> and a 3–4 sentence <b>summary</b>;</li>
+<li>a second paragraph of <b>background</b>, when the articles hold more detail;</li>
+<li>up to three points of <b>common ground</b>: things outlets on different sides all report or accept;</li>
 <li>3–5 <b>key facts</b>, each naming the outlets that report it;</li>
 <li>how <b>left-leaning</b> and <b>right-leaning</b> outlets framed the story, and <b>what differs</b> between them;</li>
 <li>a short version written for listening, used for the audio script.</li>
@@ -187,6 +193,8 @@ background knowledge, and to write in neutral language. It returns, in a fixed f
 <h2><span class="num">6</span>Checking the model's work</h2>
 <p>Small models make mistakes, so the program doesn't take the output on trust. Any outlet the model cites
 for a key fact that isn't actually part of the story is removed, and a fact left with no real source is dropped.
+A point of common ground is kept only if the outlets cited for it really span the spectrum: at least two
+leanings, including every partisan side that covered the story.
 If a side had no articles in the story, the program discards whatever the model wrote about that side's framing.
 Every story links to all of its original articles, grouped by lean, so any claim can be checked at the source.</p>
 

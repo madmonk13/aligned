@@ -49,6 +49,10 @@ header p{margin:0;color:var(--muted)}
 .frame h4{margin:0 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
 .frame p{margin:0;font-size:15px}
 .diff{font-size:15px}
+.ground{margin:12px 0;padding:10px 12px 10px 16px;border-radius:8px;position:relative;background:color-mix(in srgb,var(--fg) 4%,transparent)}
+.ground::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;border-radius:8px 0 0 8px;background:linear-gradient(var(--left),var(--center),var(--right))}
+.ground h4{margin:0 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.ground ul{margin:0;padding-left:18px}.ground li{font-size:15px;margin:2px 0}
 .muted{color:var(--muted)}
 h3.label{margin:18px 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
 .srcgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px 14px;font-size:14px}
@@ -119,5 +123,5 @@ function show(){b.textContent=names[cur()];b.title='Theme: '+cur()+' (click to c
 b.onclick=function(){var n=order[(order.indexOf(cur())+1)%3];
 if(n==='auto'){localStorage.removeItem('theme');delete document.documentElement.dataset.theme}
 else{localStorage.setItem('theme',n);document.documentElement.dataset.theme=n}show()};show()})();</script>
-<header><h1>Archive</h1><p>1 report, newest first</p></header><section class="month"><h2>December 2026</h2><ul class="arch"><li><a class="d" href="reports/2026-12-16.html">Wednesday, December 16, 2026</a><span class="badge">Latest</span> <span class="muted">· 20 stories · 3 blindspots</span><div class="heads">Supreme Court to review DOJ appeal of E. Jean Carroll defamation verdict against Trump · Minnesota prosecutors charge Border Patrol agent in death of Alex Pretti · San Francisco family says victim had mental health issues after road rage shooting</div></li></ul></section>
+<header><h1>Archive</h1><p>2 reports, newest first</p></header><section class="month"><h2>December 2026</h2><ul class="arch"><li><a class="d" href="reports/2026-12-17.html">Thursday, December 17, 2026</a><span class="badge">Latest</span> <span class="muted">· 15 stories · 3 blindspots</span><div class="heads">Trump vetoes bipartisan bill forcing release of Jeffrey Epstein files · Supreme Court to Review DOJ Appeal of Trump&#x27;s E. Jean Carroll Defamation Verdict · Commerce Secretary Lutnick faces Senate scrutiny over Nvidia chip exports</div></li><li><a class="d" href="reports/2026-12-16.html">Wednesday, December 16, 2026</a> <span class="muted">· 20 stories · 3 blindspots</span><div class="heads">Supreme Court to review DOJ appeal of E. Jean Carroll defamation verdict against Trump · Minnesota prosecutors charge Border Patrol agent in death of Alex Pretti · San Francisco family says victim had mental health issues after road rage shooting</div></li></ul></section>
 </main></body></html>
