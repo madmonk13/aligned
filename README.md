@@ -8,7 +8,7 @@ summaries and framing comparisons from a local Ollama model.
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install feedparser trafilatura numpy scikit-learn   # once
-./run.sh                                   # full run + commit/push site/, logs to logs/YYYY-MM-DD.log
+./run.sh                                   # full run, commit/push site/, send podcast; logs to logs/YYYY-MM-DD.log
 .venv/bin/python briefing.py --stories 5   # quick run, output to the terminal
 ./install_schedule.sh 5 30                 # run daily at 5:30 (--uninstall to remove)
 ```
@@ -49,17 +49,19 @@ stays local and goes out with the next successful push. Results are in that day'
 - **Speed:** ~50 s per story on a recent Apple Silicon machine with qwen3.5 (first story also loads the model). 20 stories ≈ 20 min. Article text is cached in `data/articles.sqlite`, and `--no-fetch` re-runs the LLM step on what's already there.
 - **Blindspot:** flagged when ≥80% of left+right coverage comes from one side and the other side has ≤1 outlet (`--blindspot-share`).
 
-## Podcast (phase 2)
+## Podcast (Instapod)
 
-`script.txt` is built to feed Instapod directly:
+After publishing, `run.sh` runs `podcast.py`, which sends that day's `script.txt` to Instapod's local
+API (`POST /api/submit-text`). Instapod narrates it with its voice rotation and adds it to its feed
+("Jeff's Reading List") as "aligned · <date>". The script reads straight into the stories: no
+table of contents, no URLs. A full 20-story day is about 3,500 words (~24 minutes).
 
-```bash
-curl -s localhost:<instapod-port>/api/submit-text -H 'Content-Type: application/json' \
-  -d "$(jq -Rs --arg t "aligned $(date +%F)" '{title:$t, text:.}' site/reports/$(date +%F).script.txt)"
-```
+- Each date is sent once; `data/podcast-sent.json` records what went out. `--force` resends.
+- If Instapod isn't running, nothing is recorded and `.venv/bin/python podcast.py` sends it later.
+- `ALIGNED_PODCAST=0 ./run.sh` skips it; `podcast.py --dry-run` previews; `INSTAPOD_URL` changes the server.
 
-or `article2podcast --text-file site/reports/YYYY-MM-DD.script.txt --title "..."`. For a richer show
-(two hosts, per-segment voices), build from the JSON's `stories[].spoken`, `left_framing`, `right_framing`.
+For a richer show later (two hosts, per-segment voices), the JSON has `stories[].spoken`,
+`left_framing` and `right_framing` per story.
 
 ## Caveats
 
