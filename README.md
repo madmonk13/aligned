@@ -8,7 +8,7 @@ summaries and framing comparisons from a local Ollama model.
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install feedparser trafilatura numpy scikit-learn   # once
-./run.sh                                   # full run, logs to logs/YYYY-MM-DD.log
+./run.sh                                   # full run + commit/push site/, logs to logs/YYYY-MM-DD.log
 .venv/bin/python briefing.py --stories 5   # quick run, output to the terminal
 ./install_schedule.sh 5 30                 # run daily at 5:30 (--uninstall to remove)
 ```
@@ -30,6 +30,17 @@ Open `site/index.html`. Every run rebuilds the whole site from the saved JSON, s
 `--rebuild-site` re-renders the HTML without running the pipeline (after a design or name change).
 The site name and tagline live in `site.json`. Pages follow the system light/dark setting; the
 button in the top bar overrides it (Auto / Light / Dark, remembered per browser).
+
+## Publishing
+
+After a successful run, `run.sh` calls `publish.sh`, which commits **only** `site/` (other uncommitted
+work is left alone) as "Daily report YYYY-MM-DD (N stories)" and pushes the current branch. If the
+remote has moved ahead it rebases once and retries; if the push still fails (offline, auth), the commit
+stays local and goes out with the next successful push. Results are in that day's log.
+
+- `ALIGNED_PUBLISH=0 ./run.sh` builds without committing or pushing.
+- `./publish.sh --dry-run` shows what would be committed and pushed.
+- Pushing from the scheduled job uses the macOS keychain credentials git already has.
 
 ## Tuning
 
