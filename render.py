@@ -81,6 +81,10 @@ header p{margin:0;color:var(--muted)}
 .frame h4{margin:0 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
 .frame p{margin:0;font-size:15px}
 .diff{font-size:15px}
+.ground{margin:12px 0;padding:10px 12px 10px 16px;border-radius:8px;position:relative;background:color-mix(in srgb,var(--fg) 4%,transparent)}
+.ground::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;border-radius:8px 0 0 8px;background:linear-gradient(var(--left),var(--center),var(--right))}
+.ground h4{margin:0 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.ground ul{margin:0;padding-left:18px}.ground li{font-size:15px;margin:2px 0}
 .muted{color:var(--muted)}
 h3.label{margin:18px 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
 .srcgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px 14px;font-size:14px}
@@ -207,6 +211,12 @@ def _story(s):
         txt = s.get(key) or ""
         body = escape(txt) if txt else f'<em class="muted">No {side}-leaning coverage in today\'s sources.</em>'
         framing += f'<div class="frame {side}"><h4>How the {side} framed it</h4><p>{body}</p></div>'
+    ground = "".join(
+        f'<li>{escape(g["point"])} <span class="cite">— '
+        + ", ".join(_a(url_of[o], escape(o)) if o in url_of else escape(o) for o in g["sources"])
+        + "</span></li>" for g in s.get("common_ground", []))
+    ground = (f'<div class="ground"><h4>Where outlets agree</h4><ul>{ground}</ul></div>' if ground else "")
+    background = f'<p class="summary">{escape(s["background"])}</p>' if s.get("background") else ""
     diff = f'<p class="diff"><strong>What differs:</strong> {escape(s["differences"])}</p>' if s.get("differences") else ""
     cols = ""
     for side in ("left", "center", "right"):
@@ -223,6 +233,8 @@ def _story(s):
   <h2>{escape(s['headline'])}</h2>
   {_bar(cov)}
   <p class="summary">{escape(s['summary'])}</p>
+  {background}
+  {ground}
   {'<ul class="facts">' + facts + '</ul>' if facts else ''}
   <div class="frames">{framing}</div>
   {diff}
@@ -277,7 +289,7 @@ def index_page(briefings):
     <li><b>Collect</b>Headlines and full text from ~30 RSS feeds.</li>
     <li><b>Group</b>Articles about the same event become one story.</li>
     <li><b>Measure</b>Left / center / right share of coverage.</li>
-    <li><b>Summarise</b>Neutral summary, cited facts, and framing.</li>
+    <li><b>Summarise</b>Neutral summary, common ground, cited facts, and framing.</li>
   </ol>
   <p style="margin:14px 0 0;font-size:14px"><a href="about.html">How it works, in detail →</a></p>
   <div class="legend" style="margin-top:14px"><span><span class="dot left"></span>Left-leaning</span>
@@ -392,7 +404,7 @@ same thing. A clustering method then joins the closest articles step by step, an
 group it isn't similar enough to. Each resulting group is one story.</p>
 <p>A story needs at least three different outlets to qualify. If one outlet ran several articles on it, only the
 most representative one counts, so an outlet that publishes ten pieces doesn't count ten times. Stories are ranked
-by how many outlets covered them, and the top twenty make the report.</p>
+by how many outlets covered them, and the top fifteen make the report.</p>
 
 <h2><span class="num">4</span>Measuring coverage and finding blindspots</h2>
 <p>For each story the program counts outlets on the left, center and right. That count is the colored bar on
@@ -406,6 +418,8 @@ of each, labeled with the outlet's name and lean. It's instructed to use only th
 background knowledge, and to write in neutral language. It returns, in a fixed format:</p>
 <ul>
 <li>a plain, neutral <b>headline</b> and a 3–4 sentence <b>summary</b>;</li>
+<li>a second paragraph of <b>background</b>, when the articles hold more detail;</li>
+<li>up to three points of <b>common ground</b>: things outlets on different sides all report or accept;</li>
 <li>3–5 <b>key facts</b>, each naming the outlets that report it;</li>
 <li>how <b>left-leaning</b> and <b>right-leaning</b> outlets framed the story, and <b>what differs</b> between them;</li>
 <li>a short version written for listening, used for the audio script.</li>
@@ -414,6 +428,8 @@ background knowledge, and to write in neutral language. It returns, in a fixed f
 <h2><span class="num">6</span>Checking the model's work</h2>
 <p>Small models make mistakes, so the program doesn't take the output on trust. Any outlet the model cites
 for a key fact that isn't actually part of the story is removed, and a fact left with no real source is dropped.
+A point of common ground is kept only if the outlets cited for it really span the spectrum: at least two
+leanings, including every partisan side that covered the story.
 If a side had no articles in the story, the program discards whatever the model wrote about that side's framing.
 Every story links to all of its original articles, grouped by lean, so any claim can be checked at the source.</p>
 
@@ -478,6 +494,17 @@ def _side_phrase(cov):
     return ", ".join(parts[:-1]) + (" and " if len(parts) > 1 else "") + parts[-1]
 
 
+_NUM = {2: "two", 3: "three"}
+_COMMON_START = {"The", "A", "An", "Both", "All", "Two", "Three", "Several", "Officials", "Authorities", "Police", "Prosecutors",
+                 "Federal", "State", "Video", "Dashcam", "Footage", "Court", "Lawmakers", "Voters"}
+
+
+def _lower_first(p):
+    """'First, the court...' rather than 'First, The court...'; names and acronyms keep their capitals."""
+    w = p.split(" ", 1)[0]
+    return p[0].lower() + p[1:] if w in _COMMON_START else p
+
+
 def script(b):
     """Plain text for text-to-speech (e.g. Instapod's /api/submit-text). Paragraph per beat."""
     name = site_config()["name"]
@@ -489,7 +516,16 @@ def script(b):
         cov = s["coverage"]
         label = _ORD[i] if i < len(_ORD) else str(i + 1)
         paras.append(f"Story {label}. {_speakable(s['headline'])}.")
-        paras.append(_speakable(s.get("spoken") or s["summary"]))
+        spoken = s.get("spoken") or " ".join(x for x in (s["summary"], s.get("background")) if x)
+        paras.extend(_speakable(p) for p in re.split(r"\n\s*\n", spoken) if p.strip())
+        if s.get("common_ground"):
+            pts = [_speakable(g["point"]).rstrip(".") + "." for g in s["common_ground"]]
+            if len(pts) == 1:
+                paras.append(f"Outlets across the spectrum agree on this: {pts[0]}")
+            else:
+                nth = ["First", "Second", "And third"] if len(pts) == 3 else ["First", "And second"]
+                paras.append(f"Outlets across the spectrum agree on {_NUM[len(pts)]} points. "
+                             + " ".join(f"{n}, {_lower_first(p)}" for n, p in zip(nth, pts)))
         cov_line = f"{cov['total']} outlets covered this: {_side_phrase(cov)}."
         if cov["blindspot"]:
             cov_line += f" That makes it a blindspot: {cov['blindspot']}-leaning outlets mostly passed on it."

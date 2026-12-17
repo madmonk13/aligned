@@ -266,6 +266,11 @@ SCHEMA = {
     "properties": {
         "headline": {"type": "string"},
         "summary": {"type": "string"},
+        "background": {"type": "string"},
+        "common_ground": {"type": "array", "items": {
+            "type": "object",
+            "properties": {"point": {"type": "string"}, "sources": {"type": "array", "items": {"type": "string"}}},
+            "required": ["point", "sources"]}},
         "key_facts": {"type": "array", "items": {
             "type": "object",
             "properties": {"fact": {"type": "string"}, "sources": {"type": "array", "items": {"type": "string"}}},
@@ -275,7 +280,7 @@ SCHEMA = {
         "differences": {"type": "string"},
         "spoken": {"type": "string"},
     },
-    "required": ["headline", "summary", "key_facts", "left_framing", "right_framing", "differences", "spoken"],
+    "required": ["headline", "summary", "background", "common_ground", "key_facts", "left_framing", "right_framing", "differences", "spoken"],
 }
 
 SYSTEM = """You are a careful, strictly neutral news editor. You write a briefing on ONE news story from the articles provided.
@@ -283,10 +288,12 @@ Rules:
 - Use ONLY information in the provided articles. Never add facts, numbers, names or dates from memory.
 - headline: a plain, neutral headline (no loaded words, no clickbait), under 15 words.
 - summary: 3-4 sentences on what happened, in neutral language.
+- background: a second paragraph of 2-4 sentences adding detail the summary had no room for: how it came about, who is involved, what happens next, figures or reactions reported in the articles. Write "" only if the articles contain nothing more.
+- common_ground: 0-3 points that outlets across the spectrum agree on, meaning left-leaning, centrist and right-leaning outlets all report or accept them (as many sides as are present). Each lists in "sources" the exact outlet names that report it, and must include outlets from at least two different leanings. Prefer the core undisputed facts or shared conclusions. Return [] if outlets disagree on the basics or only one side covered it.
 - key_facts: 3-5 concrete facts. Each lists in "sources" the exact outlet names (as given) that report it.
 - left_framing / right_framing: 1-2 sentences on what left-leaning (or right-leaning) outlets emphasised, their tone and word choice. Write "" if that side has no articles.
 - differences: 1-2 sentences on what one side reports or stresses that the other leaves out. "" if there is nothing notable.
-- spoken: the story retold for a news podcast, 3-5 sentences, written for the ear: no URLs, no parentheses, no bullet points, no abbreviations a reader would stumble on. Mention which kinds of outlets framed it differently if relevant.
+- spoken: the story retold for a news podcast, 6-9 sentences in one or two paragraphs (separate paragraphs with a blank line), covering both the summary and the background, written for the ear: no URLs, no parentheses, no bullet points, no abbreviations a reader would stumble on. Mention which kinds of outlets framed it differently if relevant.
 Return JSON only."""
 
 
@@ -337,6 +344,18 @@ def summarise(articles, model, per_story, excerpt_chars):
         if f.get("fact") and srcs:
             facts.append({"fact": f["fact"].strip(), "sources": srcs})
     data["key_facts"] = facts
+    # Common ground must really span the spectrum: cited outlets from every partisan side present
+    # in the story, and at least two leanings overall.
+    side_by_outlet = {a["outlet"]: side_of(a["bias"]) for a in articles}
+    present = {side_by_outlet[o] for o in outlets} & {"left", "right"}
+    ground = []
+    for g in data.get("common_ground", []):
+        srcs = [s for s in g.get("sources", []) if s in outlets]
+        sides_cited = {side_by_outlet[s] for s in srcs}
+        if g.get("point") and len(sides_cited) >= 2 and present <= sides_cited:
+            ground.append({"point": g["point"].strip(), "sources": srcs})
+    data["common_ground"] = ground
+    data["background"] = (data.get("background") or "").strip()
     sides = {side_of(a["bias"]) for a in chosen}
     if "left" not in sides:
         data["left_framing"] = ""
@@ -355,7 +374,7 @@ def main():
     ap.add_argument("--embed-model", default=os.environ.get("BRIEFING_EMBED_MODEL", "nomic-embed-text"),
                     help="Ollama embedding model; falls back to TF-IDF if not installed")
     ap.add_argument("--hours", type=float, default=36, help="Look-back window")
-    ap.add_argument("--stories", type=int, default=20, help="Stories to summarise")
+    ap.add_argument("--stories", type=int, default=15, help="Stories to summarise")
     ap.add_argument("--min-outlets", type=int, default=3, help="Minimum distinct outlets for a story")
     ap.add_argument("--threshold", type=float, help="Cluster cosine-distance cut-off (default: 0.30 embeddings, 0.80 TF-IDF)")
     ap.add_argument("--per-story", type=int, default=8, help="Articles per story shown to the LLM")

@@ -24,7 +24,7 @@ Open `site/index.html`. Every run rebuilds the whole site from the saved JSON, s
 | `index.html` | Title page: what this is, today's stories as a linked table of contents, recent reports |
 | `archive.html` | Every report by month, newest first |
 | `reports/YYYY-MM-DD.html` | One report per day, with older/newer links. Re-running on the same day replaces that day |
-| `reports/YYYY-MM-DD.json` | Everything structured: per story headline, summary, cited key facts, left/right framing, differences, a `spoken` version, coverage, blindspot, sources with URLs |
+| `reports/YYYY-MM-DD.json` | Everything structured: per story headline, summary, background, `common_ground` (points outlets across the spectrum agree on), cited key facts, left/right framing, differences, a `spoken` version, coverage, blindspot, sources with URLs |
 | `reports/YYYY-MM-DD.script.txt` | Plain text written for text-to-speech |
 
 `--rebuild-site` re-renders the HTML without running the pipeline (after a design or name change).
@@ -46,7 +46,7 @@ stays local and goes out with the next successful push. Results are in that day'
 
 - **Outlets:** `feeds.json` (`"enabled": false` skips a feed). **Bias ratings:** `ratings.json`, from Media Bias/Fact Check and Ad Fontes Media with links to each source page; `ratings.py` converts both to one scale and averages them (method on the About page). Re-check the raters' pages now and then and update the scores.
 - **Clustering:** with no embedding model it uses TF-IDF, which works well. `ollama pull nomic-embed-text` switches to embeddings automatically (threshold default changes from 0.80 to 0.30). Check grouping with `--clusters-only` and adjust `--threshold` (lower = stricter).
-- **Speed:** ~50 s per story on a recent Apple Silicon machine with qwen3.5 (first story also loads the model). 20 stories ≈ 20 min. Article text is cached in `data/articles.sqlite`, and `--no-fetch` re-runs the LLM step on what's already there.
+- **Speed:** ~60 s per story on a recent Apple Silicon machine with qwen3.5 (first story also loads the model). The default 15 stories ≈ 15–20 min. Article text is cached in `data/articles.sqlite`, and `--no-fetch` re-runs the LLM step on what's already there.
 - **Blindspot:** flagged when ≥80% of left+right coverage comes from one side and the other side has ≤1 outlet (`--blindspot-share`).
 
 ## Podcast (Instapod)
@@ -54,7 +54,7 @@ stays local and goes out with the next successful push. Results are in that day'
 After publishing, `run.sh` runs `podcast.py`, which sends that day's `script.txt` to Instapod's local
 API (`POST /api/submit-text`). Instapod narrates it with its voice rotation and adds it to its feed
 ("Jeff's Reading List") as "aligned · <date>". The script reads straight into the stories: no
-table of contents, no URLs. A full 20-story day is about 3,500 words (~24 minutes).
+table of contents, no URLs. A full 15-story day is about 5,000 words (~35 minutes).
 
 - Each date is sent once; `data/podcast-sent.json` records what went out. `--force` resends.
 - If Instapod isn't running, nothing is recorded and `.venv/bin/python podcast.py` sends it later.
