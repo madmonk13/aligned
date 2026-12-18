@@ -1,0 +1,2113 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T05:54:03",
+  "model": "qwen3.5",
+  "embed_model": "tfidf",
+  "articles_considered": 1032,
+  "outlets": 29,
+  "stories": [
+    {
+      "id": 1,
+      "headline": "Trump vetoes Epstein files transparency bill minutes before deadline",
+      "summary": "President Donald Trump vetoed the Epstein Files Transparency Act II just minutes before a midnight deadline that would have made the legislation law. The bill had passed both the House and Senate with overwhelming bipartisan support earlier in the month. In his message, Trump argued the measure was unconstitutional and would harm witnesses who assisted law enforcement.",
+      "background": "The legislation would have allowed Epstein survivors, state attorneys general, and members of Congress to sue the Justice Department over improperly withheld or redacted records. It aimed to tighten curbs on the department's ability to invoke legal privileges regarding these files. While the House is expected to vote on an override on Thursday, the Senate could quickly follow suit if a two-thirds majority can be reached.",
+      "common_ground": [
+        {
+          "point": "Trump vetoed the Epstein Files Transparency Act II minutes before the midnight deadline when it would have become law.",
+          "sources": [
+            "Deutsche Welle",
+            "CBS News",
+            "Washington Examiner",
+            "Al Jazeera",
+            "BBC News",
+            "The Daily Wire",
+            "ABC News",
+            "The Hill"
+          ]
+        },
+        {
+          "point": "The bill passed the House by a vote of 419 to 4 and the Senate unanimously.",
+          "sources": [
+            "Deutsche Welle",
+            "CBS News",
+            "Al Jazeera",
+            "The Daily Wire",
+            "The Hill"
+          ]
+        },
+        {
+          "point": "Congress can override the veto with a two-thirds majority vote in both chambers.",
+          "sources": [
+            "CBS News",
+            "Al Jazeera",
+            "BBC News",
+            "The Daily Wire"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "President Trump vetoed the bill late Wednesday night, just minutes before the midnight deadline.",
+          "sources": [
+            "Deutsche Welle",
+            "CBS News",
+            "Washington Examiner",
+            "Al Jazeera",
+            "BBC News",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "fact": "The House voted 419 to 4 and the Senate voted unanimously in favor of the bill earlier this month.",
+          "sources": [
+            "Deutsche Welle",
+            "CBS News",
+            "Al Jazeera",
+            "The Daily Wire",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "Trump stated in his veto message that the legislation was patently unconstitutional and would punish witnesses.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "fact": "The bill would have permitted survivors, state attorneys general, and members of Congress to sue the Justice Department over withheld records.",
+          "sources": [
+            "Deutsche Welle",
+            "CBS News",
+            "Al Jazeera",
+            "BBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that the veto puts Trump at odds with members of both parties and highlighted the bipartisan nature of the support for the bill. They noted that more than three million documents were released previously, yet some victims still feel their personal information was exposed while accomplices remained hidden.",
+      "right_framing": "Right-leaning outlets focused on Trump's constitutional arguments, stating he rejected the measure because it would endanger innocent witnesses and divert Justice Department resources from other investigations.",
+      "differences": "Left-leaning sources noted that the House is expected to vote on an override on Thursday while right-leaning sources highlighted Speaker Mike Johnson's confirmation that he had spoken with the president about the possibility of a veto.",
+      "spoken": "President Donald Trump has vetoed a bill designed to force the release of more files related to convicted sex offender Jeffrey Epstein. The decision came just minutes before a midnight deadline that would have automatically made the legislation law. This move follows the bill passing both the House and Senate with overwhelming bipartisan support earlier in the month. In his message, Trump argued the measure was unconstitutional and claimed it would harm witnesses who assisted law enforcement. Left-leaning outlets emphasized that this puts the president at odds with lawmakers from both parties, while right-leaning sources focused on his constitutional objections regarding witness safety. The House is expected to vote on an override on Thursday, and the Senate could quickly follow suit if a two-thirds majority can be reached.",
+      "coverage": {
+        "left": 4,
+        "center": 4,
+        "right": 5,
+        "total": 13,
+        "blindspot": null
+      },
+      "first_seen": 1797482552.0,
+      "sources": [
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "US President Donald Trump vetoes Epstein files bill",
+          "url": "https://www.dw.com/en/us-president-donald-trump-vetoes-epstein-files-bill/a-80246739?maca=en-rss-en-all-1573-rdf",
+          "published": 1797491160.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
+          "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
+          "published": 1797486777.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Trump vetoes Epstein files bill minutes before deadline",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+          "published": 1797499868.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Trump vetoes Epstein bill, setting up dramatic congressional override",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4837341/trump-veto-epstein-bill-congressional-override/",
+          "published": 1797484135.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Trump vetoes Epstein files bill: What happens next?",
+          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next",
+          "published": 1797499375.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Trump Vetoes Epstein Files Bill At Last Second, Sets Up Capitol Hill Showdown",
+          "url": "https://www.dailywire.com/news/trump-vetoes-epstein-files-bill-at-last-second-sets-up-capitol-hill-showdown",
+          "published": 1797492022.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Trump vetoes 2nd Epstein Files Transparency Act",
+          "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561",
+          "published": 1797483600.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Trump vetoes new Epstein files bill minutes before it was set to become law",
+          "url": "https://nypost.com/2026/12/17/us-news/trump-vetoes-new-epstein-files-bill-minutes-before-it-was-set-to-become-law/",
+          "published": 1797485168.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Trump vetoes Epstein files bill, calls legislation 'unconstitutional'",
+          "url": "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional",
+          "published": 1797485134.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Trump vetoes Epstein transparency bill, as lawmakers look to override",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+          "published": 1797485169.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Trump vetoes Epstein files bill",
+          "url": "https://www.washingtontimes.com/news/2026/dec/16/trump-vetoes-epstein-files-bill-rejects-demands-transparency/",
+          "published": 1797482974.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump vetoes Epstein files bill at the last minute",
+          "url": "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/",
+          "published": 1797482552.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "Trump vetoes bill calling for release of more Epstein files",
+          "url": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto",
+          "published": 1797482998.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "headline": "US Congress overrides Trump veto on Epstein files transparency bill",
+      "summary": "The US House and Senate voted to override President Donald Trump's veto of the Epstein Files Transparency Act II, officially making the legislation law. The bill compels the Justice Department to release additional files related to Jeffrey Epstein and grants legal standing to victims and lawmakers to sue if records are withheld. This action marks a significant rebuke of the president in his second term, with both chambers clearing the two-thirds majority required for an override.",
+      "background": "Trump vetoed the legislation late Wednesday night, arguing it was unconstitutional and would expose sensitive information about victims and witnesses without their consent. He stated he would have signed a revised version that protected these individuals but accused lawmakers of being afraid to oppose the bill due to potential accusations of aiding Epstein. Attorney General Todd Blanche indicated that the Department of Justice plans to challenge the law in court despite the override. The vote occurred just hours after the House passed the override, with only one senator voting against the Senate's decision.",
+      "common_ground": [
+        {
+          "point": "The House and Senate both voted to override Trump's veto of the Epstein Files Transparency Act II.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Fox News",
+            "The Guardian",
+            "The Hill",
+            "Mother Jones",
+            "CBS News"
+          ]
+        },
+        {
+          "point": "The legislation requires the Department of Justice to release more files related to Jeffrey Epstein.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Fox News",
+            "The Guardian",
+            "The Hill",
+            "Mother Jones",
+            "CBS News"
+          ]
+        },
+        {
+          "point": "Attorney General Todd Blanche stated the Justice Department will challenge the law in court.",
+          "sources": [
+            "Mother Jones",
+            "The Daily Wire"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The Senate voted 98-1 to override the veto, with only Senator Tommy Tuberville voting against it.",
+          "sources": [
+            "Fox News",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "fact": "The House voted 415-5 to override the veto, which was described as the largest such majority vote ever recorded.",
+          "sources": [
+            "Mother Jones",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "The bill is titled the Epstein Files Transparency Act II and allows victims and state attorneys general to sue the DOJ over withheld records.",
+          "sources": [
+            "Fox News",
+            "The Daily Wire",
+            "Mother Jones"
+          ]
+        },
+        {
+          "fact": "President Trump vetoed the bill late Wednesday night, calling it unconstitutional and an anti-victim disaster.",
+          "sources": [
+            "Deutsche Welle",
+            "The Daily Wire"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the vote as a historic rebuke to Trump's diminished influence and a victory for victims' justice, with one source noting it was the first time since 1931 a Republican-controlled Congress overruled a Republican president.",
+      "right_framing": "Right-leaning outlets focused on the legal battle ahead, highlighting that the Justice Department will challenge the law in court and framing the override as an unconstitutional move driven by fear of accusations regarding Epstein.",
+      "differences": "Left-leaning sources highlighted the bipartisan unity and the symbolic defeat of Trump's authority, while right-leaning sources stressed the potential for litigation and the administration's claim that the bill exposes sensitive information without consent.",
+      "spoken": "The US Congress has officially made law a bill forcing the release of more files related to Jeffrey Epstein by overriding President Donald Trump's veto. Both the House and Senate voted overwhelmingly in favor, with the Senate approving it 98-1 and the House voting 415-5. This action marks the first time since 1931 that a Republican-controlled Congress has overruled a veto issued by a Republican president. President Trump had vetoed the legislation late Wednesday night, arguing it was unconstitutional and would expose sensitive personal information about victims and witnesses without their consent. Despite his objections, he stated he would have signed a revised version of the bill that included protections for those individuals. Attorney General Todd Blanche has indicated that the Department of Justice plans to challenge the new law in court.",
+      "coverage": {
+        "left": 4,
+        "center": 4,
+        "right": 4,
+        "total": 12,
+        "blindspot": null
+      },
+      "first_seen": 1797519448.0,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Moment Senate votes to override Trump's veto of Epstein files bill",
+          "url": "https://www.bbc.co.uk/news/videos/c6jreez4ln7ro?at_medium=RSS&at_campaign=rss",
+          "published": 1797536477.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "US Congress overrides Trump's veto of Epstein files bill",
+          "url": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-rdf",
+          "published": 1797534900.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Senate overrides Trump's Epstein files veto as Tuberville casts lone 'no' vote",
+          "url": "https://www.foxnews.com/politics/senate-overrides-trumps-epstein-files-veto-tuberville-casts-lone-no-vote",
+          "published": 1797534188.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Congress Kills Trump\u2019s Epstein Veto But DOJ Has A Play Left",
+          "url": "https://www.dailywire.com/news/congress-kills-trumps-epstein-veto-but-doj-has-a-play-left",
+          "published": 1797519448.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "House overrides Trump\u2019s veto of Epstein bill \u2013 video",
+          "url": "https://www.theguardian.com/us-news/video/2026/dec/17/house-overrides-trumps-veto-of-epstein-bill-video",
+          "published": 1797528456.0
+        },
+        {
+          "outlet": "Mother Jones",
+          "bias": -1.18,
+          "side": "left",
+          "title": "Congress Overrides Trump\u2019s Veto of Epstein Files Bill",
+          "url": "https://www.motherjones.com/politics/2026/12/congress-overrides-trumps-veto-of-epstein-files-bill/",
+          "published": 1797534065.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Both Chambers Quickly Override Trump\u2019s Veto Of Epstein Bill",
+          "url": "https://dailycaller.com/2026/12/17/senate-overrides-trump-veto-epstein-files-transparency-act",
+          "published": 1797534131.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "House overrides Trump\u2019s veto on Epstein files bill",
+          "url": "https://thehill.com/homenews/house/6287646-house-overrides-trump-veto-epstein-files-bill/",
+          "published": 1797522495.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "What the new wave of Epstein files could reveal as Congress overrides Trump's veto",
+          "url": "https://www.cbsnews.com/video/heres-what-the-new-wave-of-epstein-files-could-reveal-as-house-senate-override-trumps-veto/",
+          "published": 1797554955.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "Congress overrides Trump's Epstein veto",
+          "url": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress",
+          "published": 1797535235.0
+        },
+        {
+          "outlet": "Reason",
+          "bias": 0.65,
+          "side": "right",
+          "title": "Congress Overrides Trump's Veto on New Epstein Files Release",
+          "url": "https://reason.com/2026/12/17/congress-overrides-trumps-veto-on-new-epstein-files-release/",
+          "published": 1797543511.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Epstein Files Bill Becomes Law After Congress Overrides Trump\u2019s Veto",
+          "url": "https://www.nytimes.com/2026/12/17/us/politics/epstein-trump-veto-congress-override.html",
+          "published": 1797544318.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "headline": "Commerce Secretary Lutnick testifies before Senate amid Nvidia chip scandal",
+      "summary": "Commerce Secretary Howard Lutnick testified before the Senate Banking Committee regarding his department's handling of export controls and the alleged smuggling of Nvidia AI chips to China. Senators pressed him on why the company Megaspeed was not blacklisted sooner despite ongoing investigations into its activities. Lutnick defended his record by shifting responsibility to other administration officials, including Treasury Secretary Scott Bessent and trade representative Jamieson Greer. The hearing followed intense scrutiny of Nvidia CEO Jensen Huang regarding security lapses and an affair with a former executive suspected of ties to Chinese intelligence.",
+      "background": "The testimony occurred on Thursday morning at the request of the Senate Banking Committee, which had previously grilled Nvidia CEO Jensen Huang about similar issues. Lutnick, a longtime ally of President Donald Trump, faced bipartisan pressure after reports emerged that restricted chips were diverted to China via Megaspeed. While Lutnick claimed he was merely a coordinator and that decisions were made by higher-ups in the White House, committee members expressed dissatisfaction with his refusal to accept direct responsibility. US Attorney General Todd Blanche later clarified that Lutnick had not received authorization to announce imminent charges against Alice Huang.",
+      "common_ground": [
+        {
+          "point": "Commerce Secretary Howard Lutnick is testifying before the Senate Banking Committee regarding the Nvidia chip scandal and export controls.",
+          "sources": [
+            "NPR",
+            "Christian Science Monitor",
+            "The Daily Wire",
+            "ABC News",
+            "BBC News",
+            "The Guardian",
+            "The Hill",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "point": "Senators are questioning why the Commerce Department did not blacklist Megaspeed sooner despite an ongoing investigation.",
+          "sources": [
+            "NPR",
+            "Christian Science Monitor",
+            "The Daily Wire",
+            "ABC News",
+            "BBC News",
+            "The Guardian",
+            "The Hill",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The hearing was scheduled for Thursday at 9 a.m. ET before the Senate Banking Committee.",
+          "sources": [
+            "NPR"
+          ]
+        },
+        {
+          "fact": "Lutnick is the first Trump official to face questions under oath regarding the Nvidia scandal.",
+          "sources": [
+            "NPR",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "fact": "Megaspeed, a Singapore-based company, was accused of diverting advanced Nvidia chips to China and was investigated since 2024.",
+          "sources": [
+            "ABC News",
+            "BBC News",
+            "The Hill",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "Nvidia CEO Jensen Huang admitted to an affair with Alice Huang, a former Megaspeed executive suspected of being a Chinese spy.",
+          "sources": [
+            "NPR",
+            "Christian Science Monitor",
+            "BBC News",
+            "The Guardian",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized Lutnick's deflection of responsibility and the committee's dissatisfaction with his refusal to accept blame for oversight failures. They highlighted specific confrontations, such as Senator Elizabeth Warren accusing him of sitting at a 'kiddie table' and noting that he was not authorized to announce charges against Alice Huang.",
+      "right_framing": "Right-leaning outlets focused on Lutnick's fiery demeanor and his assertion that he had nothing to hide. They highlighted his claim that the pause in chip sales was part of a deal negotiated by other officials, framing his testimony as a defense against accusations of being soft on national security.",
+      "differences": "Left-leaning sources detailed specific instances of Lutnick shifting blame to Treasury Secretary Scott Bessent and trade representative Jamieson Greer, while right-leaning sources emphasized his public statements about having nothing to hide and his refusal to resign. Center outlets reported the procedural aspects of the hearing without focusing heavily on the political framing of either side.",
+      "spoken": "Commerce Secretary Howard Lutnick appeared before the Senate Banking Committee on Thursday to face intense questioning regarding the Nvidia chip scandal. This marks the first time a Trump administration official has testified under oath amid the national security controversy surrounding advanced AI chips being diverted to China. Senators pressed Lutnick on why his department failed to blacklist Megaspeed sooner, a Singapore-based firm accused of smuggling restricted Nvidia technology despite an investigation that began in 2024. Lutnick defended his record by stating he was merely a coordinator and shifted responsibility to other senior officials within the White House, including Treasury Secretary Scott Bessent. While he insisted he had nothing to hide, committee members expressed frustration with his refusal to accept direct accountability for the oversight lapses. The hearing followed similar grilling of Nvidia CEO Jensen Huang earlier in the month regarding security practices and an affair with a former executive suspected of ties to Chinese intelligence.",
+      "coverage": {
+        "left": 7,
+        "center": 3,
+        "right": 1,
+        "total": 11,
+        "blindspot": "right"
+      },
+      "first_seen": 1797467854.0,
+      "sources": [
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+          "published": 1797501600.0
+        },
+        {
+          "outlet": "Christian Science Monitor",
+          "bias": -0.19,
+          "side": "center",
+          "title": "Senators promise Nvidia probe will continue after Lutnick shifts blame",
+          "url": "https://www.csmonitor.com/USA/Politics/2026/1217/lutnick-commerce-nvidia-chips-china-hearing?icid=rss",
+          "published": 1797545533.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Lutnick faces questions about how restricted Nvidia chips allegedly ended up in China",
+          "url": "https://abcnews.com/Politics/lutnick-face-questions-restricted-nvidia-chips-allegedly-ended/story?id=138827082",
+          "published": 1797501115.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+          "published": 1797474189.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Lutnick Feuds With Senators In Fiery Nvidia Hearing",
+          "url": "https://www.dailywire.com/news/watch-live-lutnick-in-the-hot-seat-over-a-key-call-in-the-nvidia-scandal",
+          "published": 1797502211.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Six takeaways from Howard Lutnick\u2019s Senate hearing on Nvidia AI chips",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-hearing-nvidia",
+          "published": 1797552210.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "US Commerce chief Howard Lutnick denies criticism over Nvidia scandal",
+          "url": "https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-rdf",
+          "published": 1797550560.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Lutnick to face tough questions as Nvidia scandal threatens Trump\u2019s second-term",
+          "url": "https://www.nbcnews.com/business/economy/lutnick-senate-hearing-commerce-nvidia-scandal-rcna615008",
+          "published": 1797467854.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
+          "url": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports",
+          "published": 1797502211.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Lutnick faces Senate grilling over US chip exports",
+          "url": "https://thehill.com/homenews/senate/6287036-watch-live-howard-lutnick-senate-banking-committee-nvidia-megaspeed-us-export-controls-chip-scandal/",
+          "published": 1797515858.0
+        },
+        {
+          "outlet": "Washington Post",
+          "bias": -0.74,
+          "side": "left",
+          "title": "Lutnick faces grueling Senate interrogation over AI chips",
+          "url": "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal/",
+          "published": 1797501600.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "headline": "Judge releases 15-year-old suspect from custody in Jacky Liang subway attack case",
+      "summary": "A Brooklyn judge ordered the release of a 15-year-old girl charged with misdemeanors in connection with the fatal beating of immigrant chef Jacky Liang. The teen was released to her mother's custody in Stamford, Connecticut, after prosecutors objected but argued she did not directly participate in the killing. She faces charges including attempted assault and menacing, while two other suspects remain in detention facing murder charges.",
+      "background": "The girl had been held in a non-secure detention facility since turning herself in to police approximately two weeks prior to the ruling. Judge Raymi Ramseur-Usher cited concerns about her history as a chronic runaway with multiple missing-person reports when ordering her release under strict conditions. She must remain home-schooled, stay within her family home unless accompanied by a guardian, and be monitored virtually by Good Shepherd Services.",
+      "common_ground": [
+        {
+          "point": "The 15-year-old girl was released from custody to her mother's care in Stamford, Connecticut.",
+          "sources": [
+            "NBC News",
+            "BBC News",
+            "Daily Caller",
+            "Deutsche Welle",
+            "Washington Post",
+            "New York Times"
+          ]
+        },
+        {
+          "point": "The teen faces misdemeanor charges such as attempted assault and menacing rather than murder.",
+          "sources": [
+            "NBC News",
+            "BBC News",
+            "Daily Caller",
+            "Deutsche Welle",
+            "Washington Post",
+            "New York Times"
+          ]
+        },
+        {
+          "point": "The judge ordered virtual monitoring by Good Shepherd Services and home schooling for the girl.",
+          "sources": [
+            "NBC News",
+            "BBC News",
+            "Daily Caller",
+            "Deutsche Welle",
+            "The Daily Wire"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The suspect is a 15-year-old girl released to her mother's custody in Stamford, Connecticut.",
+          "sources": [
+            "NBC News",
+            "BBC News",
+            "Daily Caller",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "She faces misdemeanor charges of attempted assault, menacing, and theft of services but is not accused of directly participating in the fatal beating.",
+          "sources": [
+            "NBC News",
+            "BBC News",
+            "Daily Caller",
+            "Deutsche Welle",
+            "Washington Post"
+          ]
+        },
+        {
+          "fact": "Judge Raymi Ramseur-Usher ruled against prosecutors' objection to release due to concerns about the teen's history as a chronic runaway.",
+          "sources": [
+            "NBC News",
+            "Daily Caller",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "The girl must be home-schooled and monitored virtually by Good Shepherd Services with limited exceptions for leaving her home.",
+          "sources": [
+            "NBC News",
+            "BBC News",
+            "Daily Caller",
+            "Deutsche Welle",
+            "The Daily Wire"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the judge's concern over the teen's history as a chronic runaway and noted that she was not accused of directly participating in the fatal beating. They reported her release as a procedural decision based on her lack of direct involvement in the murder.",
+      "right_framing": "Right-leaning outlets focused heavily on the mother bringing a Chinese medal to court and the defense attorney's claim that the victim escalated the situation. They framed the release as a legal victory for the family and highlighted the denial of an order of protection against the victim's cousin.",
+      "differences": "Left-leaning sources stressed the judge's specific concerns about the girl skipping court and her history of missing person reports, while right-leaning sources highlighted the mother's emotional display in court and the defense argument that the victim provoked the encounter.",
+      "spoken": "A Brooklyn judge has ordered the release of a 15-year-old girl who was charged with misdemeanors in connection with the fatal subway attack on immigrant chef Jacky Liang. The teen, who had been held in detention for about two weeks after turning herself in, is now being released to her mother's custody in Stamford, Connecticut. Judge Raymi Ramseur-Usher ruled against prosecutors who wanted her detained, citing concerns that she might skip court given her history as a chronic runaway with multiple missing-person reports. She will be home-schooled and must stay within her family home unless accompanied by a guardian or for specific reasons like medical appointments. A non-profit group called Good Shepherd Services will monitor her virtually and report any violations to the court. While she faces charges of attempted assault and menacing, she is not accused of directly participating in the beating that killed Liang. Two other suspects remain in custody facing murder charges. Some right-leaning outlets noted that the mother brought a Chinese medal to court and argued that the victim escalated the situation, while left-leaning sources focused on the judge's safety concerns regarding the teen's past behavior.",
+      "coverage": {
+        "left": 4,
+        "center": 2,
+        "right": 2,
+        "total": 8,
+        "blindspot": null
+      },
+      "first_seen": 1797530988.0,
+      "sources": [
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Judge Releases 15-Year-Old Girl Charged In Connection With Jacky Liang Subway Beating Death To Mother\u2019s Custody",
+          "url": "https://dailycaller.com/2026/12/17/judge-releases-15-years-old-girl-jacky-liang-subway-beating-case",
+          "published": 1797557522.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+          "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+          "published": 1797557409.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "15-year-old suspect in Liang \u2018Jacky\u2019 Jie Cai\u2019s fatal beating is released",
+          "url": "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170",
+          "published": 1797542148.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "New York: 15-year-old girl bailed in Jacky Liang murder case",
+          "url": "https://www.dw.com/en/new-york-15-year-old-girl-bailed-in-jacky-liang-murder-case/a-80260367?maca=en-rss-en-all-1573-rdf",
+          "published": 1797558720.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Why the 15-year-old girl accused in Jacky Liang's killing was released from custody",
+          "url": "https://www.cbsnews.com/video/why-the-15-year-old-girl-accused-in-jacky-liangs-killing-was-released-from-custody/",
+          "published": 1797555250.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Mom Brings Chinese Prop To Court As Judge Rules On Thug Daughter\u2019s Release In Subway Stomping Case",
+          "url": "https://www.dailywire.com/news/brooklyn-judge-releases-15-year-old-charged-in-jacky-liang-murder",
+          "published": 1797530988.0
+        },
+        {
+          "outlet": "Washington Post",
+          "bias": -0.74,
+          "side": "left",
+          "title": "15-year-old suspect in fatal beating of Jacky Liang released to mother\u2019s custody",
+          "url": "https://www.washingtonpost.com/nation/2026/12/17/jacky-liang-case-15-year-old-suspect-released-mothers-custody/",
+          "published": 1797548737.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Judge Releases 15-Year-Old Girl Accused of Attempted Assault in Jacky Liang Subway Attack",
+          "url": "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html",
+          "published": 1797551386.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "headline": "US House rejects $1.15 trillion defense bill for third time",
+      "summary": "The US House of Representatives voted to reject the National Defense Authorization Act, worth approximately $1.15 trillion, for the third time in less than a week. The measure failed with a vote of 205 against it to 216 in favor, marking a potential first failure since its inception in 1961. Lawmakers from both parties opposed the bill, though Democrats were overwhelmingly against it while a significant number of Republicans also voted no.",
+      "background": "The rejection occurred late Wednesday after the bill was brought to the floor under a fast-track process requiring a two-thirds majority to pass. While GOP leaders blamed Democratic opposition regarding funding for the war in Iran and concerns over Defense Secretary Pete Hegseth, fifteen Republicans also defected from the measure. These defections included objections over specific provisions such as Ukraine aid, loans to China, and the removal of pension restoration for Delphi employees. If the bill does not pass, it would halt planned troop pay increases and other policy provisions without triggering a Pentagon shutdown.",
+      "common_ground": [
+        {
+          "point": "The House voted 205-216 to reject the National Defense Authorization Act.",
+          "sources": [
+            "Al Jazeera",
+            "The Hill",
+            "Washington Times",
+            "The Guardian",
+            "Washington Examiner",
+            "ABC News"
+          ]
+        },
+        {
+          "point": "This rejection marks the third time in less than a week that the bill has failed to pass.",
+          "sources": [
+            "Al Jazeera",
+            "The Hill",
+            "Washington Times",
+            "The Guardian",
+            "Washington Examiner"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The vote count was 205 against the bill and 216 in favor.",
+          "sources": [
+            "Al Jazeera",
+            "The Hill",
+            "Washington Times",
+            "The Guardian",
+            "ABC News"
+          ]
+        },
+        {
+          "fact": "Only four Democrats voted in support of the defense bill.",
+          "sources": [
+            "Al Jazeera",
+            "The Hill",
+            "The Guardian",
+            "ABC News"
+          ]
+        },
+        {
+          "fact": "The National Defense Authorization Act has passed every year since 1961.",
+          "sources": [
+            "Al Jazeera",
+            "The Hill",
+            "Washington Times",
+            "The Guardian",
+            "ABC News"
+          ]
+        },
+        {
+          "fact": "Defense Secretary Pete Hegseth pushed for the large increase in military spending.",
+          "sources": [
+            "Al Jazeera",
+            "Washington Times",
+            "The Guardian"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that Democrats overwhelmingly opposed the bill due to objections regarding funding for the war in Iran and concerns over Defense Secretary Pete Hegseth's leadership. They highlighted that the rejection was driven by Democratic desires for restrictions on military spending related to Tehran.",
+      "right_framing": "Right-leaning outlets focused on the revolt within the Republican party, noting that fifteen GOP lawmakers joined Democrats to sink the bill despite Speaker Mike Johnson's efforts. They stressed the negative consequences for troops, including delayed pay increases and housing allowances, framing the vote as a failure of duty to service members.",
+      "differences": "Left-leaning sources detailed specific Democratic objections regarding the Iran war and loans to China, while right-leaning sources highlighted Republican defections over pension issues and the sheer scale of defense spending. Both sides agreed on the vote count but differed on which party's actions were primarily responsible for the outcome.",
+      "spoken": "The US House of Representatives has rejected the annual defense bill for the third time in less than a week, ending a 65-year streak of the National Defense Authorization Act passing every year. The measure, worth about $1.15 trillion, failed with a vote of 205 against it to 216 in favor late Wednesday. Lawmakers from both parties opposed the bill, though Democrats were overwhelmingly against it while a significant number of Republicans also voted no. GOP leaders blamed Democratic opposition regarding funding for the war in Iran and concerns over Defense Secretary Pete Hegseth, but fifteen Republicans also defected from the measure. These defections included objections over specific provisions such as Ukraine aid, loans to China, and the removal of pension restoration for Delphi employees. If the bill does not pass, it would halt planned troop pay increases and other policy provisions without triggering a Pentagon shutdown. While left-leaning outlets emphasized Democratic objections regarding the Iran war, right-leaning sources focused on the Republican revolt and its impact on military personnel.",
+      "coverage": {
+        "left": 3,
+        "center": 1,
+        "right": 3,
+        "total": 7,
+        "blindspot": null
+      },
+      "first_seen": 1797478869.0,
+      "sources": [
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Annual defense bill fails in House amid Democratic objections over Iran, Hegseth leadership",
+          "url": "https://www.washingtontimes.com/news/2026/dec/16/national-defense-authorization-act-fails-house-amid-democratic/",
+          "published": 1797479011.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "US House rejects $1.15 trillion defence bill for third time",
+          "url": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time",
+          "published": 1797496113.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "House rejects $1.15 trillion annual defense policy bill for a third time",
+          "url": "https://thehill.com/homenews/house/6286235-house-rejects-ndaa-third-attempt/",
+          "published": 1797478869.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "US House rejects defense policy bill, raising prospect of its first-ever failure",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure",
+          "published": 1797485082.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "House fails to pass key annual defense policy bill",
+          "url": "https://abcnews.com/Politics/house-fails-pass-key-annual-defense-policy-bill/story?id=138995385",
+          "published": 1797514901.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "GOP revolt sinks annual defense bill for third time despite Johnson\u2019s last-ditch effort",
+          "url": "https://www.washingtonexaminer.com/news/house/4837167/gop-revolt-sinks-ndaa-annual-defense-bill/",
+          "published": 1797479304.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Senate Scrambles to Salvage $1.15 Trillion Defense Bill",
+          "url": "https://www.newsmax.com/newsfront/ndaa-iran-donald-trump/2026/12/17/id/1279994",
+          "published": 1797559815.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "headline": "UK Prime Minister Proposes Abolishing 700-Year-Old House of Lords",
+      "summary": "British Prime Minister Andy Burnham announced a plan to abolish the House of Lords and replace it with an elected Senate as part of his 'Hope for Britain' manifesto. The proposal aims to end the unelected upper chamber, which has existed for centuries, by creating a new body based on votes from the next general election. This move has drawn significant criticism and prompted a rare response from Buckingham Palace regarding the King's potential opposition.",
+      "background": "The House of Lords dates back to the 14th century and currently consists of roughly 800 members who are appointed rather than elected. Burnham, in his first speech as Labour Party leader, described the current chamber as an elitist club that undermines democracy. The new Senate would represent different nations and regions within the UK, with seats allocated through proportional representation based on the next election expected by 2029.",
+      "common_ground": [
+        {
+          "point": "Prime Minister Andy Burnham announced plans to abolish the House of Lords and replace it with a new elected Senate.",
+          "sources": [
+            "Al Jazeera",
+            "The Daily Wire",
+            "NPR",
+            "Reason",
+            "Breitbart",
+            "Newsmax"
+          ]
+        },
+        {
+          "point": "The proposal is part of Burnham's 'Hope for Britain' 10-year plan unveiled on Thursday.",
+          "sources": [
+            "Al Jazeera",
+            "The Daily Wire",
+            "NPR",
+            "Reason",
+            "Breitbart"
+          ]
+        },
+        {
+          "point": "Buckingham Palace issued a rare statement seeking further details about the proposal, suggesting King Charles III may have reservations.",
+          "sources": [
+            "Al Jazeera",
+            "Newsmax"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The House of Lords is a 700-year-old upper chamber of the UK Parliament with roughly 800 appointed members.",
+          "sources": [
+            "Al Jazeera",
+            "The Daily Wire",
+            "NPR",
+            "Reason",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Burnham plans to replace the Lords with a 'Senate of the Nations and Regions' where membership is determined by votes in the next general election.",
+          "sources": [
+            "The Daily Wire",
+            "NPR",
+            "Reason",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "The new Senate would perform the current role of scrutinizing, revising, and amending legislation while the House of Commons remains the primary legislative chamber.",
+          "sources": [
+            "The Daily Wire",
+            "Reason"
+          ]
+        },
+        {
+          "fact": "Burnham stated that every vote cast should count toward electing the whole of Parliament rather than just one half.",
+          "sources": [
+            "The Daily Wire",
+            "NPR",
+            "Breitbart"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized Burnham's argument that the current system is highly politicized, elitist, and outdated, framing the proposal as a necessary step to ensure voters have a say in both houses of Parliament.",
+      "right_framing": "Right-leaning outlets characterized the plan as a constitutional wrecking ball and a left-wing pet project, highlighting the King's potential opposition and the Prime Minister's lack of a general election victory.",
+      "differences": "Right-leaning outlets stressed the King's possible opposition and framed the move as an overreach by a leader who has never won a general election, while left-leaning outlets focused on the democratic deficit of the unelected chamber without mentioning the King's reaction.",
+      "spoken": "British Prime Minister Andy Burnham has announced a major constitutional change intended to abolish the 700-year-old House of Lords. He plans to replace this unelected upper chamber with a new Senate of the Nations and Regions, whose members would be selected based on votes cast in the next general election. This proposal is part of his broader 'Hope for Britain' manifesto, which outlines a ten-year plan to reshape the country's government and economy. Burnham argues that the current system allows an elite group of appointed lawmakers to make rules without voter input, stating that every vote should count toward electing the whole of Parliament. The announcement has drawn significant pushback and prompted a rare intervention from Buckingham Palace, with reports suggesting King Charles III may have reservations about the plan. While left-leaning outlets frame this as a necessary correction to an elitist system, right-leaning outlets criticize the move as a radical overreach by a leader who has never won a general election.",
+      "coverage": {
+        "left": 2,
+        "center": 0,
+        "right": 4,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1797501414.0,
+      "sources": [
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "European Prime Minister Seeks To Abolish 700-Year-Old Institution",
+          "url": "https://www.dailywire.com/news/leftist-prime-minister-seeks-to-abolish-700-year-old-institution",
+          "published": 1797501414.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "UK plans to abolish 700-year-old House of Lords: What happens next?",
+          "url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next",
+          "published": 1797588617.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "British Prime Minister proposes abolishing the unelected House of Lords",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+          "published": 1797584784.0
+        },
+        {
+          "outlet": "Reason",
+          "bias": 0.65,
+          "side": "right",
+          "title": "British Prime Minister Andy Burnham Wants To Abolish the House of Lords",
+          "url": "https://reason.com/2026/12/17/british-prime-minister-andy-burnham-wants-to-abolish-the-house-of-lords/",
+          "published": 1797531855.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Britain's Prime Minister Has Never Won a General Election, But That Isn't Stopping Him Trying to Abolish The 700-Year-Old House of Lords",
+          "url": "https://www.breitbart.com/europe/2026/12/17/no-mandate-isnt-stopping-burnham-from-abolishing-half-of-parliament/",
+          "published": 1797532708.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "King Charles May Oppose Plan to Erase House of Lords",
+          "url": "https://www.newsmax.com/newsfront/king-charles-house-of-lords-andy-burnham/2026/12/17/id/1279984",
+          "published": 1797553468.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "headline": "US Supreme Court agrees to review New Jersey magazine capacity ban",
+      "summary": "The US Supreme Court has agreed to hear an appeal challenging a New Jersey law that limits firearm magazines to 10 rounds. This decision follows a July ruling by the Third Circuit Court of Appeals, which found the state's ban unconstitutional under the Second Amendment. The case is expected to be decided by the end of June or early July alongside other major gun rights cases.",
+      "background": "New Jersey first banned magazines holding more than 15 rounds in 1990 and lowered the limit to 10 in 2018. Gun rights groups challenged the law immediately after it took effect, leading to a series of appeals that eventually reached the Supreme Court after the Bruen decision in 2022. New Jersey Attorney General Jennifer Davenport has welcomed the opportunity to defend the restrictions before the justices.",
+      "common_ground": [
+        {
+          "point": "The Supreme Court agreed to review the constitutionality of New Jersey's ban on large-capacity magazines.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Reason",
+            "The Guardian",
+            "Fox News",
+            "Breitbart"
+          ]
+        },
+        {
+          "point": "A federal appeals court previously ruled that the state's magazine ban violates the Second Amendment.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Reason",
+            "The Guardian",
+            "Fox News",
+            "Breitbart"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "New Jersey law limits magazine capacity to 10 rounds.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Reason",
+            "The Guardian",
+            "Fox News",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "The case is titled Davenport v. Association of New Jersey Rifle and Pistol Clubs.",
+          "sources": [
+            "Reason",
+            "Fox News",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "New Jersey lowered the magazine limit from 15 rounds to 10 in 2018.",
+          "sources": [
+            "BBC News",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "Similar laws restricting large-capacity magazines exist in 15 other states.",
+          "sources": [
+            "BBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that the ban was enacted to address mass shootings and described the state's action as reasonable and lawful. They highlighted Attorney General Jennifer Davenport's statement defending the restrictions as common-sense measures.",
+      "right_framing": "Right-leaning outlets focused on the legal history of the case, noting the expiration of the 1994 federal assault weapons ban and the specific timeline of New Jersey's legislative changes. One outlet criticized a left-leaning newspaper for implying that ten rounds is a standard limit without mentioning existing bans in other states.",
+      "differences": "Left-leaning sources framed the issue primarily through the lens of public safety and mass shootings, while right-leaning sources stressed the legal precedents regarding the Second Amendment and the distinction between magazine capacity and weapon type.",
+      "spoken": "The US Supreme Court has agreed to review a New Jersey law that limits firearm magazines to 10 rounds. This decision comes after a federal appeals court ruled in July that the ban violates the Second Amendment. The case, known as Davenport v. Association of New Jersey Rifle and Pistol Clubs, involves an appeal by state officials seeking to overturn that lower court ruling. New Jersey first banned large magazines in 1990 and tightened the limit to ten rounds in 2018. Gun rights groups had challenged the law immediately after it took effect. The Supreme Court is expected to issue a ruling by the end of June or early July. This case follows another major gun rights decision regarding assault-style rifles heard just two weeks prior. While left-leaning outlets highlighted the potential impact on mass shootings, right-leaning sources focused heavily on the legal timeline and constitutional arguments.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 3,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1797462420.0,
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
+          "url": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test",
+          "published": 1797467045.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "US Supreme Court will review state ban on high-capacity gun magazines",
+          "url": "https://www.bbc.co.uk/news/articles/cvze77gjn204o?at_medium=RSS&at_campaign=rss",
+          "published": 1797468118.0
+        },
+        {
+          "outlet": "Reason",
+          "bias": 0.65,
+          "side": "right",
+          "title": "SCOTUS Will Weigh the Constitutionality of Bans on 'Large Capacity' Magazines",
+          "url": "https://reason.com/2026/12/17/scotus-will-weigh-the-constitutionality-of-bans-on-large-capacity-magazines/",
+          "published": 1797524148.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Another big gun battle lands at the Supreme Court. This time it\u2019s a fight over magazines",
+          "url": "https://www.foxnews.com/opinion/big-gun-battle-lands-supreme-court-fight-over-magazines",
+          "published": 1797588012.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Supreme court to consider whether New Jersey law limiting ammunition is legal",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/supreme-court-gun-righs-new-jersey-case",
+          "published": 1797462420.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "LA Times: SCOTUS to Decide If It Is Constitutional to Ban Firearm Magazines Holding 'Extra Ammunition'",
+          "url": "https://www.breitbart.com/2nd-amendment/2026/12/17/la-times-scotus-to-decide-if-it-is-constitutional-to-ban-firearm-magazines-holding-extra-ammunition/",
+          "published": 1797535178.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "headline": "Texas governor-elect offers extradition help for charged Border Patrol agent",
+      "summary": "Texas governor-elect Gina Hinojosa stated that the state will cooperate with Minnesota to extradite federal immigration agent Jesus Ochoa if a legal request is made. Ochoa, 44, faces second-degree murder charges in connection with the January killing of Alex Pretti during an immigration enforcement operation in Minneapolis. A nationwide arrest warrant has been issued for Ochoa, whose current whereabouts remain unknown to authorities. Hinojosa emphasized that Texas follows the law and will assist other states when required.",
+      "background": "Hinojosa made these comments during an interview with NBC News on Thursday, noting her commitment to being a law-and-order governor. Prosecutors in Hennepin County filed the charges against Ochoa, who was not in custody at the time of the announcement. While Hinojosa confirmed Texas's willingness to assist, she noted she does not know if Ochoa is still residing in the state. The Justice Department has also launched a separate federal investigation into the incident.",
+      "common_ground": [
+        {
+          "point": "Jesus Ochoa, a Border Patrol agent, faces second-degree murder charges for the killing of Alex Pretti in Minneapolis.",
+          "sources": [
+            "NBC News",
+            "Newsweek",
+            "The Daily Wire",
+            "The Hill",
+            "Breitbart"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Jesus Ochoa, 44, is a U.S. Border Patrol agent charged with two counts of second-degree murder.",
+          "sources": [
+            "Newsweek",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "Alex Pretti, a 37-year-old intensive care nurse, was killed in January during a federal immigration protest in Minneapolis.",
+          "sources": [
+            "NBC News",
+            "Newsweek",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "fact": "Hennepin County Attorney Mary Moriarty announced the charges and set bail at $1 million for Ochoa.",
+          "sources": [
+            "Newsweek",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "fact": "Department of Homeland Security General Counsel James Percival predicted the state case would fail, calling it a publicity stunt.",
+          "sources": [
+            "The Daily Wire"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets focused on Hinojosa's commitment to following the law and cooperating with other states to ensure Ochoa faces trial. They highlighted her statement that Texas will assist if the request is required by law.",
+      "right_framing": "Right-leaning outlets emphasized claims that the state prosecution is politically motivated retaliation by Democrats and argued that federal agents should only be investigated by federal agencies. One outlet noted the legal precedent regarding whether state courts can prosecute federal officers.",
+      "differences": "Left-leaning sources reported Hinojosa's offer of cooperation without mentioning the DHS official's prediction of failure, while right-leaning sources highlighted the DHS official's view that the state charges are a 'publicity stunt' and politically motivated. One outlet also detailed the potential legal argument for removing the case to federal court.",
+      "spoken": "Texas governor-elect Gina Hinojosa has said her state will help extradite a federal immigration agent charged with murder if Minnesota asks for it. Jesus Ochoa, a Border Patrol agent, faces second-degree murder charges after shooting Alex Pretti in Minneapolis last January. A nationwide warrant is out for Ochoa, but he has not turned himself in and his current location is unknown. Hinojosa told NBC News that Texas will cooperate with other states when the law requires it. She described herself as a law-and-order governor who follows legal procedures. Meanwhile, a top Homeland Security official predicted the state case would fail, calling the investigation a publicity stunt. Right-leaning outlets have focused on these predictions and claims of political motivation behind the charges. Left-leaning outlets concentrated on Hinojosa's willingness to assist in the extradition process.",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 3,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1797478362.0,
+      "sources": [
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Hinojosa Says Texas 'Will Cooperate\u2019 Over Alex Pretti Shooter Jesus Ochoa",
+          "url": "https://www.newsweek.com/hinojosa-says-texas-will-cooperate-over-alex-pretti-shooter-jesus-ochoa-12838757",
+          "published": 1797587489.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Texas governor-elect says she\u2019d help extradite agent charged with Alex Pretti\u2019s murder",
+          "url": "https://www.nbcnews.com/news/us-news/texas-incoming-governor-says-state-help-extradite-border-patrol-agent-rcna615270",
+          "published": 1797560002.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "EXCLUSIVE: Trump Official Makes Prediction In Alex Pretti Case",
+          "url": "https://www.dailywire.com/news/exclusive-trump-official-makes-prediction-in-alex-pretti-case",
+          "published": 1797497634.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "What happens if ICE officer in fatal Alex Pretti shooting doesn\u2019t turn himself in?",
+          "url": "https://thehill.com/homenews/state-watch/6288177-texas-extradition-icu-nurse/",
+          "published": 1797528265.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "DHS: Minnesota Democrats Push 'Politically Motivated' Prosecution of ICE Agent",
+          "url": "https://www.breitbart.com/immigration/2026/12/16/dhs-minnesota-democrats-push-politically-motivated-prosecution-ice-agent/",
+          "published": 1797478362.0
+        },
+        {
+          "outlet": "Reason",
+          "bias": 0.65,
+          "side": "right",
+          "title": "The Fed Who Killed Alex Pretti Faces State Murder Charges. Will the Supreme Court Weigh In?",
+          "url": "https://reason.com/2026/12/17/the-fed-who-killed-alex-pretti-faces-state-murder-charges-will-the-supreme-court-weigh-in/",
+          "published": 1797521235.0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "headline": "US Congress passes bipartisan bill to ban Chinese car sales until 2042",
+      "summary": "The US House and Senate have passed legislation that would prohibit the import, manufacture, and sale of Chinese vehicles until at least 2042. The Connected Vehicle Security Act now awaits President Donald Trump's signature to become law. Supporters argue the measure protects national security and domestic jobs from foreign competition, while critics warn it blocks affordable electric vehicles.",
+      "background": "The bill was approved by the House on a 405-7 vote and cleared by the Senate with unanimous consent after one senator lifted objections. It extends prohibitions to heavy-duty trucks and buses by 2032 and allows the Commerce Department to extend the ban indefinitely on national security grounds. A spokesperson for the Chinese embassy in Washington DC stated the move violates market economy principles and constitutes economic coercion.",
+      "common_ground": [
+        {
+          "point": "The Senate approved the legislation unanimously or by unanimous consent.",
+          "sources": [
+            "The Guardian",
+            "Washington Examiner",
+            "The Hill",
+            "Newsmax"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The legislation is known as the Connected Vehicle Security Act.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Washington Examiner",
+            "Deutsche Welle",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "The ban would take effect starting in 2027 for passenger vehicles.",
+          "sources": [
+            "Washington Examiner",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "The bill includes provisions to extend bans on Chinese heavy-duty trucks and buses by 2032.",
+          "sources": [
+            "The Guardian",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "A spokesperson for the Chinese embassy called the measure protectionism and economic coercion.",
+          "sources": [
+            "BBC News",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that critics argue the bill will keep low-cost, high-quality electric vehicles out of the US market at a time when domestic companies are struggling with EV models.",
+      "right_framing": "Right-leaning outlets focused on the Senate's unanimous passage and the bipartisan nature of the legislation without detailing the specific criticisms regarding electric vehicle affordability.",
+      "differences": "Left-leaning sources reported that critics say the bill blocks affordable electric vehicles, while right-leaning sources highlighted the Senate's unanimous consent and did not mention the opposition from EV advocates.",
+      "spoken": "US lawmakers have voted to ban Chinese car sales in America until at least 2042. The House approved the measure on a 405-7 vote Thursday, and the Senate cleared it unanimously Wednesday. This legislation, called the Connected Vehicle Security Act, would stop the import, manufacture, and sale of vehicles linked to China, Russia, Iran, or North Korea. Proponents say the ban protects national security by preventing data collection from American drivers and shields domestic manufacturers from unfair competition. The bill now goes to President Donald Trump for his signature. However, some critics argue that stopping these low-cost electric vehicles could hurt consumers while US companies face their own challenges in the electric vehicle market.",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 2,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1797466661.0,
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "US to ban Chinese car sales until at least 2042 if Trump signs bill into law",
+          "url": "https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act",
+          "published": 1797554643.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "US Congress votes overwhelmingly to ban Chinese cars",
+          "url": "https://www.dw.com/en/us-congress-votes-overwhelmingly-to-ban-chinese-cars/a-80260621?maca=en-rss-en-all-1573-rdf",
+          "published": 1797582660.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Senate advances Chinese car ban, sending bill back to House",
+          "url": "https://www.washingtonexaminer.com/news/senate/4837202/senate-advances-chinese-car-ban-bill/",
+          "published": 1797476277.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+          "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+          "published": 1797525026.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Lawmakers pass 15-year ban on Chinese cars",
+          "url": "https://thehill.com/homenews/senate/6288384-congress-bans-chinese-cars/",
+          "published": 1797533272.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Senate Passes Chinese Car Ban Until at Least 2042",
+          "url": "https://www.newsmax.com/newsfront/senate-chinese-automobiles-ban/2026/12/16/id/1279828",
+          "published": 1797466661.0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "headline": "Elizabeth Holmes seeks to vacate fraud conviction citing concealed evidence",
+      "summary": "Elizabeth Holmes filed a motion on Thursday requesting that a federal judge vacate her 2022 fraud conviction, alleging that prosecutors concealed critical data favorable to her defense. Her legal team claims that over 28 million files containing patient data and test results were hidden from the jury during the trial. The motion argues that this suppressed evidence could have altered the outcome of the case where she was sentenced to more than 11 years in prison.",
+      "background": "Holmes, who founded Theranos in 2003, is currently serving her sentence at a federal prison in Texas after being convicted for defrauding investors. Her attorneys state that an unidentified third party recently provided the trove of data, which they describe as central to proving the technology's accuracy. Prosecutors have not yet responded to requests for comment regarding these new allegations.",
+      "common_ground": [
+        {
+          "point": "Holmes filed a motion in the U.S. District Court for the Northern District of California on Thursday seeking to vacate her conviction or receive an evidentiary hearing.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Fox News",
+            "NBC News",
+            "Newsweek"
+          ]
+        },
+        {
+          "point": "Holmes's legal team alleges that federal prosecutors concealed or misrepresented the existence of millions of data files related to Theranos.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Fox News",
+            "NBC News",
+            "Newsweek"
+          ]
+        },
+        {
+          "point": "Holmes was sentenced in 2022 to more than 11 years in prison for defrauding investors regarding her blood-testing startup.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Fox News",
+            "NBC News",
+            "Newsweek"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Holmes's attorneys filed a motion alleging prosecutors concealed more than 28 million files of patient data and lab records.",
+          "sources": [
+            "The Guardian",
+            "Fox News",
+            "NBC News",
+            "Newsweek"
+          ]
+        },
+        {
+          "fact": "The legal team argues that the suppressed data could have changed the trial outcome because the conviction relied on anecdotal testimony rather than scientific evidence.",
+          "sources": [
+            "Fox News",
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "Holmes is currently serving a prison sentence of more than 10 years at a federal facility in Texas.",
+          "sources": [
+            "Fox News",
+            "Newsweek"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the government's alleged misconduct and characterized the suppression of data as a serious breach of justice that secured her conviction through anecdotal evidence rather than sound science.",
+      "right_framing": "Right-leaning outlets focused on Holmes's specific claims that prosecutors falsely represented crucial data as lost or destroyed, highlighting the sheer volume of files she alleges were hidden.",
+      "differences": "Left-leaning sources detailed the timeline of when Holmes received the data and her ongoing work to access it, while right-leaning sources stressed the argument that the conviction was based on anecdotal testimony instead of scientific proof.",
+      "spoken": "Elizabeth Holmes has filed a new legal motion asking a federal judge to overturn her fraud conviction. She is currently serving more than 11 years in prison after being found guilty in 2022 for defrauding investors with her blood-testing company, Theranos. Her lawyers argue that prosecutors concealed millions of files containing patient data and test results that could have supported her defense. According to court documents filed Thursday, this trove of information includes over 28 million files stored on a cloud platform that were allegedly hidden from the jury during the trial. Holmes's legal team contends that this suppressed evidence shows her technology was capable of accurate results and that the conviction relied too heavily on anecdotal testimony rather than scientific proof. Prosecutors have not yet responded to requests for comment on these new allegations. This development marks a significant new chapter in one of Silicon Valley's most notorious fraud cases.",
+      "coverage": {
+        "left": 3,
+        "center": 2,
+        "right": 1,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1797563066.0,
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction",
+          "published": 1797563066.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+          "published": 1797580101.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Elizabeth Holmes seeks to overturn fraud conviction, claims prosecutors suppressed millions of files",
+          "url": "https://www.foxnews.com/us/elizabeth-holmes-seeks-overturn-fraud-conviction-claims-prosecutors-suppressed-millions-files",
+          "published": 1797581821.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Elizabeth Holmes Alleges Prosecutors Hid 28 Million Files in New Motion",
+          "url": "https://www.newsweek.com/elizabeth-holmes-alleges-prosecutors-hid-28-million-files-in-new-motion-12838459",
+          "published": 1797568795.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Elizabeth Holmes seeks prison release, alleges government suppressed evidence",
+          "url": "https://www.nbcnews.com/news/us-news/elizabeth-holmes-seeks-prison-release-alleges-government-suppressed-ev-rcna615281",
+          "published": 1797581568.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
+          "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
+          "published": 1797564763.0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "headline": "Philippine Senate convicts Vice President Sara Duterte on impeachment charges",
+      "summary": "The Philippine Senate voted to convict Vice President Sara Duterte on Thursday, removing her from office and permanently disqualifying her from holding public positions. The conviction stems from allegations that she amassed unexplained wealth totaling approximately 817.87 million pesos while serving as vice president. Duterte stated she accepted the verdict but declined to comment on her future political plans immediately following the decision.",
+      "background": "The trial concluded a process that began in July, with the House of Representatives having impeached her in May over charges including unexplained wealth and threats against President Ferdinand Marcos Jr. The vote resulted in 14 senators present backing the impeachment, leading to her removal from the vice presidency. This outcome marks a significant escalation in the political fallout between Duterte and President Marcos, effectively ending her bid to run for president in 2028.",
+      "common_ground": [
+        {
+          "point": "The Philippine Senate voted to convict Vice President Sara Duterte on Thursday.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "New York Post",
+            "Al Jazeera",
+            "Breitbart",
+            "New York Times"
+          ]
+        },
+        {
+          "point": "Duterte was removed from office and permanently disqualified from holding public office.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "New York Post",
+            "Breitbart",
+            "New York Times"
+          ]
+        },
+        {
+          "point": "The conviction is based on allegations of unexplained wealth.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "New York Post",
+            "Al Jazeera",
+            "New York Times"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The Senate voted to convict Vice President Sara Duterte on Thursday.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "New York Post",
+            "Al Jazeera",
+            "Breitbart",
+            "New York Times"
+          ]
+        },
+        {
+          "fact": "Duterte was accused of holding 817.87 million pesos in undeclared wealth.",
+          "sources": [
+            "Deutsche Welle",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "The conviction bars Duterte permanently from holding any public office under the Philippines.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "New York Post",
+            "Breitbart",
+            "New York Times"
+          ]
+        },
+        {
+          "fact": "Duterte stated she accepted the conviction but did not decide on future political plans.",
+          "sources": [
+            "BBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets described the event as a vote to impeach and convict Duterte, noting her absence from proceedings and characterizing the trial as part of a broader political fallout between the Duterte and Marcos families. They emphasized the constitutional basis for the removal without highlighting the specific death threat allegations.",
+      "right_framing": "Right-leaning outlets framed the story by emphasizing that Duterte was removed after making public threats to kill President Marcos Jr., including claims she hired an assassin. They described the verdict as scuttling her planned 2028 presidential campaign and highlighted the end of a volatile political partnership.",
+      "differences": "Right-leaning sources stressed the death threat allegations and the breakdown of the Duterte-Marcos alliance as central context, while left-leaning sources focused on the wealth accumulation charges and the procedural aspects of the Senate vote without mentioning the threats.",
+      "spoken": "The Philippine Senate voted on Thursday to convict Vice President Sara Duterte, removing her from office and permanently barring her from holding public positions. The decision follows a trial that began in July, where she was accused of amassing unexplained wealth totaling over 817 million pesos. Duterte, who was absent from the proceedings, later told reporters that she accepted the verdict but refused to discuss her future political plans immediately. This outcome effectively ends her bid to run for president in 2028 and marks a major escalation in the falling out between her and President Ferdinand Marcos Jr. While some outlets focused on the wealth charges and constitutional disqualification, others highlighted prior allegations that Duterte had threatened to have the president killed.",
+      "coverage": {
+        "left": 3,
+        "center": 1,
+        "right": 2,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1797498840.0,
+      "sources": [
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Philippine VP Sara Duterte impeached by Senate, ousted from office",
+          "url": "https://www.dw.com/en/philippine-vp-sara-duterte-impeached-by-senate-ousted-from-office/a-80247305?maca=en-rss-en-all-1573-rdf",
+          "published": 1797498840.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Philippine VP Sara Duterte guilty of having unexplained wealth after impeachment trial",
+          "url": "https://nypost.com/2026/12/17/world-news/philippine-vp-sara-duterte-guilty-of-having-unexplained-wealth-after-impeachment-trial/",
+          "published": 1797501748.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Philippines votes to impeach Vice President Sara Duterte",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte",
+          "published": 1797500143.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Philippine VP Sara Duterte Impeached and Banned from Politics After Death Threats to President",
+          "url": "https://www.breitbart.com/asia/2026/12/17/philippine-vp-sara-duterte-impeached-and-banned-from-politics-after-death-threats-to-president/",
+          "published": 1797546200.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+          "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+          "published": 1797577536.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+          "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+          "published": 1797501575.0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "headline": "US Census reports first net migration loss in decades amid immigration crackdown",
+      "summary": "The US Census Bureau reported that more people left the United States than arrived for the first time in over seven decades, resulting in a net loss of 28,344 migrants. Despite this decline in migration, the total population still grew by approximately 507,000 people, driven primarily by natural increase where births outnumbered deaths. This marks the slowest population growth rate in recorded history, with the annual increase falling below the levels seen during the COVID-19 pandemic. The data covers the period from July 2025 to July 2026, a time characterized by significant restrictions on immigration under the current administration.",
+      "background": "The figures were released Thursday and reflect a sharp decline from the 2.7 million net arrivals recorded in 2024. Immigration and Customs Enforcement (ICE) stated it had deported nearly 1.2 million people since the start of President Trump's second term in January 2025. White House spokeswoman Lauren Bis attributed the demographic shift to the administration's immigration policies, claiming they have led to a massive reduction in illegal aliens and contributed to lower crime and housing costs. Conversely, many economists express concern that such low growth rates could exacerbate challenges related to an aging population and workforce shortages.",
+      "common_ground": [
+        {
+          "point": "The US Census Bureau reported a net loss of 28,344 migrants between July 2025 and July 2026.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Daily Caller",
+            "The Hill",
+            "Washington Examiner",
+            "Breitbart"
+          ]
+        },
+        {
+          "point": "This represents the first net migration loss in over seven decades, with some outlets citing the 1930s or 1954 as the last occurrence.",
+          "sources": [
+            "Deutsche Welle",
+            "Daily Caller",
+            "Washington Examiner",
+            "Breitbart"
+          ]
+        },
+        {
+          "point": "The overall US population grew by approximately 507,000 to 507,881 people during this period due to natural increase.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Daily Caller",
+            "The Hill",
+            "Washington Examiner"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Net international migration turned negative with a loss of 28,344 people for the year ending July 1, 2026.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Daily Caller",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "The total US population increased by 507,881 people, representing a growth rate of 0.15%.",
+          "sources": [
+            "Deutsche Welle",
+            "Daily Caller",
+            "The Hill",
+            "Washington Examiner"
+          ]
+        },
+        {
+          "fact": "ICE reported deporting nearly 1.2 million people since the start of President Trump's second term in January 2025.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Seventeen states and the District of Columbia experienced population losses in 2026, a trend not seen since 1945.",
+          "sources": [
+            "Daily Caller"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the historical significance of the migration loss as a negative demographic shift driven by policy crackdowns. They highlighted concerns from economists regarding an aging population and workforce shortages that could result from such low growth rates.",
+      "right_framing": "Right-leaning outlets framed the data as a victory, emphasizing that the reduction in migrants has led to lower crime, reduced rent costs, and rising wages for American workers. They noted that this trend pressures companies to raise wages and addresses issues like declining birthrates and poor education scores.",
+      "differences": "Left-leaning sources focused on the economic risks of population decline and aging demographics, while right-leaning sources stressed the benefits of reduced migration for crime reduction, housing costs, and wage growth.",
+      "spoken": "The US Census Bureau released new data Thursday showing that more people left the United States than arrived for the first time in over seven decades. This resulted in a net loss of 28,344 migrants during the period from July 2025 to July 2026. Despite this decline in migration, the total population still grew by approximately 507,000 people, driven primarily by births outnumbering deaths. This marks the slowest population growth rate in recorded history, falling below even the levels seen during the COVID-19 pandemic. Immigration and Customs Enforcement stated it had deported nearly 1.2 million people since President Trump began his second term in January 2025. White House officials described this as a massive win for American workers and families, citing lower crime and housing costs. However, many economists worry that such low growth could worsen challenges related to an aging population and workforce shortages.",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 3,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1797527907.0,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "US population grows at lowest rate since records began, as more people leave than enter",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
+          "published": 1797539446.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "US sees more departures than arrivals amid immigration crackdown",
+          "url": "https://www.dw.com/en/us-sees-more-departures-than-arrivals-amid-immigration-crackdown/a-80260027?maca=en-rss-en-all-1573-rdf",
+          "published": 1797539700.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "More People Left America Than Arrived For First Time Since 1930s, Census Reveals",
+          "url": "https://dailycaller.com/2026/12/17/emigration-immigration-america-arrivals-census-bureau-data-birth-rates-declining-trump-ice",
+          "published": 1797540607.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "US records first net migration loss since 1954",
+          "url": "https://www.washingtonexaminer.com/policy/immigration/4838958/us-first-net-migration-loss-1954/",
+          "published": 1797564793.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Census: Trump Reduced the Migrant Population in 2025-2026",
+          "url": "https://www.breitbart.com/economy/2026/12/17/census-trump-reduced-the-migrant-population-in-2025-2026/",
+          "published": 1797530523.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "US population grew at slowest rate in history amid Trump immigration crackdown",
+          "url": "https://thehill.com/homenews/administration/6288110-us-population-growth-census-trump-immigration-crackdown-florida-texas-california/",
+          "published": 1797527907.0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "headline": "Commerce Secretary Lutnick faces scrutiny over AI chip policy and Alice Huang indictment prediction",
+      "summary": "Howard Lutnick testified before the Senate Banking Committee on Thursday regarding the administration's approach to artificial intelligence and semiconductor exports. During the hearing, he predicted that former Megaspeed executive Alice Huang would be indicted very soon due to her alleged involvement in chip smuggling. This prediction contradicted statements made by Attorney General Todd Blanche, who stated he had no knowledge of any pending charges against Huang. The testimony also covered Lutnick's defense of national security policies and his disagreement with comments made by Treasury Secretary Scott Bessent.",
+      "background": "Lutnick claimed to have received approval from the Department of Justice to make his prediction about Huang's imminent indictment, though he did not specify who granted this clearance. While Lutnick emphasized that national security is personal to him, citing the September 11 attacks, Attorney General Blanche distanced himself from the specific claim while acknowledging the possibility of an indictment. The hearing included a confrontation with Senator Elizabeth Warren regarding previous comments by Treasury Secretary Scott Bessent about Megaspeed. Market reactions were positive for Nvidia and other chip competitors during the proceedings.",
+      "common_ground": [
+        {
+          "point": "Howard Lutnick testified before the Senate Banking Committee on Thursday regarding AI policy and semiconductor exports.",
+          "sources": [
+            "The Guardian",
+            "The Hill",
+            "The Daily Wire",
+            "New York Times",
+            "Axios",
+            "Daily Caller"
+          ]
+        },
+        {
+          "point": "Lutnick predicted that Alice Huang would be indicted very soon due to her alleged role in chip smuggling.",
+          "sources": [
+            "The Guardian",
+            "The Hill",
+            "The Daily Wire",
+            "New York Times",
+            "Axios",
+            "Daily Caller"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Howard Lutnick testified before the Senate Banking Committee on Thursday.",
+          "sources": [
+            "The Guardian",
+            "The Hill",
+            "The Daily Wire",
+            "New York Times",
+            "Axios",
+            "Daily Caller"
+          ]
+        },
+        {
+          "fact": "Lutnick predicted Alice Huang and her husband Kang Wei would be indicted very soon.",
+          "sources": [
+            "The Hill",
+            "The Daily Wire",
+            "Axios",
+            "Daily Caller"
+          ]
+        },
+        {
+          "fact": "Attorney General Todd Blanche told reporters he was unaware of any pending charges against Alice Huang.",
+          "sources": [
+            "The Hill",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "Nvidia stock jumped over 10% during the hearing, with AMD rising 9% and Intel up 8%.",
+          "sources": [
+            "The Daily Wire"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets focused on Lutnick's attempt to deflect blame and his defensive posture regarding national security claims. They highlighted the contradiction between his prediction of an imminent indictment and Attorney General Blanche's lack of knowledge about any charges.",
+      "right_framing": "Right-leaning outlets emphasized the market's positive reaction to Lutnick's testimony, noting that Nvidia and other competitors saw significant stock gains. They also stressed Lutnick's assertion that he had cleared his statement with the Department of Justice and his strong defense against accusations of failing to blacklist Megaspeed.",
+      "differences": "Left-leaning sources framed the event as a defensive grilling where Lutnick sought to shift responsibility, while right-leaning sources highlighted the market's bullish verdict and Lutnick's confidence in his predictions. Right-leaning outlets also included specific details about Lutnick's personal reaction to being questioned on national security, which was less emphasized by other sides.",
+      "spoken": "Commerce Secretary Howard Lutnick appeared before the Senate Banking Committee on Thursday to discuss the administration's approach to artificial intelligence and semiconductor exports. During the nearly three-and-a-half-hour hearing, Lutnick made headlines by predicting that Alice Huang, a former Megaspeed executive with an affair involving Nvidia CEO Jensen Huang, would be indicted very soon. He stated he expected both Huang and her husband Kang Wei to face charges for alleged chip smuggling. However, Attorney General Todd Blanche later told reporters that he had no knowledge of any pending indictment against Huang, creating a notable contradiction. Lutnick claimed he had received approval from the Department of Justice to make his prediction, though he did not specify who granted that clearance. The hearing also saw Lutnick defend himself against criticism from Treasury Secretary Scott Bessent regarding Megaspeed. Despite the political tension, Nvidia stock jumped more than 10% during the proceedings, with AMD and Intel also seeing significant gains.",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 2,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1797523051.0,
+      "sources": [
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Key Moments From Howard Lutnick\u2019s Capitol Hill Grilling",
+          "url": "https://www.dailywire.com/news/key-moments-from-howard-lutnicks-capitol-hill-grilling",
+          "published": 1797523051.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Top Five Moments From Lutnick\u2019s Contentious Megaspeed Testimony",
+          "url": "https://dailycaller.com/2026/12/17/lutnick-megaspeed-testimony-senate-banking-committee",
+          "published": 1797540133.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Blanche says he does not have \u2018knowledge\u2019 of Alice Huang indictment after Lutnick prediction",
+          "url": "https://thehill.com/homenews/administration/6288399-blanche-lutnick-alice-huang-megaspeed/",
+          "published": 1797531084.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "AG Blanche says he has no knowledge on Alice Huang indictment",
+          "url": "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony",
+          "published": 1797540823.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Key moments from Howard Lutnick's defensive Senate hearing \u2013 video",
+          "url": "https://www.theguardian.com/us-news/video/2026/dec/17/key-moments-from-howard-lutnicks-defensive-senate-hearing-video",
+          "published": 1797535847.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Takeaways From Lutnick\u2019s Senate Testimony on Nvidia and Megaspeed",
+          "url": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html",
+          "published": 1797542643.0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "headline": "National Park Service allows firearms in public facility areas",
+      "summary": "The National Park Service announced that visitors who lawfully carry firearms may now bring them into public areas of federal facilities, such as visitor center lobbies and exhibit halls. This policy change takes effect immediately and applies to sites including the Grand Canyon, Yosemite, and Yellowstone. The update follows a Department of Justice opinion stating that carrying a firearm for self-defense in a federal building open to the public is an exception to existing federal laws.",
+      "background": "Prior to this announcement, visitors were allowed to carry guns on national park grounds since 2010 but were generally barred from bringing them inside federal buildings. The new rule does not extend to employee offices or other restricted areas, and discharging a firearm remains prohibited unless specifically authorized by law. The Association of National Park Rangers expressed concern that the presence of firearms in visitor centers could make visitors uncomfortable.",
+      "common_ground": [
+        {
+          "point": "The policy change allows lawful gun carriers to bring firearms into public areas like visitor center lobbies and exhibit halls.",
+          "sources": [
+            "NBC News",
+            "BBC News",
+            "Fox News",
+            "The Guardian",
+            "New York Post",
+            "Newsmax"
+          ]
+        },
+        {
+          "point": "The change does not extend to employee offices or other restricted areas within the facilities.",
+          "sources": [
+            "NBC News",
+            "BBC News",
+            "Fox News",
+            "The Guardian",
+            "New York Post",
+            "Newsmax"
+          ]
+        },
+        {
+          "point": "Visitors must still comply with applicable federal, state, and local firearms laws, including permit requirements.",
+          "sources": [
+            "NBC News",
+            "BBC News",
+            "Fox News",
+            "The Guardian",
+            "New York Post",
+            "Newsmax"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The policy change takes effect immediately.",
+          "sources": [
+            "NBC News",
+            "BBC News",
+            "Fox News",
+            "The Guardian",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "The decision aligns with a Department of Justice Office of Legal Counsel opinion issued in August.",
+          "sources": [
+            "NBC News",
+            "BBC News",
+            "Fox News",
+            "The Guardian",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "Discharging a firearm on national park lands remains generally prohibited without legal authorization.",
+          "sources": [
+            "NBC News",
+            "BBC News",
+            "The Guardian"
+          ]
+        },
+        {
+          "fact": "The Association of National Park Rangers raised concerns that firearms in visitor centers could make visitors uncomfortable.",
+          "sources": [
+            "The Guardian"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets described the move as an expansion of gun rights and noted opposition from park rangers who worry about visitor comfort. They emphasized that hunting rules remain unchanged and cautioned against using firearms for protection against wildlife.",
+      "right_framing": "Right-leaning outlets characterized the announcement as a major expansion of Second Amendment rights on public lands. They highlighted specific popular sites like the Grand Canyon and Yosemite where visitors can now carry guns in buildings.",
+      "differences": "Left-leaning sources reported opposition from park rangers regarding visitor comfort, while right-leaning sources focused on the significance of the policy shift for gun owners at famous landmarks.",
+      "spoken": "The National Park Service announced on Wednesday that visitors who lawfully carry firearms can now bring them into public areas of federal facilities. This includes spaces like visitor center lobbies and exhibit halls, but guns must still be stored in restricted areas such as employee offices. The change takes effect immediately and follows a Department of Justice opinion from August that carved out an exception for self-defense in federal buildings open to the public. While visitors can carry weapons on park grounds since 2010, this is the first time they are explicitly allowed inside federal structures. Some groups, including the Association of National Park Rangers, have expressed concern that having guns in visitor centers might make other guests uncomfortable. Right-leaning outlets framed the news as a significant victory for Second Amendment rights at popular sites like Yellowstone and the Grand Canyon.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 3,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1797462551.0,
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Visitors can now carry firearms inside public areas of National Park Service buildings",
+          "url": "https://www.foxnews.com/us/visitors-carry-firearms-public-areas-national-park-service-buildings",
+          "published": 1797486935.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "National park visitors can now carry firearms into sites\u2019 public facilities",
+          "url": "https://www.nbcnews.com/news/us-news/visitors-can-legally-carry-firearms-public-facilities-national-parks-n-rcna615036",
+          "published": 1797462551.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "National Park Service announces visitors can now carry firearms in public federal buildings",
+          "url": "https://www.theguardian.com/environment/2026/dec/16/national-park-service-visitors-firearms",
+          "published": 1797463251.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Trump administration change allows guns inside US national parks facilities",
+          "url": "https://www.bbc.co.uk/news/articles/cx5y113gpl2eo?at_medium=RSS&at_campaign=rss",
+          "published": 1797474044.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Visitors to US national parks can now carry guns in public buildings: officials",
+          "url": "https://nypost.com/2026/12/16/us-news/visitors-to-us-national-parks-can-now-carry-guns-in-public-buildings-officials/",
+          "published": 1797471077.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "National Parks Lift Gun Ban in Public Buildings",
+          "url": "https://www.newsmax.com/newsfront/national-park-service-legal-carry-guns/2026/12/16/id/1279839",
+          "published": 1797474515.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "headline": "Five Charged in Scheme to Sell Access to US Security Clearances",
+      "summary": "Federal authorities have charged five individuals with operating a scheme that sold access to federal security clearances for thousands of dollars. The operation allegedly granted clearance credentials to over 1,000 people between May 2024 and September 2026, allowing them to bypass standard vetting processes. Two of the defendants were former Navy employees who falsified records in government databases to facilitate the fraud.",
+      "background": "U.S. Attorney Jeanine Pirro announced the charges, stating that the defendants turned a national security safeguard into a cash register. The scheme involved selling both Secret and Top Secret clearance credentials for up to $3,000. Approximately 240 people are currently using these fraudulently obtained clearances for employment across various federal agencies, including the Department of Defense and the Department of Justice.",
+      "common_ground": [
+        {
+          "point": "Five individuals were charged by the Department of Justice for a scheme involving the sale of security clearances.",
+          "sources": [
+            "The Hill",
+            "The Daily Wire",
+            "Newsweek",
+            "Newsmax",
+            "CBS News"
+          ]
+        },
+        {
+          "point": "The scheme allegedly granted access to over 1,000 people between May 2024 and September 2026.",
+          "sources": [
+            "The Daily Wire",
+            "Newsweek"
+          ]
+        },
+        {
+          "point": "Two of the charged defendants were former U.S. Navy employees who worked as security specialists.",
+          "sources": [
+            "The Hill",
+            "The Daily Wire",
+            "CBS News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Five people were charged with operating a scheme to sell access to federal security clearances.",
+          "sources": [
+            "The Hill",
+            "The Daily Wire",
+            "Newsweek",
+            "Newsmax",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "The defendants sold credentials for Secret and Top Secret clearance levels for up to $3,000.",
+          "sources": [
+            "The Daily Wire"
+          ]
+        },
+        {
+          "fact": "Approximately 240 people are actively using fraudulently obtained clearances for federal employment.",
+          "sources": [
+            "Newsweek"
+          ]
+        },
+        {
+          "fact": "Two defendants, William Scurlock Casselle Jr. and Mia Charity Brown, were former Naval Facilities Engineering Systems Command employees.",
+          "sources": [
+            "The Daily Wire"
+          ]
+        }
+      ],
+      "left_framing": "",
+      "right_framing": "Right-leaning outlets emphasized the financial aspect of the crime, noting that the scheme allowed criminals to 'line their pockets' while profiting from national security vulnerabilities. They highlighted the specific price tag of up to $3,000 and described the operation as a 'cash-for-clearance' scheme.",
+      "differences": "Right-leaning outlets provided more specific details regarding the timeline (May 2024 to September 2026) and the exact number of people currently using the clearances (approximately 240), whereas center-leaning outlets focused more broadly on the announcement of charges without these granular figures.",
+      "spoken": "Federal authorities have charged five individuals with running a scheme that sold access to U.S. security clearances for thousands of dollars. The operation allegedly granted clearance credentials to over 1,000 people between May 2024 and September 2026, allowing them to bypass standard vetting processes. Two of the defendants were former Navy employees who falsified records in government databases to facilitate the fraud. U.S. Attorney Jeanine Pirro announced the charges, stating that the defendants turned a national security safeguard into a cash register. The scheme involved selling both Secret and Top Secret clearance credentials for up to $3,000. Approximately 240 people are currently using these fraudulently obtained clearances for employment across various federal agencies, including the Department of Defense and the Department of Justice.",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 2,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1797526107.0,
+      "sources": [
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Feds Bust Scheme Selling Access To The Government For $3000",
+          "url": "https://www.dailywire.com/news/feds-bust-scheme-selling-access-to-the-government-for-3000",
+          "published": 1797526107.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "5 charged in scheme to sell access to US national security clearances",
+          "url": "https://thehill.com/regulation/court-battles/6289106-five-charged-security-clearance-scheme/",
+          "published": 1797541982.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "'Cash-for-Clearance' Scheme Raises US National Security Questions",
+          "url": "https://www.newsweek.com/cash-for-clearance-scheme-raises-us-national-security-questions-12838526",
+          "published": 1797569739.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "DOJ charges 5 in alleged corruption scheme to sell security clearances",
+          "url": "https://www.cbsnews.com/video/doj-charges-5-in-alleged-corruption-scheme-to-sell-security-clearances/",
+          "published": 1797557252.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Five Charged in Sweeping US National Security Breach",
+          "url": "https://www.newsmax.com/newsfront/Five-Charged-in-Sweeping-US-National-Security-Breach/2026/12/17/id/1279971",
+          "published": 1797547256.0
+        }
+      ]
+    }
+  ]
+}
