@@ -21,7 +21,8 @@ Open `site/index.html`. Every run rebuilds the whole site from the saved JSON, s
 
 | File | What |
 |---|---|
-| `index.html` | Title page: what this is, today's stories as a linked table of contents, recent reports |
+| `index.html` | Front page: search, today's highlights (most covered, blindspots, one story's two framings), recent reports, what this is |
+| `search/YYYY-MM.js` | Search text for that month's stories; the front page loads these when someone searches |
 | `archive.html` | Every report by month, newest first |
 | `reports/YYYY-MM-DD.html` | One report per day, with older/newer links. Re-running on the same day replaces that day |
 | `reports/YYYY-MM-DD.json` | Everything structured: per story headline, summary, background, `common_ground` (points outlets across the spectrum agree on), cited key facts, left/right framing, differences, a `spoken` version, coverage, blindspot, sources with URLs |

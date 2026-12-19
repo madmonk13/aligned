@@ -86,6 +86,23 @@ h3.label{margin:18px 0 6px;font-size:13px;text-transform:uppercase;letter-spacin
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0;padding:0;list-style:none}
 @media (max-width:640px){.steps{grid-template-columns:1fr 1fr}}
 .steps li{font-size:14px}.steps b{display:block;font-size:15px;margin-bottom:2px}
+.hero{margin:34px 0 10px}
+.search{margin:20px 0 0}
+.search input{width:100%;font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--muted);border-radius:10px;padding:11px 14px}
+.search input:focus{outline:2px solid var(--left);outline-offset:1px}
+.results{list-style:none;padding:0;margin:0}
+.results li{padding:14px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.results a{font:700 18px/1.3 Georgia,serif;text-decoration:none}.results a:hover{text-decoration:underline}
+.results p{margin:4px 0 0;font-size:15px}
+mark{background:color-mix(in srgb,var(--warn) 30%,transparent);color:inherit;border-radius:3px}
+.front h2,.missed{overflow-wrap:anywhere}
+.front h2{font:700 22px/1.3 Georgia,serif;margin:6px 0 12px}
+.front.lead h2{font-size:27px}
+.front h2 a,.missed a{text-decoration:none}.front h2 a:hover,.missed a:hover{text-decoration:underline}
+.front .label{margin-top:0}
+.missed{list-style:none;padding:0;margin:0}
+.missed li{padding:10px 0;border-bottom:1px solid var(--line)}.missed li:last-child{border-bottom:0;padding-bottom:0}
+.missed a{font-weight:600}.missed .why{font-size:14px;color:var(--muted)}
 .legend{display:flex;gap:16px;font-size:13px;color:var(--muted);flex-wrap:wrap}
 .btn{display:inline-block;margin-top:12px;padding:8px 14px;border-radius:8px;background:var(--accent);color:var(--bg);text-decoration:none;font-size:14px;font-weight:600}
 .month h2{font:700 20px Georgia,serif;margin:28px 0 6px}
@@ -124,11 +141,15 @@ b.onclick=function(){var n=order[(order.indexOf(cur())+1)%3];
 if(n==='auto'){localStorage.removeItem('theme');delete document.documentElement.dataset.theme}
 else{localStorage.setItem('theme',n);document.documentElement.dataset.theme=n}show()};show()})();</script>
 
-<section class="hero" style="margin:34px 0 10px">
-  <h1>aligned</h1>
-  <p class="lede">The day&#x27;s news from every side, summarised by a model that runs locally.</p>
-</section>
-<div class="card">
+<section class="hero"><h1>aligned</h1>
+<p class="lede">The day&#x27;s news from every side, summarised by a model that runs locally.</p>
+<form class="search" id="sf" role="search"><input id="q" type="search" placeholder="Search every report"
+aria-label="Search every report" autocomplete="off" data-months="[&quot;2026-12&quot;]"></form></section><section id="found" hidden></section><div id="home"><header><h1>Friday, December 18, 2026</h1><p>15 stories from 29 outlets</p></header>
+<section class="card front lead"><h3 class="label">Most covered · 13 outlets</h3>
+<h2><a href="reports/2026-12-18.html#s1">Trump vetoes Epstein files transparency bill minutes before deadline</a></h2><div class="bar"><span class="seg left" style="flex:4" title="Left: 4">L 31%</span><span class="seg center" style="flex:4" title="Center: 4">C 31%</span><span class="seg right" style="flex:5" title="Right: 5">R 38%</span></div>
+<p style="margin:0">President Donald Trump vetoed the Epstein Files Transparency Act II just minutes before a midnight deadline that would have made the legislation law. The bill had passed both the House and Senate with overwhelming bipartisan support earlier in the month. In his message, Trump argued the measure was unconstitutional and would harm witnesses who assisted law enforcement.</p></section><section class="card front"><h3 class="label">Blindspots</h3><ul class="missed"><li><a href="reports/2026-12-18.html#s3">Commerce Secretary Lutnick testifies before Senate amid Nvidia chip scandal</a><div class="why">Mostly missed by right-leaning outlets · 11 outlets covered it</div></li></ul></section><section class="card front"><h3 class="label">Same story, two framings</h3><h2><a href="reports/2026-12-18.html#s5">US House rejects $1.15 trillion defense bill for third time</a></h2><div class="frames" style="margin-bottom:0"><div class="frame left"><h4>How the left framed it</h4><p>Left-leaning outlets emphasized that Democrats overwhelmingly opposed the bill due to objections regarding funding for the war in Iran and concerns over Defense Secretary Pete Hegseth&#x27;s leadership. They highlighted that the rejection was driven by Democratic desires for restrictions on military spending related to Tehran.</p></div><div class="frame right"><h4>How the right framed it</h4><p>Right-leaning outlets focused on the revolt within the Republican party, noting that fifteen GOP lawmakers joined Democrats to sink the bill despite Speaker Mike Johnson&#x27;s efforts. They stressed the negative consequences for troops, including delayed pay increases and housing allowances, framing the vote as a failure of duty to service members.</p></div></div></section><p><a class="btn" href="reports/2026-12-18.html">Read all 15 stories →</a></p><h3 class="label" style="margin-top:34px">Earlier reports</h3><ul class="arch"><li><a class="d" href="reports/2026-12-17.html">Thursday, December 17, 2026</a> <span class="muted">· 15 stories</span></li><li><a class="d" href="reports/2026-12-16.html">Wednesday, December 16, 2026</a> <span class="muted">· 20 stories</span></li></ul><p><a href="archive.html">All reports →</a></p>
+<h3 class="label" style="margin-top:34px">What this is</h3>
+<div class="card" style="margin-top:8px">
   <p style="margin-top:0">Every morning this pulls the latest stories from about thirty news outlets, from left to right,
   groups articles that cover the same event, and shows how much of the coverage came from each side. A language model
   running locally writes a neutral summary of each story, lists the key facts with the outlets that
@@ -141,11 +162,45 @@ else{localStorage.setItem('theme',n);document.documentElement.dataset.theme=n}sh
     <li><b>Summarise</b>Neutral summary, common ground, cited facts, and framing.</li>
   </ol>
   <p style="margin:14px 0 0;font-size:14px"><a href="about.html">How it works, in detail →</a></p>
-  <div class="legend" style="margin-top:14px"><span><span class="dot left"></span>Left-leaning</span>
-  <span><span class="dot center"></span>Center</span><span><span class="dot right"></span>Right-leaning</span></div>
-</div>
-<header><h1>Friday, December 18, 2026</h1>
-<p>15 stories from 29 outlets</p></header>
-<div class="card"><ol class="toc"><li><a href="reports/2026-12-18.html#s1">Trump vetoes Epstein files transparency bill minutes before deadline</a><span class="n">13 outlets</span><div class="bar mini"><span class="seg left" style="flex:4" title="Left: 4"></span><span class="seg center" style="flex:4" title="Center: 4"></span><span class="seg right" style="flex:5" title="Right: 5"></span></div></li><li><a href="reports/2026-12-18.html#s2">US Congress overrides Trump veto on Epstein files transparency bill</a><span class="n">12 outlets</span><div class="bar mini"><span class="seg left" style="flex:4" title="Left: 4"></span><span class="seg center" style="flex:4" title="Center: 4"></span><span class="seg right" style="flex:4" title="Right: 4"></span></div></li><li><a href="reports/2026-12-18.html#s3">Commerce Secretary Lutnick testifies before Senate amid Nvidia chip scandal</a> <span class="tag blind">Blindspot</span><span class="n">11 outlets</span><div class="bar mini"><span class="seg left" style="flex:7" title="Left: 7"></span><span class="seg center" style="flex:3" title="Center: 3"></span><span class="seg right" style="flex:1" title="Right: 1"></span></div></li><li><a href="reports/2026-12-18.html#s4">Judge releases 15-year-old suspect from custody in Jacky Liang subway attack case</a><span class="n">8 outlets</span><div class="bar mini"><span class="seg left" style="flex:4" title="Left: 4"></span><span class="seg center" style="flex:2" title="Center: 2"></span><span class="seg right" style="flex:2" title="Right: 2"></span></div></li><li><a href="reports/2026-12-18.html#s5">US House rejects $1.15 trillion defense bill for third time</a><span class="n">7 outlets</span><div class="bar mini"><span class="seg left" style="flex:3" title="Left: 3"></span><span class="seg center" style="flex:1" title="Center: 1"></span><span class="seg right" style="flex:3" title="Right: 3"></span></div></li><li><a href="reports/2026-12-18.html#s6">UK Prime Minister Proposes Abolishing 700-Year-Old House of Lords</a><span class="n">6 outlets</span><div class="bar mini"><span class="seg left" style="flex:2" title="Left: 2"></span><span class="seg right" style="flex:4" title="Right: 4"></span></div></li><li><a href="reports/2026-12-18.html#s7">US Supreme Court agrees to review New Jersey magazine capacity ban</a><span class="n">6 outlets</span><div class="bar mini"><span class="seg left" style="flex:2" title="Left: 2"></span><span class="seg center" style="flex:1" title="Center: 1"></span><span class="seg right" style="flex:3" title="Right: 3"></span></div></li><li><a href="reports/2026-12-18.html#s8">Texas governor-elect offers extradition help for charged Border Patrol agent</a><span class="n">6 outlets</span><div class="bar mini"><span class="seg left" style="flex:1" title="Left: 1"></span><span class="seg center" style="flex:2" title="Center: 2"></span><span class="seg right" style="flex:3" title="Right: 3"></span></div></li><li><a href="reports/2026-12-18.html#s9">US Congress passes bipartisan bill to ban Chinese car sales until 2042</a><span class="n">6 outlets</span><div class="bar mini"><span class="seg left" style="flex:2" title="Left: 2"></span><span class="seg center" style="flex:2" title="Center: 2"></span><span class="seg right" style="flex:2" title="Right: 2"></span></div></li><li><a href="reports/2026-12-18.html#s10">Elizabeth Holmes seeks to vacate fraud conviction citing concealed evidence</a><span class="n">6 outlets</span><div class="bar mini"><span class="seg left" style="flex:3" title="Left: 3"></span><span class="seg center" style="flex:2" title="Center: 2"></span><span class="seg right" style="flex:1" title="Right: 1"></span></div></li><li><a href="reports/2026-12-18.html#s11">Philippine Senate convicts Vice President Sara Duterte on impeachment charges</a><span class="n">6 outlets</span><div class="bar mini"><span class="seg left" style="flex:3" title="Left: 3"></span><span class="seg center" style="flex:1" title="Center: 1"></span><span class="seg right" style="flex:2" title="Right: 2"></span></div></li><li><a href="reports/2026-12-18.html#s12">US Census reports first net migration loss in decades amid immigration crackdown</a><span class="n">6 outlets</span><div class="bar mini"><span class="seg left" style="flex:1" title="Left: 1"></span><span class="seg center" style="flex:2" title="Center: 2"></span><span class="seg right" style="flex:3" title="Right: 3"></span></div></li><li><a href="reports/2026-12-18.html#s13">Commerce Secretary Lutnick faces scrutiny over AI chip policy and Alice Huang indictment prediction</a><span class="n">6 outlets</span><div class="bar mini"><span class="seg left" style="flex:2" title="Left: 2"></span><span class="seg center" style="flex:2" title="Center: 2"></span><span class="seg right" style="flex:2" title="Right: 2"></span></div></li><li><a href="reports/2026-12-18.html#s14">National Park Service allows firearms in public facility areas</a><span class="n">6 outlets</span><div class="bar mini"><span class="seg left" style="flex:2" title="Left: 2"></span><span class="seg center" style="flex:1" title="Center: 1"></span><span class="seg right" style="flex:3" title="Right: 3"></span></div></li><li><a href="reports/2026-12-18.html#s15">Five Charged in Scheme to Sell Access to US Security Clearances</a><span class="n">5 outlets</span><div class="bar mini"><span class="seg center" style="flex:3" title="Center: 3"></span><span class="seg right" style="flex:2" title="Right: 2"></span></div></li></ol>
-<a class="btn" href="reports/2026-12-18.html">Read the full report →</a></div><h3 class="label">Earlier reports</h3><ul class="arch"><li><a class="d" href="reports/2026-12-17.html">Thursday, December 17, 2026</a> <span class="muted">· 15 stories</span></li><li><a class="d" href="reports/2026-12-16.html">Wednesday, December 16, 2026</a> <span class="muted">· 20 stories</span></li></ul><p><a href="archive.html">All reports →</a></p>
+</div></div><script>(function(){
+var box=document.getElementById('q'),out=document.getElementById('found'),home=document.getElementById('home'),
+months=JSON.parse(box.dataset.months),files={},started=false,failed=false,LIMIT=30;
+window.alignedSearch=function(month,stories){files[month]=stories;run()};
+function load(){if(started)return;started=true;months.forEach(function(m){
+var s=document.createElement('script');s.src='search/'+m+'.js';s.onerror=function(){failed=true;files[m]=[];run()};document.head.appendChild(s)})}
+// Same-length folding, so positions in the folded text match the original.
+function fold(s){return Array.from(s,function(c){var f=c.normalize('NFD')[0].toLowerCase();
+return c==='\u2019'?"'":f.length===c.length?f:c}).join('')}
+function esc(w){return w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}
+function at(w){return '(?<![\\p{L}\\p{N}])'+(/^u\.?s\.?$/.test(w)?'u\\.?s(?![\\p{L}\\p{N}])\\.?':esc(w))}
+function marked(el,text,words){var re=new RegExp(words.map(at).join('|'),'gu'),f=fold(text),i=0,m;
+while((m=re.exec(f))){el.append(text.slice(i,m.index));var k=document.createElement('mark');
+k.textContent=text.slice(m.index,m.index+m[0].length);el.append(k);i=m.index+m[0].length}el.append(text.slice(i))}
+function snippet(text,res){var f=fold(text),p=-1;res.forEach(function(r){var n=f.search(r);if(n>=0&&(p<0||n<p))p=n});
+if(p<0)p=0;var a=p<90?0:text.indexOf(' ',p-80)+1,b=text.length<a+230?text.length:text.lastIndexOf(' ',a+230);
+if(b<=p)b=Math.min(text.length,a+230);return (a?'\u2026 ':'')+text.slice(a,b)+(b<text.length?' \u2026':'')}
+function run(){var q=box.value.trim();
+try{history.replaceState(null,'',q?'?q='+encodeURIComponent(q):location.pathname)}catch(e){}
+var words=fold(q).split(/\s+/).map(function(w){return w.replace(/^[^\p{L}\p{N}$]+|[^\p{L}\p{N}%]+$/gu,'')}).filter(Boolean);
+home.hidden=!!q;out.hidden=!q;out.textContent='';if(!q)return;load();
+var status=document.createElement('p');status.className='muted';status.setAttribute('role','status');out.append(status);
+if(!words.length){status.textContent='Type a word to search for.';return}
+var res=words.map(function(w){return new RegExp(at(w),'u')}),hits=[];
+months.forEach(function(m){(files[m]||[]).forEach(function(s){
+var h=fold(s.h),all=h+' '+fold(s.t);
+if(res.every(function(r){return r.test(all)}))hits.push({s:s,top:res.every(function(r){return r.test(h)})})})});
+hits.sort(function(a,b){return b.top-a.top||(a.s.d<b.s.d?1:a.s.d>b.s.d?-1:a.s.i-b.s.i)});
+var loading=months.some(function(m){return !files[m]});
+status.textContent=(hits.length?hits.length+(hits.length===1?' story':' stories')+(hits.length>LIMIT?', showing the first '+LIMIT:'')
+:loading?'':'No stories match. Try fewer or shorter words.')+(loading?' Searching\u2026':'')+(failed?' Some reports could not be loaded.':'');
+var ul=document.createElement('ul');ul.className='results';
+hits.slice(0,LIMIT).forEach(function(x){var s=x.s,li=document.createElement('li'),a=document.createElement('a'),
+d=document.createElement('div'),p=document.createElement('p');
+a.href='reports/'+s.d+'.html#s'+s.i;marked(a,s.h,words);d.className='meta';
+d.textContent=new Date(s.d+'T12:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})+' \u00b7 '+s.n+' outlets';
+marked(p,snippet(s.t,res),words);li.append(d,a,p);ul.append(li)});out.append(ul)}
+box.addEventListener('focus',load);box.addEventListener('input',run);
+document.getElementById('sf').addEventListener('submit',function(e){e.preventDefault();run()});
+var q0=new URLSearchParams(location.search).get('q');if(q0)box.value=q0;if(box.value)run();
+})();</script>
 </main></body></html>

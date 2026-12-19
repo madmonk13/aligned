@@ -1,7 +1,8 @@
 """Render saved briefings (site/reports/*.json) into a small static site, plus a spoken script.
 
 site/
-  index.html            title page: what this is + today's table of contents
+  index.html            front page: search, today's highlights, what this is
+  search/YYYY-MM.js     search text for that month's stories, loaded when someone searches
   archive.html          every report, newest first, grouped by month
   reports/DATE.html     one report per day (with newer/older links)
   reports/DATE.json     the structured briefing (source of truth)
@@ -118,6 +119,23 @@ h3.label{margin:18px 0 6px;font-size:13px;text-transform:uppercase;letter-spacin
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0;padding:0;list-style:none}
 @media (max-width:640px){.steps{grid-template-columns:1fr 1fr}}
 .steps li{font-size:14px}.steps b{display:block;font-size:15px;margin-bottom:2px}
+.hero{margin:34px 0 10px}
+.search{margin:20px 0 0}
+.search input{width:100%;font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--muted);border-radius:10px;padding:11px 14px}
+.search input:focus{outline:2px solid var(--left);outline-offset:1px}
+.results{list-style:none;padding:0;margin:0}
+.results li{padding:14px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.results a{font:700 18px/1.3 Georgia,serif;text-decoration:none}.results a:hover{text-decoration:underline}
+.results p{margin:4px 0 0;font-size:15px}
+mark{background:color-mix(in srgb,var(--warn) 30%,transparent);color:inherit;border-radius:3px}
+.front h2,.missed{overflow-wrap:anywhere}
+.front h2{font:700 22px/1.3 Georgia,serif;margin:6px 0 12px}
+.front.lead h2{font-size:27px}
+.front h2 a,.missed a{text-decoration:none}.front h2 a:hover,.missed a:hover{text-decoration:underline}
+.front .label{margin-top:0}
+.missed{list-style:none;padding:0;margin:0}
+.missed li{padding:10px 0;border-bottom:1px solid var(--line)}.missed li:last-child{border-bottom:0;padding-bottom:0}
+.missed a{font-weight:600}.missed .why{font-size:14px;color:var(--muted)}
 .legend{display:flex;gap:16px;font-size:13px;color:var(--muted);flex-wrap:wrap}
 .btn{display:inline-block;margin-top:12px;padding:8px 14px;border-radius:8px;background:var(--accent);color:var(--bg);text-decoration:none;font-size:14px;font-weight:600}
 .month h2{font:700 20px Georgia,serif;margin:28px 0 6px}
@@ -272,14 +290,118 @@ Coverage is by outlet, using MBFC and Ad Fontes Media ratings (see About). Summa
 
 # ---------------------------------------------------------------- home + archive
 
+SEARCH_JS = r"""(function(){
+var box=document.getElementById('q'),out=document.getElementById('found'),home=document.getElementById('home'),
+months=JSON.parse(box.dataset.months),files={},started=false,failed=false,LIMIT=30;
+window.alignedSearch=function(month,stories){files[month]=stories;run()};
+function load(){if(started)return;started=true;months.forEach(function(m){
+var s=document.createElement('script');s.src='search/'+m+'.js';s.onerror=function(){failed=true;files[m]=[];run()};document.head.appendChild(s)})}
+// Same-length folding, so positions in the folded text match the original.
+function fold(s){return Array.from(s,function(c){var f=c.normalize('NFD')[0].toLowerCase();
+return c==='\u2019'?"'":f.length===c.length?f:c}).join('')}
+function esc(w){return w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}
+function at(w){return '(?<![\\p{L}\\p{N}])'+(/^u\.?s\.?$/.test(w)?'u\\.?s(?![\\p{L}\\p{N}])\\.?':esc(w))}
+function marked(el,text,words){var re=new RegExp(words.map(at).join('|'),'gu'),f=fold(text),i=0,m;
+while((m=re.exec(f))){el.append(text.slice(i,m.index));var k=document.createElement('mark');
+k.textContent=text.slice(m.index,m.index+m[0].length);el.append(k);i=m.index+m[0].length}el.append(text.slice(i))}
+function snippet(text,res){var f=fold(text),p=-1;res.forEach(function(r){var n=f.search(r);if(n>=0&&(p<0||n<p))p=n});
+if(p<0)p=0;var a=p<90?0:text.indexOf(' ',p-80)+1,b=text.length<a+230?text.length:text.lastIndexOf(' ',a+230);
+if(b<=p)b=Math.min(text.length,a+230);return (a?'\u2026 ':'')+text.slice(a,b)+(b<text.length?' \u2026':'')}
+function run(){var q=box.value.trim();
+try{history.replaceState(null,'',q?'?q='+encodeURIComponent(q):location.pathname)}catch(e){}
+var words=fold(q).split(/\s+/).map(function(w){return w.replace(/^[^\p{L}\p{N}$]+|[^\p{L}\p{N}%]+$/gu,'')}).filter(Boolean);
+home.hidden=!!q;out.hidden=!q;out.textContent='';if(!q)return;load();
+var status=document.createElement('p');status.className='muted';status.setAttribute('role','status');out.append(status);
+if(!words.length){status.textContent='Type a word to search for.';return}
+var res=words.map(function(w){return new RegExp(at(w),'u')}),hits=[];
+months.forEach(function(m){(files[m]||[]).forEach(function(s){
+var h=fold(s.h),all=h+' '+fold(s.t);
+if(res.every(function(r){return r.test(all)}))hits.push({s:s,top:res.every(function(r){return r.test(h)})})})});
+hits.sort(function(a,b){return b.top-a.top||(a.s.d<b.s.d?1:a.s.d>b.s.d?-1:a.s.i-b.s.i)});
+var loading=months.some(function(m){return !files[m]});
+status.textContent=(hits.length?hits.length+(hits.length===1?' story':' stories')+(hits.length>LIMIT?', showing the first '+LIMIT:'')
+:loading?'':'No stories match. Try fewer or shorter words.')+(loading?' Searching\u2026':'')+(failed?' Some reports could not be loaded.':'');
+var ul=document.createElement('ul');ul.className='results';
+hits.slice(0,LIMIT).forEach(function(x){var s=x.s,li=document.createElement('li'),a=document.createElement('a'),
+d=document.createElement('div'),p=document.createElement('p');
+a.href='reports/'+s.d+'.html#s'+s.i;marked(a,s.h,words);d.className='meta';
+d.textContent=new Date(s.d+'T12:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})+' \u00b7 '+s.n+' outlets';
+marked(p,snippet(s.t,res),words);li.append(d,a,p);ul.append(li)});out.append(ul)}
+box.addEventListener('focus',load);box.addEventListener('input',run);
+document.getElementById('sf').addEventListener('submit',function(e){e.preventDefault();run()});
+var q0=new URLSearchParams(location.search).get('q');if(q0)box.value=q0;if(box.value)run();
+})();"""
+
+
+def search_files(briefings):
+    """One small script per month, so a daily run only rewrites the current month.
+
+    Scripts rather than JSON because they also load when the site is opened straight from disk.
+    """
+    months = {}
+    for b in briefings:
+        for s in b["stories"]:
+            text = " ".join(x for x in (s["summary"], s.get("background"), *(f["fact"] for f in s["key_facts"])) if x)
+            months.setdefault(b["date"][:7], []).append(
+                {"d": b["date"], "i": s["id"], "n": s["coverage"]["total"], "h": s["headline"], "t": text})
+    return {m: f"alignedSearch({json.dumps(m)},{json.dumps(v, ensure_ascii=False, separators=(',', ':'))});\n"
+            for m, v in months.items()}
+
+
+def _topic_words(s):
+    return {w for w in re.findall(r"[a-z]+", s["headline"].lower()) if len(w) > 3}
+
+
+def _highlights(b):
+    """A few stories, each shown for a reason; the full list stays on the daily page."""
+    page = f"reports/{b['date']}.html"
+    stories = b["stories"]
+
+    def link(s):
+        return f'<a href="{page}#s{s["id"]}">{escape(s["headline"])}</a>'
+
+    head = (f'<header><h1>{_nice_date(b["date"])}</h1>'
+            f'<p>{len(stories)} stories from {b["outlets"]} outlets</p></header>')
+    button = f'<p><a class="btn" href="{page}">Read all {len(stories)} stories →</a></p>'
+    if not stories:
+        return head
+    lead = max(stories, key=lambda s: s["coverage"]["total"])
+    out = f"""
+<section class="card front lead"><h3 class="label">Most covered · {lead['coverage']['total']} outlets</h3>
+<h2>{link(lead)}</h2>{_bar(lead['coverage'])}
+<p style="margin:0">{escape(lead['summary'])}</p>{f'<p style="margin:10px 0 0">{_blind_tag(lead["coverage"])}</p>' if lead['coverage']['blindspot'] else ''}</section>"""
+    missed = [s for s in stories if s["coverage"]["blindspot"] and s is not lead][:3]
+    if missed:
+        lis = "".join(f'<li>{link(s)}<div class="why">Mostly missed by {s["coverage"]["blindspot"]}-leaning outlets · '
+                      f'{s["coverage"]["total"]} outlets covered it</div></li>' for s in missed)
+        out += f'<section class="card front"><h3 class="label">Blindspots</h3><ul class="missed">{lis}</ul></section>'
+    # Two framings: the story both sides covered most, as evenly as possible.
+    both = [s for s in stories if s is not lead and s not in missed and s.get("left_framing") and s.get("right_framing")]
+    if both:
+        # Prefer a different subject from the lead: two shared headline words usually means the same saga.
+        lead_words = _topic_words(lead)
+        s = max(both, key=lambda s: (len(_topic_words(s) & lead_words) < 2,
+                                     min(s["coverage"]["left"], s["coverage"]["right"]),
+                                     -abs(s["coverage"]["left"] - s["coverage"]["right"]), s["coverage"]["total"]))
+        frames = "".join(f'<div class="frame {side}"><h4>How the {side} framed it</h4><p>{escape(s[side + "_framing"])}</p></div>'
+                         for side in ("left", "right"))
+        out += (f'<section class="card front"><h3 class="label">Same story, two framings</h3><h2>{link(s)}</h2>'
+                f'<div class="frames" style="margin-bottom:0">{frames}</div></section>')
+    return head + out + button
+
+
 def index_page(briefings):
     cfg = site_config()
-    intro = f"""
-<section class="hero" style="margin:34px 0 10px">
-  <h1>{escape(cfg['name'])}</h1>
-  <p class="lede">{escape(cfg.get('tagline', ''))}</p>
-</section>
-<div class="card">
+    months = sorted({b["date"][:7] for b in briefings}, reverse=True)
+    search = f"""
+<form class="search" id="sf" role="search"><input id="q" type="search" placeholder="Search every report"
+aria-label="Search every report" autocomplete="off" data-months="{escape(json.dumps(months))}"></form>""" if briefings else ""
+    hero = f"""
+<section class="hero"><h1>{escape(cfg['name'])}</h1>
+<p class="lede">{escape(cfg.get('tagline', ''))}</p>{search}</section>"""
+    about = """
+<h3 class="label" style="margin-top:34px">What this is</h3>
+<div class="card" style="margin-top:8px">
   <p style="margin-top:0">Every morning this pulls the latest stories from about thirty news outlets, from left to right,
   groups articles that cover the same event, and shows how much of the coverage came from each side. A language model
   running locally writes a neutral summary of each story, lists the key facts with the outlets that
@@ -292,22 +414,16 @@ def index_page(briefings):
     <li><b>Summarise</b>Neutral summary, common ground, cited facts, and framing.</li>
   </ol>
   <p style="margin:14px 0 0;font-size:14px"><a href="about.html">How it works, in detail →</a></p>
-  <div class="legend" style="margin-top:14px"><span><span class="dot left"></span>Left-leaning</span>
-  <span><span class="dot center"></span>Center</span><span><span class="dot right"></span>Right-leaning</span></div>
 </div>"""
     if not briefings:
-        return _page(cfg["name"], intro + '<p class="muted">No reports yet.</p>', "", "home")
-    b = briefings[0]
-    today = f"""
-<header><h1>{_nice_date(b['date'])}</h1>
-<p>{len(b['stories'])} stories from {b['outlets']} outlets</p></header>
-<div class="card">{_toc(b, f"reports/{b['date']}.html")}
-<a class="btn" href="reports/{b['date']}.html">Read the full report →</a></div>"""
+        return _page(cfg["name"], hero + '<p class="muted">No reports yet.</p>' + about, "", "home")
     recent = "".join(f'<li><a class="d" href="reports/{x["date"]}.html">{_nice_date(x["date"])}</a> '
                      f'<span class="muted">· {len(x["stories"])} stories</span></li>' for x in briefings[1:6])
-    more = (f'<h3 class="label">Earlier reports</h3><ul class="arch">{recent}</ul>'
+    more = (f'<h3 class="label" style="margin-top:34px">Earlier reports</h3><ul class="arch">{recent}</ul>'
             f'<p><a href="archive.html">All reports →</a></p>') if recent else ""
-    return _page(cfg["name"], intro + today + more, "", "home")
+    body = (f'{hero}<section id="found" hidden></section><div id="home">{_highlights(briefings[0])}{more}{about}</div>'
+            f"<script>{SEARCH_JS}</script>")
+    return _page(cfg["name"], body, "", "home")
 
 
 def archive_page(briefings):
@@ -472,6 +588,10 @@ def build_site(site: Path):
     (site / "archive.html").write_text(archive_page(briefings))
     (site / "index.html").write_text(index_page(briefings))
     (site / "about.html").write_text(about_page(briefings))
+    sdir = site / "search"
+    sdir.mkdir(exist_ok=True)
+    for month, js in search_files(briefings).items():
+        (sdir / f"{month}.js").write_text(js)
 
 
 # ---------------------------------------------------------------- spoken script

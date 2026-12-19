@@ -86,6 +86,23 @@ h3.label{margin:18px 0 6px;font-size:13px;text-transform:uppercase;letter-spacin
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0;padding:0;list-style:none}
 @media (max-width:640px){.steps{grid-template-columns:1fr 1fr}}
 .steps li{font-size:14px}.steps b{display:block;font-size:15px;margin-bottom:2px}
+.hero{margin:34px 0 10px}
+.search{margin:20px 0 0}
+.search input{width:100%;font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--muted);border-radius:10px;padding:11px 14px}
+.search input:focus{outline:2px solid var(--left);outline-offset:1px}
+.results{list-style:none;padding:0;margin:0}
+.results li{padding:14px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.results a{font:700 18px/1.3 Georgia,serif;text-decoration:none}.results a:hover{text-decoration:underline}
+.results p{margin:4px 0 0;font-size:15px}
+mark{background:color-mix(in srgb,var(--warn) 30%,transparent);color:inherit;border-radius:3px}
+.front h2,.missed{overflow-wrap:anywhere}
+.front h2{font:700 22px/1.3 Georgia,serif;margin:6px 0 12px}
+.front.lead h2{font-size:27px}
+.front h2 a,.missed a{text-decoration:none}.front h2 a:hover,.missed a:hover{text-decoration:underline}
+.front .label{margin-top:0}
+.missed{list-style:none;padding:0;margin:0}
+.missed li{padding:10px 0;border-bottom:1px solid var(--line)}.missed li:last-child{border-bottom:0;padding-bottom:0}
+.missed a{font-weight:600}.missed .why{font-size:14px;color:var(--muted)}
 .legend{display:flex;gap:16px;font-size:13px;color:var(--muted);flex-wrap:wrap}
 .btn{display:inline-block;margin-top:12px;padding:8px 14px;border-radius:8px;background:var(--accent);color:var(--bg);text-decoration:none;font-size:14px;font-weight:600}
 .month h2{font:700 20px Georgia,serif;margin:28px 0 6px}
