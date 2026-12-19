@@ -1,0 +1,2071 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T05:47:02",
+  "model": "qwen3.5",
+  "embed_model": "tfidf",
+  "articles_considered": 841,
+  "outlets": 29,
+  "stories": [
+    {
+      "id": 1,
+      "headline": "Luigi Mangione Sentenced to 35 Years for Killing UnitedHealthcare CEO",
+      "summary": "Federal Judge Margaret Garnett sentenced Luigi Mangione to 35 years and five months in prison for stalking and killing UnitedHealthcare CEO Brian Thompson. The sentence exceeds the defense request of 25 years but falls short of the life term sought by prosecutors. During the hearing, Mangione admitted to the crime while his lawyers argued that his debilitating back pain drove his actions.",
+      "background": "The sentencing concluded a federal case where Mangione pleaded guilty in August to stalking charges related to Thompson's death on December 4, 2024. While federal proceedings are now closed, Mangione faces a separate state trial for murder and weapons charges scheduled to begin in February. Judge Garnett characterized the killing as intentional but noted it was aberrant conduct for the defendant, rejecting the prosecution's argument that the act constituted terrorism.",
+      "common_ground": [
+        {
+          "point": "Luigi Mangione was sentenced to 35 years and five months in federal prison.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "The Daily Wire",
+            "The Guardian",
+            "BBC News",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "point": "Prosecutors sought a life sentence while defense attorneys requested 25 years.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "The Daily Wire",
+            "The Guardian",
+            "BBC News",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "point": "Mangione pleaded guilty to federal stalking charges in August regarding the December 2024 killing.",
+          "sources": [
+            "CBS News",
+            "The Daily Wire",
+            "The Guardian",
+            "BBC News",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Luigi Mangione was sentenced to 425 months in prison, which equals 35 years and five months.",
+          "sources": [
+            "The Guardian",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Mangione will serve five years of supervised release after his federal sentence.",
+          "sources": [
+            "CBS News",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "fact": "A state trial for murder and weapons charges is scheduled to begin in February.",
+          "sources": [
+            "BBC News",
+            "Daily Caller"
+          ]
+        },
+        {
+          "fact": "Judge Margaret Garnett rejected the prosecution's argument that the killing constituted terrorism.",
+          "sources": [
+            "The Guardian",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized Judge Garnett's description of the act as 'aberrant conduct' and noted she explicitly rejected characterizing the crime as terrorism, despite prosecutors calling it a political assassination.",
+      "right_framing": "Right-leaning outlets highlighted Mangione's admission that he targeted Thompson to make a political statement about the health insurance industry and focused on his claim that he felt justified in the killing.",
+      "differences": "Left-leaning sources noted the judge's refusal to label the crime terrorism, whereas right-leaning sources stressed Mangione's own words regarding his ideological motivation and desire to send a message.",
+      "spoken": "Luigi Mangione has been sentenced to 35 years and five months in federal prison for the killing of UnitedHealthcare CEO Brian Thompson. The decision comes after Mangione pleaded guilty to stalking charges in August, admitting he shot Thompson on a street in midtown Manhattan in December 2024. Prosecutors had asked for a life sentence, arguing the act was terrorism, while defense lawyers requested 25 years based on Mangione's severe back pain and mental health struggles. Federal Judge Margaret Garnett ultimately imposed a sentence of 425 months, calling the killing intentional but describing it as aberrant conduct rather than terrorism. During the hearing, Mangione addressed the court, stating that he felt weak and apologizing to Thompson's family while maintaining that his actions were driven by pain. While federal proceedings are now concluded, Mangione faces a separate state trial for murder charges set to begin in February.",
+      "coverage": {
+        "left": 6,
+        "center": 5,
+        "right": 4,
+        "total": 15,
+        "blindspot": null
+      },
+      "first_seen": 1797588000.0,
+      "sources": [
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Luigi Mangione sentenced to 35 years for killing of UnitedHealthcare CEO",
+          "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090",
+          "published": 1797637055.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Luigi Mangione sentenced to 35 years in UnitedHealthcare CEO killing",
+          "url": "https://www.cbsnews.com/news/luigi-mangione-sentencing-federal-trial-unitedhealthcare-brian-thompson-murder/",
+          "published": 1797654162.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Luigi Mangione sentenced to 35 years in prison in killing of healthcare CEO \u2013 as it happened",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
+          "published": 1797631236.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+          "published": 1797638094.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Luigi Mangione sentenced to 35 years for health care CEO's killing",
+          "url": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-for-health-care-ceo-s-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
+          "published": 1797629400.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Luigi Mangione Learns His Fate After Shocking Killing Of UnitedHealthcare CEO Brian Thompson",
+          "url": "https://www.dailywire.com/news/luigi-mangione-learns-his-fate-after-shocking-killing-of-unitedhealthcare-ceo-brian-thompson",
+          "published": 1797614865.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Luigi Mangione sentenced to more than 35 years in prison",
+          "url": "https://thehill.com/homenews/state-watch/6290308-luigi-mangione-to-receive-federal-sentence-in-unitedhealthcare-ceo-death/",
+          "published": 1797605666.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Luigi Mangione Sentenced To 35 Years In Murder Of UnitedHealthCare CEO",
+          "url": "https://dailycaller.com/2026/12/18/luigi-mangione-unitedhealthcare-ceo-brian-thompson-guilty-35-years",
+          "published": 1797631799.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Luigi Mangione Gets 35 Years, 5 Months for UnitedHealthcare CEO Killing",
+          "url": "https://www.breitbart.com/crime/2026/12/18/luigi-mangione-gets-35-years-5-months-for-unitedhealthcare-ceo-killing/",
+          "published": 1797635654.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Ahead of Luigi Mangione's sentencing, Brian Thompson's family voices sorrow and loss",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
+          "published": 1797588000.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Luigi Mangione Gets Over 35 Years in Prison in Killing of Healthcare CEO",
+          "url": "https://www.newsmax.com/newsfront/mangione-thompson-unitedhealthcare-ceo-killing/2026/12/18/id/1280084",
+          "published": 1797625742.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO",
+          "url": "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html",
+          "published": 1797645434.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Luigi Mangione Set for Sentencing in Killing of UHC CEO Brian Thompson",
+          "url": "https://www.newsweek.com/luigi-mangione-set-for-sentencing-in-killing-of-uhc-ceo-brian-thompson-12800162",
+          "published": 1797588000.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "Mangione sentenced to more than 35 years in UnitedHealthcare CEO's killing",
+          "url": "https://www.axios.com/2026/12/18/luigi-mangione-sentenced-ceo-killing",
+          "published": 1797632598.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Luigi Mangione went off script in court and said \u2018evil line of reasoning\u2019 led him to kill insurance exec",
+          "url": "https://www.nbcnews.com/news/us-news/luigi-mangione-went-script-court-said-evil-line-reasoning-led-kill-ins-rcna615432",
+          "published": 1797637469.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "headline": "Congress overrides Trump veto on Epstein files; survivors sue DOJ",
+      "summary": "The US Congress overwhelmingly overrode President Donald Trump's veto of the Epstein Files Transparency Act II, making the legislation law. Immediately following this action, multiple lawsuits were filed by survivors and state officials against the Department of Justice to compel the release of withheld records. These legal actions target Attorney General Todd Blanche and allege failures in both investigating Jeffrey Epstein and protecting victim privacy during previous document releases.",
+      "background": "The bill was championed by bipartisan figures including Republican Representative Thomas Massie and Democratic Representative Ro Khanna, though Trump vetoed it on Wednesday before Congress voted to override the veto on Thursday. The House vote was 415-5 and the Senate vote was 98-1. Survivors have filed suits in both Washington D.C. and New York, while Oklahoma's Attorney General Gentner Drummond also sued the Justice Department. Trump has stated he believes the new law is unconstitutional.",
+      "common_ground": [
+        {
+          "point": "Congress overwhelmingly overrode President Trump's veto of the Epstein Files Transparency Act II.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "The Daily Wire",
+            "The Guardian",
+            "BBC News",
+            "Washington Examiner",
+            "Deutsche Welle",
+            "Christian Science Monitor"
+          ]
+        },
+        {
+          "point": "Multiple lawsuits have been filed by survivors and state officials against the Department of Justice under the new law.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "The Daily Wire",
+            "The Guardian",
+            "Christian Science Monitor"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The House voted 415-5 and the Senate voted 98-1 to override President Trump's veto of the bill.",
+          "sources": [
+            "The Daily Wire",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "Survivor Lara Blume McGee filed a lawsuit in Washington D.C. seeking the release of withheld records and monetary relief.",
+          "sources": [
+            "CBS News",
+            "The Daily Wire",
+            "Christian Science Monitor"
+          ]
+        },
+        {
+          "fact": "Three survivors filed a class-action lawsuit in New York alleging the DOJ improperly disclosed victim names.",
+          "sources": [
+            "ABC News",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "Oklahoma Attorney General Gentner Drummond sued the Justice Department on Friday to access files held by the department.",
+          "sources": [
+            "CBS News",
+            "Washington Examiner"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the bipartisan nature of the override and highlighted the specific harms caused by the DOJ's handling of victim data, such as improper disclosure of names.",
+      "right_framing": "Right-leaning outlets focused on President Trump's veto power and characterized the legislative outcome as a political defeat for the administration, with one outlet framing the conflict as a battle between good survivors and evil powerful men.",
+      "differences": "Left-leaning sources detailed specific legal arguments regarding victim privacy violations, while right-leaning sources stressed the constitutional challenges raised by the President and the narrowness of the Republican opposition to the override.",
+      "spoken": "The US Congress has overwhelmingly overruled President Donald Trump's veto of a new law designed to force the release of more files related to Jeffrey Epstein. This legislation, known as the Epstein Files Transparency Act II, became law after both chambers voted to override his last-minute veto on Thursday. The House vote was 415 to five and the Senate vote was 98 to one, showing broad support across party lines. Immediately following this legislative victory, multiple lawsuits were filed against the Department of Justice. Survivors of Epstein's abuse have sued in federal courts in Washington and New York, while Oklahoma's attorney general also joined the legal challenge. These lawsuits target Attorney General Todd Blanche and allege that the government failed to properly investigate Epstein or protect victim privacy during previous document releases. While some outlets highlight the bipartisan nature of the override, others focus on President Trump's objections and his claim that the law is unconstitutional.",
+      "coverage": {
+        "left": 3,
+        "center": 4,
+        "right": 5,
+        "total": 12,
+        "blindspot": null
+      },
+      "first_seen": 1797547283.0,
+      "sources": [
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Major Legal Battle Kicks Off After Congress Overrides Trump\u2019s Epstein Files Veto",
+          "url": "https://www.dailywire.com/news/major-legal-battle-kicks-off-after-congress-overrides-trumps-epstein-files-veto",
+          "published": 1797579795.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "First lawsuits filed seeking more Epstein records under new law",
+          "url": "https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits/",
+          "published": 1797626880.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "What to know about Epstein Files Transparency Act II and when files could be released",
+          "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+          "published": 1797547283.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Oklahoma\u2019s GOP attorney general sues DOJ over Epstein files",
+          "url": "https://www.washingtonexaminer.com/news/justice/4840441/oklahoma-gop-attorney-general-sues-doj-epstein-files/",
+          "published": 1797654670.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Epstein victims sue under new law; Rep. Garcia demands additional records",
+          "url": "https://abcnews.com/Politics/epstein-victims-sue-new-law-rep-garcia-demands/story?id=139040339",
+          "published": 1797625140.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto \u2013 as it happened",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+          "published": 1797562297.0
+        },
+        {
+          "outlet": "Christian Science Monitor",
+          "bias": -0.19,
+          "side": "center",
+          "title": "With Epstein files act in place, door opens for greater flow of information",
+          "url": "https://www.csmonitor.com/USA/Politics/2026/1218/epstein-files-trump-veto-congress?icid=rss",
+          "published": 1797627843.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "What will happen to Epstein files after Congress overrides Trump veto?",
+          "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf",
+          "published": 1797621420.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "DeSantis flamed after weighing in on Trump\u2019s Epstein files veto",
+          "url": "https://www.foxnews.com/politics/desantis-flamed-weighing-trumps-epstein-files-veto",
+          "published": 1797609536.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Deciphering what might be in a new round of Epstein files is no easy task",
+          "url": "https://www.washingtontimes.com/news/2026/dec/17/deciphering-might-new-round-epstein-files-no-easy-task/",
+          "published": 1797548316.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Epstein Files Law Sparks First Lawsuits; DOJ Plans Challenge",
+          "url": "https://www.newsmax.com/newsfront/jeffrey-epstein-epstein-files-lawsuits/2026/12/18/id/1280098",
+          "published": 1797629017.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Oklahoma attorney general sues Blanche over Epstein files\u2019 release",
+          "url": "https://thehill.com/homenews/state-watch/6292203-oklahoma-sues-blanche-epstein-files/",
+          "published": 1797636193.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "headline": "US Commerce Secretary Lutnick Denies Blame Over Nvidia Chip Scandal at Senate Hearing",
+      "summary": "US Commerce Secretary Howard Lutnick faced intense questioning from a bipartisan Senate committee regarding his role in the Nvidia chip smuggling scandal. He repeatedly denied personal responsibility, shifting blame to Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer for alleged failures in oversight. Lutnick stated he expected Alice Huang, a former Megaspeed executive linked to the scandal, to be indicted very soon, though Attorney General Todd Blanche later clarified he had not authorized such a statement. The hearing highlighted deep disagreements within the Trump administration over export controls and national security protocols.",
+      "background": "The controversy centers on Megaspeed, a Singapore-based company suspected of circumventing US export restrictions to sell advanced Nvidia chips to China. Lutnick claimed that Bessent and Greer negotiated a deal in Kuala Lumpur that paused rules on chip sales, arguing he was merely an implementer rather than a decision-maker. While Lutnick defended his actions and pointed fingers at colleagues, senators from both parties expressed frustration with his refusal to accept accountability. Attorney General Todd Blanche subsequently told reporters that the Justice Department would only announce charges if appropriate, contradicting Lutnick's earlier assurance.",
+      "common_ground": [],
+      "key_facts": [
+        {
+          "fact": "Lutnick testified before the Senate Banking Committee on Thursday regarding the Nvidia chip scandal.",
+          "sources": [
+            "Deutsche Welle",
+            "CBS News",
+            "ABC News"
+          ]
+        },
+        {
+          "fact": "Lutnick claimed that a deal negotiated by Bessent and Greer in Kuala Lumpur resulted in the suspension of rules on advanced chip sales to China.",
+          "sources": [
+            "Deutsche Welle",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "Attorney General Todd Blanche stated he had not authorized Lutnick's claim that Alice Huang would be indicted very soon.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Senators from both parties, including GOP Sen. Katie Britt and Democrat Elizabeth Warren, challenged Lutnick's assertions during the hearing.",
+          "sources": [
+            "CBS News",
+            "The Guardian"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized Lutnick's aggressive tone, describing the hearing as 'ill-tempered' and 'fiery,' and highlighted his refusal to accept responsibility while senators like Elizabeth Warren accused him of blaming others for failures.",
+      "right_framing": "Right-leaning outlets focused on President Trump's assertion that Lutnick and Bessent had 'straightened out' their differences, framing the situation as a resolved dispute rather than an ongoing scandal.",
+      "differences": "Left-leaning sources detailed Lutnick's specific deflections and the lack of authorization for his comments on indictments, while right-leaning sources highlighted the resolution of the conflict between administration officials as reported by President Trump.",
+      "spoken": "US Commerce Secretary Howard Lutnick appeared before a bipartisan Senate committee on Thursday to defend his handling of the Nvidia chip scandal. He faced sharp criticism from senators who accused him of being too soft on national security and demanded he resign. Throughout the three-hour hearing, Lutnick repeatedly shifted blame to Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer, claiming they negotiated a deal that paused export restrictions. He stated that Alice Huang, a former Megaspeed executive linked to the scandal, would be indicted very soon, though Attorney General Todd Blanche later clarified he had not authorized that specific statement. Left-leaning media outlets described the hearing as fiery and noted Lutnick's refusal to take responsibility, while right-leaning coverage highlighted President Trump's comments that the administration officials had resolved their differences.",
+      "coverage": {
+        "left": 5,
+        "center": 3,
+        "right": 2,
+        "total": 10,
+        "blindspot": null
+      },
+      "first_seen": 1797548946.0,
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Lutnick deflects blame for Nvidia chip scandal at Senate hearing",
+          "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+          "published": 1797558089.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "US Commerce chief Howard Lutnick denies criticism over Nvidia scandal",
+          "url": "https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-rdf",
+          "published": 1797550560.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Key takeaways from Lutnick's Senate grilling over Nvidia chip scandal",
+          "url": "https://abcnews.com/Politics/key-takeaways-howard-lutnicks-senate-grilling-nvidia-chip/story?id=139013374",
+          "published": 1797559841.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Six takeaways from Howard Lutnick\u2019s Senate hearing on Nvidia AI chips",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-hearing-nvidia",
+          "published": 1797552210.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+          "published": 1797549753.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
+          "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+          "published": 1797548946.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Lutnick deflected blame for Nvidia\u2019s chip scandal. Here is who he said was responsible",
+          "url": "https://thehill.com/homenews/administration/6289629-senate-hears-lutnick-nvidia-chip-smuggling/",
+          "published": 1797551843.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Trump: Bessent, Lutnick 'Straightened Out' China Chip Export Dispute",
+          "url": "https://www.newsmax.com/newsfront/Trump-Bessent-Lutnick-Straightened-Out-China-Chip-Export-Dispute/2026/12/18/id/1280111",
+          "published": 1797637501.0
+        },
+        {
+          "outlet": "The Atlantic",
+          "bias": -0.8,
+          "side": "left",
+          "title": "Who Said It, Howard Lutnick or My 4-Year-Old?",
+          "url": "https://www.theatlantic.com/newsletters/2026/12/howard-lutnick-senate-hearing/689834/",
+          "published": 1797552300.0
+        },
+        {
+          "outlet": "National Review",
+          "bias": 1.35,
+          "side": "right",
+          "title": "The Week: The Nvidia Scandal Comes for Howard Lutnick",
+          "url": "https://www.nationalreview.com/article/the-week-the-nvidia-scandal-comes-for-howard-lutnick",
+          "published": 1797591600.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "headline": "US State Department clears way to deport thousands of Somali refugees",
+      "summary": "Secretary of State Marco Rubio has determined that Somali refugees admitted to the United States without permanent residence status pose a national security threat. This decision allows the Department of Homeland Security to initiate removal proceedings against approximately 4,400 individuals who have not obtained green cards. The State Department cited potential adverse foreign policy consequences and links to terrorism as the basis for this determination under the Immigration and Nationality Act.",
+      "background": "The order was issued on Friday by Assistant Secretary Dylan Johnson, stating that these refugees present serious adverse foreign policy consequences due to a persistent terrorist threat emanating from Somalia. While the State Department noted that over 150,000 Somalis have been admitted since 1991, it did not specify exactly how many of the affected group remain in the country. Refugee advocacy groups condemned the move, arguing that the individuals had undergone extensive security screening before admission and faced delays in processing their green card applications.",
+      "common_ground": [
+        {
+          "point": "Secretary Marco Rubio made a determination allowing DHS to begin removal proceedings against Somali refugees without permanent resident status.",
+          "sources": [
+            "Al Jazeera",
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "BBC News",
+            "The Daily Wire",
+            "ABC News",
+            "Daily Caller"
+          ]
+        },
+        {
+          "point": "The number of affected Somali nationals is approximately 4,400.",
+          "sources": [
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "BBC News",
+            "The Daily Wire",
+            "Daily Caller"
+          ]
+        },
+        {
+          "point": "Refugees admitted to the US are eligible to apply for green cards after one year in the country.",
+          "sources": [
+            "CBS News",
+            "ABC News",
+            "Daily Caller"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Secretary of State Marco Rubio invoked the Immigration and Nationality Act to clear the way for deportations.",
+          "sources": [
+            "Al Jazeera",
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "BBC News",
+            "The Daily Wire",
+            "Daily Caller"
+          ]
+        },
+        {
+          "fact": "The State Department stated that Somali refugees without green cards present serious adverse foreign policy consequences.",
+          "sources": [
+            "Al Jazeera",
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "BBC News",
+            "The Daily Wire",
+            "Daily Caller"
+          ]
+        },
+        {
+          "fact": "The White House stated that the action sets the stage for removal proceedings against more than 4,400 Somali nationals.",
+          "sources": [
+            "Al Jazeera",
+            "CBS News",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Refugee advocacy group Global Refuge condemned the decision, stating affected individuals had undergone extensive security screening.",
+          "sources": [
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that the refugees had already passed rigorous security screenings and highlighted the contradiction of deporting people who followed the law while waiting for green card applications to be processed by federal agencies.",
+      "right_framing": "Right-leaning outlets focused on the national security justification, citing a persistent terrorist threat from Somalia and accusing the affected group of failing to integrate into American society or engaging in public benefits fraud.",
+      "differences": "Left-leaning sources reported reactions from advocacy groups arguing against the deportation based on prior vetting, while right-leaning sources stressed the administration's crackdown on welfare fraud and lack of integration as key factors driving the decision.",
+      "spoken": "Secretary of State Marco Rubio has determined that thousands of Somali refugees admitted to the United States without permanent residence status pose a national security threat. This decision allows the Department of Homeland Security to initiate removal proceedings against approximately 4,400 individuals who have not obtained green cards. The State Department cited potential adverse foreign policy consequences and links to terrorism as the basis for this determination under the Immigration and Nationality Act. Assistant Secretary Dylan Johnson stated that these refugees present serious adverse foreign policy consequences due to a persistent terrorist threat emanating from Somalia. While the State Department noted that over 150,000 Somalis have been admitted since 1991, it did not specify exactly how many of the affected group remain in the country. Refugee advocacy groups condemned the move, arguing that the individuals had undergone extensive security screening before admission and faced delays in processing their green card applications. Meanwhile, right-leaning outlets focused on the national security justification and accused the affected group of failing to integrate into American society.",
+      "coverage": {
+        "left": 4,
+        "center": 2,
+        "right": 3,
+        "total": 9,
+        "blindspot": null
+      },
+      "first_seen": 1797619757.0,
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Rubio clears way to deport Somali refugees without permanent residence",
+          "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence",
+          "published": 1797656257.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Rubio says Somalis without permanent residence can be deported",
+          "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
+          "published": 1797654578.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "US says thousands of Somali refugees could be deported",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "published": 1797665243.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Thousands of Somalis accused of failing to \u2018integrate into American society\u2019 face removal under Rubio order",
+          "url": "https://www.foxnews.com/politics/thousands-somalis-accused-failing-integrate-american-society-face-removal-under-rubio-order",
+          "published": 1797636671.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Rubio Triggers Deportation Push Against Thousands Of Somali Refugees",
+          "url": "https://www.dailywire.com/news/rubio-triggers-deportation-push-against-thousands-of-somali-refugees",
+          "published": 1797619757.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Trump administration moves to deport 4,400 Somali refugees",
+          "url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
+          "published": 1797663600.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Rubio determines Somali refugees without permanent residence can be deported",
+          "url": "https://abcnews.com/US/wireStory/rubio-determines-somali-refugees-permanent-residence-deported-139050659",
+          "published": 1797642346.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "State Dept. Clears Way To Remove Thousands Of Somalis \u2018Who Have Not Integrated Into American Society\u2019",
+          "url": "https://dailycaller.com/2026/12/18/marco-rubio-clears-way-removal-somali-refugees-green-cards",
+          "published": 1797644625.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
+          "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
+          "published": 1797653107.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "headline": "U.S. Soldier Convicted of Wire Fraud After Betting on Maduro's Capture",
+      "summary": "A federal jury in Manhattan found U.S. Special Forces soldier Gannon Ken Van Dyke guilty of wire fraud after he placed bets on the capture of former Venezuelan leader Nicol\u00e1s Maduro. While convicted on one count, the jury acquitted him of four other charges including the unlawful use of confidential information for personal gain. Prosecutors stated that Van Dyke used his position to profit from a prediction market, though his defense argued he relied on publicly available reporting.",
+      "background": "Van Dyke, 38, was involved in planning and executing the January 3 operation that removed Maduro from power in Caracas. He made more than $400,000 on bets placed between late December 2025 and early January 2026 on the platform Polymarket. His attorney Mark Geragos noted that a military policy prohibiting such trades was not issued until February 17, after the betting occurred. The judge has scheduled his sentencing for June 25, where he faces up to 20 years in prison.",
+      "common_ground": [
+        {
+          "point": "The jury convicted Van Dyke of wire fraud but acquitted him on four other charges including misuse of confidential information.",
+          "sources": [
+            "NBC News",
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "BBC News",
+            "The Hill"
+          ]
+        },
+        {
+          "point": "Van Dyke profited over $400,000 from bets on Maduro's ouster via the prediction market Polymarket.",
+          "sources": [
+            "NBC News",
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "BBC News",
+            "Newsmax",
+            "The Hill"
+          ]
+        },
+        {
+          "point": "Prosecutors argued Van Dyke abused his position of trust to enrich himself using sensitive information.",
+          "sources": [
+            "NBC News",
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "BBC News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "A Manhattan federal jury found Gannon Ken Van Dyke guilty of wire fraud on Friday.",
+          "sources": [
+            "NBC News",
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "BBC News",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "Van Dyke was acquitted of charges including unlawful use of confidential information for personal gain and theft of non-public government information.",
+          "sources": [
+            "NBC News",
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Van Dyke made more than $400,000 on bets regarding Maduro's capture between December 27, 2025, and January 2, 2026.",
+          "sources": [
+            "Deutsche Welle",
+            "Fox News",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "The defendant is scheduled to be sentenced on June 25 and faces up to 20 years in prison.",
+          "sources": [
+            "NBC News",
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the acquittal on charges related to using classified information, with one noting the defense argued he used publicly available reporting.",
+      "right_framing": "Right-leaning outlets focused heavily on the conviction itself and the violation of market integrity, with Fox News highlighting that Polymarket also banned the conduct.",
+      "differences": "Left-leaning coverage noted the specific timeline where the military policy was issued after the betting occurred, while right-leaning coverage stressed the broader principle of market fairness and the company's terms of use.",
+      "spoken": "A federal jury in Manhattan has found a U.S. Special Forces soldier guilty of wire fraud after he placed bets on the capture of former Venezuelan leader Nicol\u00e1s Maduro. The defendant, Gannon Ken Van Dyke, made more than $400,000 on the prediction market Polymarket between late December 2025 and early January 2026 while involved in planning the raid. Although he was convicted on one count, the jury acquitted him of four other charges including the unlawful use of confidential information for personal gain. Prosecutors argued that Van Dyke abused his position of trust to enrich himself, while his defense attorney stated he followed orders and relied on public reporting. The judge has scheduled his sentencing for June 25, where he faces up to 20 years in prison.",
+      "coverage": {
+        "left": 4,
+        "center": 3,
+        "right": 2,
+        "total": 9,
+        "blindspot": null
+      },
+      "first_seen": 1797550943.0,
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Soldier who bet on Maduro\u2019s capture is found guilty of wire fraud, acquitted of other charges",
+          "url": "https://www.nbcnews.com/news/us-news/soldier-bet-maduros-capture-found-guilty-wire-fraud-acquitted-charges-rcna615171",
+          "published": 1797633807.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "US soldier convicted of wire fraud after winning $400K on Polymarket bets on Maduro's ouster",
+          "url": "https://www.foxnews.com/us/us-soldier-convicted-wire-fraud-winning-400k-polymarket-bets-maduros-ouster",
+          "published": 1797645691.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "U.S. soldier who bet on Maduro's capture convicted of wire fraud",
+          "url": "https://www.cbsnews.com/news/gannon-ken-van-dyke-maduro-polymarket-wire-fraud/",
+          "published": 1797638008.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+          "published": 1797639159.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "US soldier convicted of fraud for Polymarket bets on Maduro's capture",
+          "url": "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf",
+          "published": 1797645240.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "US soldier who bet $400K on Maduro\u2019s capture found guilty of wire fraud",
+          "url": "https://thehill.com/regulation/court-battles/6292398-soldier-guilty-maduro-bet/",
+          "published": 1797643832.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "'He follows orders' defense tells jury at trial of soldier who bet on Maduro raid",
+          "url": "https://abcnews.com/US/common-sense-prosecutor-tells-jury-trial-soldier-bet/story?id=139005851",
+          "published": 1797550943.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Soldier Who Bet on Maduro Is Guilty of Wire Fraud, but Acquitted of Most Charges",
+          "url": "https://www.nytimes.com/2026/12/18/nyregion/nicolas-maduro-polymarket-bet-soldier.html",
+          "published": 1797644060.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "US Soldier Convicted of Fraud Over Maduro Bets",
+          "url": "https://www.newsmax.com/newsfront/soldier-charged-polymarket-maduro-raid/2026/12/18/id/1280099",
+          "published": 1797631341.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "headline": "Hundreds mourn Jacky Liang at Brooklyn funeral following fatal subway attack",
+      "summary": "Hundreds of people gathered in Brooklyn on Friday for a memorial service honoring Jacky Liang, a 42-year-old Chinese chef who died after being beaten by teenagers on a New York City subway platform. The incident occurred on November 25, and Liang passed away from his injuries on December 4. His family, including an 11-year-old son who traveled from China, attended the service alongside New York officials.",
+      "background": "Liang's cousin Jiming Wu spoke at the funeral, emphasizing that the family seeks justice rather than revenge while calling for changes to juvenile violence laws. New York City Mayor Zohran Mamdani and Governor Kathy Hochul paid tribute to Liang, with Hochul pledging measures to improve subway safety. While the family's attorney Hugh Mo explicitly demanded legal reforms regarding juvenile sentencing, elected officials largely focused on broad appeals for unity and public safety without specifying concrete actions against the three teenagers charged in connection with the death.",
+      "common_ground": [],
+      "key_facts": [
+        {
+          "fact": "Liang Jie Cai, known as Jacky, was a 42-year-old Chinese chef who moved to the United States in 2022.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "ABC News",
+            "NPR"
+          ]
+        },
+        {
+          "fact": "The attack occurred on November 25 when Liang was returning home from work on the subway.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "ABC News",
+            "NPR"
+          ]
+        },
+        {
+          "fact": "Liang died from his injuries on December 4 after being beaten by teenagers on the subway platform.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "ABC News",
+            "NPR"
+          ]
+        },
+        {
+          "fact": "Three teenagers have been charged in connection with Liang's death.",
+          "sources": [
+            "The Daily Wire",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the family's specific demands for legal reforms regarding juvenile violence and highlighted the broader context of anti-Asian violence. They focused on the tragedy as a catalyst for systemic change and community solidarity.",
+      "right_framing": "Right-leaning outlets criticized elected officials for avoiding direct accountability, noting that speeches largely avoided addressing the legal consequences facing the teenagers charged in the case.",
+      "differences": "Left-leaning sources reported the family's explicit calls to change juvenile laws and the involvement of three specific teenagers, whereas right-leaning sources highlighted the elected officials' failure to address these specific legal questions during their eulogies.",
+      "spoken": "Hundreds of people gathered in Brooklyn on Friday for a memorial service honoring Jacky Liang, a forty-two-year-old Chinese chef who died after being beaten by teenagers on a New York City subway platform. The incident occurred on November twenty-five, and Liang passed away from his injuries on December four. His family, including an eleven-year-old son who traveled from China, attended the service alongside New York officials like Mayor Zohran Mamdani and Governor Kathy Hochul. During the service, Liang's cousin Jiming Wu spoke about seeking justice rather than revenge while calling for changes to juvenile violence laws. While the family's attorney explicitly demanded legal reforms regarding juvenile sentencing, elected officials largely focused on broad appeals for unity and public safety without specifying concrete actions against the three teenagers charged in connection with the death.",
+      "coverage": {
+        "left": 6,
+        "center": 1,
+        "right": 1,
+        "total": 8,
+        "blindspot": "right"
+      },
+      "first_seen": 1797588000.0,
+      "sources": [
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "NYC subway killing: Jacky Liang's family demands tougher juvenile laws",
+          "url": "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-rdf",
+          "published": 1797650520.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Funeral set for Jie Cai Liang amid national outrage over fatal subway beating",
+          "url": "https://abcnews.com/US/profound-sadness-funeral-set-jie-cai-jacky-liang/story?id=139003262",
+          "published": 1797588516.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "New York officials pay tribute at funeral held for Jacky Liang \u2013 video",
+          "url": "https://www.theguardian.com/us-news/video/2026/dec/18/new-york-officials-pay-tribute-at-funeral-held-for-jacky-liang-video",
+          "published": 1797620607.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Jacky Liang's family and community gather to mourn his death in Brooklyn",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6081656/jacky-liang-funeral",
+          "published": 1797588000.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+          "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+          "published": 1797623702.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "New York Dems Walk On Eggshells In Jacky Liang Eulogies: \u2018Food For Thought\u2019",
+          "url": "https://www.dailywire.com/news/new-york-dems-walk-on-eggshells-in-jacky-liang-eulogies-food-for-thought",
+          "published": 1797597498.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Mourners Gather at Jacky Liang\u2019s Funeral, Saying They See Themselves in Him",
+          "url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html",
+          "published": 1797649824.0
+        },
+        {
+          "outlet": "Washington Post",
+          "bias": -0.74,
+          "side": "left",
+          "title": "Mamdani pays tribute to subway beating victim Jacky Liang at funeral",
+          "url": "https://www.washingtonpost.com/nation/2026/12/18/mamdani-pays-tribute-subway-beating-victim-jacky-liang-funeral/",
+          "published": 1797620890.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "headline": "New York judge releases 15-year-old girl from custody in Jacky Liang case",
+      "summary": "A Brooklyn family court judge ordered the release of a 15-year-old girl into her mother's custody while she awaits trial for the death of Chinese chef Jacky Liang. The teenager faces misdemeanor charges including attempted assault and fare evasion, but is not accused of participating in the fatal beating that killed Liang on the subway. She will be homeschooled under strict supervision by a non-profit monitoring group until her next court appearance in January.",
+      "background": "The incident occurred when Liang was attacked by three teenagers on a subway train and platform before dying from his injuries. While two older boys face murder charges as adults, the 15-year-old girl is being processed through family court due to her age and specific charges. Judge Raymi Ramseur-Usher cited concerns about flight risk and previous missing person reports as reasons for initially detaining the teen, but ultimately granted release with conditions including mandatory tutoring and restricted movement.",
+      "common_ground": [
+        {
+          "point": "The 15-year-old girl was released from custody into her mother's care in Connecticut.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Daily Caller",
+            "Washington Post",
+            "CBS News",
+            "Fox News",
+            "New York Times",
+            "Washington Times"
+          ]
+        },
+        {
+          "point": "The girl faces misdemeanor charges such as attempted assault and fare evasion rather than murder.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Daily Caller",
+            "Washington Post",
+            "CBS News",
+            "Fox News",
+            "New York Times",
+            "Washington Times"
+          ]
+        },
+        {
+          "point": "The judge ordered the girl to be homeschooled and monitored by a non-profit group.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Daily Caller",
+            "CBS News",
+            "Washington Times"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Judge Raymi Ramseur-Usher ordered the release of the 15-year-old girl on Thursday.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Daily Caller",
+            "CBS News",
+            "Fox News",
+            "New York Times",
+            "Washington Times"
+          ]
+        },
+        {
+          "fact": "The victim, Liang Jiecai, was a 42-year-old Chinese chef who died after being attacked on the subway.",
+          "sources": [
+            "BBC News",
+            "Daily Caller",
+            "CBS News",
+            "Fox News",
+            "Washington Times"
+          ]
+        },
+        {
+          "fact": "The girl's next court hearing is scheduled for January 11.",
+          "sources": [
+            "BBC News",
+            "Daily Caller",
+            "Washington Times"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets reported the release as a procedural decision based on the specific charges and lack of evidence linking the girl to the fatal beating, emphasizing her right to education and family support.",
+      "right_framing": "Right-leaning outlets emphasized the judge's decision as controversial and overly lenient, highlighting public outrage and questioning the judge's history of rulings while noting she was appointed by former Mayor Eric Adams.",
+      "differences": "Right-leaning sources focused heavily on the controversy surrounding the release and the judge's background, whereas left-leaning sources concentrated on the legal distinctions between the charges faced by the girl versus the other suspects.",
+      "spoken": "A Brooklyn family court judge has ordered the release of a fifteen-year-old girl into her mother's custody while she awaits trial for the death of Chinese chef Jacky Liang. The teenager faces misdemeanor charges including attempted assault and fare evasion, but authorities say she was not involved in the fatal beating that killed Liang on the subway. Judge Raymi Ramseur-Usher initially detained the teen due to concerns about flight risk after multiple missing person reports were filed over six months. However, the judge ultimately ruled that the girl could live with her mother in Connecticut under strict conditions including mandatory homeschooling and supervision by a non-profit monitoring group. The girl must remain at home except for approved reasons like medical appointments or school outings, and she is expected back in court on January eleventh. While two other teenagers involved in the attack face murder charges as adults, this fifteen-year-old will be processed through family court. Some right-leaning outlets have criticized the decision as overly lenient and sparked public outrage, while left-leaning coverage focused on the legal distinctions between the charges and the girl's lack of involvement in the fatal assault.",
+      "coverage": {
+        "left": 3,
+        "center": 2,
+        "right": 3,
+        "total": 8,
+        "blindspot": null
+      },
+      "first_seen": 1797548737.0,
+      "sources": [
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Judge Releases 15-Year-Old Girl Charged In Connection With Jacky Liang Subway Beating Death To Mother\u2019s Custody",
+          "url": "https://dailycaller.com/2026/12/17/judge-releases-15-years-old-girl-jacky-liang-subway-beating-case",
+          "published": 1797557522.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "New York: 15-year-old girl bailed in Jacky Liang murder case",
+          "url": "https://www.dw.com/en/new-york-15-year-old-girl-bailed-in-jacky-liang-murder-case/a-80260367?maca=en-rss-en-all-1573-rdf",
+          "published": 1797558720.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+          "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+          "published": 1797557409.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Why the 15-year-old girl accused in Jacky Liang's killing was released from custody",
+          "url": "https://www.cbsnews.com/video/why-the-15-year-old-girl-accused-in-jacky-liangs-killing-was-released-from-custody/",
+          "published": 1797555250.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Who is the Brooklyn judge who released a 15-year-old suspect in the Jacky Liang murder case?",
+          "url": "https://www.foxnews.com/us/who-brooklyn-judge-who-released-15-year-old-suspect-jacky-liang-murder-case",
+          "published": 1797642809.0
+        },
+        {
+          "outlet": "Washington Post",
+          "bias": -0.74,
+          "side": "left",
+          "title": "15-year-old suspect in fatal beating of Jacky Liang released to mother\u2019s custody",
+          "url": "https://www.washingtonpost.com/nation/2026/12/17/jacky-liang-case-15-year-old-suspect-released-mothers-custody/",
+          "published": 1797548737.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Judge Releases 15-Year-Old Girl Accused of Attempted Assault in Jacky Liang Subway Attack",
+          "url": "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html",
+          "published": 1797551386.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Juvenile justice systems in view as New York courts press ahead in deadly subway beating case",
+          "url": "https://www.washingtontimes.com/news/2026/dec/17/juvenile-justice-systems-view-new-york-courts-press-ahead-deadly/",
+          "published": 1797549873.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "headline": "Elizabeth Holmes Files Motion to Vacate Fraud Conviction Citing Suppressed Evidence",
+      "summary": "Former Theranos founder Elizabeth Holmes has filed a motion in federal court seeking to vacate her fraud conviction, alleging that prosecutors concealed critical evidence favorable to her defense. Her legal team claims that over 28 million files containing patient data and test results were hidden from the jury during her trial. Holmes, who was sentenced to more than 11 years in prison in 2022, argues that this undisclosed data could have altered the outcome of her case. She is currently serving her sentence at a federal prison in Texas while the motion proceeds.",
+      "background": "Holmes founded Theranos in 2003 with claims of revolutionary blood-testing technology, which later collapsed after investigations revealed the tech did not work as promised. The company was dissolved in 2018 following lawsuits and reporting by the Wall Street Journal that exposed the fraud. Holmes had previously challenged aspects of the prosecution's case regarding testimony from former laboratory directors, but those arguments were dismissed by appellate courts. Her attorneys state they recently received a trove of data from an unidentified third party after three years in prison, prompting this new legal filing.",
+      "common_ground": [
+        {
+          "point": "Holmes filed a motion in the U.S. District Court for the Northern District of California on Thursday to vacate her conviction or request an evidentiary hearing.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Fox News",
+            "NBC News",
+            "Newsweek",
+            "Daily Caller",
+            "New York Times",
+            "Washington Post"
+          ]
+        },
+        {
+          "point": "Holmes alleges that prosecutors concealed or suppressed millions of files containing patient data, test results, and laboratory records.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Fox News",
+            "NBC News",
+            "Newsweek",
+            "Daily Caller",
+            "Washington Post"
+          ]
+        },
+        {
+          "point": "Holmes was convicted in 2022 of defrauding investors and sentenced to more than 11 years in prison.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Fox News",
+            "NBC News",
+            "Newsweek",
+            "Daily Caller"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Holmes's attorneys filed a motion alleging prosecutors concealed over 28 million files of patient data and lab records.",
+          "sources": [
+            "The Guardian",
+            "Fox News",
+            "NBC News",
+            "Newsweek"
+          ]
+        },
+        {
+          "fact": "Holmes was sentenced to more than 11 years in prison in 2022 for defrauding investors of her blood-testing startup.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "Holmes is currently serving her sentence at a federal prison in Texas.",
+          "sources": [
+            "Fox News",
+            "Newsweek"
+          ]
+        },
+        {
+          "fact": "The motion requests that the court either vacate the conviction or hold an evidentiary hearing.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "NBC News",
+            "Newsweek",
+            "Daily Caller"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the legal procedural aspects, noting that Holmes is seeking to vacate her conviction and highlighting the specific allegation that the government secured the conviction through anecdotal evidence rather than a scientifically sound assessment of the technology's error rate.",
+      "right_framing": "Right-leaning outlets focused heavily on Holmes's assertion of innocence and her claim that she refused to plead guilty to crimes she did not commit, while also detailing the volume of suppressed data as proof of prosecutorial misconduct.",
+      "differences": "There are no significant differences in the core reporting of the event; all outlets report the filing, the allegation of concealed evidence, and the request for a hearing or vacated conviction. The primary variation lies in tone, with right-leaning sources emphasizing her innocence and left-leaning sources focusing on the legal arguments regarding scientific evidence.",
+      "spoken": "Former Theranos founder Elizabeth Holmes has filed a new motion in federal court asking judges to overturn her fraud conviction. Her legal team argues that prosecutors concealed millions of files containing patient data and test results that were central to her defense. This filing comes after Holmes spent three years in prison, during which she reportedly worked on analyzing the evidence from an unidentified third party. She is currently serving a sentence of more than 11 years at a federal prison in Texas. The motion asks the court to either vacate her conviction or hold an evidentiary hearing to review the new data. While most news outlets report the same core facts, some right-leaning sources have emphasized Holmes's claim that she did not commit the crimes she was convicted of.",
+      "coverage": {
+        "left": 4,
+        "center": 2,
+        "right": 2,
+        "total": 8,
+        "blindspot": null
+      },
+      "first_seen": 1797563066.0,
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Elizabeth Holmes seeks to overturn fraud conviction, claims prosecutors suppressed millions of files",
+          "url": "https://www.foxnews.com/us/elizabeth-holmes-seeks-overturn-fraud-conviction-claims-prosecutors-suppressed-millions-files",
+          "published": 1797581821.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction",
+          "published": 1797563066.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Elizabeth Holmes seeks prison release, alleges government suppressed evidence",
+          "url": "https://www.nbcnews.com/news/us-news/elizabeth-holmes-seeks-prison-release-alleges-government-suppressed-ev-rcna615281",
+          "published": 1797581568.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+          "published": 1797580101.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Elizabeth Holmes Alleges Prosecutors Hid 28 Million Files in New Motion",
+          "url": "https://www.newsweek.com/elizabeth-holmes-alleges-prosecutors-hid-28-million-files-in-new-motion-12838459",
+          "published": 1797568795.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
+          "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
+          "published": 1797564763.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Elizabeth Holmes Claims To Have Receipts That Feds Railroaded Her In Fraud Conviction",
+          "url": "https://dailycaller.com/2026/12/18/elizabeth-holmes-department-justice-fraud-theranos",
+          "published": 1797612767.0
+        },
+        {
+          "outlet": "Washington Post",
+          "bias": -0.74,
+          "side": "left",
+          "title": "Theranos founder Elizabeth Holmes files motion to vacate conviction",
+          "url": "https://www.washingtonpost.com/nation/2026/12/18/theranos-founder-elizabeth-holmes-files-motion-vacate-conviction/",
+          "published": 1797600740.0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "headline": "Trump threatens US troop withdrawal from South Korea over trade and military costs",
+      "summary": "President Donald Trump warned South Korean President Lee Jae Myung that American troops would be withdrawn unless Seoul reduces the trade deficit and increases its financial contribution to defense. The ultimatum was delivered during a meeting at Mar-a-Lago, where Trump cited a $90 billion trade imbalance and the cost of maintaining roughly 28,500 US soldiers in the region. While Trump repeatedly stated he had a good relationship with North Korean leader Kim Jong Un and hinted at future talks, he linked the stability of that diplomacy to resolving economic disputes with South Korea.",
+      "background": "South Korean President Lee Jae Myung responded by stating his nation is committed to national defense and is moving defense spending targets toward 3.5% of its gross domestic product. Although Trump mentioned a figure of 45,000 troops during the meeting, congressional summaries indicate the actual number is approximately 28,500. South Korean officials noted that the two leaders agreed to coordinate their approach toward Pyongyang and maintain close contact regarding economic cooperation.",
+      "common_ground": [
+        {
+          "point": "Trump threatened to withdraw US troops from South Korea unless trade and defense costs are addressed.",
+          "sources": [
+            "The Guardian",
+            "Fox News",
+            "Deutsche Welle",
+            "Breitbart",
+            "Al Jazeera",
+            "Newsmax",
+            "New York Times"
+          ]
+        },
+        {
+          "point": "Trump indicated he expects to meet North Korean leader Kim Jong Un in 2027.",
+          "sources": [
+            "Deutsche Welle",
+            "Breitbart",
+            "Newsmax",
+            "The Guardian"
+          ]
+        },
+        {
+          "point": "South Korea plans to increase defense spending toward 3.5% of its GDP.",
+          "sources": [
+            "The Guardian",
+            "Breitbart",
+            "Al Jazeera"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Trump cited a $90 billion trade deficit between the US and South Korea.",
+          "sources": [
+            "Fox News",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "The meeting took place at Mar-a-Lago in Florida on Friday.",
+          "sources": [
+            "The Guardian",
+            "Breitbart",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "Congressional summaries indicate roughly 28,500 US troops are stationed in South Korea.",
+          "sources": [
+            "Fox News",
+            "Breitbart",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "South Korean President Lee Jae Myung stated his country is moving defense spending targets toward 3.5% of GDP.",
+          "sources": [
+            "The Guardian",
+            "Breitbart"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the context of US troops being stationed since the end of the Korean War and noted congressional restrictions on reducing troop levels without approval.",
+      "right_framing": "Right-leaning outlets highlighted Trump's repeated assertion that South Korea receives essentially free military protection and focused heavily on his specific claim of 45,000 troops versus the lower congressional figure.",
+      "differences": "Left-leaning sources included details about legislative constraints on troop reductions and historical context, while right-leaning sources stressed Trump's specific troop count discrepancy and framed the relationship as an asset for Seoul.",
+      "spoken": "President Donald Trump has threatened to pull American troops out of South Korea unless Seoul agrees to reduce its trade deficit and pay more for US military protection. The warning came during a meeting at Mar-a-Lago with South Korean President Lee Jae Myung, where Trump cited a massive $90 billion trade imbalance. While the two leaders discussed coordinating their approach toward North Korea, Trump linked future peace talks with Kim Jong Un to resolving these economic disputes. He stated that if an agreement cannot be reached, the US will have no choice but to leave. South Korean officials responded by confirming plans to raise defense spending to 3.5% of their gross domestic product. Reports indicate a discrepancy between Trump's claimed troop numbers and official congressional figures regarding the size of the American force in the region.",
+      "coverage": {
+        "left": 4,
+        "center": 0,
+        "right": 3,
+        "total": 7,
+        "blindspot": null
+      },
+      "first_seen": 1797627290.0,
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+          "published": 1797643027.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+          "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
+          "published": 1797672120.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+          "published": 1797670502.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
+          "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
+          "published": 1797656190.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Trump Says Summit with North Korean Dictator Kim Jong-un Set for 2027",
+          "url": "https://www.breitbart.com/politics/2026/12/18/trump-kim-jong-un-summit-2027/",
+          "published": 1797649790.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Trump Says He Plans to Meet North Korea\u2019s Kim Jong-un \u2018Sometime Next Year\u2019",
+          "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html",
+          "published": 1797644926.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Trump Expects to Meet With North Korea's Kim in 2027",
+          "url": "https://www.newsmax.com/newsfront/donald-trump-kim-jong-un-north-korea/2026/12/18/id/1280093",
+          "published": 1797627290.0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "headline": "House Ethics Committee refers two Republican lawmakers to DOJ",
+      "summary": "The House Ethics Committee has referred outgoing Representative Cory Mills and Representative Andy Ogles to the Department of Justice for potential criminal investigations. The committee cited significant misconduct by Mills regarding undisclosed cash deposits and a disturbing pattern of behavior toward women, while finding substantial evidence that Ogles violated campaign finance regulations. Both lawmakers are leaving office before any formal sanctions can be imposed by Congress, prompting the referral to federal authorities instead.",
+      "background": "The House Ethics Committee compiled over 4,800 documents for its investigation into Mills, which included testimony from more than 30 witnesses and uncovered allegations of sexual misconduct and improper gift solicitation. In Ogles' case, the committee found that he misreported a personal loan to his campaign and transferred unregistered donations to his personal account. Because both men are departing Congress in January, the panel opted against internal sanctions and instead sought federal prosecution for potential crimes.",
+      "common_ground": [
+        {
+          "point": "Both lawmakers are leaving office before Congress can impose formal sanctions.",
+          "sources": [
+            "ABC News",
+            "Axios",
+            "The Hill",
+            "Washington Times"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The committee referred Rep. Cory Mills for investigation into more than $450,000 in cash from an unknown source.",
+          "sources": [
+            "ABC News",
+            "NPR",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "The committee found a disturbing pattern of behavior toward women involving Rep. Cory Mills, including harassment of a former partner with a protective order.",
+          "sources": [
+            "ABC News",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "The committee referred Rep. Andy Ogles after finding he misreported a $320,000 personal loan and transferred unregistered donations to his personal account.",
+          "sources": [
+            "The Hill",
+            "Fox News",
+            "Washington Times"
+          ]
+        },
+        {
+          "fact": "Both Mills and Ogles lost their primary elections and will leave Congress in January.",
+          "sources": [
+            "ABC News",
+            "Axios",
+            "The Hill",
+            "Washington Times"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the breadth of misconduct against Cory Mills, highlighting specific allegations of sexual harassment and the referral as a consequence of his imminent departure from office.",
+      "right_framing": "Right-leaning outlets focused on the campaign finance violations against Andy Ogles, characterizing the findings as evidence that he intentionally flouted regulations to attract donors.",
+      "differences": "Left-leaning coverage detailed allegations of sexual misconduct and cash deposits for Cory Mills, while right-leaning coverage emphasized the specific financial irregularities and unregistered committees involving Andy Ogles.",
+      "spoken": "The House Ethics Committee has referred two Republican lawmakers to the Department of Justice for potential criminal investigations. Outgoing Representative Cory Mills was sent to the DOJ after an investigation revealed he received more than $450,000 in cash from an unknown source and exhibited a disturbing pattern of behavior toward women. Meanwhile, Representative Andy Ogles was referred following findings that he misreported campaign loans and transferred unregistered donations to his personal account. Both men lost their primary elections and will leave Congress before any internal sanctions can be applied. Because they are departing office, the committee opted to seek federal prosecution instead of imposing penalties within the House.",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 3,
+        "total": 7,
+        "blindspot": null
+      },
+      "first_seen": 1797546859.0,
+      "sources": [
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "House Ethics refers Mills to DOJ for 'investigation of potential criminal activity'",
+          "url": "https://abcnews.com/Politics/house-ethics-refers-gop-rep-cory-mills-doj/story?id=139039242",
+          "published": 1797632719.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Powerful House committee refers GOP lawmaker to DOJ over alleged campaign finance violations",
+          "url": "https://www.foxnews.com/politics/powerful-house-committee-refers-gop-lawmaker-doj-over-alleged-campaign-finance-violations",
+          "published": 1797604901.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+          "published": 1797637660.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "House Ethics panel refers Ogles to DOJ for \u2018misreporting\u2019 campaign finances",
+          "url": "https://thehill.com/homenews/house/6289877-ogles-ethics-doj-referral/",
+          "published": 1797568052.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Ethics panel finds Andy Ogles pocketed campaign funds, asks DOJ to investigate potential crimes",
+          "url": "https://www.washingtontimes.com/news/2026/dec/17/ethics-panel-finds-andy-ogles-pocketed-campaign-funds-asks-doj/",
+          "published": 1797546859.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "House Ethics Refers Rep. Ogles to Justice Department",
+          "url": "https://www.newsmax.com/newsfront/ogles-justice-department/2026/12/17/id/1279986",
+          "published": 1797554300.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "House Ethics refers Cory Mills to DOJ after sweeping misconduct probe",
+          "url": "https://www.axios.com/2026/12/18/cory-mills-house-ethics-doj-misconduct",
+          "published": 1797608886.0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "headline": "Arkansas Supreme Court Suspends Chief Justice Amid Bar Exam Scandal",
+      "summary": "The Arkansas Supreme Court suspended Chief Justice Karen Baker on Thursday following a scandal involving the manipulation of bar exam scores. The court cited her conduct as causing serious and irreparable harm to the administration of justice and eroding public confidence in the judiciary. Four justices voted for the suspension, while one justice recused herself from the matter. Baker has challenged the decision, stating she had no knowledge of the score alterations.",
+      "background": "The scandal involves former executive director Nancie Givens, who was charged with 82 counts of tampering with public records for allegedly manipulating test results between 2020 and early 2026. Baker, who served as Givens' supervisor, had her son among the examinees whose grades were allegedly elevated to passing. Governor Sarah Huckabee Sanders has called for Baker's resignation, and Justice Courtney Hudson recused herself from the case, requesting a replacement appointment.",
+      "common_ground": [
+        {
+          "point": "The Arkansas Supreme Court suspended Chief Justice Karen Baker amid a bar exam score manipulation scandal.",
+          "sources": [
+            "New York Times",
+            "The Hill",
+            "Breitbart",
+            "New York Post",
+            "Reason"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The Arkansas Supreme Court suspended Chief Justice Karen Baker on Thursday.",
+          "sources": [
+            "New York Times",
+            "The Hill",
+            "Breitbart",
+            "New York Post",
+            "Reason"
+          ]
+        },
+        {
+          "fact": "Former executive director Nancie Givens was charged with 82 counts of tampering with public records for manipulating test results.",
+          "sources": [
+            "Breitbart",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "Chief Justice Baker's son was among the bar exam takers whose grades were allegedly elevated to passing.",
+          "sources": [
+            "New York Times",
+            "Breitbart",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "Justice Courtney Hudson recused herself from matters related to the bar exam tampering case.",
+          "sources": [
+            "New York Post"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets focused on the suspension as a direct result of Baker's conduct causing irreparable harm to the administration of justice, emphasizing the court's official reasoning without additional commentary on her defense.",
+      "right_framing": "Right-leaning outlets emphasized Baker's challenge to the suspension and her claim of ignorance regarding the score alterations, with one outlet calling for a total shutdown of the court until the situation is clarified.",
+      "differences": "Right-leaning outlets highlighted Baker's public statements denying knowledge of the scheme and her request for resignation from Governor Sanders, while left-leaning outlets focused primarily on the court's formal citation of harm to judicial integrity.",
+      "spoken": "The Arkansas Supreme Court has suspended Chief Justice Karen Baker following a scandal involving the manipulation of bar exam scores. The court announced this decision on Thursday, stating that Baker's conduct caused serious and irreparable harm to the administration of justice. This action comes after former executive director Nancie Givens was charged with 82 counts of tampering with public records for allegedly manipulating test results between 2020 and early 2026. Investigators found that Baker's son was among the examinees whose grades were allegedly elevated to passing. Four justices voted in favor of the suspension, while Justice Courtney Hudson recused herself from the matter. In response, Baker has challenged the suspension, telling a local news affiliate that she had no reason to question Givens' loyalty or ability. Governor Sarah Huckabee Sanders has called for Baker to resign, citing the pitiful state of affairs within the court. While left-leaning outlets focused on the official court reasoning regarding harm to judicial integrity, right-leaning outlets highlighted Baker's denial of knowledge and her legal challenge to the ruling.",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 3,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1797549032.0,
+      "sources": [
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Arkansas Supreme Court Chief Justice Karen Baker Suspended After Son's Bar Exam Grades Were \u2018Elevated to Passing' in Score Manipulation Scheme",
+          "url": "https://www.breitbart.com/politics/2026/12/18/video-arkansas-supreme-court-suspends-chief-justice-karen-baker-citing-bar-exam-scandal/",
+          "published": 1797624839.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Arkansas Supreme Court suspends chief justice amid bar exam scandal",
+          "url": "https://thehill.com/regulation/court-battles/6289552-arkansas-supreme-court-chief-justice-suspended-bar-exam-scandal/",
+          "published": 1797549032.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal",
+          "url": "https://nypost.com/2026/12/19/us-news/arkansas-supreme-court-chief-justice-karen-baker-appeals-suspension-after-bar-exam-scandal/",
+          "published": 1797673007.0
+        },
+        {
+          "outlet": "Reason",
+          "bias": 0.65,
+          "side": "right",
+          "title": "We Need A Total and Complete Shutdown Of The Arkansas Supreme Court Until We Can Figure Out What Is Going On",
+          "url": "https://reason.com/volokh/2026/12/17/we-need-a-total-and-complete-shutdown-of-the-arkansas-supreme-court-until-we-can-figure-out-what-is-going-on/",
+          "published": 1797556942.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Arkansas Supreme Court Suspends Chief Justice for \u2018Irreparable Harm\u2019",
+          "url": "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html",
+          "published": 1797556264.0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "headline": "D.C. Attorney General Sues to Block New Year's Eve Vote on Trump Construction Projects",
+      "summary": "Washington, D.C., Attorney General Brian Schwalb filed a lawsuit seeking to block a December 31 vote by the National Capital Planning Commission on several proposed construction projects. The suit argues that the administration is attempting to secure approval for these initiatives before Democrats take control of Congress in January. The commission had scheduled the meeting to consider plans for renovating a golf course, building a promenade at the Lincoln Memorial, and other developments.",
+      "background": "The lawsuit was filed against the Trump administration, the National Capital Planning Commission, the National Park Service, and the Interior Department. Attorney General Schwalb stated that the vote represents an illegal attempt to force projects through without proper evaluation or public input. The commission's membership is set to change when the new Congress is sworn in, with some members being Trump appointees while others are appointed by the D.C. mayor or council.",
+      "common_ground": [
+        {
+          "point": "D.C. Attorney General Brian Schwalb filed a lawsuit against the Trump administration regarding a scheduled December 31 vote on construction projects.",
+          "sources": [
+            "NBC News",
+            "The Hill",
+            "Breitbart",
+            "ABC News",
+            "CBS News"
+          ]
+        },
+        {
+          "point": "The National Capital Planning Commission was scheduled to meet on December 31 to consider votes on multiple development proposals.",
+          "sources": [
+            "NBC News",
+            "The Hill",
+            "Breitbart",
+            "ABC News",
+            "CBS News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The lawsuit seeks a temporary court order to block the commission from holding its December 31 vote.",
+          "sources": [
+            "NBC News",
+            "The Hill",
+            "Breitbart",
+            "ABC News",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "Proposed projects include the renovation of the East Potomac Park golf course and the construction of a Lincoln Memorial Promenade.",
+          "sources": [
+            "NBC News",
+            "ABC News",
+            "CBS News",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "The National Capital Planning Commission includes members appointed by Trump, the D.C. mayor, and the D.C. Council chairman.",
+          "sources": [
+            "ABC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets described the administration's actions as an 'illegal attempt' and 'extreme federal overreach,' emphasizing that the move disregards the law and the will of residents ahead of a change in congressional control.",
+      "right_framing": "Right-leaning outlets characterized the lawsuit as an effort to stop the administration from moving forward with projects, framing the legal challenge as an obstruction of planned developments.",
+      "differences": "Left-leaning sources highlighted the timing relative to the shift in congressional power and the lack of proper review processes, while right-leaning sources focused on the agenda items themselves without emphasizing the political timing as much.",
+      "spoken": "Washington, D.C., officials have sued the Trump administration to stop a scheduled vote on several construction projects planned for New Year's Eve. Attorney General Brian Schwalb filed the lawsuit arguing that the National Capital Planning Commission is trying to approve these initiatives before Democrats take control of Congress in January. The commission was set to consider plans to renovate a historic golf course and build a new promenade at the Lincoln Memorial among other developments. Schwalb stated that this move bypasses necessary evaluation processes and ignores the rights of District residents to have input on city development. Multiple news outlets reported on the filing, though some emphasized the legal irregularities while others focused on the specific projects involved.",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 1,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1797558771.0,
+      "sources": [
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "D.C. Attorney General Sues Trump Administration over Plan to Vote on Construction Projects",
+          "url": "https://www.breitbart.com/politics/2026/12/18/d-c-attorney-general-sues-trump-administration-over-plan-to-vote-on-construction-projects/",
+          "published": 1797613762.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "D.C. attorney general sues to block key vote on Trump\u2019s proposed construction projects",
+          "url": "https://www.nbcnews.com/politics/trump-administration/dc-attorney-general-sues-block-key-vote-trumps-proposed-construction-p-rcna615260",
+          "published": 1797558771.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "DC sues to block 'unprecedented' New Year's Eve vote on Trump development projects",
+          "url": "https://abcnews.com/Politics/dc-sues-block-trumps-minute-push-reshape-nations/story?id=139026733",
+          "published": 1797623267.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "DC seeks to slam brakes on Trump\u2019s construction projects",
+          "url": "https://thehill.com/homenews/state-watch/6290319-dc-sues-block-trump-construction-projects/",
+          "published": 1797606835.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Suit accuses Trump admin. of trying to \"ram through\" D.C. golf course",
+          "url": "https://www.cbsnews.com/news/lawsuit-trump-admin-ram-through-dc-golf-course-new-years-eve/",
+          "published": 1797565207.0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "headline": "Judge orders Trump administration to reinstate billions in grants",
+      "summary": "A federal judge ordered the Trump administration to reinstate approximately $1.2 billion in Department of Energy grants targeted for termination in states that voted against President Donald Trump in the 2024 election. U.S. District Judge Rita Lin ruled that the decision to cut funding based on political factors violated the Equal Protection Clause. The ruling specifically affects awards given to University of California researchers whose projects were impacted by the administration's actions.",
+      "background": "The legal action began in June 2025 when researchers at the University of California filed a suit after their work was affected by the targeted grants. Judge Lin, a Biden appointee, issued a 32-page order stating that the Department of Energy was playing politics by terminating grants as leverage to end a government shutdown. The court determined that using political considerations as a rational basis for differential treatment would undermine constitutional protections.",
+      "common_ground": [
+        {
+          "point": "A federal judge ordered the Trump administration to reinstate billions in Department of Energy grants.",
+          "sources": [
+            "NBC News",
+            "The Hill",
+            "Newsmax",
+            "New York Times"
+          ]
+        },
+        {
+          "point": "The grants were targeted for termination because they were located in states that voted for Kamala Harris or against Donald Trump in the 2024 election.",
+          "sources": [
+            "NBC News",
+            "The Hill",
+            "Newsmax",
+            "New York Times"
+          ]
+        },
+        {
+          "point": "The affected funding includes over $1.2 billion awarded to University of California researchers.",
+          "sources": [
+            "NBC News",
+            "The Hill",
+            "Newsmax",
+            "New York Times"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "U.S. District Judge Rita Lin ordered the reinstatement of more than $1.2 billion in grants.",
+          "sources": [
+            "NBC News",
+            "The Hill",
+            "Newsmax",
+            "New York Times"
+          ]
+        },
+        {
+          "fact": "The total value of the targeted grants was over $7 billion.",
+          "sources": [
+            "NBC News",
+            "New York Times"
+          ]
+        },
+        {
+          "fact": "The lawsuit was filed in June 2025 by researchers at the University of California.",
+          "sources": [
+            "NBC News",
+            "The Hill",
+            "Newsmax",
+            "New York Times"
+          ]
+        },
+        {
+          "fact": "Judge Lin described the Department of Energy's actions as playing politics to end a government shutdown.",
+          "sources": [
+            "NBC News",
+            "The Hill",
+            "Newsmax",
+            "New York Times"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that the judge ruled the administration's decision was unconstitutional and described the move as political leverage used to end a government shutdown.",
+      "right_framing": "Right-leaning outlets focused on the ruling that the Energy Department unconstitutionally canceled grants based on states' politics without highlighting the broader constitutional implications in detail.",
+      "differences": "Left-leaning outlets included specific quotes from the judge regarding the Equal Protection Clause and the concept of playing politics, while right-leaning outlets primarily highlighted the restoration of green energy grants without detailing the legal reasoning as extensively.",
+      "spoken": "A federal judge has ordered the Trump administration to reinstate billions in Department of Energy grants that were cut from states voting against President Donald Trump. U.S. District Judge Rita Lin ruled on Friday that the decision to terminate funding based on political factors violated the Equal Protection Clause. The order specifically requires the reinstatement of more than $1.2 billion awarded to University of California researchers. This ruling follows a lawsuit filed in June 2025 after the administration targeted grants for termination in blue states. Judge Lin stated that using political considerations as a rational basis for differential treatment would undermine constitutional protections. The total value of the affected grants was over $7 billion before the cuts were made. Legal experts and researchers involved in the case have welcomed the decision to restore the funding.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 1,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1797623869.0,
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Judge orders Trump administration to reinstate grants targeting blue state",
+          "url": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437",
+          "published": 1797642581.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Court orders Trump administration to reinstate billions in green grants yanked from blue states",
+          "url": "https://thehill.com/policy/energy-environment/6291561-trump-green-grants-blue-states-energy-department/",
+          "published": 1797623869.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
+          "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+          "published": 1797657976.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Judge Orders Some Canceled Green Energy Grants Restored",
+          "url": "https://www.newsmax.com/newsfront/green-energy-grants/2026/12/18/id/1280095",
+          "published": 1797627589.0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "headline": "Philippines ex-VP Duterte accepts impeachment removal and bans future protests",
+      "summary": "Former Philippine Vice President Sara Duterte has accepted her removal from office following an impeachment ruling by the Senate that found her guilty of amassing unexplained wealth. She stated she would not encourage protests but indicated she remains open to challenging the decision in the Supreme Court after receiving legal advice next year. The verdict permanently bars her from holding any government position and marks the first time a senior official has lost their post via impeachment in Philippine history.",
+      "background": "Duterte, who was widely viewed as a frontrunner for the 2028 presidential election, spoke to reporters in Davao City on Friday after attending Mass. President Ferdinand Marcos Jr., her political rival and current president, hailed the decision as a victory for democratic institutions and plans to nominate a new vice president from Congress. While Duterte acknowledged her father is aware of the verdict, she described the presidency as having been stolen from her during a political campaign.",
+      "common_ground": [
+        {
+          "point": "Sara Duterte accepted the Senate's impeachment ruling that removed her from office.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "New York Post",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "point": "The Senate found Duterte guilty of amassing unexplained wealth and permanently banned her from public office.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "New York Post",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "point": "Duterte asked her followers not to stage protests following the verdict.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "New York Post",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The Philippine Senate acting as an impeachment court found Sara Duterte guilty of amassing unexplained wealth.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "New York Post",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "Duterte was permanently banned from holding any government position and became the most senior official to lose her post by impeachment in Philippine history.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "New York Post",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "President Ferdinand Marcos Jr. hailed the decision as a victory for democratic institutions and plans to nominate a new vice president from Congress.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Duterte stated she would wait until the new year for her lawyers' recommendations on future legal steps.",
+          "sources": [
+            "Al Jazeera",
+            "New York Post",
+            "BBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the verdict as a victory for Philippine democracy and highlighted that Duterte was not present during the announcement of the guilty verdict.",
+      "right_framing": "Right-leaning outlets focused on the narrative that the vice presidency was stolen from Duterte and described the outcome as a crushing blow to her political plans.",
+      "differences": "Left-leaning sources noted the celebratory reaction of supporters outside the Senate grounds, while right-leaning sources stressed Duterte's claim that she is now a private citizen fighting corruption.",
+      "spoken": "Former Philippine Vice President Sara Duterte has accepted her removal from office after the Senate found her guilty of amassing unexplained wealth. She told reporters in her hometown of Davao that she would not encourage protests but reserved the right to challenge the ruling in the Supreme Court once her lawyers provide recommendations next year. The decision permanently bars her from holding any government position and marks a historic moment as the first senior official to lose their post through impeachment in Philippine history. President Ferdinand Marcos Jr., who hailed the verdict as a win for democracy, plans to nominate a new vice president from Congress in the coming days. While Duterte described the presidency as having been stolen from her, she also stated she is now a private citizen focused on fighting political corruption.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 1,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1797577536.0,
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Philippines\u2019 ex-VP Duterte accepts removal, asks followers not to protest",
+          "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest",
+          "published": 1797648269.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Ex-Philippine vice president accepts her removal from office and asks followers not to protest",
+          "url": "https://nypost.com/2026/12/18/world-news/ex-philippine-vice-president-sara-duterte-accepts-her-removal-from-office-and-asks-followers-not-to-protest/",
+          "published": 1797587525.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+          "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+          "published": 1797577536.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "What Sara Duterte's ouster means for Philippine politics",
+          "url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-all-1573-rdf",
+          "published": 1797600900.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "headline": "Israel agrees to give Hamas four months to disarm under new peace plan",
+      "summary": "Israel's new Prime Minister Gadi Eisenkot has agreed to grant Hamas a four-month deadline to comply with the Board of Peace's disarmament requirements. This development follows an announcement that Egypt will train a new civilian police force for Gaza as part of the US-backed administration plans. The agreement comes as Israel seeks to accelerate implementation of President Donald Trump's peace plan for the territory.",
+      "background": "The Board of Peace was established by President Trump in January 2026 to oversee Gaza reconstruction and governance transition. Under the new arrangement, the National Committee for the Administration of Gaza (NCAG) will take over governance, with Egypt training approximately 400 initial recruits who will eventually expand to a force of around 5,000 officers. Prime Minister Eisenkot is scheduled to meet with US President Trump at Mar-a-Lago while also coordinating with Nickolay Mladenov regarding the High Representative for Gaza.",
+      "common_ground": [],
+      "key_facts": [
+        {
+          "fact": "Prime Minister Gadi Eisenkot has given Hamas four months to disarm or face another major Israeli military campaign.",
+          "sources": [
+            "Newsmax"
+          ]
+        },
+        {
+          "fact": "Egypt will train the first 400 recruits of a planned Gaza police force that aims to eventually field around 5,000 officers.",
+          "sources": [
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "The Board of Peace was established by President Trump in January 2026 to oversee Gaza reconstruction and governance transition.",
+          "sources": [
+            "Breitbart",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Recruitment for the new police force began in February and received approximately 16,000 vetted applicants.",
+          "sources": [
+            "Breitbart"
+          ]
+        }
+      ],
+      "left_framing": "Al Jazeera emphasized the ongoing conflict context, noting that Israeli attacks have killed more than 30 Palestinians since Eisenkot took office and describing the war as having ground on for over three years.",
+      "right_framing": "Right-leaning outlets focused heavily on the strategic implications of the disarmament deadline and framed the police training as a step toward breaking Hamas's power over the territory.",
+      "differences": "Left-leaning sources highlighted casualty figures and the continuation of violence, while right-leaning sources emphasized the potential for breaking Hamas control and the specific timeline for disarmament without mentioning recent death tolls.",
+      "spoken": "Israel's new Prime Minister Gadi Eisenkot has agreed to give Hamas four months to comply with a disarmament plan backed by President Donald Trump's Board of Peace. If Hamas fails to meet this deadline, Israeli officials have warned that another major military campaign could be launched. At the same time, Egypt has signed an agreement to train a new civilian police force for Gaza as part of the broader governance transition. The National Committee for the Administration of Gaza will oversee this process, with initial training beginning in Egypt for 400 recruits who are expected to eventually expand into a force of around 5,000 officers. Recruitment for the program opened in February and attracted approximately 16,000 vetted applicants according to reports. While some outlets focus on the potential end of Hamas rule through these measures, others highlight the ongoing violence and recent casualties in the region.",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 2,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1797559330.0,
+      "sources": [
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Trump Board of Peace Signs Egypt to Train Gaza Police",
+          "url": "https://www.breitbart.com/middle-east/2026/12/18/trump-board-of-peace-signs-egypt-to-train-gaza-police/",
+          "published": 1797633714.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Israel\u2019s Defence Minister Lieberman to meet Board of Peace: How will it go?",
+          "url": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go",
+          "published": 1797579034.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+          "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+          "published": 1797559330.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Report: Eisenkot Gives Hamas 4 Months to Disarm",
+          "url": "https://www.newsmax.com/newsfront/gad-ieisenkot-israel-hamas/2026/12/18/id/1280118",
+          "published": 1797645068.0
+        }
+      ]
+    }
+  ]
+}
