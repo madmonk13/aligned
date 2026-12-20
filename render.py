@@ -17,6 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 SIDE_LABEL = {"left": "Left", "center": "Center", "right": "Right"}
 import ratings
+import speech
 
 
 def site_config():
@@ -653,4 +654,4 @@ def script(b):
         if s.get("left_framing") and s.get("right_framing"):
             paras.append(f"{_speakable(s['left_framing'])} {_speakable(s['right_framing'])}")
     paras.append(f"That's {name}. Links to every source are in today's written report. See you tomorrow.")
-    return "\n\n".join(paras) + "\n"
+    return speech.spell_numbers("\n\n".join(paras)) + "\n"

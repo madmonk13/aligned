@@ -55,7 +55,7 @@ stays local and goes out with the next successful push. Results are in that day'
 After publishing, `run.sh` runs `podcast.py`, which sends that day's `script.txt` to Instapod's local
 API (`POST /api/submit-text`). Instapod narrates it with its voice rotation and adds it to its feed
 ("Jeff's Reading List") as "aligned · <date>". The script reads straight into the stories: no
-table of contents, no URLs. A full 15-story day is about 5,000 words (~35 minutes).
+table of contents, no URLs. `speech.py` spells every number out as words, because the voice rushes or garbles long digits (`test_speech.py` checks it). A full 15-story day is about 5,000 words (~35 minutes).
 
 - Each date is sent once; `data/podcast-sent.json` records what went out. `--force` resends.
 - If Instapod isn't running, nothing is recorded and `.venv/bin/python podcast.py` sends it later.
