@@ -1,0 +1,2128 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T05:46:42",
+  "model": "qwen3.5",
+  "embed_model": "tfidf",
+  "articles_considered": 642,
+  "outlets": 29,
+  "stories": [
+    {
+      "id": 1,
+      "headline": "Vice President JD Vance confronts hecklers at Turning Point USA event",
+      "summary": "Vice President JD Vance faced repeated interruptions and booing while addressing a crowd at the Turning Point USA AmericaFest in Phoenix on Saturday. He challenged disruptive attendees to join him on stage for a debate, accusing them of losing their nerve when invited to speak. Security escorted several hecklers out of the venue, though no public debate occurred after his speech concluded.",
+      "background": "The event took place shortly after Republicans suffered significant losses in the midterm elections, with Vance positioning himself as a potential presidential candidate for 2028. He referenced Turning Point USA co-founder Charlie Kirk, who was assassinated in September 2025, framing the interruptions as an insult to Kirk's legacy of open debate. While some attendees chanted against him regarding the war in Iran and corporate influence, Vance urged organizers to bring the removed individuals back for a conversation at the end of his remarks.",
+      "common_ground": [
+        {
+          "point": "Vance faced interruptions and booing from attendees during his speech at Turning Point USA's AmericaFest in Phoenix.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "Breitbart",
+            "Al Jazeera",
+            "BBC News",
+            "Fox News",
+            "NBC News"
+          ]
+        },
+        {
+          "point": "Vance challenged hecklers to come on stage and debate him, accusing them of losing their nerve.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "Breitbart",
+            "Al Jazeera",
+            "BBC News",
+            "Fox News",
+            "NBC News"
+          ]
+        },
+        {
+          "point": "Security escorted disruptive attendees out of the venue during the event.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "Al Jazeera",
+            "BBC News",
+            "Fox News",
+            "NBC News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The event was Turning Point USA's AmericaFest held in Phoenix, Arizona.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "Breitbart",
+            "Al Jazeera",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "Vance referenced Turning Point USA co-founder Charlie Kirk, who was assassinated in September 2025.",
+          "sources": [
+            "Breitbart",
+            "Al Jazeera",
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "Attendees chanted slogans such as 'Never Vance' and 'End the war' regarding the conflict in Iran.",
+          "sources": [
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "Fox News reported that at least 100 people were escorted out by security.",
+          "sources": [
+            "Fox News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the divisions within the Republican Party following midterm losses and highlighted specific chants against Vance regarding the war in Iran. They described the atmosphere as chaotic and noted that no debate ultimately took place despite Vance's requests.",
+      "right_framing": "Right-leaning outlets focused heavily on Vance's direct confrontation with hecklers, quoting his aggressive language about getting their 'ass' on stage. They framed the incident as a spirited defense of Charlie Kirk's legacy against those who would not engage in debate.",
+      "differences": "Left-leaning sources noted the specific political context of the war in Iran and coordinated efforts by critics to boo Vance, while right-leaning sources stressed the number of people removed and the lack of response from Vance's office regarding his request for a post-speech debate.",
+      "spoken": "Vice President JD Vance faced significant disruption while speaking at the Turning Point USA AmericaFest in Phoenix on Saturday. As he addressed a crowd of young conservatives, he encountered repeated booing and interruptions that turned what was intended as a rallying speech into a chaotic scene. Vance challenged several hecklers to come on stage and debate him, accusing them of losing their nerve when invited to speak publicly. Security personnel eventually escorted multiple disruptive attendees out of the venue. Despite Vance asking organizers to bring those removed back for a conversation after his remarks concluded, no such debate took place. Reports from various outlets highlight the deep divisions within the Republican Party following recent midterm election losses.",
+      "coverage": {
+        "left": 5,
+        "center": 3,
+        "right": 6,
+        "total": 14,
+        "blindspot": null
+      },
+      "first_seen": 1797701180.0,
+      "sources": [
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Vance spars with hecklers as he addresses Turning Point USA crowd",
+          "url": "https://abcnews.com/Politics/vance-spars-hecklers-addresses-turning-point-usa-crowd/story?id=139065474",
+          "published": 1797727520.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Chaos in Arizona at Turning Point Event as JD Vance Mixes It Up with Heckler: \u2018Get Your Ass on up Here\u2019",
+          "url": "https://www.breitbart.com/politics/2026/12/19/chaos-in-arizona-at-turning-point-event-as-jd-vance-mixes-it-up-with-heckler-get-your-ass-on-up-here/",
+          "published": 1797722316.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Vance challenges AmericaFest heckler to take the stage: \u2018Get your a-- on up here\u2019",
+          "url": "https://www.foxnews.com/politics/vance-challenges-americafest-heckler-take-stage-get-your-a-up-here",
+          "published": 1797710496.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "JD Vance Challenges AmericaFest Hecklers To Come Debate Him On Stage",
+          "url": "https://www.dailywire.com/news/jd-vance-challenges-americafest-hecklers-to-come-debate-him-on-stage",
+          "published": 1797701180.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "US Vice President JD Vance jeered at conservative convention",
+          "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention",
+          "published": 1797738468.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Republicans divided on Vance at Turning Point USA's AmericaFest",
+          "url": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/",
+          "published": 1797718755.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Vance\u2019s speech at TPUSA AmFest disrupted by boos and heckles",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4840761/vances-speech-tpusa-amfest-disrupt-boo-heckle/",
+          "published": 1797714510.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+          "published": 1797740107.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Vance urges conservatives to \u2018keep the faith\u2019 while facing boos in Phoenix speech",
+          "url": "https://www.nbcnews.com/politics/jd-vance/vance-urges-conservatives-keep-faith-facing-boos-phoenix-speech-rcna615506",
+          "published": 1797715493.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+          "published": 1797719917.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Vance heckled at Turning Point while presenting vision for bruised GOP",
+          "url": "https://www.washingtontimes.com/news/2026/dec/19/vance-heckled-turning-point-presenting-vision-bruised-gop/",
+          "published": 1797715212.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Vance confronts hecklers at Turning Point USA conference",
+          "url": "https://thehill.com/homenews/administration/6292811-vance-confronts-turning-point-usa-hecklers/",
+          "published": 1797715537.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "JD Vance Is Jeered During Speech at Conservative Conference",
+          "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
+          "published": 1797742922.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Vance Pitches Populist Message to Divided Turning Point Crowd",
+          "url": "https://www.newsmax.com/newsfront/jd-vance-turning-point-usa-2028/2026/12/19/id/1280160",
+          "published": 1797718831.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "headline": "US State Department clears way to deport Somali refugees without green cards",
+      "summary": "Secretary of State Marco Rubio has determined that thousands of Somali refugees admitted to the United States may be deported if they have not obtained permanent resident status. The State Department stated this decision allows the Department of Homeland Security to begin removal proceedings for those who do not hold green cards. Officials cited a persistent terrorist threat emanating from Somalia as the primary justification for the move. Approximately 4,400 Somali nationals are currently affected by this determination.",
+      "background": "The decision was made under the Immigration and Nationality Act after Rubio concluded that these individuals present serious adverse foreign policy consequences. While more than 150,000 Somalis have been admitted as refugees since 1991, roughly 4,400 remain without lawful permanent residency despite being eligible to apply for green cards after one year in the country. Refugee advocacy groups condemned the action, arguing that affected individuals had undergone extensive security screening before admission and faced delays in processing their applications.",
+      "common_ground": [
+        {
+          "point": "The White House and State Department stated that roughly 4,400 Somali nationals are affected by the order.",
+          "sources": [
+            "Al Jazeera",
+            "CBS News",
+            "BBC News",
+            "Breitbart"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Secretary of State Marco Rubio determined that Somali refugees without permanent residence status present serious adverse foreign policy consequences.",
+          "sources": [
+            "Al Jazeera",
+            "CBS News",
+            "ABC News",
+            "BBC News",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "Approximately 4,400 Somali nationals admitted as refugees are affected by the new deportation determination.",
+          "sources": [
+            "Al Jazeera",
+            "CBS News",
+            "Breitbart",
+            "BBC News",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "The decision allows the Department of Homeland Security to initiate removal proceedings against those who have not integrated into American society or obtained green cards.",
+          "sources": [
+            "Al Jazeera",
+            "CBS News",
+            "Breitbart",
+            "BBC News",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "Refugee advocacy groups argue that affected individuals had undergone extensive security screening before being admitted to the US.",
+          "sources": [
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that refugee advocacy groups condemned the decision, arguing that affected individuals followed the law and had undergone extensive security screening before admission. They highlighted the contradiction of deporting people who were previously vetted by the same government now seeking to remove them.",
+      "right_framing": "Right-leaning outlets stressed that the Trump administration is taking action against a category of aliens that threatens public safety and national interests, contrasting this with the Biden administration which they claimed overlooked screening and vetting concerns. They noted that Somali refugees disproportionately take federal welfare and that significant proceeds from public benefits fraud are sent to Somalia.",
+      "differences": "Right-leaning outlets emphasized the failure of previous administrations to screen properly and highlighted accusations of welfare fraud and lack of integration, while left-leaning outlets focused on the extensive prior vetting of refugees and the unfairness of deporting law-abiding individuals due to administrative delays.",
+      "spoken": "Secretary of State Marco Rubio has determined that thousands of Somali refugees admitted to the United States may be deported if they have not obtained permanent resident status. The State Department stated this decision allows the Department of Homeland Security to begin removal proceedings for those who do not hold green cards. Officials cited a persistent terrorist threat emanating from Somalia as the primary justification for the move. Approximately 4,400 Somali nationals are currently affected by this determination. The decision was made under the Immigration and Nationality Act after Rubio concluded that these individuals present serious adverse foreign policy consequences. While more than 150,000 Somalis have been admitted as refugees since 1991, roughly 4,400 remain without lawful permanent residency despite being eligible to apply for green cards after one year in the country. Refugee advocacy groups condemned the action, arguing that affected individuals had undergone extensive security screening before admission and faced delays in processing their applications. Right-leaning outlets emphasized the failure of previous administrations to screen properly and highlighted accusations of welfare fraud, while left-leaning outlets focused on the extensive prior vetting of refugees and the unfairness of deporting law-abiding individuals due to administrative delays.",
+      "coverage": {
+        "left": 6,
+        "center": 4,
+        "right": 4,
+        "total": 14,
+        "blindspot": null
+      },
+      "first_seen": 1797636671.0,
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Rubio clears way to deport Somali refugees without permanent residence",
+          "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence",
+          "published": 1797656257.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Rubio says Somalis without permanent residence can be deported",
+          "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
+          "published": 1797654578.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Rubio Clears Way to Deport 4,400 Somali Refugees Without Green Cards",
+          "url": "https://www.breitbart.com/immigration/2026/12/18/rubio-somali-refugees-deportation-green-cards/",
+          "published": 1797643948.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Rubio determines Somali refugees without permanent residence can be deported",
+          "url": "https://abcnews.com/US/wireStory/rubio-determines-somali-refugees-permanent-residence-deported-139050659",
+          "published": 1797642346.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "US says thousands of Somali refugees could be deported",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "published": 1797665243.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Trump administration moves to deport 4,400 Somali refugees",
+          "url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
+          "published": 1797663600.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
+          "published": 1797697005.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Thousands of Somalis accused of failing to \u2018integrate into American society\u2019 face removal under Rubio order",
+          "url": "https://www.foxnews.com/politics/thousands-somalis-accused-failing-integrate-american-society-face-removal-under-rubio-order",
+          "published": 1797636671.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+          "published": 1797714036.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "State Dept. Clears Way To Remove Thousands Of Somalis \u2018Who Have Not Integrated Into American Society\u2019",
+          "url": "https://dailycaller.com/2026/12/18/marco-rubio-clears-way-removal-somali-refugees-green-cards",
+          "published": 1797644625.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Trump team pushes to boot Somali refugees, citing security, lack of assimilation",
+          "url": "https://www.washingtontimes.com/news/2026/dec/19/trump-announces-major-move-deport-somali-refugees-cites-security-lack/",
+          "published": 1797693377.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Rubio: Somali refugees lacking permanent residency eligible for deportation",
+          "url": "https://thehill.com/homenews/administration/6292565-trump-ends-somali-protections/",
+          "published": 1797685537.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Map Shows Largest Somali Communities as Trump Faces Deportation Backlash",
+          "url": "https://www.newsweek.com/map-shows-largest-somali-communities-as-trump-faces-deportation-backlash-12843554",
+          "published": 1797737683.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
+          "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
+          "published": 1797653107.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "headline": "Thousands protest in Tel Aviv as clashes escalate against new Israeli government",
+      "summary": "Thousands of anti-government protesters gathered in Tel Aviv on Saturday night for the largest rally yet since Prime Minister Gadi Eisenkot took office, blocking a major highway and engaging in violent confrontations with police. Authorities reported dozens of injuries among officers and hundreds of arrests after demonstrators threw stones, set fires, and used fireworks. The unrest marks an escalation in ongoing demonstrations against Eisenkot's coalition, which relies on support from Arab lawmakers to form.",
+      "background": "The protests were called by former Prime Minister Benjamin Netanyahu, who now leads the opposition following his ouster in the October 27 election. While Netanyahu framed the demonstrations as a fight for Israel's identity and existence, security minister Yair Golan condemned attacks on Arab citizens as mob violence rather than legitimate protest. Police deployed water cannons, tear gas, and stun grenades to disperse crowds that spilled onto the Ayalon Highway, with similar unrest reported in other cities including Jerusalem.",
+      "common_ground": [
+        {
+          "point": "Thousands of protesters gathered in Tel Aviv for the largest rally against Prime Minister Gadi Eisenkot since he took office.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "Al Jazeera",
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "Breitbart"
+          ]
+        },
+        {
+          "point": "The demonstrations turned violent with protesters throwing stones, setting fires, and clashing with police.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "Al Jazeera",
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "Breitbart"
+          ]
+        },
+        {
+          "point": "Police reported dozens of officers injured and multiple arrests during the clashes.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "Al Jazeera",
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "Breitbart"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The protest occurred on Saturday night in Tel Aviv and was the largest anti-government rally since Prime Minister Gadi Eisenkot took office earlier this month.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "Al Jazeera",
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Police reported between 29 and 43 officers injured, with at least 34 people admitted to hospitals including several officers.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "Al Jazeera",
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Former Prime Minister Benjamin Netanyahu, who now leads the opposition, called for nationwide demonstrations to bring down the new government.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "Al Jazeera",
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Protesters blocked the Ayalon Highway and used water cannons, tear gas, and stun grenades were deployed by police to disperse crowds.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "Al Jazeera",
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "Breitbart"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the violence targeting Arab citizens and framed the protests as dangerous mob attacks rather than legitimate dissent, highlighting warnings from security minister Yair Golan.",
+      "right_framing": "Right-leaning outlets focused on the scale of the turnout and Netanyahu's rhetoric about fighting for Israel's identity and existence, portraying the government as illegitimate due to its reliance on Arab lawmakers.",
+      "differences": "Left-leaning sources stressed the specific danger posed to Arab citizens and condemned attacks on them as mob violence, while right-leaning sources highlighted Netanyahu's speech emphasizing a Jewish majority and the protesters' rejection of PLO flags or calls to leave the country.",
+      "spoken": "Thousands of anti-government protesters gathered in Tel Aviv on Saturday night for the largest rally yet since Prime Minister Gadi Eisenkot took office. The demonstration quickly escalated into violence as demonstrators blocked a major highway, threw stones at police, and set fires along the road. Authorities responded with water cannons, tear gas, and stun grenades to disperse the crowd, resulting in dozens of officer injuries and multiple arrests. Former Prime Minister Benjamin Netanyahu addressed the crowd via livestream, vowing to fight for his identity and existence against what he called an illegitimate government. While left-leaning outlets focused on the danger posed to Arab citizens, right-leaning sources highlighted the massive turnout and Netanyahu's rhetoric about a Jewish majority.",
+      "coverage": {
+        "left": 4,
+        "center": 2,
+        "right": 3,
+        "total": 9,
+        "blindspot": null
+      },
+      "first_seen": 1797707544.0,
+      "sources": [
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+          "published": 1797748031.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+          "published": 1797758669.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Thousands of anti-government protesters rally in Tel Aviv",
+          "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+          "published": 1797728780.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Thousands are expected in Israel's biggest protest yet since Gadi Eisenkot took office",
+          "url": "https://www.washingtontimes.com/news/2026/dec/19/thousands-expected-israels-biggest-protest-yet-since-gadi-eisenkot/",
+          "published": 1797707544.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Dozens injured at Israel\u2019s biggest protest yet against new government",
+          "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+          "published": 1797732836.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+          "url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
+          "published": 1797737400.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
+          "url": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government",
+          "published": 1797731802.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Tens of Thousands Flood Tel Aviv in Largest Protest Against Eisenkot Govt. \u2014 Netanyahu Vows to Fight \u2018Everywhere\u2019",
+          "url": "https://www.breitbart.com/politics/2026/12/19/tens-of-thousands-flood-tel-aviv-in-largest-protest-against-eisenkot-govt-netanyahu-vows-to-fight-everywhere/",
+          "published": 1797729405.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Thousands Demonstrate Against Eisenkot\u2019s Government in Israel",
+          "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+          "published": 1797756811.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "headline": "U.S. Soldier Convicted of Wire Fraud After Betting on Maduro's Capture",
+      "summary": "A federal jury in Manhattan convicted U.S. Army Special Forces soldier Gannon Ken Van Dyke of wire fraud after he placed bets on the capture of former Venezuelan leader Nicol\u00e1s Maduro. While Van Dyke was acquitted of four other charges, including the unlawful use of confidential information for personal gain, he faces up to 20 years in prison for the single conviction. Prosecutors stated that Van Dyke used his position of trust and access to sensitive government information to profit on a prediction market.",
+      "background": "Van Dyke, 38, was part of the planning and execution team for the January raid that removed Maduro from power in Caracas. He placed over $30,000 in bets between late December and early January, profiting more than $400,000 after the mission succeeded. His attorney argued he used publicly available reporting rather than classified details, while prosecutors maintained he misappropriated non-public data. Sentencing is scheduled for June 25.",
+      "common_ground": [
+        {
+          "point": "Van Dyke was convicted of wire fraud but acquitted of four other charges related to insider trading and confidential information.",
+          "sources": [
+            "NBC News",
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "NPR",
+            "The Hill"
+          ]
+        },
+        {
+          "point": "Van Dyke made over $400,000 in profits from bets on Polymarket regarding Maduro's ouster.",
+          "sources": [
+            "NBC News",
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "NPR",
+            "The Hill"
+          ]
+        },
+        {
+          "point": "Van Dyke was a U.S. Army Special Forces soldier involved in the planning and execution of the raid.",
+          "sources": [
+            "NBC News",
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "NPR",
+            "The Hill"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "A Manhattan federal jury found Gannon Ken Van Dyke guilty of one count of wire fraud.",
+          "sources": [
+            "NBC News",
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "NPR",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "Van Dyke was acquitted of charges including unlawful use of confidential information for personal gain and theft of non-public government information.",
+          "sources": [
+            "NBC News",
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "NPR",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "Van Dyke placed bets totaling over $30,000 between December 27 and January 2 on the prediction market Polymarket.",
+          "sources": [
+            "Deutsche Welle",
+            "Breitbart",
+            "NPR"
+          ]
+        },
+        {
+          "fact": "Van Dyke is scheduled to be sentenced on June 25 and faces up to 20 years in prison.",
+          "sources": [
+            "NBC News",
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "Breitbart"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that this is the first criminal case brought by the federal government specifically regarding prediction market betting and noted the broader context of Congress seeking to restrict such usage among officials.",
+      "right_framing": "Right-leaning outlets focused heavily on the principle that exploiting classified information undermines market integrity and highlighted the specific statement from Deputy U.S. Attorney Sean S. Buckley regarding the level playing field.",
+      "differences": "Left-leaning sources provided context about legislative efforts to ban lawmakers from betting, while right-leaning sources included a headline referencing a separate Senate quiet ban on legislators betting on prediction markets.",
+      "spoken": "A federal jury in Manhattan has convicted a U.S. Army Special Forces soldier of wire fraud after he placed bets on the capture of former Venezuelan leader Nicol\u00e1s Maduro. Gannon Ken Van Dyke, who was part of the planning team for the January raid, made more than $400,000 in profits from wagers on the prediction market Polymarket. While prosecutors argued he used secret government information to place these bets, the jury acquitted him of four other charges including the unlawful use of confidential information. His attorney stated that the jury agreed with his defense and expressed gratitude for his 18 years of military service. Van Dyke now faces sentencing on June 25, where he could receive up to 20 years in prison for the single wire fraud conviction. This case has drawn attention across the political spectrum, with left-leaning outlets noting it as a precedent for future legislation and right-leaning outlets emphasizing the threat to market integrity.",
+      "coverage": {
+        "left": 4,
+        "center": 3,
+        "right": 2,
+        "total": 9,
+        "blindspot": null
+      },
+      "first_seen": 1797633807.0,
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Soldier who bet on Maduro\u2019s capture is found guilty of wire fraud, acquitted of other charges",
+          "url": "https://www.nbcnews.com/news/us-news/soldier-bet-maduros-capture-found-guilty-wire-fraud-acquitted-charges-rcna615171",
+          "published": 1797633807.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "US soldier convicted of wire fraud after winning $400K on Polymarket bets on Maduro's ouster",
+          "url": "https://www.foxnews.com/us/us-soldier-convicted-wire-fraud-winning-400k-polymarket-bets-maduros-ouster",
+          "published": 1797645691.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Soldier Who Placed Polymarket Wagers on Capture of Nicolas Maduro Found Guilty of Wire Fraud",
+          "url": "https://www.breitbart.com/crime/2026/12/19/soldier-who-placed-polymarket-wagers-on-capture-of-nicolas-maduro-found-guilty-of-wire-fraud/",
+          "published": 1797699425.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "U.S. soldier who bet on Maduro's capture convicted of wire fraud",
+          "url": "https://www.cbsnews.com/news/gannon-ken-van-dyke-maduro-polymarket-wire-fraud/",
+          "published": 1797638008.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+          "published": 1797639159.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "US soldier convicted of fraud for Polymarket bets on Maduro's capture",
+          "url": "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf",
+          "published": 1797645240.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "US soldier who bet $400K on Maduro\u2019s capture found guilty of wire fraud",
+          "url": "https://thehill.com/regulation/court-battles/6292398-soldier-guilty-maduro-bet/",
+          "published": 1797643832.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+          "published": 1797727121.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Soldier Who Bet on Maduro Is Guilty of Wire Fraud, but Acquitted of Most Charges",
+          "url": "https://www.nytimes.com/2026/12/18/nyregion/nicolas-maduro-polymarket-bet-soldier.html",
+          "published": 1797644060.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "headline": "US Military Strike Leaves Three Survivors After Killing Four in Drug Boat Campaign",
+      "summary": "The US military conducted a kinetic strike on a low-profile vessel in the eastern Pacific Ocean, resulting in three survivors who were rescued by the Coast Guard. This event occurred alongside a separate attack in the Caribbean Sea that killed four individuals. Both incidents are part of a broader campaign launched by the Trump administration targeting alleged drug traffickers since September 2025.",
+      "background": "US Southern Command stated that confirmed intelligence revealed the Pacific vessel's active involvement in narco-trafficking along established routes. The survivors were located by the commercial ship Polar Chile and transferred to the Coast Guard Cutter Spencer for coordination with Colombian authorities regarding their repatriation. While US officials label the targets as 'narco-terrorists,' a Colombian official noted the attack occurred in international waters without confirming the nationalities of those involved.",
+      "common_ground": [
+        {
+          "point": "The US military executed a strike on a vessel in the eastern Pacific Ocean that left three survivors.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "Washington Times",
+            "Al Jazeera",
+            "The Hill",
+            "Washington Examiner",
+            "Fox News",
+            "Newsmax"
+          ]
+        },
+        {
+          "point": "A separate US strike in the Caribbean Sea resulted in four deaths.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "Washington Times",
+            "Fox News"
+          ]
+        },
+        {
+          "point": "The campaign against alleged drug traffickers began in September 2025 under the Trump administration.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "Washington Times",
+            "Newsmax"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Three people survived a US military strike on a vessel in the eastern Pacific Ocean.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "Washington Times",
+            "The Hill",
+            "Washington Examiner",
+            "Fox News",
+            "Newsmax"
+          ]
+        },
+        {
+          "fact": "Four people were killed in a separate US strike on a boat in the Caribbean Sea.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "Washington Times",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "The commercial vessel Polar Chile located and rescued the three survivors from the Pacific attack.",
+          "sources": [
+            "The Guardian",
+            "Washington Times",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "The survivors were transferred to the Coast Guard Cutter Spencer for coordination with Colombia.",
+          "sources": [
+            "The Guardian",
+            "Washington Times",
+            "Fox News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets such as The Guardian and Al Jazeera focused on the death toll, noting that at least 257 people have been killed in these strikes since September 2025. They reported the incident without using the specific term 'narco-terrorists' which was used by Southern Command.",
+      "right_framing": "Right-leaning outlets like Fox News and Newsmax emphasized the survival of three individuals labeled explicitly as 'narco-terrorists' by US officials. They highlighted the administration's ongoing campaign against drug traffickers in Latin America.",
+      "differences": "Left-leaning sources reported the total death toll across multiple strikes, while right-leaning sources focused more heavily on the specific label applied to the survivors and the details of the rescue operation.",
+      "spoken": "The US military has announced that a strike on a suspected drug-smuggling vessel in the eastern Pacific Ocean left three people alive. This comes after a separate attack in the Caribbean Sea where four individuals were killed. Both incidents are part of a broader campaign by the Trump administration targeting alleged narco-traffickers that began in September 2025. US Southern Command stated that confirmed intelligence showed the vessel was operating along established trafficking routes. The three survivors from the Pacific strike were located by the commercial ship Polar Chile and transferred to the Coast Guard Cutter Spencer. They are currently being coordinated with Colombian authorities for repatriation. While US officials refer to the targets as narco-terrorists, a Colombian official noted the attack occurred in international waters without confirming nationalities. Different news outlets have framed the story differently, with some focusing on the death toll and others highlighting the survival of the three individuals.",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 4,
+        "total": 8,
+        "blindspot": null
+      },
+      "first_seen": 1797708374.0,
+      "sources": [
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "3 people survive U.S. military strike on alleged drug-smuggling vessel in eastern Pacific",
+          "url": "https://www.washingtontimes.com/news/2026/dec/19/3-people-survive-us-military-strike-accused-drug-smuggling-vessel/",
+          "published": 1797714364.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+          "published": 1797720425.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
+          "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/",
+          "published": 1797708374.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Three survive US strikes on alleged drug-smuggling boat near Colombia",
+          "url": "https://www.washingtonexaminer.com/news/world/4840785/three-survive-strikes-alleged-drug-smuggling-boat-colombia/",
+          "published": 1797726437.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Three 'narco-terrorists' survive US military strike on suspected drug boat in rare rescue",
+          "url": "https://www.foxnews.com/us/three-narco-terrorists-survive-us-military-strike-suspected-drug-boat-rare-rescue",
+          "published": 1797727743.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "3 Survive US Strike on Alleged Drug-Smuggling Vessel",
+          "url": "https://www.newsmax.com/newsfront/boat-strike-survivors-drugs-pacific-ocean/2026/12/19/id/1280156",
+          "published": 1797715987.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "3 survive US military drug boat strike; transferred to Coast Guard ship",
+          "url": "https://thehill.com/policy/defense/6292825-southcom-drug-boat-strike-three-rescued/",
+          "published": 1797717449.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "US strike on alleged drug boat in Caribbean kills four",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four",
+          "published": 1797741153.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "headline": "US State Department advances $7bn arms sale to Israel amid congressional opposition",
+      "summary": "The Trump administration moved forward with a notification to Congress regarding nearly $7 billion in proposed offensive weapons sales to Israel, despite objections from senior Democratic lawmakers. The State Department formally notified legislators of the transfers, which include heavy bombs and equipment for airstrikes, while bypassing specific congressional approval processes for other nations involved in the broader package. Senator Jeanne Shaheen condemned the decision as premature and a disregard for her concerns, arguing that waiting until the end of the session undermines transparency. The administration stated that these sales provide important self-defense capabilities for key security partners.",
+      "background": "The notification covers 13 arms sales cases totaling $7.775 billion across four countries: Israel, the United Arab Emirates, El Salvador, and Georgia. While the State Department spokesperson claimed the sales were fully consulted with Congress, Senator Shaheen stated she had placed longstanding holds on the specific transfers to Israel. The timing coincides with lawmakers preparing to adjourn for the holiday season and ahead of a scheduled meeting between President Trump and Israeli Prime Minister Gadi Eisenkot in Florida.",
+      "common_ground": [
+        {
+          "point": "The Trump administration is moving forward with a weapons sale package valued at approximately $7 billion that includes Israel.",
+          "sources": [
+            "The Guardian",
+            "Washington Examiner",
+            "Al Jazeera",
+            "Newsmax",
+            "New York Times"
+          ]
+        },
+        {
+          "point": "Senior Democratic lawmakers, including Senator Jeanne Shaheen and Representative Gregory Meeks, have publicly criticized the move as bypassing or ignoring congressional concerns.",
+          "sources": [
+            "The Guardian",
+            "Al Jazeera",
+            "BBC News",
+            "Newsmax",
+            "New York Times"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The State Department notified Congress of 13 arms sales cases totaling $7.775 billion across four countries.",
+          "sources": [
+            "The Guardian",
+            "Washington Examiner",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "The portion allocated to Israel includes tens of thousands of heavy bombs and equipment used in airstrikes.",
+          "sources": [
+            "The Guardian",
+            "Washington Examiner",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "Senator Jeanne Shaheen condemned the decision, stating she had placed longstanding holds on the sales to Israel.",
+          "sources": [
+            "The Guardian",
+            "The Hill",
+            "Al Jazeera",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "President Trump is scheduled to meet with Israeli Prime Minister Gadi Eisenkot in Florida next week.",
+          "sources": [
+            "The Guardian",
+            "Al Jazeera"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets such as The Guardian, Al Jazeera, and the New York Times emphasized that the administration is bypassing or disregarding congressional objections and transparency protocols. They highlighted Senator Shaheen's specific concerns about offensive weapons being sent just before Congress adjourns for the holidays.",
+      "right_framing": "Right-leaning outlets like Newsmax reported the move as a straightforward action by the Trump administration to advance nearly $7 billion in arms, noting opposition from Democrats without framing it as a procedural bypass of authority.",
+      "differences": "Left-leaning sources focused heavily on the procedural irregularity of ignoring congressional holds and the timing relative to the end of the session, whereas right-leaning sources treated the notification as a standard executive action with less emphasis on the specific objections raised by individual lawmakers.",
+      "spoken": "The Trump administration has moved forward with a plan to send nearly seven billion dollars in offensive weapons to Israel, despite facing opposition from senior Democratic lawmakers. The State Department formally notified Congress of thirteen arms sales cases totaling about $7.8 billion across four countries, including Israel, the United Arab Emirates, El Salvador, and Georgia. Senator Jeanne Shaheen, the ranking Democrat on the Senate Foreign Relations Committee, condemned the decision, stating that she had placed longstanding holds on the sales to Israel and called the move premature. She argued that waiting until the end of the congressional session to push through these deals undermines transparency and ignores her concerns. The administration responded by saying the sales provide important self-defense capabilities for key security partners. This notification comes just days before President Trump is expected to meet with Israeli Prime Minister Gadi Eisenkot in Florida. While some outlets frame this as a clear disregard for congressional authority, others report it simply as an advance of proposed sales that Congress has been notified about.",
+      "coverage": {
+        "left": 3,
+        "center": 2,
+        "right": 2,
+        "total": 7,
+        "blindspot": null
+      },
+      "first_seen": 1797641930.0,
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+          "published": 1797695716.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "State Department sidesteps congressional approval with $7 billion weapons sale to Israel: Report",
+          "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4840422/state-department-sidesteps-congress-approval-weapons-sale-israel/",
+          "published": 1797654068.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "White House accused of \u2018bypassing Congress\u2019 in $6bn arms sale to Israel",
+          "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel",
+          "published": 1797666597.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Trump Administration Moves to Send Israel $7 Billion in Arms",
+          "url": "https://www.newsmax.com/newsfront/israel-arms-sales-state-department-documents/2026/12/19/id/1280139",
+          "published": 1797691871.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Shaheen condemns State Department\u2019s over $6 billion weapons sale to Israel",
+          "url": "https://thehill.com/homenews/senate/6292644-shaheen-criticizes-israel-weapons-sales/",
+          "published": 1797695156.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+          "published": 1797707558.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
+          "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
+          "published": 1797641930.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "headline": "Trump threatens US troop withdrawal from South Korea over trade and defense costs",
+      "summary": "President Donald Trump warned South Korean President Lee Jae-myung that American troops could be withdrawn from the peninsula unless Seoul reduces the US trade deficit and increases its share of military expenses. The remarks were made during a meeting at Mar-a-Lago, where Trump cited a $90 billion trade imbalance and described the current arrangement as providing free security to South Korea. While both leaders expressed a desire to reach an agreement, Trump emphasized that failing to do so would force the US to leave.",
+      "background": "Trump stated he expects to meet North Korean leader Kim Jong-un sometime in 2027, though no venue or date has been set. During the meeting, South Korean President Lee indicated his country is moving defense spending toward a target of 3.5% of its gross domestic product. Reports note a discrepancy between Trump's claim of 45,000 US troops and congressional figures showing approximately 28,500 stationed in South Korea. Additionally, discussions took place regarding the potential lifting of an exit ban on former US Ambassador Morse Tan, who is currently on trial in Seoul.",
+      "common_ground": [
+        {
+          "point": "Trump threatened to withdraw US troops from South Korea unless trade and defense costs are addressed.",
+          "sources": [
+            "The Guardian",
+            "Fox News",
+            "Deutsche Welle",
+            "Breitbart",
+            "Al Jazeera",
+            "New York Times"
+          ]
+        },
+        {
+          "point": "Trump stated he plans to meet North Korean leader Kim Jong-un in 2027.",
+          "sources": [
+            "Deutsche Welle",
+            "Breitbart",
+            "New York Times"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Trump cited a $90 billion US trade deficit with South Korea as a reason for his threats.",
+          "sources": [
+            "Fox News",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "South Korean President Lee Jae-myung stated the country is increasing defense spending toward 3.5% of GDP.",
+          "sources": [
+            "The Guardian",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Trump claimed there are 45,000 US troops in South Korea, while congressional summaries indicate roughly 28,500.",
+          "sources": [
+            "Fox News",
+            "Breitbart",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "Former US Ambassador Morse Tan is on trial in Seoul for defamation and faces an exit ban.",
+          "sources": [
+            "Washington Times"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the context of the threat, noting that Congress has placed restrictions on reducing troop levels and highlighting the long-standing nature of US military presence since the 1950s.",
+      "right_framing": "Right-leaning outlets focused heavily on Trump's specific numbers regarding troop counts and his characterization of the alliance as providing free security to South Korea.",
+      "differences": "Left-leaning sources included details about congressional restrictions on troop reductions and the historical timeline of the military presence, while right-leaning sources highlighted the specific discrepancy in troop numbers cited by Trump versus official records.",
+      "spoken": "President Donald Trump has threatened to pull American troops out of South Korea unless Seoul agrees to reduce the trade deficit with the United States and pays more for its own defense. During a meeting at his Mar-a-Lago estate, Trump told President Lee Jae-myung that he cannot do business with a country running massive deficits while receiving free military protection. He stated that if an agreement is not reached, the US will have to leave, though he also expressed hope that both sides can work something out. Trump mentioned plans to meet North Korean leader Kim Jong-un sometime in 2027, describing his relationship with the dictator as very good. While South Korea has agreed to raise defense spending toward 3.5% of its GDP, there is a notable difference in reported troop numbers, with Trump citing 45,000 while official figures show around 28,500. Left-leaning outlets noted that Congress has restrictions on reducing troop levels, whereas right-leaning coverage focused on the cost to the US and the specific troop count claimed by the president.",
+      "coverage": {
+        "left": 4,
+        "center": 0,
+        "right": 3,
+        "total": 7,
+        "blindspot": null
+      },
+      "first_seen": 1797643027.0,
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+          "published": 1797643027.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+          "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
+          "published": 1797672120.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
+          "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
+          "published": 1797656190.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+          "published": 1797670502.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Trump Says Summit with North Korean Dictator Kim Jong-un Set for 2027",
+          "url": "https://www.breitbart.com/politics/2026/12/18/trump-kim-jong-un-summit-2027/",
+          "published": 1797649790.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Rubio says U.S. will raise Morse Tan exit ban with South Korean president",
+          "url": "https://www.washingtontimes.com/news/2026/dec/19/rubio-says-us-raise-morse-tan-exit-ban-south-korean-president/",
+          "published": 1797692953.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Trump Says He Plans to Meet North Korea\u2019s Kim Jong-un \u2018Sometime Next Year\u2019",
+          "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html",
+          "published": 1797644926.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "headline": "Luigi Mangione sentenced to 35 years for killing UnitedHealthcare CEO",
+      "summary": "Federal judge Margaret Garnett sentenced Luigi Mangione to 35 years in prison for stalking and killing UnitedHealthcare CEO Brian Thompson. The sentence falls between the life term requested by prosecutors and the 25-year maximum sought by defense attorneys who cited Mangione's chronic pain. During the hearing, Mangione admitted to the crime while his family expressed deep disappointment over the ruling.",
+      "background": "Mangione pleaded guilty in August to two federal stalking charges related to the December 2024 shooting that occurred on a Manhattan sidewalk. While prosecutors argued the act constituted terrorism, defense lawyers emphasized his deteriorating mental health and physical suffering. The federal sentence will run concurrently with any state prison time he faces after a murder trial scheduled for early next year.",
+      "common_ground": [
+        {
+          "point": "Mangione was sentenced to 35 years in federal prison by Judge Margaret Garnett.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "Breitbart",
+            "The Guardian",
+            "BBC News",
+            "New York Times",
+            "NBC News"
+          ]
+        },
+        {
+          "point": "Mangione admitted to stalking and killing Brian Thompson in December 2024.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "Breitbart",
+            "The Guardian",
+            "BBC News",
+            "NBC News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Luigi Mangione was sentenced to 35 years and five months in federal prison.",
+          "sources": [
+            "CBS News",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Mangione pleaded guilty to two federal counts of stalking resulting in death in August.",
+          "sources": [
+            "ABC News",
+            "The Guardian",
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "A state murder trial against Mangione is scheduled to begin in February.",
+          "sources": [
+            "New York Times",
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "Judge Margaret Garnett described the crime as horrific but noted it was aberrant conduct for the defendant.",
+          "sources": [
+            "ABC News",
+            "The Guardian",
+            "BBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the emotional testimony from Thompson's family and highlighted Mangione's admission of an 'evil line of reasoning' regarding healthcare costs. They focused on the tragedy of the loss and the disappointment of the widow.",
+      "right_framing": "Right-leaning outlets stressed the ideological nature of the killing, noting that supporters outside the courthouse hailed Mangione as a hero while his family was harassed by strangers.",
+      "differences": "Right-leaning coverage highlighted the public's reaction where some hailed the killer as a hero and noted the family's harassment, whereas left-leaning coverage focused more on the victim impact statements and the judge's description of the crime as aberrant conduct.",
+      "spoken": "A Manhattan federal judge has sentenced Luigi Mangione to 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson. The ruling comes after Mangione pleaded guilty to two federal stalking charges in August, admitting he shot Thompson on a sidewalk in December 2024. Prosecutors had asked for a life sentence, arguing the act amounted to terrorism, while defense attorneys requested 25 years citing Mangione's chronic pain and mental health struggles. Judge Margaret Garnett ultimately chose a middle ground, describing the crime as horrific but noting it was aberrant conduct for this specific defendant. During the hearing, Mangione admitted his actions were driven by an 'evil line of reasoning' regarding the power of the healthcare industry. Thompson's family expressed deep disappointment with the sentence, while outside the courthouse, some supporters greeted Mangione as a hero. This federal sentence will run concurrently with any time he serves in state court after a murder trial scheduled for early next year.",
+      "coverage": {
+        "left": 4,
+        "center": 2,
+        "right": 1,
+        "total": 7,
+        "blindspot": "right"
+      },
+      "first_seen": 1797635654.0,
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Luigi Mangione sentenced to 35 years in UnitedHealthcare CEO killing",
+          "url": "https://www.cbsnews.com/news/luigi-mangione-sentencing-federal-trial-unitedhealthcare-brian-thompson-murder/",
+          "published": 1797654162.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Luigi Mangione sentenced to 35 years for killing of UnitedHealthcare CEO",
+          "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090",
+          "published": 1797637055.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+          "published": 1797638094.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Luigi Mangione Gets 35 Years, 5 Months for UnitedHealthcare CEO Killing",
+          "url": "https://www.breitbart.com/crime/2026/12/18/luigi-mangione-gets-35-years-5-months-for-unitedhealthcare-ceo-killing/",
+          "published": 1797635654.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Luigi Mangione\u2019s sentencing marks end of two-year saga that shocked America",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
+          "published": 1797638756.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO",
+          "url": "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html",
+          "published": 1797645434.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Luigi Mangione went off script in court and said \u2018evil line of reasoning\u2019 led him to kill insurance exec",
+          "url": "https://www.nbcnews.com/news/us-news/luigi-mangione-went-script-court-said-evil-line-reasoning-led-kill-ins-rcna615432",
+          "published": 1797637469.0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "headline": "Senate approves college sports overhaul and sends bill to President Trump",
+      "summary": "The US Senate voted 71-27 to pass the Protect College Sports Act, a landmark legislation designed to regulate compensation and transfers in college athletics. The measure establishes national rules governing athlete pay and limits on roster composition before being sent to President Donald Trump for his signature. This vote concludes a final scramble by lawmakers to finalize the bill before the holiday recess.",
+      "background": "The legislation is the result of a years-long bipartisan effort led by Sen. Ted Cruz and Sen. Maria Cantwell that gained urgency following a 2025 legal settlement permitting direct athlete payments. Recent House amendments capped international roster spots at 20% and restricted coach buyouts to save the package from collapse. Trump has publicly supported the bill, with Sen. Eric Schmitt noting he had just spoken with the president regarding the vote.",
+      "common_ground": [
+        {
+          "point": "The Senate passed the Protect College Sports Act by a vote of 71-27.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "New York Post",
+            "The Guardian",
+            "The Hill"
+          ]
+        },
+        {
+          "point": "President Trump supports the legislation and will receive it for signature.",
+          "sources": [
+            "NPR",
+            "New York Post",
+            "The Guardian"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The Senate voted 71-27 to approve the Protect College Sports Act early Sunday morning.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "The Guardian",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "Sen. Ted Cruz and Sen. Maria Cantwell led the bipartisan effort behind the legislation.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "The Guardian"
+          ]
+        },
+        {
+          "fact": "The bill caps international athletes on a team's official roster at 20%.",
+          "sources": [
+            "CBS News",
+            "The Guardian",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "The legislation limits coach contract buyouts to less than one year of average annual base salary.",
+          "sources": [
+            "New York Post",
+            "The Guardian"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets described the vote as a 'landmark intervention' and emphasized that the bill seeks to stem chaos in college sports while building on a 2025 legal settlement.",
+      "right_framing": "Right-leaning outlets focused on how the bill would limit athletes' bargaining power, restrict their ability to switch schools, and cap payments via name, image, and likeness agreements.",
+      "differences": "Left-leaning sources highlighted the bipartisan nature of the effort and its role in regulating an unregulated industry, while right-leaning sources stressed the restrictions on athlete eligibility and compensation mechanisms that would reduce player leverage.",
+      "spoken": "The US Senate has voted to approve a major overhaul of college sports, sending the legislation to President Donald Trump for his signature. The vote took place early Sunday morning with a final tally of 71-27 in favor of the Protect College Sports Act. This measure establishes national rules governing how colleges compensate athletes and restricts their ability to transfer between schools. Lawmakers pushed hard to finalize the bill before leaving Washington for the holidays, with Sen. Ted Cruz calling it a huge victory for student athletes. The legislation includes specific limits on international roster spots and coach buyouts that were added by the House to secure passage. President Trump has backed the effort, and the bill now heads to his desk. While most outlets agree on the vote count and the bill's main goals, some emphasize the regulatory benefits while others focus on the restrictions placed on player mobility.",
+      "coverage": {
+        "left": 3,
+        "center": 2,
+        "right": 1,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1797749294.0,
+      "sources": [
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+          "published": 1797755230.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "US Senate sends landmark college sports overhaul to Trump\u2019s desk",
+          "url": "https://www.theguardian.com/sport/2026/dec/20/us-senate-protect-college-sports-act-international-athletes-ncaa",
+          "published": 1797750531.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Congress approves sweeping overhaul of college sports",
+          "url": "https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/",
+          "published": 1797758524.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "US Senate sends college sports overhaul to Trump",
+          "url": "https://nypost.com/2026/12/20/us-news/us-senate-sends-college-sports-overhaul-to-trump/",
+          "published": 1797752804.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Senate passes landmark college sports bill, sending it to Trump",
+          "url": "https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/",
+          "published": 1797749294.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Congress Gives Final Approval to Landmark College Sports Bill",
+          "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
+          "published": 1797749502.0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "headline": "Melania Trump demands apology from Rep. Massie over unsubstantiated Epstein file claims",
+      "summary": "First Lady Melania Trump demanded an apology from Republican Representative Thomas Massie after he suggested without evidence that unreleased Jeffrey Epstein files contain embarrassing information about her. In a post on X, she labeled his accusations as lies and challenged him to quote a specific passage proving his point. This exchange occurred shortly after Congress overrode President Trump's veto of a bill requiring the release of additional documents related to the late financier.",
+      "background": "Massie made these comments during an interview with conservative podcaster Theo Von, where he speculated that the files might reveal something embarrassing about Melania Trump and hinted she may have worked for people connected to Epstein. He offered no evidence to support his claims when pressed by the host. The controversy arises after both chambers of Congress voted to override President Trump's veto of the Epstein Files Transparency Act II on Thursday.",
+      "common_ground": [
+        {
+          "point": "Melania Trump demanded an apology from Rep. Thomas Massie regarding his comments about the Epstein files.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Fox News",
+            "The Hill",
+            "Breitbart",
+            "Newsmax"
+          ]
+        },
+        {
+          "point": "Rep. Massie made unsubstantiated claims that the files contain embarrassing information about Melania Trump during a podcast interview.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Fox News",
+            "The Hill",
+            "Breitbart",
+            "Newsmax"
+          ]
+        },
+        {
+          "point": "Congress overrode President Trump's veto of the Epstein Files Transparency Act II before the public dispute occurred.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Fox News",
+            "The Hill",
+            "Breitbart",
+            "Newsmax"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Melania Trump posted on X demanding Massie apologize and correct the record regarding his claims.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Fox News",
+            "The Hill",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Rep. Thomas Massie speculated that the files contain embarrassing information about Melania Trump without providing evidence.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Fox News",
+            "The Hill",
+            "Breitbart",
+            "Newsmax"
+          ]
+        },
+        {
+          "fact": "Massie suggested during the interview that Melania Trump might have worked for people connected to Epstein.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Fox News",
+            "The Hill",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Both chambers of Congress voted to override President Trump's veto of the Epstein Files Transparency Act II on Thursday.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Fox News",
+            "The Hill",
+            "Breitbart"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets like Deutsche Welle and BBC News reported the incident as a direct confrontation where the First Lady accused the lawmaker of spreading baseless lies and using her as a pawn in a political game.",
+      "right_framing": "Right-leaning outlets such as Fox News, Breitbart, and Newsmax emphasized Melania Trump's demand for an apology and highlighted Massie's lack of evidence while noting his status as an outgoing congressman who lost a primary.",
+      "differences": "There are no significant differences in the core reporting of the event across the provided articles, though right-leaning outlets added context about Massie losing a primary election.",
+      "spoken": "First Lady Melania Trump has demanded an apology from Republican Representative Thomas Massie after he made unsubstantiated claims about the contents of Jeffrey Epstein files. During a recent podcast interview with Theo Von, Massie suggested that the unreleased documents might contain embarrassing information about the First Lady without offering any proof. In response, Melania Trump took to social media platform X to call his accusations lies and challenged him to quote a single passage from the millions of available pages to support his theory. She further accused him of using her as a pawn in what she described as a sophomoric political game. This public dispute unfolded shortly after Congress overrode President Donald Trump's veto of a bill designed to force the release of more files related to Epstein. While left-leaning outlets focused on the direct confrontation and the First Lady's defense, right-leaning coverage highlighted Massie's lack of evidence and his recent electoral losses.",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 3,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1797708673.0,
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Melania demands apology after Massie suggests 'there's something really embarrassing' to her in Epstein files",
+          "url": "https://www.foxnews.com/politics/melania-demands-apology-massie-suggests-something-really-embarrassing-epstein-files",
+          "published": 1797708673.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+          "published": 1797712697.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Melania Trump to Massie: 'Quote a Single Passage' or Apologize for 'Lies'",
+          "url": "https://www.breitbart.com/politics/2026/12/19/melania-trump-to-massie-quote-a-single-passage-or-apologize-for-lies/",
+          "published": 1797721643.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
+          "url": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf",
+          "published": 1797726360.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Melania Trump Accuses Massie of 'Baseless Lies' About Epstein Files",
+          "url": "https://www.newsmax.com/newsfront/melania-trump-massie/2026/12/20/id/1280165",
+          "published": 1797756857.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Melania Trump fires back at Massie over Epstein files insinuation",
+          "url": "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/",
+          "published": 1797726853.0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "headline": "Major storm system threatens holiday travel across eastern United States",
+      "summary": "A large storm system is forecast to impact travel across the central and eastern United States during the busy Christmas week. Meteorologists warn of snow, heavy rain, severe thunderstorms, and strong winds that could cause significant delays and cancellations for millions of travelers. The National Weather Service advises monitoring conditions as the storm moves from the Plains toward the East Coast through Wednesday.",
+      "background": "Transportation Secretary Sean Duffy projected this holiday period to be the highest in two decades, with the Transportation Security Administration expecting to screen over 18 million people. While air travel peaks on Wednesday with nearly 50,000 flights, road travel is also expected to face disruptions as snow affects the Midwest and rain impacts the South and East. Uncertainty remains regarding the exact timing and magnitude of precipitation in different regions.",
+      "common_ground": [
+        {
+          "point": "A massive storm system is expected to disrupt travel across the central and eastern United States during the Christmas holiday period.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Washington Times",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "point": "Forecasters warn of snow, heavy rain, severe thunderstorms, and strong winds that could cause delays and cancellations.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Washington Times",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "point": "The storm is projected to move from the central Plains toward the East Coast, affecting travel primarily between Tuesday and Wednesday.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Washington Times",
+            "Al Jazeera"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Transportation Secretary Sean Duffy projected holiday travel to be the highest seen in 20 years.",
+          "sources": [
+            "NPR"
+          ]
+        },
+        {
+          "fact": "Air travel is expected to peak on Wednesday with nearly 50,000 flights according to the Federal Aviation Administration.",
+          "sources": [
+            "NPR",
+            "Washington Times"
+          ]
+        },
+        {
+          "fact": "More than 121 million people are likely to travel by road during this holiday period.",
+          "sources": [
+            "NPR",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "A winter storm warning was already in place for more than 1.2 million Americans in the West on Saturday.",
+          "sources": [
+            "Al Jazeera"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the scale of the disruption, noting that millions could be affected and highlighting specific risks like severe thunderstorms and flooding along the East Coast.",
+      "right_framing": "Right-leaning outlets focused on the uncertainty regarding the storm's timing and magnitude while warning travelers to expect delays and cancellations across the eastern half of the country.",
+      "differences": "Left-leaning sources provided more specific details on weather phenomena like tornadoes and king tides, whereas right-leaning coverage emphasized the general difficulty of travel days without detailing specific regional hazards beyond wind and rain.",
+      "spoken": "A major storm system is forecast to hit the central and eastern United States during the busy Christmas week, threatening holiday travel plans for millions. Meteorologists warn that snow, heavy rain, severe thunderstorms, and strong winds could cause significant delays and flight cancellations as the weather moves from the Plains toward the East Coast. Transportation Secretary Sean Duffy noted this period represents the highest travel volume in two decades, with air traffic peaking on Wednesday at nearly 50,000 flights. While some reports highlight specific risks like tornadoes in the South or flooding along the East Coast, others focus more broadly on the uncertainty of the storm's exact path and intensity. Travelers are being advised to pack patience and monitor updates from airlines and weather services as conditions evolve through Wednesday.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 2,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1797706316.0,
+      "sources": [
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
+          "url": "https://www.washingtontimes.com/news/2026/dec/19/massive-storm-threatens-travel-ahead-christmas-holiday-across-eastern/",
+          "published": 1797706316.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Potential cross-country storm threatens holiday travel ahead of Christmas",
+          "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+          "published": 1797717038.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+          "published": 1797719502.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Huge storm threatening Christmas travels in US East Coast: What to know",
+          "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know",
+          "published": 1797761109.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Massive Storm Threatens Christmas Travel Across Eastern US",
+          "url": "https://www.newsmax.com/newsfront/weather-snow-rain/2026/12/19/id/1280159",
+          "published": 1797716964.0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "headline": "Serbia seeks international help to investigate deadly factory explosion",
+      "summary": "Serbia is seeking international assistance to investigate a series of explosions at a TNT factory that killed at least 16 people and injured more than 1,700. Acting President Aleksandar Cupic announced the decision after a meeting of the country's top security body, stating that authorities have not ruled out sabotage. Prosecutors for organized crime entered the charred site of the Prva Iskra plant on Thursday to begin their inquiry.",
+      "background": "The blasts occurred at the Prva Iskra factory, a rare producer of TNT in Europe, and devastated the nearby town of Bari\u010d, displacing approximately 6,000 residents. While Serbian officials emphasize the need for an internationalized investigation to ensure citizens trust the findings, U.S. intelligence reportedly suspects Russian involvement. A Russian spokeswoman expressed outrage at suggestions linking Moscow to the attack.",
+      "common_ground": [
+        {
+          "point": "The explosion killed at least 16 people and injured more than 1,700 others.",
+          "sources": [
+            "New York Times",
+            "CBS News",
+            "Washington Times",
+            "BBC News",
+            "The Hill"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The disaster occurred at the Prva Iskra plant, one of Europe's largest TNT producers.",
+          "sources": [
+            "New York Times",
+            "CBS News",
+            "Washington Times",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "A magnitude 2.8 tremor was felt miles away from the factory site.",
+          "sources": [
+            "CBS News",
+            "Washington Times",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Prosecutors for organized crime entered the destroyed site on Thursday for the first time.",
+          "sources": [
+            "CBS News",
+            "Washington Times",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "U.S. intelligence reportedly believes Russia was behind the explosions.",
+          "sources": [
+            "New York Times",
+            "The Hill",
+            "BBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets reported that U.S. officials suspect Russian operatives are to blame, framing the story around American intelligence assessments and attributing the cause to foreign actors.",
+      "right_framing": "Right-leaning outlets focused on Serbia's decision to internationalize the probe and noted that a Russian spokeswoman expressed outrage at suggestions of a connection to Moscow.",
+      "differences": "Left-leaning sources emphasized the specific accusation from U.S. intelligence regarding Russian involvement, while right-leaning sources highlighted the Serbian government's reaction to those accusations without detailing the intelligence claims themselves.",
+      "spoken": "Serbia has announced it is seeking international help to investigate a deadly series of explosions at an explosives factory near Belgrade. The blasts at the Prva Iskra plant killed at least 16 people and injured more than 1,700 others last week. Acting President Aleksandar Cupic told reporters that authorities have not ruled out sabotage and want to determine the truth about what happened. Prosecutors for organized crime entered the charred site on Thursday after the fire was finally extinguished on Wednesday. The explosion devastated the town of Bari\u010d, displacing about 6,000 residents and causing a tremor strong enough to be felt miles away. While Serbian officials are pushing for an internationalized investigation to ensure public trust, reports indicate that U.S. intelligence suspects Russian operatives were responsible. A Russian spokeswoman responded by saying Moscow was outraged by suggestions of a connection to the attack.",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 1,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1797705841.0,
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Serbia seeks international help in explosives blast probe",
+          "url": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/",
+          "published": 1797748624.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Serbia to seek international help for probe into blasts at an explosives factory",
+          "url": "https://www.washingtontimes.com/news/2026/dec/19/serbia-seek-international-help-probe-blasts-explosives-factory/",
+          "published": 1797705841.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Serbia seeks international help to investigate factory explosion",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+          "published": 1797732053.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "US intelligence sees Russian involvement in Serbian factory explosion: Report",
+          "url": "https://thehill.com/policy/international/6292978-u-s-suspects-russia-serbia-explosions/",
+          "published": 1797735366.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+          "published": 1797710652.0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "headline": "China cancels Dune Part Three premiere over Dalai Lama costume comments",
+      "summary": "Chinese authorities have canceled the upcoming premiere of Dune: Part Three in Beijing and advanced screenings across several cities. The film's official account on Weibo announced the cancellation due to adjustments in event arrangements without providing specific details. Reports indicate that Chinese regulators ordered the pull after a costume designer stated an outfit worn by Timoth\u00e9e Chalamet was inspired by designs associated with the Dalai Lama.",
+      "background": "The controversy stems from comments made by costume designer Jacqueline West in interviews published earlier this month, where she described a robe for the lead character as being modeled on attire worn by the Tibetan spiritual leader. Beijing views the Dalai Lama as a separatist and has condemned him since 1959, making any recognition of his designs a sensitive political issue. Director Denis Villeneuve was scheduled to attend the premiere in late December but will not be present following the cancellation.",
+      "common_ground": [
+        {
+          "point": "The Chinese premiere and advanced screenings of Dune: Part Three have been canceled.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "New York Times",
+            "Washington Examiner"
+          ]
+        },
+        {
+          "point": "The cancellation is linked to comments by costume designer Jacqueline West regarding a robe inspired by the Dalai Lama.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "New York Times",
+            "Washington Examiner"
+          ]
+        },
+        {
+          "point": "Chinese regulators cited a crossed 'red line' or sensitivity regarding the Dalai Lama as the reason for the order.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The film's official Weibo account announced the cancellation of Monday and Tuesday screenings due to event arrangement changes.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Costume designer Jacqueline West stated in an interview that a robe for Timoth\u00e9e Chalamet was inspired by designs worn by the Dalai Lama.",
+          "sources": [
+            "Deutsche Welle",
+            "Breitbart",
+            "Washington Examiner"
+          ]
+        },
+        {
+          "fact": "Director Denis Villeneuve was scheduled to attend the premiere in Beijing on December 21-22.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Washington Examiner"
+          ]
+        },
+        {
+          "fact": "Online ticket sales for preview screenings in Beijing stopped suddenly with no sessions available.",
+          "sources": [
+            "BBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets such as Deutsche Welle and the New York Times reported the cancellation neutrally, focusing on the official announcement and the specific link between the costume designer's comments and Chinese regulatory sensitivity without emphasizing political ideology beyond the stated facts.",
+      "right_framing": "Right-leaning outlets like Breitbart emphasized the ideological conflict, explicitly describing the Dalai Lama as an 'outlaw' and a 'separatist' while highlighting China's claim of sole authority over Tibet and its history of suppressing dissent.",
+      "differences": "Right-leaning outlets provided more historical context regarding China's 1950 claim on Tibet and the 1959 uprising, whereas left-leaning and centrist outlets focused primarily on the immediate regulatory action and the specific interview comments without extensive background on Chinese territorial claims.",
+      "spoken": "Chinese authorities have canceled the upcoming premiere of Dune Part Three in Beijing along with advanced screenings across several cities. The film's official account on Weibo announced the cancellation due to adjustments in event arrangements without providing specific details at first. Reports indicate that Chinese regulators ordered the pull after a costume designer stated an outfit worn by Timoth\u00e9e Chalamet was inspired by designs associated with the Dalai Lama. Costume designer Jacqueline West had told W magazine earlier this month that a robe for the lead character was modeled on attire worn by the Tibetan spiritual leader. Beijing views the Dalai Lama as a separatist and has condemned him since 1959, making any recognition of his designs a sensitive political issue in China. Director Denis Villeneuve was scheduled to attend the premiere in late December but will not be present following the cancellation. Online ticket sales for preview screenings in Beijing stopped suddenly with no sessions available in the capital. While most outlets agree on the facts of the cancellation and the costume controversy, right-leaning sources provided more historical context regarding China's territorial claims.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 2,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1797634452.0,
+      "sources": [
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "China 'Dune' premiere canceled amid rumored costume furore",
+          "url": "https://www.dw.com/en/china-dune-premiere-canceled-amid-rumored-costume-furore/a-80265577?maca=en-rss-en-all-1573-rdf",
+          "published": 1797670380.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "China Cancels 'Dune: Part 3' Preview Screenings After Costume Designer's Comments About Dalai Lama",
+          "url": "https://www.breitbart.com/entertainment/2026/12/18/china-cancels-dune-part-3-preview-screenings-after-costume-designers-comments-about-dalai-lama/",
+          "published": 1797634452.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "China\u2019s \u2018Dune: Part Three\u2019 screenings halted after Dalai Lama comments by costume designer",
+          "url": "https://www.washingtonexaminer.com/news/world/4840747/china-dune-part-three-screenings-halted-after-dalai-lama-comments/",
+          "published": 1797717506.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Chinese premiere of Dune: Part Three cancelled",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "published": 1797667465.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "China Pulls \u2018Dune\u2019 After Costume Designer Credits Dalai Lama",
+          "url": "https://www.nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html",
+          "published": 1797715589.0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "headline": "MLB bans special Pride Night uniforms after controversy",
+      "summary": "Major League Baseball Commissioner Rob Manfred announced via memo that clubs can no longer wear special uniforms or hats for Pride Night celebrations. This decision ends the exceptions granted to teams like the Los Angeles Dodgers and San Francisco Giants since 2023. Manfred stated that these modifications caused counterproductive controversy among players and the public, overshadowing the initiative's good intentions. The league clarified that Pride Night events can still occur without alterations to standard gear.",
+      "background": "The policy change follows a specific incident in June where San Francisco Giants players added Bible verses to rainbow-themed caps during their annual LGBTQ+ celebration. This display drew criticism from progressive fans and condemnation from Republican politicians, adding to the team's embarrassment after missing the playoffs. President of Baseball Operations Buster Posey noted that the team must learn from this ordeal. Commissioner Manfred issued the memo to all 30 owners and executives on Friday, reiterating uniform rules established in 2023.",
+      "common_ground": [
+        {
+          "point": "MLB Commissioner Rob Manfred sent a memo to all 30 team owners and executives regarding the ban.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Breitbart",
+            "The Daily Wire",
+            "Newsmax"
+          ]
+        },
+        {
+          "point": "The Los Angeles Dodgers and San Francisco Giants had been permitted to wear special Pride Night uniforms since 2023.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Breitbart"
+          ]
+        },
+        {
+          "point": "Pride Night events can still be held, but clubs cannot use modified uniforms, caps, or patches.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Breitbart",
+            "The Daily Wire",
+            "Newsmax"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Commissioner Rob Manfred issued the memo on Friday to all 30 team owners and executives.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Breitbart",
+            "The Daily Wire",
+            "Newsmax"
+          ]
+        },
+        {
+          "fact": "The San Francisco Giants players added Bible verses to rainbow-themed caps during a June Pride Night game.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "fact": "President of Baseball Operations Buster Posey stated the team must learn from the Pride Night ordeal.",
+          "sources": [
+            "NPR",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "MLB allows clubs to wear customized uniforms during 12 league-sanctioned events each year, excluding Pride Night exceptions.",
+          "sources": [
+            "The Daily Wire"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets focused on the removal of LGBTQ+ visibility and described the decision as ending special allowances for Pride celebrations. They highlighted the criticism from progressive fans regarding the incident with Bible verses on caps.",
+      "right_framing": "Right-leaning outlets emphasized that the ban ends a culture-war scandal involving threats to Christian players who inscribed Bible verses on their caps. They framed the decision as a victory for Christians and noted that the exceptions caused controversy among players and elected officials.",
+      "differences": "Left-leaning sources described the move as removing protections for LGBTQ+ fans, while right-leaning sources highlighted the ban as resolving controversy over threats to Christian players and ending special exemptions for Pride Night.",
+      "spoken": "Major League Baseball has announced that teams can no longer wear special uniforms or hats for Pride Night celebrations. Commissioner Rob Manfred sent a memo to all 30 team owners and executives on Friday, stating that these exceptions would no longer be permitted. While the league confirmed that Pride Night events can still take place, any alterations to standard gear like rainbow-themed caps or special patches are now forbidden. This decision ends the special allowances granted to teams such as the Los Angeles Dodgers and San Francisco Giants since 2023. Manfred explained in his memo that these modifications had caused needless controversy among players and the public, overshadowing the good intentions of the initiative. The policy change follows a specific incident in June when San Francisco Giants players added Bible verses to their rainbow-themed caps during an annual game celebrating LGBTQ+ fans. That display drew criticism from progressive fans and condemnation from Republican politicians, adding to the team's embarrassment after missing the playoffs. President of Baseball Operations Buster Posey noted that his team must learn from this ordeal. Different outlets framed the story differently, with some focusing on the loss of visibility for LGBTQ+ supporters while others highlighted the resolution of a culture-war conflict involving Christian players.",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 3,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1797665345.0,
+      "sources": [
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+          "url": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
+          "published": 1797665345.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Pride Night uniforms no longer allowed, MLB commissioner memo says",
+          "url": "https://www.cbsnews.com/news/mlb-commissioner-memo-pride-night-uniforms/",
+          "published": 1797705008.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "MLB Bans Teams From Wearing Pride Themed Uniforms, Hats",
+          "url": "https://www.breitbart.com/sports/2026/12/19/mlb-bans-teams-from-wearing-pride-themed-uniforms-hats/",
+          "published": 1797704841.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "MLB\u2019s Pride Uniform Controversy Ends With A Win For Christians",
+          "url": "https://www.dailywire.com/news/mlb-bans-pride-uniforms-after-threatening-christian-players-over-bible-verses",
+          "published": 1797681917.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "MLB No Longer Allowing Special Pride Night Uniforms",
+          "url": "https://www.newsmax.com/newsfront/major-league-basevall-pride-nights-uniforms/2026/12/19/id/1280144",
+          "published": 1797698293.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "headline": "Romania Accuses Russia of Drone Attacks on Three Ships in Black Sea",
+      "summary": "Romanian President Nicusor Dan accused Russia of launching drone attacks against three commercial vessels in the Black Sea, citing evidence linking the strikes to Moscow. The incidents occurred Friday near the port of Sulina, resulting in a fire on one tanker and the disappearance of its captain. Romanian officials stated that F-16 fighter jets subsequently shot down a drone entering their airspace over the sea.",
+      "background": "The attacks took place in two waves close to the entrance of the Sulina Canal, with the first strike hitting the Panamanian-flagged Oris Sofi. President Dan emphasized that the drones originated from the Crimean Peninsula and framed the events as part of Russia's broader war of aggression against Ukraine. This escalation follows a series of maritime incidents since October that have left dozens dead or missing in the region.",
+      "common_ground": [
+        {
+          "point": "Romanian officials accused Russia of responsibility for drone attacks on three commercial ships in the Black Sea.",
+          "sources": [
+            "Deutsche Welle",
+            "CBS News",
+            "Washington Times",
+            "BBC News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Romanian President Nicusor Dan stated there is no doubt that Russian drones launched from Crimea attacked three commercial ships.",
+          "sources": [
+            "CBS News",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "The Panamanian-flagged tanker Oris Sofi caught fire after being struck, and its captain remains missing while other crew members were rescued.",
+          "sources": [
+            "Deutsche Welle",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "Romania's Defense Ministry confirmed that an F-16 fighter jet shot down a drone in the country's airspace over the Black Sea.",
+          "sources": [
+            "Deutsche Welle",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "Russian officials have repeatedly denied any involvement in the maritime incidents targeting merchant shipping.",
+          "sources": [
+            "CBS News",
+            "BBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets focused on the direct attribution of aggression to Russia and the specific evidence from drone debris analysis, emphasizing the danger to commercial vessels.",
+      "right_framing": "Right-leaning outlets contextualized the attacks as part of a broader Russian sabotage campaign targeting NATO infrastructure and European defense expansion efforts.",
+      "differences": "While most outlets reported the core incident, right-leaning sources highlighted the threat to NATO defenses and industrial facilities, whereas other reports concentrated primarily on the maritime casualties and missing crew members.",
+      "spoken": "Romanian President Nicusor Dan has accused Russia of launching drone attacks against three commercial ships in the Black Sea. The incidents occurred Friday near the port of Sulina, with one vessel catching fire and its captain going missing after the strike. Romanian officials stated that F-16 fighter jets shot down a drone that entered their airspace shortly after the attacks. President Dan cited scientific evidence from drone debris to link the strikes to Moscow, which has denied any involvement. This event marks the latest in a series of maritime incidents since October that have left dozens dead or missing in the region. While most news outlets focused on the immediate danger to shipping lanes, some reports also highlighted how these attacks threaten broader NATO infrastructure and defense expansion plans.",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 1,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1797698880.0,
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Romania accuses Russia of attacking its ships, shoots down drone",
+          "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
+          "published": 1797756151.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+          "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
+          "published": 1797698880.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "published": 1797700960.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Russian sabotage threatens NATO defenses as alliance rearms",
+          "url": "https://www.washingtontimes.com/news/2026/dec/19/russian-sabotage-threatens-nato-defenses-alliance-rearms/",
+          "published": 1797700396.0
+        }
+      ]
+    }
+  ]
+}
