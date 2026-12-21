@@ -226,6 +226,12 @@ def vectors(db, arts, embed_model):
 
 
 def cluster(arts, X, threshold):
+    # An article sharing no words with any other (a bare "A poem" teaser) has an all-zero vector.
+    # It can't match a story, and cosine clustering refuses to run with one present.
+    usable = np.linalg.norm(X, axis=1) > 0
+    if not usable.all():
+        log(f"  leaving out {int((~usable).sum())} article(s) with nothing to compare")
+        arts, X = [a for a, ok in zip(arts, usable) if ok], X[usable]
     labels = AgglomerativeClustering(n_clusters=None, metric="cosine", linkage="average",
                                      distance_threshold=threshold).fit_predict(X)
     groups = {}

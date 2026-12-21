@@ -11,6 +11,7 @@ LOG="logs/$(date +%F).log"
 
 if ! "$DIR/.venv/bin/python" -W ignore briefing.py "$@" >> "$LOG" 2>&1; then
   echo "briefing failed; not publishing" >> "$LOG"
+  osascript -e "display notification \"No report today. See $LOG\" with title \"aligned: daily run failed\"" >> "$LOG" 2>&1 || true
   exit 1
 fi
 # Test/maintenance modes don't produce a new report.
