@@ -1,0 +1,2229 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T05:47:02",
+  "model": "qwen3.5",
+  "embed_model": "tfidf",
+  "articles_considered": 823,
+  "outlets": 29,
+  "stories": [
+    {
+      "id": 1,
+      "headline": "Clint Eastwood Dies at 96 After Seven-Decade Career",
+      "summary": "Clint Eastwood, the legendary actor and director known for roles in 'Dirty Harry' and 'Spaghetti Westerns', has died at the age of 96. A family spokesperson confirmed that he passed away peacefully from natural causes at his ranch in Carmel, California. Tributes have been paid by fellow actors and public figures who highlighted his enduring legacy in cinema.",
+      "background": "Eastwood's career began in the 1950s on television before transitioning to international fame with Sergio Leone's 'Dollars Trilogy' in the mid-1960s. He later won four Academy Awards for directing films such as 'Unforgiven' and 'Million Dollar Baby'. Following his death, tributes were issued by figures including Arnold Schwarzenegger and Morgan Freeman, while reports noted his service as mayor of Carmel-by-the-Sea.",
+      "common_ground": [
+        {
+          "point": "Eastwood died at age 96 from natural causes at his ranch in Carmel, California.",
+          "sources": [
+            "Al Jazeera",
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "NBC News",
+            "Daily Caller"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Clint Eastwood died at age 96 on Tuesday.",
+          "sources": [
+            "Al Jazeera",
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "NBC News",
+            "Daily Caller"
+          ]
+        },
+        {
+          "fact": "The cause of death was reported as natural causes by a family spokesperson.",
+          "sources": [
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "Breitbart",
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "Eastwood won Academy Awards for directing 'Unforgiven' and 'Million Dollar Baby'.",
+          "sources": [
+            "Al Jazeera",
+            "CBS News",
+            "Fox News",
+            "Breitbart",
+            "Daily Caller"
+          ]
+        },
+        {
+          "fact": "Eastwood served as mayor of Carmel-by-the-Sea from 1986 to 1988.",
+          "sources": [
+            "Daily Caller"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized Eastwood's role in defining the anti-hero archetype and his association with director Sergio Leone, framing his career as a transition from television cowboy to international film icon.",
+      "right_framing": "Right-leaning outlets highlighted his status as an embodiment of rugged American individualism and frontier justice, often noting his political service as mayor and his later work in films like 'American Sniper'.",
+      "differences": "Left-leaning sources focused on the cinematic legacy and Leone's influence, while right-leaning sources stressed his political role and alignment with conservative themes in his later directing career.",
+      "spoken": "Clint Eastwood, the Hollywood icon known for roles as Dirty Harry and a gunslinger in Spaghetti Westerns, has died at the age of 96. A family spokesperson confirmed that he passed away peacefully from natural causes at his ranch in Carmel, California, surrounded by old growth oaks and pines. His career spanned more than seven decades, beginning with television work on Rawhide before rising to international fame through Sergio Leone's Dollars Trilogy in the mid-1960s. Eastwood later won four Academy Awards for directing films such as Unforgiven and Million Dollar Baby. Tributes have poured in from fellow actors including Arnold Schwarzenegger and Morgan Freeman, who praised his extraordinary legacy both professionally and personally. Reports also noted that he served as mayor of Carmel-by-the-Sea during the late 1980s. While most outlets agree on the basic facts of his death and career achievements, some have framed his legacy differently depending on their editorial perspective.",
+      "coverage": {
+        "left": 6,
+        "center": 2,
+        "right": 8,
+        "total": 16,
+        "blindspot": null
+      },
+      "first_seen": 1797970795.0,
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Clint Eastwood dead at 96",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director",
+          "published": 1798000454.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
+          "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-all-1573-rdf",
+          "published": 1797998460.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Clint Eastwood, Oscar-winning actor and director, dies at 96",
+          "url": "https://www.foxnews.com/entertainment/clint-eastwood-oscar-winning-actor-director-dies-96",
+          "published": 1797991016.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Clint Eastwood, Hollywood icon turned political leading man, dies at 96",
+          "url": "https://www.nbcnews.com/news/obituaries/clint-eastwood-dies-96-rcna42300",
+          "published": 1797990856.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Clint Eastwood, Oscar-Winning Hollywood Legend, Dies at 96",
+          "url": "https://www.breitbart.com/entertainment/2026/12/22/clint-eastwood-oscar-winning-hollywood-legend-dies-at-96/",
+          "published": 1797991910.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Clint Eastwood, Oscar-winning icon of cinema, dies at 96",
+          "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+          "published": 1798012266.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Clint Eastwood, film icon and Oscar-winning director, dead at 96",
+          "url": "https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733",
+          "published": 1797997242.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Clint Eastwood, Hollywood\u2019s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
+          "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+          "published": 1798002965.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Clint Eastwood Dead At 96",
+          "url": "https://dailycaller.com/2026/12/22/legendary-actor-clint-eastwood-dead-96-obituary",
+          "published": 1797990844.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
+          "url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss",
+          "published": 1798003275.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Clint Eastwood, legendary actor and Oscar-winning director, dies at 96",
+          "url": "https://www.washingtonexaminer.com/news/entertainment/4843298/clint-eastwood-dead-96/",
+          "published": 1797991149.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Clint Eastwood, Hollywood Legend and Oscar-Winning Director, Dies at 96",
+          "url": "https://www.newsmax.com/newsfront/clint-eastwood-hollywood-actor/2026/12/22/id/1280482",
+          "published": 1797987033.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Iconic movie star and Oscar-winning director Clint Eastwood dies at 96",
+          "url": "https://www.washingtontimes.com/news/2026/dec/22/clint-eastwood-dies-iconic-movie-star-oscar-winning-director-96/",
+          "published": 1797991788.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Hollywood\u2019s biggest stars pay tribute to Clint Eastwood after his death at 96: \u2018You\u2019re nothing short of magic\u2019",
+          "url": "https://pagesix.com/2026/12/23/entertainment/clint-eastwood-mourned-by-hollywoods-biggest-stars-following-his-death-at-96/",
+          "published": 1798014777.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Clint Eastwood, The Face Of American Grit, Dies At 96",
+          "url": "https://www.dailywire.com/news/clint-eastwood-the-face-of-american-grit-dies-at-96",
+          "published": 1797970795.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Clint Eastwood \u2013 a life in pictures",
+          "url": "https://www.theguardian.com/film/gallery/2026/dec/23/clint-eastwood-photos-gallery-life-in-pictures",
+          "published": 1797993073.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "headline": "Trump says no immediate plan for Iran strikes after meeting new Israeli PM",
+      "summary": "US President Donald Trump stated there is no immediate plan for military action against Iran following his first face-to-face meeting with Israel's new Prime Minister, Gadi Eisenkot. The leaders held their initial discussion at Mar-a-Lago in Florida on Tuesday, where Trump characterized Iran as being in a poor economic and military position. While Trump emphasized the lack of an immediate strike, he warned that Tehran must virtually surrender to avoid future decisions.",
+      "background": "This meeting marked the first time Trump has met with an Israeli prime minister other than Benjamin Netanyahu, who had previously urged new strikes against Iran before losing the election. Eisenkot, who took office on December 10 after ousting Netanyahu, described the US president as Israel's best friend and thanked him for contributions to national security. Reports indicate that while Trump discussed cutting military aid by the end of 2026, he left the decision on how Israel handles Hamas disarming up to Eisenkot.",
+      "common_ground": [
+        {
+          "point": "Trump stated there is no immediate plan for military action against Iran after meeting Eisenkot.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "The Guardian",
+            "Axios",
+            "Daily Caller",
+            "Deutsche Welle",
+            "The Hill",
+            "Breitbart"
+          ]
+        },
+        {
+          "point": "Eisenkot described Trump as the best friend or greatest friend of Israel.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Deutsche Welle",
+            "The Guardian",
+            "Axios",
+            "Daily Caller",
+            "The Hill",
+            "Breitbart"
+          ]
+        },
+        {
+          "point": "The meeting took place at Mar-a-Lago in Florida on Tuesday.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Deutsche Welle",
+            "The Hill",
+            "Axios",
+            "Daily Caller",
+            "The Guardian",
+            "Breitbart"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Trump said there is no immediate plan for action against Iran.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "The Guardian",
+            "Axios",
+            "Daily Caller",
+            "Deutsche Welle",
+            "The Hill",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Eisenkot took office on December 10 after ousting Benjamin Netanyahu.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Deutsche Welle",
+            "Axios",
+            "Daily Caller",
+            "The Hill",
+            "The Guardian",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Trump warned Iran must virtually surrender or face future decisions.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Axios",
+            "Deutsche Welle",
+            "The Guardian",
+            "The Hill",
+            "Daily Caller"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the context of Netanyahu's previous calls for strikes and Eisenkot's denial that a planned attack was canceled, framing Trump's comments as a shift away from immediate escalation.",
+      "right_framing": "Right-leaning outlets highlighted Trump's claims about Iran's economic collapse, citing specific figures like a 301% inflation rate and the loss of its navy and air force.",
+      "differences": "Left-leaning sources noted the tension between Netanyahu's prior strike plans and Eisenkot's new government stance, while right-leaning sources focused heavily on Trump's assertions regarding Iran's imminent financial ruin and military weakness.",
+      "spoken": "US President Donald Trump met with Israel's new Prime Minister Gadi Eisenkot at his Mar-a-Lago estate in Florida on Tuesday. After the meeting, Trump told reporters there is no immediate plan for military action against Iran, stating that Tehran is doing very poorly economically and militarily. He warned that while there is no current strike, Iran must virtually surrender to avoid future decisions from Washington. Eisenkot, who took office on December 10 after replacing Benjamin Netanyahu, described the US president as Israel's best friend and thanked him for support during wartime. This was the first face-to-face meeting between Trump and an Israeli leader other than Netanyahu, who had previously urged new strikes against Iran before losing the election. While Trump discussed cutting military aid by the end of 2026, he left the decision on how Israel handles Hamas disarming up to Eisenkot. Left-leaning outlets focused on the shift away from immediate escalation compared to Netanyahu's plans, while right-leaning sources highlighted Trump's claims about Iran's economic collapse.",
+      "coverage": {
+        "left": 6,
+        "center": 4,
+        "right": 5,
+        "total": 15,
+        "blindspot": null
+      },
+      "first_seen": 1797934348.0,
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Trump meets Israel\u2019s Eisenkot, says he has \u2018no immediate plan\u2019 on Iran",
+          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
+          "published": 1797990585.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "'No immediate plan' for Iran strikes, Trump says after Eisenkot talks",
+          "url": "https://www.dw.com/en/no-immediate-plan-for-iran-strikes-trump-says-after-eisenkot-talks/a-80282555?maca=en-rss-en-all-1573-rdf",
+          "published": 1797978120.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Trump says \u2018no immediate plan\u2019 for Iran action after first meeting with Eisenkot",
+          "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+          "published": 1797987458.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Watch Live: Donald Trump Meets with New Israeli Prime Minister Gadi Eisenkot",
+          "url": "https://www.breitbart.com/middle-east/2026/12/22/watch-live-donald-trump-meets-with-new-israeli-prime-minister-gadi-eisenkot/",
+          "published": 1797982507.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+          "published": 1798006274.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+          "published": 1798006528.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Trump Meets With New Israeli PM For First Time, Says \u2018No Immediate Plan\u2019 For More Iran Strikes",
+          "url": "https://dailycaller.com/2026/12/22/donald-trump-gadi-eisenkot-first-meeting-mar-a-lago-palm-beach-florida-no-immediate-plans-for-more-iran-strikes",
+          "published": 1797993427.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Trump to have first face-to-face meeting with new Israeli PM Eisenkot",
+          "url": "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403",
+          "published": 1797934348.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Trump and new Israeli prime minister talk Iran, Syria, and Saudi Arabia in first meeting",
+          "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4843134/trump-eisenkot-iran-syria-saudi-arabia-first-meeting/",
+          "published": 1797989562.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "New Israeli PM Gadi Eisenkot to present Trump with personal gift at Mar-a-Lago meeting",
+          "url": "https://www.foxnews.com/politics/new-israeli-pm-gadi-eisenkot-present-trump-personal-gift-mar-a-lago-meeting",
+          "published": 1797965688.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Watch live: Trump meets with new Israeli Prime Minister Gadi Eisenkot",
+          "url": "https://thehill.com/policy/international/6297883-watch-live-donald-trump-mar-a-lago-gadi-eisenkot-working-lunch/",
+          "published": 1797975844.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot",
+          "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+          "published": 1797987148.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Trump, After Meeting With Israel\u2019s Eisenkot, Warns Iran to \u2018Behave\u2019",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+          "published": 1798006604.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Trump addresses reporters after Eisenkot meeting",
+          "url": "https://www.cbsnews.com/video/trump-addresses-reporters-after-eisenkot-meeting/",
+          "published": 1797986667.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Trump, Eisenkot Signal Unity on Iran, Gaza After First Face-to-Face Talks",
+          "url": "https://www.newsmax.com/newsfront/donald-trump-gadi-eisenkot-unity/2026/12/22/id/1280475",
+          "published": 1797980338.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "headline": "Trump administration agrees to sell Red Cross headquarters to his library foundation",
+      "summary": "The Trump administration has signed an agreement to sell the American Red Cross's historic Washington, D.C. headquarters to the Donald J. Trump Presidential Library Foundation for $25 million. President Trump stated that the primary purpose of the transaction is to expand the White House complex, specifically the West Wing. The deal faces immediate legal and ethical scrutiny because federal law requires the government to retain ownership of the Red Cross's permanent home.",
+      "background": "The General Services Administration confirmed the purchase and sale agreement following closed-door negotiations with the library foundation, which is led by Trump's son, Eric Trump. While the administration argues the property has generated no revenue for taxpayers, the American Red Cross asserts the transaction has no legal basis under its congressional charter. The deal is expected to close within 90 days, though it remains subject to a due diligence period and potential legal challenges.",
+      "common_ground": [
+        {
+          "point": "The Trump administration agreed to sell the Red Cross headquarters for $25 million.",
+          "sources": [
+            "ABC News",
+            "Newsweek",
+            "Fox News",
+            "The Guardian",
+            "CBS News",
+            "The Daily Wire",
+            "Washington Post",
+            "BBC News"
+          ]
+        },
+        {
+          "point": "President Trump stated the main purpose of the sale is to expand the White House.",
+          "sources": [
+            "ABC News",
+            "Newsweek",
+            "Fox News",
+            "The Guardian",
+            "CBS News",
+            "The Daily Wire",
+            "Washington Post",
+            "BBC News"
+          ]
+        },
+        {
+          "point": "Federal law requires the government to retain ownership of the Red Cross's permanent headquarters.",
+          "sources": [
+            "ABC News",
+            "Newsweek",
+            "Fox News",
+            "The Guardian",
+            "CBS News",
+            "The Daily Wire",
+            "Washington Post",
+            "BBC News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The sale price is $25 million, which is less than a quarter of the property's assessed value of over $111 million.",
+          "sources": [
+            "Newsweek",
+            "Fox News",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "The General Services Administration confirmed the agreement was reached after receiving an unsolicited offer from the foundation in July.",
+          "sources": [
+            "ABC News",
+            "The Guardian"
+          ]
+        },
+        {
+          "fact": "The American Red Cross stated the transaction has no legal basis under its congressional charter.",
+          "sources": [
+            "ABC News",
+            "Newsweek",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Trump's son, Eric Trump, serves as a trustee of the library foundation leading the negotiations.",
+          "sources": [
+            "ABC News",
+            "The Daily Wire"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that the deal violates federal law and represents a cut-price transaction at a fraction of the site's commercial value, sparking immediate condemnation from Democrats.",
+      "right_framing": "Right-leaning outlets highlighted Trump's argument that the property has generated no revenue for taxpayers and framed the sale as a necessary fix to the White House's space constraints.",
+      "differences": "Left-leaning sources focused on the legal illegality and undervaluation of the asset, while right-leaning sources stressed the financial burden on taxpayers and the utility of expanding the West Wing.",
+      "spoken": "The Trump administration has signed a deal to sell the American Red Cross's historic headquarters in Washington, D.C., to its own presidential library foundation for $25 million. President Donald Trump announced that the main purpose of this purchase is to expand the White House complex, specifically addressing what he describes as the extreme smallness of the West Wing. This agreement has sparked immediate backlash because federal law explicitly requires the government to retain ownership of the Red Cross's permanent home. The General Services Administration confirmed the sale after receiving an unsolicited offer from the foundation led by Trump's son, Eric Trump. While the administration argues the property has generated no revenue for taxpayers over more than a century, the Red Cross asserts there is no legal basis for the transaction. The deal is expected to close within 90 days, though it remains subject to a due diligence period and potential legal challenges.",
+      "coverage": {
+        "left": 4,
+        "center": 6,
+        "right": 5,
+        "total": 15,
+        "blindspot": null
+      },
+      "first_seen": 1797901246.0,
+      "sources": [
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Trump sparks backlash over library foundation buying Red Cross HQ from the government",
+          "url": "https://abcnews.com/US/trump-administration-agrees-sell-red-cross-buildings-presidents/story?id=139114099",
+          "published": 1797970633.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Trump library foundation agrees to buy Red Cross building, Trump says, eyeing White House expansion",
+          "url": "https://www.foxnews.com/politics/trump-library-foundation-agrees-buy-red-cross-building-trump-says-eyeing-white-house-expansion",
+          "published": 1797962836.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Trump Admin Wants to Sell Red Cross Building: What the Law Says",
+          "url": "https://www.newsweek.com/trump-admin-wants-sell-red-cross-building-what-law-says-12850255",
+          "published": 1797931205.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Trump\u2019s Latest Real Estate Deal Sets Up New Fight With Dems",
+          "url": "https://www.dailywire.com/news/trumps-latest-real-estate-deal-sets-up-new-fight-with-dems",
+          "published": 1797951911.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Trump confirms deal to sell Red Cross headquarters to his library",
+          "url": "https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/",
+          "published": 1797986018.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Inside Trump's $25m deal to buy American Red Cross building",
+          "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+          "published": 1797981430.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Trump says cut-price deal to sell American Red Cross HQ will expand White House",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+          "published": 1797970191.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Red Cross says it was not consulted on reported GSA sale of headquarters",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4842277/red-cross-not-consulted-gsa-sale-headquarters/",
+          "published": 1797912136.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Admin to Sell Red Cross HQ to Trump Library Foundation",
+          "url": "https://www.newsmax.com/newsfront/trump-administration-sell-red-cross/2026/12/21/id/1280363",
+          "published": 1797901246.0
+        },
+        {
+          "outlet": "Washington Post",
+          "bias": -0.74,
+          "side": "left",
+          "title": "Trump administration signs deal to sell Red Cross headquarters to president\u2019s library foundation",
+          "url": "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/",
+          "published": 1797912897.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump administration moves to sell Red Cross headquarters to president\u2019s library foundation: Report",
+          "url": "https://thehill.com/homenews/administration/6296171-trump-library-buys-red-cross-hq/",
+          "published": 1797907715.0
+        },
+        {
+          "outlet": "Christian Science Monitor",
+          "bias": -0.19,
+          "side": "center",
+          "title": "Sale of Red Cross HQ to Trump presidential library foundation sparks pushback",
+          "url": "https://www.csmonitor.com/USA/Politics/2026/1222/Sale-of-Red-Cross-HQ-to-Trump-presidential-library-foundation-sparks-pushback?icid=rss",
+          "published": 1797970411.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Democrats Blast Trump Administration for Reported Sale of American Red Cross Complex: 'We Will Not Let It Stand'",
+          "url": "https://www.breitbart.com/politics/2026/12/22/democrats-blast-trump-administration-for-reported-sale-of-american-red-cross-complex-we-will-not-let-it-stand/",
+          "published": 1797955618.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Red Cross Wants White House Meeting Over Sale of D.C. Headquarters",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html",
+          "published": 1797929454.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "Red Cross blindsided by Trump's plan to buy its headquarters",
+          "url": "https://www.axios.com/2026/12/22/trump-red-cross-sale-presidents-library-foundation",
+          "published": 1797962526.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "headline": "Trump Names Energy Council Director Jarrod Agen as White House Communications Chief",
+      "summary": "President Donald Trump has appointed Jarrod Agen as the new White House communications director, effective in the new year. Agen currently serves as the executive director of the National Energy Dominance Council and will succeed outgoing director Steven Cheung. The appointment comes amid a broader reshuffling of senior staff following recent Republican losses in the November midterm elections.",
+      "background": "Agen, who is also a top adviser to Interior Secretary Doug Burgum, brings extensive experience from both Trump administrations and previous roles at federal agencies like Lockheed Martin. He joins a press team that includes White House chief of staff Stephen Miller and incoming press secretary Mike Waltz, who is scheduled to begin his role in January. Cheung, who has worked with the president for over a decade, stated he will move to the private sector after nearly two years in the role.",
+      "common_ground": [
+        {
+          "point": "Jarrod Agen has been appointed as the new White House communications director.",
+          "sources": [
+            "NBC News",
+            "The Hill",
+            "Breitbart",
+            "New York Times",
+            "Axios",
+            "Fox News",
+            "Washington Examiner",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "point": "Agen will succeed Steven Cheung in the role.",
+          "sources": [
+            "NBC News",
+            "The Hill",
+            "Breitbart",
+            "Axios",
+            "Fox News",
+            "Washington Examiner",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "point": "Agen currently serves as the executive director of the National Energy Dominance Council.",
+          "sources": [
+            "NBC News",
+            "The Hill",
+            "Breitbart",
+            "Axios",
+            "Fox News",
+            "Washington Examiner",
+            "The Daily Wire"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Jarrod Agen is 49 years old.",
+          "sources": [
+            "NBC News",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "Agen has served the President during both his first and second terms.",
+          "sources": [
+            "NBC News",
+            "The Hill",
+            "Axios",
+            "Fox News",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "fact": "Steven Cheung announced he would leave the position at the beginning of January 2027.",
+          "sources": [
+            "Breitbart",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "Mike Waltz is scheduled to begin his role as incoming press secretary in January.",
+          "sources": [
+            "NBC News",
+            "Washington Examiner"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets such as NBC News and the New York Times framed the appointment within the context of a significant staff reshuffle following high-profile departures and Republican losses in the midterm elections, noting Agen's role as an energy official.",
+      "right_framing": "Right-leaning outlets like Fox News and The Daily Wire emphasized Agen's success in implementing the administration's energy agenda, highlighting his work on permitting reform and securing energy deals as key qualifications for the communications role.",
+      "differences": "Right-leaning sources stressed the 'success' of the National Energy Dominance Council and specific policy wins under Agen's leadership, while left-leaning sources focused more on the timing of the appointment relative to recent political losses and staff turnover.",
+      "spoken": "President Donald Trump has named Jarrod Agen as his new White House communications director, a move confirmed Tuesday afternoon. Agen currently leads the National Energy Dominance Council and will take over the role from Steven Cheung, who is set to leave for the private sector at the start of next year. The appointment marks part of a larger restructuring of the White House staff following the November midterm elections. Trump described Agen as a longtime professional who has served during both his administrations and expressed confidence in his ability to communicate policy successes. Incoming press secretary Mike Waltz is also set to join the team in January alongside chief of staff Stephen Miller. While all outlets agreed on the basic facts of the appointment, some focused heavily on Agen's energy policy achievements while others highlighted the broader context of recent political shifts.",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 6,
+        "total": 10,
+        "blindspot": null
+      },
+      "first_seen": 1797960862.0,
+      "sources": [
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Trump Picks Energy Dominance Council Director to Be White House Communications Director",
+          "url": "https://www.breitbart.com/politics/2026/12/22/trump-picks-energy-dominance-council-director-to-be-white-house-communications-director/",
+          "published": 1797980902.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Trump energy adviser Jarrod Agen named new White House communications director",
+          "url": "https://www.nbcnews.com/politics/white-house/jarrod-agen-named-new-white-house-communications-director-trump-adviso-rcna616036",
+          "published": 1797973192.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "White House names new communications director in Jarrod Agen",
+          "url": "https://thehill.com/homenews/administration/6297879-trump-names-jarrod-agen-communications/",
+          "published": 1797967724.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung",
+          "url": "https://www.foxnews.com/politics/trump-taps-jarrod-agen-white-house-communications-director-replacing-steven-cheung",
+          "published": 1798011558.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Trump taps Jarrod Agen as next White House communications director",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4842837/jarrod-agen-white-house-communications-director/",
+          "published": 1797996900.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Meet The \u2018Exceptionally Well Suited\u2019 New White House Communications Director",
+          "url": "https://www.dailywire.com/news/meet-the-white-house-comms-director-replacing-steven-cheung",
+          "published": 1797960862.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "Exclusive: Trump names Jarrod Agen as White House communications director",
+          "url": "https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director",
+          "published": 1797964363.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Trump Shakes Up White House Communications With Unconventional Pick",
+          "url": "https://dailycaller.com/2026/12/22/trump-jarrod-agen-white-house-communications-director-steven-cheung",
+          "published": 1797967948.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "White House aide Jarrod Agen appointed as Trump's new communications director",
+          "url": "https://www.washingtontimes.com/news/2026/dec/22/white-house-aide-jarrod-agen-appointed-trumps-new-communications/",
+          "published": 1797969736.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Trump Chooses Jarrod Agen, an Energy Official, as Communications Director",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html",
+          "published": 1797981188.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "headline": "US sets February 15 deadline for Somali refugees to self-deport",
+      "summary": "The US Department of Homeland Security has ordered more than 4,000 Somali refugees to leave the country by February 15 or face immediate deportation. Secretary Markwayne Mullin announced that eligible individuals can collect $3,000 and a free flight home if they self-deport voluntarily. This directive follows a declaration by State Secretary Marco Rubio that these refugees pose serious adverse foreign policy consequences due to alleged national security threats.",
+      "background": "The announcement stems from a Friday declaration by Secretary of State Marco Rubio invoking a seldom-used section of the Immigration and Nationality Act. Assistant Secretary Dylan Johnson cited a persistent terrorist threat emanating from Somalia's territory as justification, though he offered no specific evidence linking refugees to armed groups. The Trump administration argues this action addresses public benefits fraud and national security interests, while critics note the lack of detailed proof regarding individual threats.",
+      "common_ground": [
+        {
+          "point": "The deadline for voluntary departure is set for February 15.",
+          "sources": [
+            "Al Jazeera",
+            "Fox News",
+            "The Guardian",
+            "Christian Science Monitor",
+            "Washington Times",
+            "Washington Post",
+            "Newsmax"
+          ]
+        },
+        {
+          "point": "Approximately 4,000 to 4,400 Somali refugees without permanent residency are affected.",
+          "sources": [
+            "Al Jazeera",
+            "Fox News",
+            "The Guardian",
+            "Christian Science Monitor"
+          ]
+        },
+        {
+          "point": "Voluntary departure offers a $3,000 stipend and a free flight home.",
+          "sources": [
+            "Al Jazeera",
+            "Fox News",
+            "The Guardian",
+            "Washington Post",
+            "Newsmax"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "DHS Secretary Markwayne Mullin announced the order on Tuesday via social media post X.",
+          "sources": [
+            "Al Jazeera",
+            "The Hill",
+            "Fox News",
+            "The Guardian",
+            "Washington Times",
+            "Washington Post"
+          ]
+        },
+        {
+          "fact": "State Secretary Marco Rubio declared Somali refugees without green cards present serious adverse foreign policy consequences.",
+          "sources": [
+            "Al Jazeera",
+            "Fox News",
+            "The Guardian",
+            "Christian Science Monitor"
+          ]
+        },
+        {
+          "fact": "A new lawsuit has been filed to block the move as unconstitutional.",
+          "sources": [
+            "Newsmax"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the lack of evidence linking refugees to terrorism and highlighted President Trump's vitriolic rhetoric against Somalis, describing the policy as a continuation of anti-immigrant sentiment.",
+      "right_framing": "Right-leaning outlets stressed that the Trump administration is taking action on national security threats and public safety concerns that were allegedly overlooked by the previous administration.",
+      "differences": "Left-leaning sources reported that Assistant Secretary Dylan Johnson provided no evidence linking refugees to armed groups, whereas right-leaning sources focused on the administration's claim of addressing public benefits fraud and national security interests without detailing the lack of specific proof.",
+      "spoken": "The US Department of Homeland Security has issued an ultimatum to more than 4,000 Somali refugees in the country. They have been ordered to leave voluntarily by February 15 or face immediate deportation. Secretary Markwayne Mullin announced this decision on Tuesday, stating that eligible individuals can collect three thousand dollars and a free flight home if they self-deport. This move follows a declaration by State Secretary Marco Rubio last week, who invoked federal immigration law citing concerns about national security and foreign policy consequences. Assistant Secretary Dylan Johnson argued that Somalia remains a destination for individuals attempting to join terrorist groups, though he did not provide specific evidence linking refugees to armed groups. The Trump administration frames this as necessary action against public safety threats, while critics point to the lack of detailed proof regarding individual risks. A new lawsuit has already been filed seeking to block the move as unconstitutional.",
+      "coverage": {
+        "left": 3,
+        "center": 2,
+        "right": 3,
+        "total": 8,
+        "blindspot": null
+      },
+      "first_seen": 1797972522.0,
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "DHS Secretary Mullin sets self-deportation deadline for Somali refugees",
+          "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
+          "published": 1797972522.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "US says all Somali refugees must leave by February 15 or face deportation",
+          "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation",
+          "published": 1798001658.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "US homeland security orders Somali refugees to leave country or be deported",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+          "published": 1797987317.0
+        },
+        {
+          "outlet": "Washington Post",
+          "bias": -0.74,
+          "side": "left",
+          "title": "Somali refugees told to leave the U.S. by Feb. 15 or face deportation",
+          "url": "https://www.washingtonpost.com/immigration/2026/12/22/dhs-secretary-markwayne-mullin-urges-somalis-leave-us-voluntarily/",
+          "published": 1797985891.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "DHS sets Feb. 15 deadline for Somali refugees to self-deport or face formal removal",
+          "url": "https://www.washingtontimes.com/news/2026/dec/22/dhs-sets-feb-15-deadline-somali-refugees-self-deport-face-formal/",
+          "published": 1797975498.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Mullin sets mid-February 2027 self-deportation deadline for Somali refugees",
+          "url": "https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/",
+          "published": 1797999167.0
+        },
+        {
+          "outlet": "Christian Science Monitor",
+          "bias": -0.19,
+          "side": "center",
+          "title": "Somali refugees are the Trump administration\u2019s next deportation target. Here\u2019s why.",
+          "url": "https://www.csmonitor.com/USA/2026/1223/somalia-refugees-trump-deportation?icid=rss",
+          "published": 1798020018.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "DHS Gives Somali Refugees Until Feb. 15 to Leave",
+          "url": "https://www.newsmax.com/newsfront/dhs-somalia-refugees/2026/12/22/id/1280480",
+          "published": 1797985668.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "headline": "Lauren Boebert Resigns Early and Launches Cameo Account",
+      "summary": "Republican Representative Lauren Boebert resigned from Congress effective immediately, ending her term less than two weeks before its scheduled expiration. She announced the decision on the House floor, stating she did not wish to continue receiving taxpayer funds after losing her re-election bid. Shortly after resigning, Boebert launched a profile on the video greeting platform Cameo, where she charges fees for personalized messages.",
+      "background": "Boebert lost her seat in the November midterm elections to Democrat Eileen Laubacher and had served six years in the House. Her resignation took effect before the new Congress was sworn in on January 3, a move that allowed her to forfeit approximately $5,000 in salary for the remaining days of her term. While she did not provide a specific reason for the early departure during her floor speech, she later told reporters it was a matter of principle regarding taxpayer dollars.",
+      "common_ground": [
+        {
+          "point": "Lauren Boebert resigned from Congress effective immediately on Monday.",
+          "sources": [
+            "NBC News",
+            "Newsweek",
+            "The Guardian",
+            "The Hill",
+            "New York Post",
+            "Breitbart",
+            "Newsmax"
+          ]
+        },
+        {
+          "point": "Boebert lost her re-election bid to Democrat Eileen Laubacher in the November midterms.",
+          "sources": [
+            "NBC News",
+            "Newsweek",
+            "The Guardian",
+            "The Hill",
+            "New York Post",
+            "Breitbart",
+            "Newsmax"
+          ]
+        },
+        {
+          "point": "Boebert launched a Cameo account hours after announcing her resignation.",
+          "sources": [
+            "NBC News",
+            "Newsweek",
+            "The Guardian",
+            "The Hill",
+            "New York Post",
+            "Breitbart",
+            "Newsmax"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Boebert resigned from Congress effective immediately on Monday, December 21.",
+          "sources": [
+            "NBC News",
+            "Newsweek",
+            "The Guardian",
+            "The Hill",
+            "New York Post",
+            "Breitbart",
+            "Newsmax"
+          ]
+        },
+        {
+          "fact": "Her resignation occurred less than two weeks before her term was set to expire on January 3.",
+          "sources": [
+            "NBC News",
+            "Newsweek",
+            "The Guardian",
+            "The Hill",
+            "New York Post",
+            "Breitbart",
+            "Newsmax"
+          ]
+        },
+        {
+          "fact": "Boebert charges $333 for videos averaging 37 seconds on her new Cameo page.",
+          "sources": [
+            "Newsweek",
+            "The Guardian",
+            "The Hill",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "She stated she is resigning to avoid siphoning approximately $5,000 in taxpayer dollars for the remainder of her term.",
+          "sources": [
+            "NBC News",
+            "Breitbart",
+            "Newsmax"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the timing of the resignation relative to the end of the term and highlighted the immediate launch of the paid video service as a commercial venture. They noted that sitting members are typically banned from such platforms due to ethics rules regarding profiting from their office.",
+      "right_framing": "Right-leaning outlets focused on Boebert's statement that she is not done fighting and framed her resignation as keeping her word to avoid wasting taxpayer money. They quoted her description of herself as a fighter whose convictions have not changed despite losing the election.",
+      "differences": "Left-leaning sources pointed out the ethical implications of a former member joining a platform where sitting members are banned, while right-leaning sources stressed her commitment to fighting and her faith in the country rather than focusing on the ethics controversy.",
+      "spoken": "Republican Representative Lauren Boebert resigned from Congress effective immediately on Monday, ending her term less than two weeks before it was scheduled to expire. She announced the decision on the House floor, stating she did not wish to continue receiving taxpayer funds after losing her re-election bid to Democrat Eileen Laubacher in November. Shortly after resigning, Boebert launched a profile on the video greeting platform Cameo, where she charges fees for personalized messages. While she did not provide a specific reason for the early departure during her floor speech, she later told reporters it was a matter of principle regarding taxpayer dollars and saving about $5,000 in salary. Her resignation took effect before the new Congress was sworn in on January 3. Some outlets noted that sitting members are typically banned from such platforms due to ethics rules, while others highlighted her statement that she is not done fighting.",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 4,
+        "total": 8,
+        "blindspot": null
+      },
+      "first_seen": 1797896755.0,
+      "sources": [
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Boebert Resigns Less Than Two Weeks Before She Was Due To Leave Office, Launches Cameo Account",
+          "url": "https://dailycaller.com/2026/12/21/lauren-boebert-resigns-congress-cameo-account",
+          "published": 1797905349.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Lauren Boebert launches Cameo account after resigning from Congress",
+          "url": "https://nypost.com/2026/12/22/us-news/lauren-boebert-launches-cameo-account-after-resigning-early-from-congress/",
+          "published": 1797931933.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Lauren Boebert, who lost her re-election bid, resigns from Congress before end of term",
+          "url": "https://www.nbcnews.com/politics/congress/lauren-boebert-immediately-resigns-congress-before-end-term-rcna615892",
+          "published": 1797896755.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Lauren Boebert debuts Cameo account hours after resigning from Congress",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/lauren-boebert-cameo-congress",
+          "published": 1797956968.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Price of Lauren Boebert\u2019s Cameo More Than Doubles Hours After Launch",
+          "url": "https://www.newsweek.com/price-of-lauren-boeberts-cameo-more-than-doubles-hours-after-launch-12849996",
+          "published": 1797927865.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Boebert launches Cameo account after House resignation",
+          "url": "https://thehill.com/homenews/house/6296427-lauren-boebert-cameo-account-resignation-congress/",
+          "published": 1797943646.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Boebert Quits Congress Immediately: 'America Is Not Losing a Fighter'",
+          "url": "https://www.breitbart.com/politics/2026/12/21/lauren-boebert-resigns-congress-effective-immediately/",
+          "published": 1797908165.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Rep. Boebert Resigns Early, Launches Cameo Account",
+          "url": "https://www.newsmax.com/newsfront/lauren-boebert-resignation-2026-elections/2026/12/21/id/1280359",
+          "published": 1797898338.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "headline": "Georgia Judge Disqualifies Democrat David Dillie Over Residency Rules",
+      "summary": "A Georgia judge ruled that Democratic state House candidate David Dillie was ineligible to hold office because he failed to meet the state's residency requirements. The decision overturns his victory in District 161 and declares Republican incumbent Bill Hitchens the winner without a new election. This ruling narrows the Democratic majority in the state House, shifting the balance from 92-88 to 91-89.",
+      "background": "The legal challenge centered on allegations that Dillie cast an absentee ballot in Clark County, Nevada, in June while running for office in Georgia. While Dillie claimed he did not cast the ballot and that someone else may have done so, a forensic document examiner testified that the signature on the return envelope was genuine. Because Hitchens was the only other qualified candidate remaining after Dillie's disqualification, no new election is required. Dillie's attorneys have filed an appeal to the Georgia Supreme Court, which has been requested to stay the ruling pending review.",
+      "common_ground": [
+        {
+          "point": "A judge ruled that David Dillie was ineligible for office due to residency requirements and voting in Nevada.",
+          "sources": [
+            "CBS News",
+            "New York Post",
+            "The Hill",
+            "The Daily Wire",
+            "Fox News",
+            "Daily Caller",
+            "Washington Times"
+          ]
+        },
+        {
+          "point": "Bill Hitchens is declared the winner of District 161 without a new election because he was the only remaining eligible candidate.",
+          "sources": [
+            "New York Post",
+            "The Hill",
+            "The Daily Wire",
+            "Fox News",
+            "Daily Caller",
+            "Washington Times"
+          ]
+        },
+        {
+          "point": "The ruling narrows the Democratic majority in the Georgia House from 92-88 to 91-89.",
+          "sources": [
+            "The Daily Wire",
+            "Daily Caller",
+            "New York Post",
+            "The Hill"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Judge Robert S. Reeves of Effingham County ruled that David Dillie was not eligible for public office due to residency requirements.",
+          "sources": [
+            "CBS News",
+            "New York Post",
+            "Fox News",
+            "Daily Caller"
+          ]
+        },
+        {
+          "fact": "The legal challenge alleged that Dillie cast an absentee ballot in Clark County, Nevada, in June while running for Georgia office.",
+          "sources": [
+            "CBS News",
+            "The Daily Wire",
+            "Fox News",
+            "Daily Caller"
+          ]
+        },
+        {
+          "fact": "A forensic document examiner testified that the signature on the Nevada ballot return envelope was Dillie's genuine signature.",
+          "sources": [
+            "Fox News",
+            "Daily Caller"
+          ]
+        },
+        {
+          "fact": "Dillie's attorneys filed a notice of appeal to the Georgia Supreme Court and requested a stay of the ruling.",
+          "sources": [
+            "New York Post",
+            "Fox News",
+            "Daily Caller"
+          ]
+        }
+      ],
+      "left_framing": "",
+      "right_framing": "Right-leaning outlets emphasized that Dillie admitted being in Las Vegas for a conference and highlighted the forensic evidence confirming his signature on the ballot. They framed the ruling as a legal correction regarding residency laws rather than voter fraud, noting it narrows the Democratic majority.",
+      "differences": "Right-leaning outlets provided specific details about the forensic signature analysis and Dillie's admission of being in Nevada, while center and left-leaning outlets focused more broadly on the eligibility ruling and the shift in the House majority without detailing the signature evidence.",
+      "spoken": "A Georgia judge has overturned the election victory of Democratic state House candidate David Dillie, declaring Republican incumbent Bill Hitchens the winner instead. The decision comes after a ruling that Dillie failed to meet the state's residency requirements because he voted in Nevada's primary election in June. While Dillie claimed he did not cast the ballot and suggested someone else might have done so, a judge ruled that his signature on the return envelope was genuine. Because Hitchens was the only other qualified candidate remaining, no new election is necessary for him to take the seat. This ruling shifts the balance of power in the Georgia House, narrowing the Democratic majority from 92-88 to 91-89. Dillie's legal team has already appealed the decision to the state Supreme Court and asked for the ruling to be paused while the appeal is considered.",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 5,
+        "total": 7,
+        "blindspot": "left"
+      },
+      "first_seen": 1797945836.0,
+      "sources": [
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Georgia judge overturns victory of Democratic state House candidate after eligibility challenge",
+          "url": "https://nypost.com/2026/12/23/us-news/democratic-georgia-state-house-candidate-david-dillie-election-victory-overturned/",
+          "published": 1798002832.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "GOP Gains State House Seat After Judge Disqualifies Democrat Who Won Election",
+          "url": "https://www.dailywire.com/news/gop-gains-state-house-seat-after-judge-disqualifies-democrat-who-won-election",
+          "published": 1797945836.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Georgia judge disqualifies Democrat who voted in Nevada primary, opening seat for GOP",
+          "url": "https://www.foxnews.com/politics/georgia-judge-disqualifies-democrat-who-voted-nevada-primary-opening-seat-gop",
+          "published": 1797994482.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Judge flips Georgia midterm House election to Republican incumbent",
+          "url": "https://www.cbsnews.com/news/judges-ruling-flips-georgia-midterm-house-election-to-republican-incumbent-narrows-democratic-majority/",
+          "published": 1797984660.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Court Invalidates Election Result After Lawmaker Found Ineligible For Having Voted In Another State\u2019s Primary",
+          "url": "https://dailycaller.com/2026/12/22/georgia-judge-invalidates-election-results-democrat-david-dillie-republican-bill-hitchens",
+          "published": 1797967876.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Georgia judge overturns state House Democrat\u2019s victory, narrowing party majority",
+          "url": "https://thehill.com/homenews/state-watch/6297993-georgia-judge-overturns-house-election/",
+          "published": 1797971394.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Georgia judge overturns victory of Democratic state House candidate after eligibility challenge",
+          "url": "https://www.washingtontimes.com/news/2026/dec/22/judge-overturns-victory-democratic-georgia-house-candidate/",
+          "published": 1797974559.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "headline": "CDC releases measles response plan lacking specific budget and deadlines",
+      "summary": "Federal health officials released an overarching strategy on Tuesday aimed at regaining the United States' lost measles elimination status. The Centers for Disease Control and Prevention outlined a five-pillar framework focused on preparedness, community engagement, and rebuilding population immunity. However, the initial announcement provided no specific budget, targets, or deadlines for implementation. A detailed action plan with concrete figures is scheduled to be released in February.",
+      "background": "The United States lost its measles elimination status last month after failing to meet World Health Organization standards regarding locally transmitted infections. This marks a resurgence of the vaccine-preventable illness that had been eliminated in the country since 2000. Dr. Erica Schwartz, who took over as CDC director in August, stated that regaining the status will require sustained partnership with local health departments and communities. Experts like Dr. Amesh Adalja criticized the lack of specific metrics and leadership accountability in the current draft.",
+      "common_ground": [
+        {
+          "point": "The U.S. lost its measles elimination status last month after failing to meet WHO standards.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "New York Times",
+            "The Hill",
+            "Washington Post",
+            "Axios"
+          ]
+        },
+        {
+          "point": "A detailed action plan with specific details is expected in February.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Axios"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The CDC announced a five-pillar framework to stop the spread of measles and regain elimination status.",
+          "sources": [
+            "CBS News",
+            "The Hill",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "The initial plan lacks specific budgets, targets, deadlines, or a designated person in charge.",
+          "sources": [
+            "NPR",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "More than 9,000 confirmed measles cases have been reported in the U.S. this year, the most since 1991.",
+          "sources": [
+            "Axios"
+          ]
+        },
+        {
+          "fact": "The Pan American Health Organization revoked the country's status on November 17.",
+          "sources": [
+            "CBS News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the vagueness of the plan, noting the absence of specific targets, budgets, and deadlines while highlighting the loss of elimination status. They focused on the criticism from experts regarding the lack of accountability and concrete metrics in the strategy.",
+      "right_framing": "",
+      "differences": "Right-leaning or center-right outlets are not represented in the provided articles to note differences in framing or omitted details.",
+      "spoken": "Federal health officials released a new plan on Tuesday aimed at stopping the spread of measles and regaining the United States' lost elimination status. The Centers for Disease Control and Prevention outlined a five-part framework that includes boosting vaccination rates, rebuilding public trust, and improving detection methods. However, the initial announcement did not include specific budgets, targets, or deadlines for these efforts. Dr. Erica Schwartz, the CDC director who took office in August, stated that regaining the status will take years and require partnership with local health departments. Experts like Dr. Amesh Adalja criticized the draft for lacking clear accountability and concrete metrics. A detailed action plan with specific figures is scheduled to be released in February.",
+      "coverage": {
+        "left": 3,
+        "center": 3,
+        "right": 0,
+        "total": 6,
+        "blindspot": "right"
+      },
+      "first_seen": 1797956310.0,
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "CDC announces plan to regain U.S. measles elimination status",
+          "url": "https://www.cbsnews.com/news/cdc-measles-elimination-status-plan/",
+          "published": 1797969360.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "CDC unveils 5-part plan to stop measles outbreak",
+          "url": "https://thehill.com/policy/healthcare/6297530-cdc-measles-elimination-plan/",
+          "published": 1797961472.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "CDC releases a measles-response plan, but it's short on specifics",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+          "published": 1797961878.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status",
+          "url": "https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html",
+          "published": 1798021357.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "The U.S. lost measles elimination status. The CDC pitched a plan to get it back.",
+          "url": "https://www.axios.com/2026/12/22/cdc-measles-plan-elimination-status",
+          "published": 1797969239.0
+        },
+        {
+          "outlet": "Washington Post",
+          "bias": -0.74,
+          "side": "left",
+          "title": "The CDC says it will reverse the spread of measles. Here\u2019s how.",
+          "url": "https://www.washingtonpost.com/health/2026/12/22/cdc-outlines-strategic-plan-reverse-spread-measles/",
+          "published": 1797956310.0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "headline": "Russian strikes hit Ukraine ahead of scheduled Christmas ceasefire",
+      "summary": "Russia launched ballistic missiles and drones against Kyiv, Zaporizhzhia, and other regions on Tuesday night, killing at least 10 people and injuring dozens. These attacks occurred just hours before a planned 48-hour Christmas ceasefire was set to begin. Ukrainian officials described the timing as an attempt to undermine the truce, while both sides officially deny targeting civilians.",
+      "background": "The strikes included over 140 drones and nearly 30 ballistic missiles according to President Volodymyr Zelenskyy, hitting residential buildings, schools, and infrastructure sites. While Kyiv Mayor Vitali Klitschko reported damage to facilities on the east side of the Dnieper River, Russian authorities claimed they targeted defense facilities, energy, transport, warehouses, and ports. The first of three scheduled ceasefires was expected to start Wednesday night, but the violence continued into the holiday period.",
+      "common_ground": [
+        {
+          "point": "Russia launched attacks on Kyiv and Zaporizhzhia shortly before a planned Christmas ceasefire.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Newsmax",
+            "ABC News",
+            "CBS News",
+            "Al Jazeera"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "At least 10 people were killed and dozens injured in Russian air attacks on Kyiv, Zaporizhzhia, and Dnipro.",
+          "sources": [
+            "BBC News",
+            "ABC News"
+          ]
+        },
+        {
+          "fact": "The attacks included ballistic missiles, drones, and aerial bombs launched by Russia.",
+          "sources": [
+            "BBC News",
+            "ABC News",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "Ukrainian President Volodymyr Zelenskyy stated the first of three scheduled ceasefires was set to begin on Wednesday night.",
+          "sources": [
+            "BBC News",
+            "ABC News",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "Russian officials claimed they targeted defense facilities, energy, transport, warehouses, and ports.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the humanitarian impact, describing the attacks as war crimes that killed civilians including children and mothers just before a truce. They highlighted Zelenskyy's condemnation of Russia's 'utterly asinine evil' and the destruction of residential areas.",
+      "right_framing": "Right-leaning outlets focused on the timing of the strikes relative to the Christmas truce, reporting the death toll without elaborating on specific civilian details or Zelenskyy's emotional rhetoric.",
+      "differences": "Left-leaning sources provided detailed accounts of civilian casualties, including specific victims like a mother and her daughters, while the right-leaning outlet reported only the aggregate number of deaths in Zaporizhzhia.",
+      "spoken": "Russia launched a massive wave of ballistic missiles and drones against Ukraine on Tuesday night, striking Kyiv, Zaporizhzhia, and other regions just hours before a planned Christmas ceasefire was set to begin. Ukrainian authorities confirmed that at least ten people were killed and dozens more were injured across multiple cities during the barrage. President Volodymyr Zelenskyy condemned the attacks as war crimes occurring on the eve of Christmas, while Russian officials claimed they targeted military infrastructure and defense facilities. The strikes included over 140 drones and nearly 30 ballistic missiles according to Ukrainian leadership reports. This violence comes ahead of three scheduled ceasefires intended for the holiday period, though both sides officially deny targeting civilians in their military actions.",
+      "coverage": {
+        "left": 3,
+        "center": 2,
+        "right": 1,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1797900061.0,
+      "sources": [
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
+          "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf",
+          "published": 1798006860.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Ukraine hit by deadly strikes in Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+          "url": "https://abcnews.com/International/damage-ballistic-missile-attack-reported-kyiv-mayor/story?id=139130856",
+          "published": 1798016968.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "published": 1798020938.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire",
+          "published": 1798017743.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Russia and Ukraine intensify fighting ahead of planned Christmas ceasefire",
+          "url": "https://www.cbsnews.com/video/russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire/",
+          "published": 1797900061.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Russian Attacks Kill 7 in Ukraine Hours Before Christmas Truce",
+          "url": "https://www.newsmax.com/newsfront/truce-russia-ukraine/2026/12/22/id/1280478",
+          "published": 1797983827.0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "headline": "Sen.-elect Abdul El-Sayed to take Senate oath on historic Michigan Quran",
+      "summary": "Sen.-elect Abdul El-Sayed will be sworn into the U.S. Senate in January using an 1806 edition of the Quran housed at the University of Michigan. This ceremony marks his entry as the first Muslim elected to the chamber. The specific text used is considered the oldest known English Quran printed in America and dates back to the state's territorial era.",
+      "background": "The Quran was part of the personal library of Presbyterian Minister John Monteith, who served as the first university president of the institution's predecessor before Michigan achieved statehood. University officials note that this edition has the oldest provenance of being in Michigan prior to the state's formation. El-Sayed, a former health official and Democrat, defeated Republican Mike Rogers in the November election.",
+      "common_ground": [
+        {
+          "point": "Abdul El-Sayed is set to become the first Muslim elected to the U.S. Senate.",
+          "sources": [
+            "CBS News",
+            "The Federalist",
+            "Newsweek",
+            "Newsmax",
+            "New York Post",
+            "Fox News"
+          ]
+        },
+        {
+          "point": "El-Sayed will be sworn in on January 3 using an 1806 Quran.",
+          "sources": [
+            "CBS News",
+            "Newsmax",
+            "New York Post",
+            "Fox News"
+          ]
+        },
+        {
+          "point": "The Quran is housed at the University of Michigan's Bentley Historical Library.",
+          "sources": [
+            "CBS News",
+            "The Federalist",
+            "Newsmax"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "El-Sayed will be sworn in on January 3.",
+          "sources": [
+            "CBS News",
+            "Newsmax",
+            "New York Post",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "The Quran used is the first English edition printed in America and dates to 1806.",
+          "sources": [
+            "CBS News",
+            "Newsmax",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "The text comes from the library of John Monteith, a Presbyterian minister who was the first president of the University of Michigan's predecessor.",
+          "sources": [
+            "CBS News",
+            "The Federalist"
+          ]
+        },
+        {
+          "fact": "El-Sayed previously served as a health official in Wayne County.",
+          "sources": [
+            "CBS News",
+            "New York Post"
+          ]
+        }
+      ],
+      "left_framing": "",
+      "right_framing": "Right-leaning outlets emphasized that Islam is incompatible with American founding principles and argued that using the Quran for an oath contradicts the republic's legal mandates. One outlet specifically contrasted El-Sayed's choice with Thomas Jefferson's historical relationship with the text, noting Jefferson's later criticisms of Islamic teachings.",
+      "differences": "Right-leaning outlets highlighted the political and legal conflicts they believe exist between Islam and the U.S. founding, while center and left-leaning sources focused on the historical rarity of the book and El-Sayed's election victory. Some right-leaning coverage also touched on El-Sayed's campaign for Medicare for All and his interactions with President Trump.",
+      "spoken": "Sen.-elect Abdul El-Sayed is set to take the oath of office in the U.S. Senate this January, marking a historic moment as he becomes the first Muslim elected to the chamber. He will use an 1806 edition of the Quran for the ceremony, a text that university officials say is the oldest known English version printed in America. The book was part of the library of John Monteith, a Presbyterian minister who served as the first president of the University of Michigan's predecessor before Michigan became a state. While center and left-leaning outlets have focused on the historical significance of the document and El-Sayed's election win, right-leaning media has raised concerns about the compatibility of Islamic mandates with American founding principles. Additionally, reports indicate that El-Sayed is actively campaigning for President Trump to support his proposal for Medicare for All.",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 4,
+        "total": 6,
+        "blindspot": "left"
+      },
+      "first_seen": 1797913104.0,
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Abdul El-Sayed will take oath in January using Michigan's oldest known Quran",
+          "url": "https://www.cbsnews.com/news/el-sayed-senate-oath-michigan-oldest-known-quran/",
+          "published": 1797913104.0
+        },
+        {
+          "outlet": "The Federalist",
+          "bias": 1.75,
+          "side": "right",
+          "title": "El-Sayed Will Swear On Quran, Which Demands State-Enforced Religion",
+          "url": "https://thefederalist.com/2026/12/22/el-sayed-will-swear-on-quran-which-demands-state-enforced-religion/",
+          "published": 1797942379.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "El-Sayed Chooses 1806 Quran for Senate Swearing-In",
+          "url": "https://www.newsmax.com/newsfront/abdul-el-sayed-michigan-senate-swearing-in/2026/12/22/id/1280464",
+          "published": 1797973170.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Some Detroit residents urge Sen-elect Abdul El-Sayed to prioritize healthcare over reparations",
+          "url": "https://nypost.com/2026/12/23/media/some-detroit-residents-urge-sen-elect-abdul-el-sayed-to-prioritize-healthcare-over-reparations/",
+          "published": 1798008462.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "El-Sayed keeps pitching Trump-branded Medicare for All with gold card bearing the president's name: 'Imagine'",
+          "url": "https://www.foxnews.com/politics/el-sayed-keeps-pitching-trump-branded-medicare-all-gold-card-bearing-presidents-name-imagine",
+          "published": 1797944556.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Nancy Pelosi's Daughter Confronts Haley Stevens Over Endorsing Republican",
+          "url": "https://www.newsweek.com/nancy-pelosi-daughter-confronts-haley-stevens-over-endorsing-republican-mike-rogers-abdul-el-sayed-12850238",
+          "published": 1797935017.0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "headline": "SpaceX completes historic double recovery of Starship rocket stages",
+      "summary": "SpaceX successfully landed both the Super Heavy booster and the Starship upper stage from its 16th test flight at a Texas launch site. This event marked the first time in history that an orbital rocket has been recovered in its entirety during a single mission. The achievement demonstrates significant progress toward the company's goal of fully reusable spaceflight systems.",
+      "background": "The Super Heavy booster returned to Earth minutes after liftoff on Monday, while the upper stage spent 22 hours in orbit before deploying Starlink satellites and returning Tuesday. SpaceX CEO Elon Musk described the event as a historic milestone on social media, noting that both stages had previously completed similar landings independently but never together. The company plans its next flight from Florida to increase launch frequency, though technical challenges like heat shield durability and in-orbit refueling remain.",
+      "common_ground": [
+        {
+          "point": "SpaceX successfully recovered both the Super Heavy booster and Starship upper stage during the same mission for the first time.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Al Jazeera",
+            "CBS News",
+            "New York Times",
+            "The Guardian"
+          ]
+        },
+        {
+          "point": "The recovery occurred at SpaceX's Texas launch site following the company's 16th test flight of Starship.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Al Jazeera",
+            "CBS News",
+            "New York Times",
+            "The Guardian"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "SpaceX recovered the Super Heavy booster minutes after liftoff on Monday and the Starship upper stage on Tuesday.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "The Starship upper stage spent 22 hours in orbit before returning to Earth.",
+          "sources": [
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "The Starship upper stage deployed 24 Starlink satellites during its orbital mission.",
+          "sources": [
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "This was the first time both stages of an orbital rocket were recovered from a single launch.",
+          "sources": [
+            "BBC News",
+            "The Guardian"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the historic nature of the double catch and framed it as a major milestone in Musk's quest for fully reusable spaceflight and cost reduction.",
+      "right_framing": "",
+      "differences": "",
+      "spoken": "SpaceX has achieved a historic milestone by successfully recovering both stages of its Starship rocket during a single mission. The Super Heavy booster returned to the launchpad minutes after liftoff on Monday, while the upper stage spent 22 hours in orbit before landing Tuesday afternoon. This double catch marks the first time an orbital rocket has been recovered in its entirety, a significant step toward fully reusable spaceflight. During the mission, the upper stage deployed 24 Starlink satellites before reentering Earth's atmosphere and descending into robotic arms at the Texas launch site. SpaceX CEO Elon Musk celebrated the achievement on social media, calling it the first time in history that an orbital rocket was recovered completely. While both stages had completed similar landings independently before, doing so together represents a major technical breakthrough for the company. Major news outlets across different perspectives reported the event as a historic success, though some noted that challenges like heat shield durability and in-orbit refueling remain.",
+      "coverage": {
+        "left": 4,
+        "center": 2,
+        "right": 0,
+        "total": 6,
+        "blindspot": "right"
+      },
+      "first_seen": 1797906784.0,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "SpaceX makes historic double catch of Starship rocket",
+          "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+          "published": 1797970414.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "SpaceX achieves historic milestone in bid for fully reusable rockets",
+          "url": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf",
+          "published": 1797974700.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "SpaceX successfully executes historic double-catch",
+          "url": "https://www.cbsnews.com/video/spacex-successfully-executes-historic-double-catch/",
+          "published": 1797984840.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "SpaceX catches Starship booster, part one of double catch",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch",
+          "published": 1797906784.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "SpaceX Completes First \u2018Double Catch\u2019 of Starship and Super Heavy Booster",
+          "url": "https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html",
+          "published": 1797972087.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "SpaceX recovers Starship rocket, completing a 'double catch' for the first time \u2013 video",
+          "url": "https://www.theguardian.com/science/video/2026/dec/22/spacex-recovers-starship-rocket-completing-a-double-catch-for-the-first-time-video",
+          "published": 1797981963.0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "headline": "Trump Administration Proposes Federal Subsidies for Stay-at-Home Parents",
+      "summary": "The Trump administration announced a proposal on Monday to allow married couples with one stay-at-home parent to receive federal childcare subsidies. The Department of Health and Human Services intends to use existing funds from the Child Care and Development Fund to support families where one spouse works at least 35 hours per week. Eligible families must have incomes below 85% of their state's median income, and states retain discretion over whether to participate in the program.",
+      "background": "The proposal creates a new category of care within the multi-billion dollar CCDF program, which traditionally assists impoverished Americans and single mothers. Internal analysis suggests an additional 1.6 million children could qualify under these rules. The initiative faces immediate criticism from some Republicans who label it socialism, while Democrats argue it pits families against each other without addressing rising costs.",
+      "common_ground": [
+        {
+          "point": "The proposal involves the Department of Health and Human Services using existing Child Care and Development Fund money to subsidize stay-at-home parents in married couples where one works at least 35 hours a week.",
+          "sources": [
+            "ABC News",
+            "Newsweek",
+            "Breitbart",
+            "Mother Jones",
+            "Reason"
+          ]
+        },
+        {
+          "point": "Eligibility requires family income to be at or below 85% of the state's median income.",
+          "sources": [
+            "ABC News",
+            "Breitbart",
+            "Mother Jones"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The proposed annual subsidy amount is approximately $8,280 per child.",
+          "sources": [
+            "ABC News",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "One spouse must work at least 35 hours per week for the family to qualify.",
+          "sources": [
+            "ABC News",
+            "Breitbart",
+            "Reason"
+          ]
+        },
+        {
+          "fact": "The proposal restricts eligibility to married couples, potentially excluding single parents and unmarried partners.",
+          "sources": [
+            "Mother Jones",
+            "Newsweek"
+          ]
+        },
+        {
+          "fact": "Vice President JD Vance has publicly supported the effort to expand options for families.",
+          "sources": [
+            "Breitbart",
+            "Reason"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasize that the plan redirects funds from low-income working families and single parents, framing it as a policy that pits struggling families against each other without lowering actual childcare costs.",
+      "right_framing": "Right-leaning outlets highlight the proposal as a recognition of stay-at-home parenting as work and criticize the move as socialism or an unnecessary government intervention in family choices.",
+      "differences": "Left-leaning sources stress the exclusion of single parents and the reduction of aid for current recipients, while right-leaning sources focus on the voluntary nature of state participation and the alignment with parental preferences for home care.",
+      "spoken": "The Trump administration has unveiled a new proposal to offer federal childcare subsidies to stay-at-home parents within married couples. Under this plan, families where one spouse works at least 35 hours a week could receive an annual subsidy of roughly $8,280 per child. The Department of Health and Human Services says the money would come from existing funds meant for low-income working families, without increasing the overall budget. Eligibility is limited to households earning less than 85% of their state's median income, and states can choose whether to join the program. While Vice President JD Vance supports the move as expanding options for families, critics argue it shifts resources away from single parents and those in non-traditional family structures. Some Republicans have condemned the plan as socialism, while Democrats say it fails to address the real cost of childcare.",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 2,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1797896756.0,
+      "sources": [
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Trump administration offering to pay stay-at-home parents in new proposal",
+          "url": "https://abcnews.com/Politics/trump-administration-offering-pay-stay-home-parents-new/story?id=139098217",
+          "published": 1797901388.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Trump Administration Moves to Expand Childcare Subsidies to Some Married Stay-at-Home Parents",
+          "url": "https://www.breitbart.com/politics/2026/12/22/trump-administration-moves-to-expand-childcare-subsidies-to-some-married-stay-at-home-parents/",
+          "published": 1797971924.0
+        },
+        {
+          "outlet": "Mother Jones",
+          "bias": -1.18,
+          "side": "left",
+          "title": "RFK Jr. Pushes to Redirect Childcare Funds to \u201cTraditional\u201d Families",
+          "url": "https://www.motherjones.com/politics/2026/12/hhs-rfk-trump-child-care-married-families-funding-support-subsidy/",
+          "published": 1797896756.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Trump Paying Stay-at-Home Parents Sparks GOP Backlash: \u2018This is Socialism\u2019",
+          "url": "https://www.newsweek.com/trump-paying-stay-at-home-parents-sparks-gop-backlash-this-is-socialism-12850297",
+          "published": 1797931693.0
+        },
+        {
+          "outlet": "Reason",
+          "bias": 0.65,
+          "side": "right",
+          "title": "Child Care Subsidies for All",
+          "url": "https://reason.com/2026/12/22/child-care-subsidies-for-all/",
+          "published": 1797949856.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Warren: Trump childcare proposal \u2018pits families against each other\u2019",
+          "url": "https://thehill.com/policy/healthcare/6297824-elizabeth-warren-donald-trump-childcare-proposal-stay-at-home-families-criticism/",
+          "published": 1797966817.0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "headline": "SpaceX donates stock to millions of children in Trump Accounts",
+      "summary": "President Donald Trump announced that SpaceX and its CEO Elon Musk donated a total of two shares per account to over 9 million claimed Trump Accounts for children. The donation consists of one share from the company and one matched by Musk, adding approximately $300 in value to each eligible child's portfolio. While roughly 70 million accounts have been automatically created for eligible minors, only about nine million have been formally activated by parents or guardians. This event marks a significant milestone for the administration's new tax-advantaged investment program launched earlier this year.",
+      "background": "The Trump Accounts program was established under legislation passed in 2025 as part of the One Big Beautiful Bill, which also provided $1,000 seed grants to newborns born between January 2025 and December 2028. Although the Treasury Department states that every eligible child with a Social Security number has an account, parents must still claim them to receive external donations like those from SpaceX. Independent trackers note that over 100 companies, foundations, and individuals have pledged contributions since July, though many accounts remain unclaimed. Altimeter Capital CEO Brad Gerstner described the day as historic, framing the initiative as 'Capitalism 2.0' intended to give all children a stake in America's economic future.",
+      "common_ground": [
+        {
+          "point": "SpaceX donated one share and Elon Musk donated a second share to each claimed Trump Account for children.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "Washington Times",
+            "CBS News",
+            "The Daily Wire",
+            "Fox News"
+          ]
+        },
+        {
+          "point": "More than 9 million Trump Accounts have been claimed out of roughly 70 million created for eligible children under 18.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "CBS News",
+            "Fox News"
+          ]
+        },
+        {
+          "point": "The donation adds approximately $300 in value to each child's account based on the stock price at the time of the announcement.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "The Daily Wire"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Two shares of SpaceX stock were deposited into more than 9 million claimed Trump Accounts for children.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "Washington Times",
+            "CBS News",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "The donation consists of one share from SpaceX and one matching share from CEO Elon Musk.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "CBS News",
+            "The Daily Wire",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "Roughly 70 million accounts have been created for eligible children, but only about nine million have been claimed by parents.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "CBS News",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "The Trump Accounts program allows children to withdraw funds starting the year they turn 18.",
+          "sources": [
+            "BBC News",
+            "CBS News"
+          ]
+        }
+      ],
+      "left_framing": "NPR and BBC News reported the event neutrally, focusing on the mechanics of the donation and the low claim rate without assigning moral judgment to the act itself.",
+      "right_framing": "Right-leaning outlets emphasized the generosity of the gift, with The Daily Wire using sarcastic language to mock critics who might complain about the donation, while Fox News framed the event as a historic victory for capitalism.",
+      "differences": "Left-leaning and centrist outlets focused on the administrative details and the fact that most accounts remain unclaimed, whereas right-leaning outlets highlighted the ideological significance of private philanthropy filling government gaps and mocked potential negativity toward the gesture.",
+      "spoken": "President Donald Trump announced on Monday that SpaceX and its CEO Elon Musk have donated two shares of stock to more than nine million claimed Trump Accounts for children. The gift includes one share from the company and a matching share from Musk, adding roughly three hundred dollars in value to each child's account. While the Treasury Department has automatically created accounts for about seventy million eligible children under eighteen, only around nine million have been formally activated by parents or guardians. This donation is part of a broader effort where over one hundred companies and individuals have pledged contributions since the program launched earlier this year. Altimeter Capital CEO Brad Gerstner called the day historic, describing the initiative as capitalism helping to build wealth for the next generation. However, reports note that many accounts remain unclaimed, meaning not every eligible child has received these external donations yet.",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 3,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1797892368.0,
+      "sources": [
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
+          "published": 1797923942.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+          "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+          "published": 1797910259.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "SpaceX shares donated by company, Musk land in Trump Accounts",
+          "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/",
+          "published": 1797900147.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+          "url": "https://www.washingtontimes.com/news/2026/dec/21/2-spacex-shares-arrive-millions-trump-accounts-children/",
+          "published": 1797892368.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Santa Musk Versus The Socialist Grinch",
+          "url": "https://www.dailywire.com/news/santa-musk-versus-the-socialist-grinch",
+          "published": 1797943902.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "CEO touts SpaceX shares landing in kids\u2019 Trump accounts as \u2018Capitalism 2.0\u2019",
+          "url": "https://www.foxnews.com/media/ceo-touts-spacex-shares-landing-kids-trump-accounts-capitalism-2-0",
+          "published": 1797909871.0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "headline": "Kansas Governor Pardons Former Mayor Convicted of Voting as Noncitizen",
+      "summary": "Outgoing Democratic Kansas Governor Laura Kelly granted a full pardon to former mayor Joe Ceballos on Tuesday. Ceballos, a Mexican national with a green card, had pleaded guilty to three misdemeanor counts of disorderly election conduct for voting in U.S. elections while not being a citizen. The pardon cites his decades of public service as the reason for executive discretion, though it does not affect his ongoing federal immigration case.",
+      "background": "Ceballos served two four-year terms on the Coldwater city council before winning re-election as mayor in 2021. He resigned from office in December 2025 after initially facing six felony charges brought by Kansas Attorney General Kris Kobach, which were reduced to three misdemeanors following a plea deal. While state charges are resolved, Ceballos remains in federal immigration custody and faces potential deportation proceedings that the pardon does not stop.",
+      "common_ground": [],
+      "key_facts": [
+        {
+          "fact": "Kansas Governor Laura Kelly signed a full and unconditional pardon for former mayor Joe Ceballos on Tuesday.",
+          "sources": [
+            "NBC News",
+            "Fox News",
+            "New York Post",
+            "Breitbart",
+            "Washington Times"
+          ]
+        },
+        {
+          "fact": "Ceballos pleaded guilty in April to three misdemeanor counts of disorderly election conduct after initially facing six felony charges.",
+          "sources": [
+            "NBC News",
+            "Fox News",
+            "New York Post",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "The pardon was based on Ceballos' decades of service to his community in Coldwater, Kansas.",
+          "sources": [
+            "NBC News",
+            "Fox News",
+            "New York Post",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Ceballos is a Mexican national who has held a green card since 1990 and was convicted of voting in U.S. elections as a noncitizen.",
+          "sources": [
+            "NBC News",
+            "Fox News",
+            "New York Post",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "The pardon covers only state charges and does not resolve his federal immigration case or potential deportation.",
+          "sources": [
+            "Breitbart",
+            "Washington Times"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the context of Ceballos' long public service record and described the pardon as an exercise of executive discretion based on community contribution, without highlighting the legal controversy.",
+      "right_framing": "Right-leaning outlets stressed that Ceballos illegally voted in multiple elections despite not being a citizen, framing the pardon as a controversial move that ignores the severity of election integrity violations and does not prevent his deportation.",
+      "differences": "Right-leaning outlets highlighted that the pardon leaves Ceballos vulnerable to federal removal proceedings and criticized the decision as ignoring the problem of noncitizen voting, while left-leaning coverage focused on the governor's rationale regarding community service without mentioning the ongoing immigration threat.",
+      "spoken": "Outgoing Democratic Kansas Governor Laura Kelly has granted a full pardon to former mayor Joe Ceballos, who was convicted of voting in U.S. elections as a noncitizen. Ceballos, a Mexican national with a green card, pleaded guilty to three misdemeanor counts after initially facing felony charges brought by Attorney General Kris Kobach. In her decision, Governor Kelly cited Ceballos decades of service to his community in Coldwater as the reason for granting executive discretion. While this resolves his state case, right-leaning outlets note that the pardon does not stop his federal immigration proceedings or potential deportation. Left-leaning coverage focused on the governor's reasoning regarding public service rather than the legal controversy surrounding the vote.",
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 4,
+        "total": 5,
+        "blindspot": "left"
+      },
+      "first_seen": 1797975645.0,
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Outgoing Democratic governor pardons noncitizen ex-mayor who illegally voted in Kansas elections",
+          "url": "https://www.foxnews.com/politics/outgoing-democratic-governor-pardons-noncitizen-ex-mayor-who-illegally-voted-kansas-elections",
+          "published": 1797983934.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Outgoing Dem Kansas Gov. Laura Kelly pardons noncitizen ex-mayor who illegally voted in Kansas elections",
+          "url": "https://nypost.com/2026/12/23/us-news/kansas-gov-laura-kelly-pardons-noncitizen-ex-mayor-jose-ceballos-who-illegally-voted-in-us-elections/",
+          "published": 1798003233.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Kansas governor pardons former mayor who voted as a noncitizen",
+          "url": "https://www.nbcnews.com/politics/elections/former-kansas-mayor-joe-ceballos-pardoned-governor-laura-kelly-rcna616072",
+          "published": 1797989219.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Democrat Governor Pardons Noncitizen Ex-Mayor Who Voted in 3 Elections",
+          "url": "https://www.breitbart.com/immigration/2026/12/22/democrat-governor-pardons-noncitizen-ex-mayor-who-voted-in-3-elections/",
+          "published": 1797994432.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Former Kansas mayor, who isn't a U.S. citizen and illegally voted, is pardoned by outgoing governor",
+          "url": "https://www.washingtontimes.com/news/2026/dec/22/former-kansas-mayor-who-isnt-us-citizen-illegally-voted-pardoned/",
+          "published": 1797975645.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "headline": "US Marines conduct training exercises near Cuba amid rising tensions",
+      "summary": "U.S. Southern Command announced that hundreds of troops, including Marines and Special Operations forces, are conducting maritime and amphibious training exercises in the Caribbean near Guantanamo Bay. These drills include activities such as maritime interdiction, personnel recovery, and casualty evacuation. The moves coincide with increased pressure from the Trump administration on Cuba's government and a reported deployment of additional U.S. forces to the region.",
+      "background": "A SOUTHCOM spokesperson stated that these exercises are routine for maintaining military readiness but noted they strengthen capabilities against hemispheric threats including narco-terrorists. While the Pentagon described the troop movement as standard planning, sources indicated the deployment is part of a broader campaign to oust Cuba's leaders. Cuban President Miguel Diaz-Canel has warned that any attack on the island would result in severe retaliation, while U.S. officials have not confirmed specific future operational plans.",
+      "common_ground": [
+        {
+          "point": "U.S. Southern Command confirmed maritime and amphibious training exercises are taking place near Guantanamo Bay.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "Fox News",
+            "Newsweek",
+            "Washington Times"
+          ]
+        },
+        {
+          "point": "The training includes activities such as maritime interdiction, personnel recovery, and casualty evacuation.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "Fox News",
+            "Newsweek"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Hundreds of U.S. troops, including Marines, are participating in the exercises.",
+          "sources": [
+            "ABC News",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "A naval hospital ship is currently en route to Latin America passing near Cuba.",
+          "sources": [
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "Cuban President Miguel Diaz-Canel warned that any attack on Cuba would be met with severe retaliation.",
+          "sources": [
+            "CBS News",
+            "Newsweek"
+          ]
+        },
+        {
+          "fact": "The U.S. has leased Guantanamo Bay since 1903 and the base houses approximately 3,000 military personnel.",
+          "sources": [
+            "Fox News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that the deployment is explicitly part of a pressure campaign designed to oust Cuba's current leadership.",
+      "right_framing": "Right-leaning outlets focused on the U.S. framing of the exercises as necessary to counter hemispheric threats and narco-terrorists, while noting the routine nature of such training.",
+      "differences": "Left-leaning sources highlighted the political intent behind the drills as an attempt to remove Cuban leaders, whereas right-leaning sources stressed the military justification regarding national security and drug trafficking without explicitly confirming regime change goals.",
+      "spoken": "The U.S. military has announced that hundreds of troops are conducting new training exercises in the Caribbean near Guantanamo Bay. Southern Command officials described the drills as a series of maritime and amphibious events designed to strengthen capabilities against various threats. The activities include seizing vessels, recovering personnel, and evacuating casualties. This buildup comes as the Trump administration ramps up economic sanctions and military pressure on Havana. Cuban leaders have responded by warning that any attack would be met with severe retaliation. While Pentagon officials call the troop movement routine for maintaining readiness, some sources suggest the exercises are linked to broader plans to challenge Cuba's government.",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 2,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1797919503.0,
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "US Marines launch Guantanamo Bay drills to crush 'hemispheric threats' amid Cuba tension",
+          "url": "https://www.foxnews.com/world/us-marines-launch-guantanamo-bay-drills-crush-hemispheric-threats-cuba-tension",
+          "published": 1797989412.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Marines to be sent to Guantanamo Bay for training exercises amid US pressure campaign",
+          "url": "https://abcnews.com/Politics/marines-guantanamo-bay-training-exercises/story?id=139103652",
+          "published": 1797919503.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "U.S. ramps up military activity near Cuba amid tensions with Havana",
+          "url": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/",
+          "published": 1798000440.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "US Military Begins Drills Near Cuba As Trump Admin Mulls More Troops",
+          "url": "https://www.newsweek.com/us-military-drills-cuba-trump-administration-troops-12850317",
+          "published": 1797935097.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "U.S. holding naval maneuvers in Caribbean as friction with Cuba continues",
+          "url": "https://www.washingtontimes.com/news/2026/dec/22/us-holding-naval-maneuvers-caribbean-friction-cuba-continues/",
+          "published": 1797971822.0
+        }
+      ]
+    }
+  ]
+}
