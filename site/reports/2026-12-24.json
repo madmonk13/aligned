@@ -1,0 +1,2071 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T05:48:55",
+  "model": "qwen3.5",
+  "embed_model": "tfidf",
+  "articles_considered": 784,
+  "outlets": 29,
+  "stories": [
+    {
+      "id": 1,
+      "headline": "Clint Eastwood Dies at 96; Carmel River Flood Project Remains Unfunded",
+      "summary": "Hollywood actor and director Clint Eastwood has died at the age of 96 from natural causes at his ranch in Carmel, California. A family spokesperson confirmed the death on Tuesday, noting that he passed away peacefully. Tributes were paid by colleagues including Arnold Schwarzenegger and Morgan Freeman following the announcement.",
+      "background": "Eastwood's career spanned over seven decades, beginning with a television role in \"Rawhide\" before gaining international fame as the \"Man with No Name\" in Sergio Leone's Spaghetti Westerns. He later won Academy Awards for directing films such as \"Unforgiven\" and \"Million Dollar Baby.\" While most outlets focused on his filmography and legacy, Newsweek reported that Eastwood had donated land to help mitigate flooding in Carmel, a project that remains unbuilt due to funding delays despite an expiration date of January 2027.",
+      "common_ground": [
+        {
+          "point": "Clint Eastwood died at age 96 from natural causes at his ranch in Carmel, California.",
+          "sources": [
+            "Al Jazeera",
+            "CBS News",
+            "Fox News",
+            "NBC News",
+            "BBC News",
+            "Newsmax",
+            "Deutsche Welle",
+            "Newsweek"
+          ]
+        },
+        {
+          "point": "Eastwood won Academy Awards for directing \"Unforgiven\" and \"Million Dollar Baby\".",
+          "sources": [
+            "Al Jazeera",
+            "CBS News",
+            "Fox News",
+            "BBC News",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Clint Eastwood died peacefully of natural causes at his ranch in Carmel, California.",
+          "sources": [
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle",
+            "Newsweek"
+          ]
+        },
+        {
+          "fact": "Eastwood was born on May 31, 1930, in San Francisco and began his career as a college dropout.",
+          "sources": [
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "A family spokesperson named Susie Arons confirmed the death to multiple news outlets.",
+          "sources": [
+            "CBS News",
+            "Fox News",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "Eastwood donated 128 acres of land in Carmel for a flood mitigation project that faces funding delays.",
+          "sources": [
+            "Newsweek"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets such as Al Jazeera and NBC News emphasized Eastwood's status as an international icon and his association with anti-hero roles, while Deutsche Welle highlighted his background as a college dropout who rose from television to film stardom.",
+      "right_framing": "Right-leaning outlets like Fox News and Newsmax focused on his transition from a TV cowboy to an Oscar-winning director and described him as a Hollywood legend known for tough-talking lawmen and gunslingers.",
+      "differences": "Newsweek provided unique details regarding Eastwood's environmental legacy and the specific funding challenges facing the Carmel River project, whereas other outlets did not mention this aspect of his life. Most other reports concentrated exclusively on his film career and immediate family statements.",
+      "spoken": "Hollywood legend Clint Eastwood has died at the age of 96 from natural causes at his ranch in Carmel, California. A family spokesperson confirmed the news on Tuesday, stating that he passed away peacefully among rolling hills and old growth oaks. Tributes have already poured in from colleagues like Arnold Schwarzenegger and Morgan Freeman, who praised his extraordinary legacy both professionally and personally. Eastwood built a career spanning more than seven decades, starting with minor film roles before becoming famous as Rowdy Yates on the television series Rawhide. His international fame skyrocketed in the mid-1960s when he starred as the mysterious Man with No Name in Sergio Leone's Spaghetti Westerns. He later transitioned to directing, earning Academy Awards for Unforgiven and Million Dollar Baby. While most news reports focused on his cinematic achievements and the outpouring of grief, one outlet highlighted that Eastwood had donated land to help prevent flooding in Carmel, a project that remains unbuilt due to funding delays.",
+      "coverage": {
+        "left": 5,
+        "center": 3,
+        "right": 6,
+        "total": 14,
+        "blindspot": null
+      },
+      "first_seen": 1797987033.0,
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Clint Eastwood dead at 96",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director",
+          "published": 1798000454.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Clint Eastwood, Hollywood icon turned political leading man, dies at 96",
+          "url": "https://www.nbcnews.com/news/obituaries/clint-eastwood-dies-96-rcna42300",
+          "published": 1797990856.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Clint Eastwood, Oscar-winning actor and director, dies at 96",
+          "url": "https://www.foxnews.com/entertainment/clint-eastwood-oscar-winning-actor-director-dies-96",
+          "published": 1797991016.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Clint Eastwood, Hollywood Legend and Oscar-Winning Director, Dies at 96",
+          "url": "https://www.newsmax.com/newsfront/clint-eastwood-hollywood-actor/2026/12/22/id/1280482",
+          "published": 1797987033.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
+          "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-all-1573-rdf",
+          "published": 1797998460.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Clint Eastwood, legendary actor and Oscar-winning director, dies at 96",
+          "url": "https://www.washingtonexaminer.com/news/entertainment/4843298/clint-eastwood-dead-96/",
+          "published": 1797991149.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Clint Eastwood, Oscar-winning icon of cinema, dies at 96",
+          "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+          "published": 1798012266.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Clint Eastwood, Oscar-Winning Hollywood Legend, Dies at 96",
+          "url": "https://www.breitbart.com/entertainment/2026/12/22/clint-eastwood-oscar-winning-hollywood-legend-dies-at-96/",
+          "published": 1797991910.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Clint Eastwood, Hollywood\u2019s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
+          "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+          "published": 1798002965.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Clint Eastwood, film icon and Oscar-winning director, dead at 96",
+          "url": "https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733",
+          "published": 1797997242.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Iconic movie star and Oscar-winning director Clint Eastwood dies at 96",
+          "url": "https://www.washingtontimes.com/news/2026/dec/22/clint-eastwood-dies-iconic-movie-star-oscar-winning-director-96/",
+          "published": 1797991788.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
+          "url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss",
+          "published": 1798003275.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Clint Eastwood Dead At 96",
+          "url": "https://dailycaller.com/2026/12/22/legendary-actor-clint-eastwood-dead-96-obituary",
+          "published": 1797990844.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Clint Eastwood\u2019s Final Legacy Faces a Race Against Time",
+          "url": "https://www.newsweek.com/clint-eastwoods-final-legacy-faces-a-race-against-time-12865928",
+          "published": 1798080002.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "headline": "Trump says no immediate plan for Iran strikes after meeting Israel's new prime minister",
+      "summary": "US President Donald Trump stated there is no immediate plan to launch military action against Iran following his first face-to-face meeting with Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago. The leaders discussed regional issues including Iran, Gaza, and Syria during the more than one-hour engagement. Trump characterized Iran as being in poor economic and military condition while warning Tehran must behave or face future decisions.",
+      "background": "The meeting took place on Tuesday after Eisenkot assumed office on December 10, replacing Benjamin Netanyahu who had previously urged immediate strikes against Iran. While Trump noted he would decide next steps in January if Iran does not virtually surrender, he also indicated US support for Israeli operations against Hamas if the group refuses to disarm. Eisenkot described the meeting as very good and thanked Trump for contributions to Israel's security.",
+      "common_ground": [
+        {
+          "point": "Trump stated there is no immediate plan for new military action against Iran after meeting Eisenkot.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Breitbart",
+            "NPR",
+            "Axios",
+            "The Guardian"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Trump said there is no immediate plan for military action against Iran after meeting Eisenkot at Mar-a-Lago.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Breitbart",
+            "NPR",
+            "Axios",
+            "The Guardian"
+          ]
+        },
+        {
+          "fact": "Eisenkot took office on December 10 after replacing Benjamin Netanyahu following an election.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "NPR",
+            "Axios",
+            "The Guardian"
+          ]
+        },
+        {
+          "fact": "Trump warned Iran must virtually surrender or he would decide on future action in January.",
+          "sources": [
+            "Breitbart",
+            "Axios",
+            "The Guardian"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the context of Netanyahu's prior push for strikes and Eisenkot's denial of an imminent threat, framing Trump's comments as a potential shift in policy away from immediate escalation.",
+      "right_framing": "Right-leaning outlets focused heavily on Trump's specific claims regarding Iran's economic collapse, citing details like a 301% inflation rate and the loss of naval and air capabilities.",
+      "differences": "Right-leaning sources reported Trump's detailed assertions about Iran's financial ruin and military losses, while left-leaning sources highlighted the contrast between Netanyahu's previous strike plans and Eisenkot's current approach without mentioning specific economic figures.",
+      "spoken": "President Donald Trump met with new Israeli Prime Minister Gadi Eisenkot at his Mar-a-Lago estate in Florida on Tuesday. After more than an hour of talks, Trump told reporters there is no immediate plan to launch military strikes against Iran. He described Iran as doing very poorly economically and militarily, though he warned Tehran must behave or face future decisions. The meeting marked the first time Trump has spoken with Eisenkot since the former prime minister Benjamin Netanyahu was ousted in an election on December 10. While Trump said he would decide next steps in January if Iran does not virtually surrender, he also indicated support for Israeli operations against Hamas if the group refuses to disarm. Eisenkot described the meeting as very good and thanked Trump for contributions to Israel's security.",
+      "coverage": {
+        "left": 4,
+        "center": 4,
+        "right": 5,
+        "total": 13,
+        "blindspot": null
+      },
+      "first_seen": 1797980338.0,
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Trump meets Israel\u2019s Eisenkot, says he has \u2018no immediate plan\u2019 on Iran",
+          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
+          "published": 1797990585.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Trump Says \u2018No Immediate Plan\u2019 to Strike Iran After 1st Eisenkot Meeting",
+          "url": "https://www.breitbart.com/podcast/2026/12/22/trump-no-immediate-plan-strike-iran-tehran-must-virtually-surrender/",
+          "published": 1797993108.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+          "published": 1798006274.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+          "published": 1798006528.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Trump says \u2018no immediate plan\u2019 for Iran action after first meeting with Eisenkot",
+          "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+          "published": 1797987458.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Trump Meets With New Israeli PM For First Time, Says \u2018No Immediate Plan\u2019 For More Iran Strikes",
+          "url": "https://dailycaller.com/2026/12/22/donald-trump-gadi-eisenkot-first-meeting-mar-a-lago-palm-beach-florida-no-immediate-plans-for-more-iran-strikes",
+          "published": 1797993427.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Trump and new Israeli prime minister talk Iran, Syria, and Saudi Arabia in first meeting",
+          "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4843134/trump-eisenkot-iran-syria-saudi-arabia-first-meeting/",
+          "published": 1797989562.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot",
+          "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+          "published": 1797987148.0
+        },
+        {
+          "outlet": "Reason",
+          "bias": 0.65,
+          "side": "right",
+          "title": "Tehran Must Behave",
+          "url": "https://reason.com/2026/12/23/tehran-must-behave/",
+          "published": 1798036246.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Trump, After Meeting With Israel\u2019s Eisenkot, Warns Iran to \u2018Behave\u2019",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+          "published": 1798006604.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Trump addresses reporters after Eisenkot meeting",
+          "url": "https://www.cbsnews.com/video/trump-addresses-reporters-after-eisenkot-meeting/",
+          "published": 1797986667.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Trump, Eisenkot Signal Unity on Iran, Gaza After First Face-to-Face Talks",
+          "url": "https://www.newsmax.com/newsfront/donald-trump-gadi-eisenkot-unity/2026/12/22/id/1280475",
+          "published": 1797980338.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Alongside Israel\u2019s Eisenkot, Trump says \u2018no immediate plans\u2019 to renew strikes on Iran",
+          "url": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/",
+          "published": 1797988967.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "headline": "US and China extend trade truce by six months until July 2027",
+      "summary": "The United States and China have agreed to extend their trade truce by six months, pushing the expiration date to July 10, 2027. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the deal on Wednesday, stating it avoids unnecessary economic disruption while efforts to restore critical industries continue. Both nations confirmed the agreement, with officials emphasizing that the move maintains stability despite ongoing strategic rivalry.",
+      "background": "The extension follows a series of high-level meetings between President Donald Trump and Chinese President Xi Jinping, including four encounters this year and a recent private dinner at the G20 summit in Florida. The original Busan Agreement was signed in October 2025 after a tariff war that saw duties climb to triple digits before being paused. While the truce remains in effect, the Trump administration is simultaneously considering legislation to tighten restrictions on advanced American semiconductor exports, a move Beijing has criticized.",
+      "common_ground": [
+        {
+          "point": "The US and China agreed to extend their trade truce by six months until July 10, 2027.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "The Daily Wire",
+            "The Guardian",
+            "CBS News",
+            "Breitbart",
+            "Deutsche Welle",
+            "The Hill"
+          ]
+        },
+        {
+          "point": "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the agreement in a joint statement.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "The Daily Wire",
+            "The Guardian",
+            "CBS News",
+            "Breitbart",
+            "Deutsche Welle",
+            "The Hill"
+          ]
+        },
+        {
+          "point": "The extension follows meetings between President Trump and President Xi Jinping, including four this year.",
+          "sources": [
+            "BBC News",
+            "The Daily Wire",
+            "CBS News",
+            "Breitbart",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The trade truce will now expire on July 10, 2027.",
+          "sources": [
+            "Al Jazeera",
+            "The Daily Wire",
+            "The Guardian",
+            "CBS News",
+            "Breitbart",
+            "Deutsche Welle",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "The original agreement was set to expire on January 10, 2027.",
+          "sources": [
+            "BBC News",
+            "The Daily Wire",
+            "The Guardian",
+            "CBS News",
+            "Deutsche Welle",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "President Trump has met with President Xi Jinping four times this year.",
+          "sources": [
+            "BBC News",
+            "The Daily Wire",
+            "CBS News",
+            "Breitbart",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "The Busan Agreement was originally signed in October 2025.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the context of rising tensions over AI chip restrictions and described the truce as a pause in an escalating trade war that previously saw duties reach 145%.",
+      "right_framing": "Right-leaning outlets highlighted President Trump's leadership, crediting his four historic meetings with President Xi for creating the strongest US-China relationship ever and framing the deal as advancing American prosperity.",
+      "differences": "Left-leaning sources noted the looming threat of new semiconductor export controls that could restart trade friction, whereas right-leaning sources focused on the diplomatic success of the leaders and the economic stability provided by the extension.",
+      "spoken": "The United States and China have agreed to extend their trade truce by six months, pushing the expiration date to July 10, 2027. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the deal on Wednesday, stating it avoids unnecessary economic disruption while efforts to restore critical industries continue. Both nations confirmed the agreement, with officials emphasizing that the move maintains stability despite ongoing strategic rivalry. The extension follows a series of high-level meetings between President Donald Trump and Chinese President Xi Jinping, including four encounters this year and a recent private dinner at the G20 summit in Florida. While the truce remains in effect, the Trump administration is simultaneously considering legislation to tighten restrictions on advanced American semiconductor exports, a move Beijing has criticized. Left-leaning outlets noted the context of rising tensions over AI chips, while right-leaning sources focused heavily on President Trump's leadership role in securing this diplomatic breakthrough.",
+      "coverage": {
+        "left": 6,
+        "center": 3,
+        "right": 3,
+        "total": 12,
+        "blindspot": null
+      },
+      "first_seen": 1798046551.0,
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "US and China extend trade truce by 6 months",
+          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+          "published": 1798072220.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "US and China agree to extend trade truce for another six months",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+          "published": 1798066092.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "U.S. And China Extend Trade Truce Until July",
+          "url": "https://www.dailywire.com/news/u-s-and-china-extend-trade-truce-until-july",
+          "published": 1798046551.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "US, China extend trade truce by six months amid AI chip tensions",
+          "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
+          "published": 1798083420.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "US-China trade truce extended by six months",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "published": 1798087847.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "U.S. and China extend trade truce by 6 months in surprise announcement",
+          "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
+          "published": 1798059834.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Scott Bessent, Jameison Greer Announce Six-Month Extension of China Trade Truce",
+          "url": "https://www.breitbart.com/economy/2026/12/23/scott-bessent-jameison-greer-announce-six-month-extension-of-china-trade-truce/",
+          "published": 1798065854.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "U.S. and China agree to extend their trade truce for 6 months",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+          "published": 1798093985.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Trump says U.S., China agreed to 6-month extension of trade truce",
+          "url": "https://www.cbsnews.com/news/trump-u-s-china-trade-truce-6-month-extension/",
+          "published": 1798063320.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Bessent announces extension of US-China trade deal",
+          "url": "https://thehill.com/homenews/administration/6300441-us-china-trade-deal-extended/",
+          "published": 1798062920.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Trump administration says the U.S. and China agree to extend their trade truce for 6 months",
+          "url": "https://www.washingtontimes.com/news/2026/dec/23/trump-administration-says-us-china-agree-extend-trade-truce-6-months/",
+          "published": 1798068863.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "U.S. and China Extend Trade Truce to July",
+          "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+          "published": 1798094273.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "headline": "US orders Somali refugees to self-deport by February 15 or face removal",
+      "summary": "The Department of Homeland Security has ordered Somali refugees without permanent residency status to leave the United States by February 15, offering a $3,000 payment and a free flight home. Failure to comply will result in immediate deportation and removal proceedings. This directive follows a determination by Secretary of State Marco Rubio that these individuals pose serious adverse foreign policy consequences for the US.",
+      "background": "The move stems from a declaration by Secretary of State Marco Rubio on Friday, who invoked a seldom-used section of the Immigration and Nationality Act regarding national security threats. Assistant Secretary Dylan Johnson cited a persistent terrorist threat emanating from Somalia's territory as justification, though he provided no specific evidence linking refugees to armed groups. A federal judge issued a temporary stay on Wednesday blocking the immediate deportation plan while legal challenges proceed.",
+      "common_ground": [
+        {
+          "point": "The Trump administration has ordered Somali refugees without green cards to self-deport by February 15 or face removal.",
+          "sources": [
+            "The Guardian",
+            "Al Jazeera",
+            "Washington Post",
+            "Newsmax"
+          ]
+        },
+        {
+          "point": "Homeland Security Secretary Markwayne Mullin announced the deadline and offer of financial assistance on social media platform X.",
+          "sources": [
+            "The Guardian",
+            "Al Jazeera",
+            "Washington Post",
+            "Newsmax"
+          ]
+        },
+        {
+          "point": "More than 4,400 Somali refugees admitted since 1991 are affected by the order.",
+          "sources": [
+            "The Guardian",
+            "Al Jazeera",
+            "Washington Post",
+            "Newsmax"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "DHS Secretary Markwayne Mullin set a February 15 deadline for Somali refugees to self-deport.",
+          "sources": [
+            "The Guardian",
+            "Al Jazeera",
+            "Washington Post",
+            "Newsmax"
+          ]
+        },
+        {
+          "fact": "Compliant refugees can receive a $3,000 payment and a free flight home.",
+          "sources": [
+            "The Guardian",
+            "Al Jazeera",
+            "Washington Post",
+            "Newsmax"
+          ]
+        },
+        {
+          "fact": "The order targets approximately 4,400 Somali refugees who have not obtained permanent resident status.",
+          "sources": [
+            "The Guardian",
+            "Al Jazeera",
+            "Washington Post",
+            "Newsmax"
+          ]
+        },
+        {
+          "fact": "A federal judge issued a temporary stay blocking the immediate deportation plan on Wednesday.",
+          "sources": [
+            "Reason",
+            "Newsmax"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasize that Assistant Secretary Dylan Johnson provided no evidence linking refugees to terrorist groups and noted the administration's vitriolic rhetoric calling them garbage. They highlight the lack of specific details regarding alleged policy consequences.",
+      "right_framing": "Right-leaning outlets stress that the White House claims the decision is based on protecting Americans from national security threats and stopping fraud against taxpayers.",
+      "differences": "Left-leaning sources report that a judge blocked the immediate deportation while right-leaning sources focus on the administration's justification regarding terrorism and fraud without mentioning the legal stay.",
+      "spoken": "The Department of Homeland Security has issued an ultimatum to Somali refugees in the United States, ordering them to leave by February 15 or face deportation. Secretary Markwayne Mullin announced this directive on Tuesday via social media, offering those who comply a $3,000 payment and a free flight home. This action follows a determination by Secretary of State Marco Rubio that thousands of Somali refugees without green cards present serious adverse foreign policy consequences. The administration cites persistent terrorist threats from Somalia and concerns over fraud as primary reasons for the move. More than 4,400 individuals admitted as refugees since 1991 are potentially affected by this order. However, a federal judge issued a temporary stay on Wednesday that blocks the immediate deportation plan while legal challenges continue. Different media outlets have framed the story differently, with some focusing on the lack of evidence for security claims while others highlight the administration's stated goals of protecting national safety.",
+      "coverage": {
+        "left": 3,
+        "center": 2,
+        "right": 3,
+        "total": 8,
+        "blindspot": null
+      },
+      "first_seen": 1797985668.0,
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "US homeland security orders Somali refugees to leave country or be deported",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+          "published": 1797987317.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "US says all Somali refugees must leave by February 15 or face deportation",
+          "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation",
+          "published": 1798001658.0
+        },
+        {
+          "outlet": "Reason",
+          "bias": 0.65,
+          "side": "right",
+          "title": "Trump Is Trying To Deport Somali Refugees for a Problem His Administration Created",
+          "url": "https://reason.com/2026/12/23/trump-is-trying-to-deport-somali-refugees-for-a-problem-his-administration-created/",
+          "published": 1798059635.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Trump Admin Puts Price Tag On Getting Somali Refugees Out Of The U.S.",
+          "url": "https://www.dailywire.com/news/trump-admin-puts-price-tag-on-getting-somali-refugees-out-of-the-u-s",
+          "published": 1798026233.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Mullin sets mid-February 2027 self-deportation deadline for Somali refugees",
+          "url": "https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/",
+          "published": 1797999167.0
+        },
+        {
+          "outlet": "Christian Science Monitor",
+          "bias": -0.19,
+          "side": "center",
+          "title": "Somali refugees are the Trump administration\u2019s next deportation target. Here\u2019s why.",
+          "url": "https://www.csmonitor.com/USA/2026/1223/somalia-refugees-trump-deportation?icid=rss",
+          "published": 1798020018.0
+        },
+        {
+          "outlet": "Washington Post",
+          "bias": -0.74,
+          "side": "left",
+          "title": "Somali refugees told to leave the U.S. by Feb. 15 or face deportation",
+          "url": "https://www.washingtonpost.com/immigration/2026/12/22/dhs-secretary-markwayne-mullin-urges-somalis-leave-us-voluntarily/",
+          "published": 1797985891.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "DHS Gives Somali Refugees Until Feb. 15 to Leave",
+          "url": "https://www.newsmax.com/newsfront/dhs-somalia-refugees/2026/12/22/id/1280480",
+          "published": 1797985668.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "headline": "Trump Confirms Deal to Sell Red Cross HQ to His Library Foundation",
+      "summary": "President Donald Trump confirmed that a contract was signed for his presidential library foundation to purchase the American Red Cross headquarters in Washington, D.C., for $25 million. He stated the building would be used to expand White House office space and potentially donated back to the government after he leaves office. Trump acknowledged the sale might not go through if the Red Cross does not need the full property. The agreement has drawn immediate opposition from Democrats who are preparing to block the transaction.",
+      "background": "The General Services Administration confirmed the sale agreement on December 21, with Trump announcing the contract signing on Tuesday. While the federal government holds the title to the property, it has been rented to the Red Cross since 1913 under a historic preservation contract that the new deal aims to preserve. Democrats, including House Appropriations Committee Chair Rosa DeLauro and Senate Leader Chuck Schumer, have vowed to investigate and stop the sale once they take control of Congress in January. Trump indicated he would sit down with Red Cross leaders to determine if the charity needs the entire complex before finalizing the purchase.",
+      "common_ground": [
+        {
+          "point": "Trump's foundation signed a contract to purchase the Red Cross headquarters for $25 million.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "Washington Examiner",
+            "New York Times",
+            "Breitbart",
+            "The Hill",
+            "Axios"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The purchase price for the Red Cross headquarters is $25 million.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "Washington Examiner",
+            "New York Times",
+            "Breitbart",
+            "The Hill",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "Trump stated the building would be used to expand White House office space.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "Washington Examiner",
+            "New York Times",
+            "Breitbart",
+            "The Hill",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "Trump indicated the property might be donated back to the government after his presidency.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "Breitbart",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "The federal government holds the title to the property, which has been rented to the Red Cross since 1913.",
+          "sources": [
+            "BBC News",
+            "Breitbart"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that Democrats are preparing to block the deal and described the transaction as controversial or an attempt by Trump to expand his influence over government property.",
+      "right_framing": "Right-leaning outlets focused on Trump's claim that he would donate the building back to the White House after leaving office, framing it as a contribution rather than a personal gain.",
+      "differences": "Left-leaning sources highlighted the political maneuvering and Democratic opposition, while right-leaning sources stressed Trump's stated intention to return the property to the government.",
+      "spoken": "President Donald Trump confirmed on Tuesday that his presidential library foundation has signed a contract to buy the American Red Cross headquarters in Washington for $25 million. He explained that the building would serve as additional office space for the White House, specifically to expand the West Wing which he described as small and crowded. While Trump said the property might be donated back to the government after his presidency, he also acknowledged that the deal could be scaled back or cancelled depending on how much space the Red Cross actually needs. The General Services Administration confirmed the agreement shortly before Trump's announcement, noting that the federal government still holds the title to the historic site. Democrats have reacted strongly to the news, with leaders like Chuck Schumer and Rosa DeLauro vowing to investigate and block the sale once they take control of Congress in January.",
+      "coverage": {
+        "left": 2,
+        "center": 4,
+        "right": 2,
+        "total": 8,
+        "blindspot": null
+      },
+      "first_seen": 1797986018.0,
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Trump confirms deal to sell Red Cross headquarters to his library",
+          "url": "https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/",
+          "published": 1797986018.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "What we know about the deal to sell a historic property near the White House to Trump's foundation",
+          "url": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o?at_medium=RSS&at_campaign=rss",
+          "published": 1798051679.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Trump says \u2018a piece\u2019 of Red Cross headquarters \u2018would work too\u2019 in building sale",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4843259/trump-piece-red-cross-headquarters-building-sale/",
+          "published": 1797989962.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Trump on Red Cross Building: 'I Would Donate It to the White House'",
+          "url": "https://www.breitbart.com/politics/2026/12/22/trump-on-red-cross-building-i-would-donate-it-to-the-white-house/",
+          "published": 1797986317.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Trump says planned purchase of government-owned Red Cross HQ would be 'a donation'",
+          "url": "https://abcnews.com/Politics/trump-planned-purchase-government-owned-red-cross-hq/story?id=139141369",
+          "published": 1798047645.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "House Democrat: Trump \u2018got caught\u2019 on Red Cross headquarters deal",
+          "url": "https://thehill.com/homenews/house/6298864-house-democrat-jared-moskowitz-donald-trump-red-cross-headquarters-sale/",
+          "published": 1798030445.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
+          "published": 1797997172.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "Democrats draw a line at the Red Cross",
+          "url": "https://www.axios.com/2026/12/23/democrats-trump-red-cross-white-house",
+          "published": 1798020605.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "headline": "ICE fires officer who fatally shot Colombian man in Maine",
+      "summary": "The Department of Homeland Security has fired ICE officer David Brouillette after he fatally shot a Colombian man, Johan Sebasti\u00e1n Dur\u00e1n Guerrero, in Biddeford, Maine, on July 13. Officials state the termination was due to policy violations involving the improper use of an official database rather than the shooting itself. The victim was not the intended target of the immigration enforcement operation and did not have a final removal order at the time. Relatives of the officer have alleged a history of violent behavior and mental health issues, while the victim's family is demanding full access to hiring and background records.",
+      "background": "The incident occurred when ICE agents were surveilling an address for a different individual with a removal order; Dur\u00e1n Guerrero was driving a car that approached the scene. Security footage showed the vehicle making slow circles before law enforcement blocked its path, leading officers to drag out a limp body. While DHS confirmed the firing and cited database misuse, details on which specific database was accessed remain unclear. The victim's family argues the dismissal came too late and seeks accountability regarding the officer's background checks and training.",
+      "common_ground": [
+        {
+          "point": "ICE fired Officer David Brouillette for violating agency policy related to improper use of an official database.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "Fox News",
+            "Washington Post",
+            "Newsweek",
+            "The Daily Wire",
+            "The Hill"
+          ]
+        },
+        {
+          "point": "The victim, Johan Sebasti\u00e1n Dur\u00e1n Guerrero, was not the intended target of the immigration enforcement operation and did not have a final removal order.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "Fox News",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "point": "Multiple news outlets report that relatives of Officer Brouillette have alleged a history of violent or abusive behavior and mental health troubles.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "Fox News",
+            "The Daily Wire"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Officer David Brouillette was fired by the Department of Homeland Security for violating ICE policy regarding the improper use of an official database.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "Washington Post",
+            "Newsweek",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "The fatal shooting occurred on July 13 in Biddeford, Maine, involving victim Johan Sebasti\u00e1n Dur\u00e1n Guerrero.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "Fox News",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "fact": "Dur\u00e1n Guerrero was not the intended target of the operation and did not possess a final order of removal at the time of the incident.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "Fox News",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "fact": "The victim's family is demanding the release of the officer's hiring records, background check, and training files.",
+          "sources": [
+            "Newsweek",
+            "The Hill"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasize that the firing was based on database misuse rather than the shooting itself and highlight allegations from the officer's relatives regarding his history of violence and mental health issues.",
+      "right_framing": "Right-leaning outlets stress that the officer was not fired for the shooting but for off-duty conduct, while also noting he was hired during a recruiting surge despite incomplete background checks and a history of abuse.",
+      "differences": "Left-leaning sources focus on the procedural violation regarding database access as the sole reason for termination, whereas right-leaning sources emphasize the timing of the hiring relative to the officer's alleged criminal history and mental health diagnoses.",
+      "spoken": "The Department of Homeland Security has fired an ICE officer after he fatally shot a Colombian man in Maine this summer. Officer David Brouillette was terminated for violating agency policy by improperly using an official database, according to officials from the department. The shooting took place on July 13 in Biddeford, where Dur\u00e1n Guerrero was not the intended target and did not have a final removal order. Security footage showed his vehicle approaching an intersection before law enforcement blocked its path and officers intervened. While DHS confirmed the firing, details about which specific database was misused remain unclear to the public. Relatives of the officer have alleged a history of violent behavior and mental health struggles, while the victim's family is demanding full transparency regarding the officer's hiring and background checks. Some reports note that the officer was hired during a recruiting surge despite incomplete background checks, a point emphasized by certain outlets but not others.",
+      "coverage": {
+        "left": 2,
+        "center": 3,
+        "right": 2,
+        "total": 7,
+        "blindspot": null
+      },
+      "first_seen": 1797999190.0,
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "ICE fires officer who fatally shot man in Maine",
+          "url": "https://www.cbsnews.com/news/ice-fires-officer-fatal-shooting-maine/",
+          "published": 1798090671.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Family of Man Killed by ICE Demands Fired Agent's Full Records",
+          "url": "https://www.newsweek.com/family-of-man-killed-by-ice-demands-fired-agents-full-records-johan-sebastian-duran-guerrero-david-brouillette-12858839",
+          "published": 1798018318.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "ICE fires immigration agent who fatally shot Colombian man in Maine",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/ice-fires-agent-fatally-shot-colombian-maine",
+          "published": 1798059401.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "DHS fires ICE officer who shot and killed Colombian national during Maine traffic stop",
+          "url": "https://www.foxnews.com/us/dhs-fires-ice-officer-who-shot-killed-colombian-national-during-maine-traffic-stop",
+          "published": 1798017202.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "ICE Officer Linked To Deadly Shooting Loses Job Over What He Did Off The Streets",
+          "url": "https://www.dailywire.com/news/ice-officer-linked-to-deadly-shooting-loses-job-over-what-he-did-off-the-streets",
+          "published": 1798023881.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "ICE officer fired months after fatal shooting in Maine",
+          "url": "https://thehill.com/homenews/administration/6299787-david-brouillette-ice-officer-fired-maine-shooting/",
+          "published": 1798051767.0
+        },
+        {
+          "outlet": "Washington Post",
+          "bias": -0.74,
+          "side": "left",
+          "title": "ICE fires recruit who told family he was involved in fatal Maine shooting",
+          "url": "https://www.washingtonpost.com/immigration/2026/12/22/ice-fires-recruit-who-told-family-he-was-involved-fatal-maine-shooting/",
+          "published": 1797999190.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "headline": "SpaceX confirms it slowed Starlink in Ukraine over unauthorized drone use",
+      "summary": "SpaceX acknowledged for the first time that it imposed speed limits on Ukraine's Starlink satellite internet service in mid-October due to suspected unauthorized use for drone warfare. The company stated that connections supplied under a US Air Force contract were being used for operations not permitted by the agreement, leading to restrictions that disrupted Ukrainian military capabilities. This admission has sparked a dispute involving Ukrainian officials, the White House, and Elon Musk regarding who ordered the slowdown and whether Ukraine was misusing the service. While SpaceX lifted the limits in areas it does not control, it maintains the speed cap in Russian-occupied territories to prevent offensive drone operations.",
+      "background": "The controversy centers on a distinction between SpaceX's civilian Starlink service and its military-focused Starshield system, which is being developed for the Pentagon. SpaceX stated that while the US Air Force contracted for about 3,500 Starshield Roaming connections for Ukraine, these were restricted to land and sea operations and explicitly excluded aircraft. Ukrainian officials, including Charg\u00e9 d'Affaires Denys Sienik, argue that drone use was incorporated into their contracts and that they never received notice of misuse prior to the restrictions. The episode has created confusion over whether the speed limits were a voluntary corporate decision or an order from the US government.",
+      "common_ground": [
+        {
+          "point": "SpaceX admitted it imposed speed limits on Starlink in Ukraine in mid-October due to concerns over unauthorized drone use.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Washington Times",
+            "The Guardian",
+            "CBS News",
+            "The Hill",
+            "Axios"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "SpaceX set the default speed limit for Starlink communications in Ukraine at 80 mph (128 km/h).",
+          "sources": [
+            "The Guardian",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "The US Air Force contracted for approximately 3,500 Starshield Roaming connections for Ukraine under a plan restricting use to land and sea operations.",
+          "sources": [
+            "The Guardian",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "SpaceX stated it voluntarily lifted the speed constraints in areas it does not control but maintains them in Russian-controlled territory.",
+          "sources": [
+            "CBS News",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "Ukrainian officials claim they never received communications suggesting their systems were being misused before the restrictions took hold.",
+          "sources": [
+            "BBC News",
+            "The Hill"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the disruption to Ukraine's defenses and highlighted the contradiction between SpaceX's commercial service and military needs, noting that the speed limits made Ukrainian drones too slow to intercept Russian jets.",
+      "right_framing": "Right-leaning outlets focused on SpaceX's justification that civilian internet should not be used for offensive drone strikes to kill people, framing the restriction as a necessary enforcement of terms of service.",
+      "differences": "Left-leaning sources detailed the specific impact on military operations against Russian jet-powered drones and the dispute over who ordered the slowdown, while right-leaning sources stressed Musk's public statements regarding the prohibition of using civilian services for offensive strikes.",
+      "spoken": "SpaceX has confirmed that it slowed down internet speeds for Ukraine in mid-October after discovering the system was being used for unauthorized drone operations. The company stated that connections supplied under a US Air Force contract were not permitted for such use, leading to speed caps that disrupted Ukrainian military capabilities against Russia. This admission has sparked a dispute involving Ukrainian officials, the White House, and Elon Musk over who ordered the slowdown and whether Ukraine was misusing the service. While SpaceX lifted the limits in areas it does not control, it maintains the speed cap in Russian-occupied territories to prevent offensive drone operations. Left-leaning outlets have highlighted how these restrictions made Ukrainian drones too slow to intercept Russian jets, while right-leaning sources focused on Musk's stance that civilian internet should not be used for offensive strikes. Ukrainian officials dispute SpaceX's claim, arguing they had permission under their contracts and were never notified of the misuse before the restrictions took hold.",
+      "coverage": {
+        "left": 2,
+        "center": 4,
+        "right": 1,
+        "total": 7,
+        "blindspot": null
+      },
+      "first_seen": 1798058148.0,
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "SpaceX says it slowed Starlink in Ukraine over \u2018unauthorized drone use\u2019",
+          "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+          "published": 1798078217.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+          "published": 1798088576.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "published": 1798070042.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "SpaceX offers new details on why it restricted Starlink in Ukraine",
+          "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
+          "published": 1798077006.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "SpaceX said it slowed Starlink in Ukraine over unauthorized drone use",
+          "url": "https://www.washingtontimes.com/news/2026/dec/23/spacex-said-slowed-starlink-use-ukraine-unauthorized-drone-use/",
+          "published": 1798063124.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "SpaceX acknowledges it limited Starlink, drone warfare in Ukraine for first time",
+          "url": "https://thehill.com/policy/defense/6300219-spacex-admits-starlink-ukraine-restrictions/",
+          "published": 1798058148.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "SpaceX admits to throttling Ukraine's Starlink, hampering its defenses",
+          "url": "https://www.axios.com/2026/12/24/spacex-admits-throttling-ukraine-starlink",
+          "published": 1798071074.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "headline": "Trump signs $1.4 trillion farm bill at Mar-a-Lago",
+      "summary": "President Donald Trump signed a nearly $1.4 trillion farm bill into law on Wednesday at his Mar-a-Lago estate in Florida. The legislation sets agricultural and nutrition policy for the next five years and is projected to cost roughly $1.4 trillion over the coming decade. It includes subsidies for farmers, reauthorizes SNAP benefits, and allows higher-ethanol gas to be sold year-round.",
+      "background": "This bill marks the first time Congress has passed a full farm bill since 2018, following an expiration in 2023 that required continued funding. To secure passage, lawmakers agreed to delay Republican-led cuts to food assistance programs for two years. The signing ceremony featured John Deere tractors on the lawn, where Trump joked about the property being a farm.",
+      "common_ground": [
+        {
+          "point": "The bill was signed into law by President Trump on Wednesday at Mar-a-Lago.",
+          "sources": [
+            "Al Jazeera",
+            "CBS News",
+            "Washington Examiner",
+            "New York Times",
+            "The Hill",
+            "Newsmax"
+          ]
+        },
+        {
+          "point": "The bill reauthorizes farm programs for five years and delays SNAP cuts for two years.",
+          "sources": [
+            "Washington Examiner",
+            "New York Times",
+            "The Hill",
+            "Newsmax"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The legislation is the first farm bill Congress has passed since 2018.",
+          "sources": [
+            "CBS News",
+            "Washington Examiner"
+          ]
+        },
+        {
+          "fact": "The law allows for the year-round sale of E15 gasoline, which is highly concentrated ethanol.",
+          "sources": [
+            "The Hill",
+            "Newsmax"
+          ]
+        },
+        {
+          "fact": "President Trump signed the bill at his Mar-a-Lago club in Palm Beach, Florida.",
+          "sources": [
+            "CBS News",
+            "Washington Examiner",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "The bill includes an executive order aimed at rooting out fraud in food assistance programs.",
+          "sources": [
+            "New York Times"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the delay of SNAP cuts as a compromise necessary to pass the spending measure and noted that tariffs have increased costs for farmers despite the bill's support.",
+      "right_framing": "Right-leaning outlets highlighted the expansion of ethanol use and described the legislation as a much-needed win for the agriculture industry.",
+      "differences": "Left-leaning sources reported on the executive order targeting fraud and the impact of tariffs, while right-leaning sources focused on the benefits to farmers and the delay of food assistance changes without mentioning the fraud order.",
+      "spoken": "President Donald Trump signed a nearly $1.4 trillion farm bill into law on Wednesday at his Mar-a-Lago estate in Florida. This legislation sets agricultural and nutrition policy for the next five years and is projected to cost roughly $1.4 trillion over the coming decade. It includes subsidies for farmers, reauthorizes SNAP benefits, and allows higher-ethanol gas to be sold year-round. To pass the spending measure, lawmakers agreed to delay Republican-led cuts to food assistance programs for two years. This bill marks the first time Congress has passed a full farm bill since 2018, following an expiration in 2023 that required continued funding. The signing ceremony featured John Deere tractors on the lawn, where Trump joked about the property being a farm. Left-leaning outlets emphasized the delay of SNAP cuts as a compromise necessary to pass the spending measure and noted that tariffs have increased costs for farmers despite the bill's support. Right-leaning outlets highlighted the expansion of ethanol use and described the legislation as a much-needed win for the agriculture industry.",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 2,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1798060720.0,
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Trump signs farm bill, delaying SNAP cuts for two years",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4843438/trump-signs-farm-bill-delaying-snap-cuts/",
+          "published": 1798065515.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Trump signs sweeping farm bill",
+          "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
+          "published": 1798075220.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump signs farm bill, food stamp fraud executive order",
+          "url": "https://thehill.com/homenews/administration/6300512-trump-farm-bill-executive-order-fraud/",
+          "published": 1798064249.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Trump signs $1.4 trillion farm bill into law",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law",
+          "published": 1798083821.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
+          "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
+          "published": 1798071013.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Trump Signs Farm Bill Expanding Ethanol, Delaying SNAP Changes",
+          "url": "https://www.newsmax.com/newsfront/farm-bill-trump-ethanol/2026/12/23/id/1280590",
+          "published": 1798060720.0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "headline": "Russian strikes hit Ukraine ahead of scheduled Christmas ceasefire",
+      "summary": "Russia launched a massive wave of missile and drone attacks on Ukraine on Tuesday night, striking Kyiv, Zaporizhzhia, and other cities just hours before a planned Christmas ceasefire was set to begin. The assaults killed at least 17 people and injured dozens more across multiple locations, including residential buildings and infrastructure sites. Ukrainian officials described the timing of the strikes as an attempt to undermine diplomatic efforts for a temporary pause in fighting.",
+      "background": "Ukrainian President Volodymyr Zelenskyy stated that he had warned US President-elect Donald Trump about the impending attack during their phone call on Tuesday, urging intervention before the barrage began. The attacks involved approximately 36 ballistic missiles, 40 cruise missiles, and over 240 drones targeting energy facilities, transport hubs, and residential areas. While Ukraine and Russia both deny targeting civilians, Kyiv Mayor Vitali Klitschko confirmed damage to apartment buildings and a school in the capital, while Zaporizhzhia authorities reported casualties including a mother and her two daughters.",
+      "common_ground": [
+        {
+          "point": "Russia launched a massive coordinated attack involving missiles and drones on Tuesday night targeting multiple Ukrainian cities.",
+          "sources": [
+            "ABC News",
+            "BBC News",
+            "Deutsche Welle",
+            "CBS News",
+            "Al Jazeera",
+            "Axios"
+          ]
+        },
+        {
+          "point": "The attacks occurred just hours before the first of three scheduled Christmas ceasefires was due to begin.",
+          "sources": [
+            "ABC News",
+            "BBC News",
+            "Deutsche Welle",
+            "CBS News",
+            "Axios"
+          ]
+        },
+        {
+          "point": "Ukrainian President Volodymyr Zelenskyy condemned the strikes as a war crime and accused Russia of displaying evil intent.",
+          "sources": [
+            "ABC News",
+            "BBC News",
+            "Deutsche Welle",
+            "CBS News",
+            "Al Jazeera"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "At least 17 people were killed and dozens injured in the coordinated Russian strikes.",
+          "sources": [
+            "CBS News",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "Ukrainian President Volodymyr Zelenskyy claimed Russia fired at least 36 ballistic missiles, 40 cruise missiles, and more than 240 drones.",
+          "sources": [
+            "CBS News",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "The Russian Defense Ministry confirmed it carried out a massive strike on defense facilities, energy, transport, warehouse, and port targets.",
+          "sources": [
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "Zelenskyy stated he warned President-elect Donald Trump about the attack during their Tuesday phone call.",
+          "sources": [
+            "Axios"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the humanitarian cost, highlighting specific civilian casualties such as a mother and her daughters in Zaporizhzhia and an 8-year-old girl in Kyiv. They focused heavily on Zelenskyy's condemnation of the attacks as a war crime and his accusation that Russia is displaying evil intent.",
+      "right_framing": "",
+      "differences": "Centrist outlets provided more specific details on the weaponry used, such as the number of waves and the inclusion of cruise missiles, while also noting damage to diplomatic residences and Red Cross offices. Left-leaning sources focused more on the narrative of escalation before de-escalation and the specific tragedy of civilian deaths.",
+      "spoken": "Russia launched a massive coordinated attack involving missiles and drones on Tuesday night, striking Kyiv, Zaporizhzhia, and other cities just hours before a planned Christmas ceasefire was set to begin. The assaults killed at least seventeen people and injured dozens more across multiple locations, including residential buildings and infrastructure sites. Ukrainian officials described the timing of the strikes as an attempt to undermine diplomatic efforts for a temporary pause in fighting. Ukrainian President Volodymyr Zelenskyy stated that he had warned US President-elect Donald Trump about the impending attack during their phone call on Tuesday, urging intervention before the barrage began. The attacks involved approximately thirty-six ballistic missiles, forty cruise missiles, and over two hundred and forty drones targeting energy facilities, transport hubs, and residential areas. While Ukraine and Russia both deny targeting civilians, Kyiv Mayor Vitali Klitschko confirmed damage to apartment buildings and a school in the capital, while Zaporizhzhia authorities reported casualties including a mother and her two daughters. Centrist outlets provided more specific details on the weaponry used, such as the number of waves and the inclusion of cruise missiles, while also noting damage to diplomatic residences and Red Cross offices.",
+      "coverage": {
+        "left": 3,
+        "center": 3,
+        "right": 0,
+        "total": 6,
+        "blindspot": "right"
+      },
+      "first_seen": 1798006860.0,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "published": 1798020938.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Ukraine hit by deadly strikes in Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+          "url": "https://abcnews.com/International/damage-ballistic-missile-attack-reported-kyiv-mayor/story?id=139130856",
+          "published": 1798016968.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
+          "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf",
+          "published": 1798006860.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Russian missiles slam Ukraine before Christmas ceasefire",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/",
+          "published": 1798075264.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire",
+          "published": 1798017743.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
+          "url": "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire",
+          "published": 1798053542.0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "headline": "Judge Temporarily Halts Trump Administration Plan to Deport Somali Refugees",
+      "summary": "A federal judge in Massachusetts issued a temporary order blocking the Trump administration from deporting at least 4,400 Somali refugees who have not yet obtained green cards. The administrative stay prevents the State Department from enforcing the policy until January 8 while courts review a legal challenge filed by advocacy groups. Lawyers for the plaintiffs argue the directive violates constitutional rights to due process and equal protection by targeting individuals based on their national origin.",
+      "background": "The ruling was issued by U.S. District Judge Myong Joun, an appointee of former President Joe Biden, following a lawsuit filed Tuesday by three refugee advocacy organizations. These groups contend that Secretary of State Marco Rubio's directive, which labels Somali refugees without permanent residency as posing serious foreign policy consequences, lacks evidence and constitutes unlawful discrimination. The pause allows the court adequate time to deliberate on arguments that the government obstructed efforts for these individuals to secure permanent residency before using their lack of green cards as grounds for removal.",
+      "common_ground": [
+        {
+          "point": "A federal judge temporarily blocked the deportation plan affecting over 4,400 Somali refugees.",
+          "sources": [
+            "New York Times",
+            "CBS News",
+            "The Daily Wire",
+            "The Guardian",
+            "The Hill",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "point": "The policy was announced by Secretary of State Marco Rubio and targets Somali refugees without green cards.",
+          "sources": [
+            "New York Times",
+            "CBS News",
+            "The Daily Wire",
+            "The Guardian",
+            "The Hill",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "point": "The legal challenge argues the policy violates due process and equal protection rights.",
+          "sources": [
+            "CBS News",
+            "The Daily Wire",
+            "The Guardian",
+            "Al Jazeera"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Judge Myong Joun issued an administrative stay blocking deportations through January 8.",
+          "sources": [
+            "New York Times",
+            "CBS News",
+            "The Daily Wire",
+            "The Hill",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "The affected group consists of at least 4,400 Somali refugees admitted to the U.S. without permanent residency.",
+          "sources": [
+            "New York Times",
+            "CBS News",
+            "The Daily Wire",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "Secretary of State Marco Rubio announced the policy on Friday using a seldom-used section of the Immigration and Nationality Act.",
+          "sources": [
+            "CBS News",
+            "The Daily Wire",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "Three advocacy groups filed a lawsuit in Massachusetts arguing the directive is unlawful and discriminatory.",
+          "sources": [
+            "CBS News",
+            "The Daily Wire",
+            "The Guardian",
+            "Al Jazeera"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that Assistant Secretary Dylan Johnson offered no supporting intelligence or data to back claims of a terrorist threat, describing the directive as 'brazen, cruel and patently unlawful' and an effort to 'demonize and terrorize' lawfully admitted refugees.",
+      "right_framing": "Right-leaning outlets highlighted that the blocking judge was appointed by former President Joe Biden, framing the ruling as a partisan intervention by a Biden appointee halting Trump's policy.",
+      "differences": "Left-leaning sources detailed the lack of evidence provided by government officials regarding security threats, whereas right-leaning sources focused on the political appointment of the judge issuing the stay.",
+      "spoken": "A federal judge in Massachusetts has temporarily stopped the Trump administration from deporting thousands of Somali refugees. U.S. District Judge Myong Joun issued an order on Wednesday that blocks the removal of at least 4,400 people who were admitted to the United States but have not yet received green cards. This administrative stay keeps the policy in limbo until January 8 while courts consider a legal challenge filed by refugee advocacy groups. The lawsuit argues that the directive violates constitutional rights by targeting individuals based on their national origin without individualized determinations. Secretary of State Marco Rubio announced the plan last Friday, claiming these refugees pose serious foreign policy consequences, though critics note he offered no specific evidence to support that claim. While some reports focus on the judge's appointment by former President Biden as a political factor, others highlight the lack of data backing the government's security assertions.",
+      "coverage": {
+        "left": 3,
+        "center": 2,
+        "right": 1,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1798041574.0,
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Judge pauses Trump administration's plan to deport Somali refugees",
+          "url": "https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations/",
+          "published": 1798055520.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Federal judge pauses Trump administration\u2019s plan to deport Somali refugees",
+          "url": "https://thehill.com/regulation/court-battles/6299843-judge-blocks-somali-deportation-policy/",
+          "published": 1798051240.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Biden-Appointed Judge Puts Hold On Trump\u2019s Somali Deportation Plan",
+          "url": "https://www.dailywire.com/news/biden-appointed-judge-puts-hold-on-trumps-somali-deportation-plan",
+          "published": 1798041574.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
+          "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
+          "published": 1798070757.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Federal judge temporarily blocks Trump administration\u2019s effort to deport Somali refugees \u2013 as it happened",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+          "published": 1798073339.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "US judge halts Trump administration\u2019s bid to expel Somali refugees",
+          "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees",
+          "published": 1798074761.0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "headline": "Trump appoints Jarrod Agen as White House communications director",
+      "summary": "President Donald Trump confirmed on Tuesday that Jarrod Agen will replace Steven Cheung as the White House communications director. Agen currently serves as the executive director of the National Energy Dominance Council and previously held similar roles in the first Trump administration. The appointment marks a significant shift in the administration's press team following several recent high-profile departures.",
+      "background": "Agen, who was charged with perjury in 2021 regarding testimony about the Flint water crisis, has been praised by outgoing director Steven Cheung as a high-powered communications professional known for nearly two decades. Trump highlighted Agen's work on energy policy and his past service under Vice President Mike Pence when announcing the selection. The new director is set to begin his duties in the New Year alongside incoming press secretary Mike Waltz.",
+      "common_ground": [
+        {
+          "point": "Jarrod Agen has been appointed as the next White House communications director.",
+          "sources": [
+            "ABC News",
+            "The Hill",
+            "Fox News",
+            "New York Times",
+            "Washington Examiner",
+            "Breitbart"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Jarrod Agen was previously charged with one count of perjury in 2021 over testimony given during an investigative subpoena interview regarding the Flint water crisis.",
+          "sources": [
+            "ABC News"
+          ]
+        },
+        {
+          "fact": "Outgoing communications director Steven Cheung announced he would leave his position at the beginning of January 2027 to return to the private sector.",
+          "sources": [
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Trump described Agen as having done 'incredible work' as executive director of the National Energy Dominance Council.",
+          "sources": [
+            "ABC News",
+            "The Hill",
+            "Fox News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets noted that the appointment occurred after a series of high-profile White House departures, including two press secretaries, without emphasizing specific policy achievements.",
+      "right_framing": "Right-leaning outlets emphasized Trump's praise for Agen's energy sector work and highlighted his past success in securing energy deals and permitting reforms.",
+      "differences": "Left-leaning sources focused on the context of recent staff turnover, while right-leaning sources stressed the incoming director's specific accomplishments in the energy sector and his long history with the administration.",
+      "spoken": "President Donald Trump confirmed on Tuesday that Jarrod Agen will replace Steven Cheung as the White House communications director. Agen currently serves as the executive director of the National Energy Dominance Council and previously held similar roles in the first Trump administration under Vice President Mike Pence. The appointment marks a significant shift in the administration's press team following several recent high-profile departures, including two press secretaries. Outgoing director Steven Cheung announced he would leave his position at the beginning of January 2027 to return to the private sector. Trump highlighted Agen's work on energy policy and his past service when announcing the selection. The new director is set to begin his duties in the New Year alongside incoming press secretary Mike Waltz. While left-leaning outlets noted the context of recent staff turnover, right-leaning sources stressed the incoming director's specific accomplishments in the energy sector.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 3,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1797980902.0,
+      "sources": [
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Jarrod Agen appointed White House communications director",
+          "url": "https://abcnews.com/Politics/jarrod-agen-appointed-white-house-communications-director/story?id=139129096",
+          "published": 1798012703.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung",
+          "url": "https://www.foxnews.com/politics/trump-taps-jarrod-agen-white-house-communications-director-replacing-steven-cheung",
+          "published": 1798011558.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Trump taps Jarrod Agen as next White House communications director",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4842837/jarrod-agen-white-house-communications-director/",
+          "published": 1797996900.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Trump Picks Energy Dominance Council Director to Be White House Communications Director",
+          "url": "https://www.breitbart.com/politics/2026/12/22/trump-picks-energy-dominance-council-director-to-be-white-house-communications-director/",
+          "published": 1797980902.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump confirms communications director pick",
+          "url": "https://thehill.com/homenews/administration/6298928-donald-trump-jarrod-agen-white-house-communications-director-pick/",
+          "published": 1798034228.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Trump Chooses Jarrod Agen, an Energy Official, as Communications Director",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html",
+          "published": 1797981188.0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "headline": "Russia and Ukraine begin 48-hour Christmas ceasefire after deadly strikes",
+      "summary": "A 48-hour ceasefire between Russia and Ukraine took effect on Wednesday evening to coincide with the Christmas holiday. The truce follows nearly 24 hours of intense fighting that resulted in at least 20 deaths across Ukraine, including attacks on Kyiv and Zaporizhzhia. Both nations have pledged to uphold the agreement while reserving the right to respond forcefully to any violations.",
+      "background": "The agreement was brokered by the United States after President Donald Trump held separate calls with Ukrainian President Volodymyr Zelenskyy and Russian President Vladimir Putin on December 11. This pause is the first of three planned holiday ceasefires, with subsequent truces scheduled for New Year's Day and Orthodox Christmas. While US officials credit Trump's leadership for the deal, analysts note that Russia has not signaled interest in extending the truce beyond these short periods.",
+      "common_ground": [
+        {
+          "point": "The truce is the first of three mutually agreed holiday ceasefires planned by US President Donald Trump.",
+          "sources": [
+            "Al Jazeera",
+            "Fox News",
+            "The Hill"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "At least 20 people were killed in Ukraine during the 24 hours preceding the ceasefire.",
+          "sources": [
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "Russian attacks prior to the truce killed at least five people in Kyiv and 11 in Zaporizhzhia.",
+          "sources": [
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "US President Donald Trump announced the ceasefire on Truth Social, calling it a step toward peace.",
+          "sources": [
+            "Fox News",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "Ukrainian President Zelenskyy stated his forces would respond in kind to any Russian violations of the truce.",
+          "sources": [
+            "Al Jazeera"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the deadly strikes that occurred immediately before the truce took effect, noting that at least 20 people were killed in Ukraine during the preceding day of fighting.",
+      "right_framing": "Right-leaning outlets focused heavily on President Trump's role in brokering the deal, with Secretary of State Marco Rubio crediting his leadership for bringing relief to millions affected by the war.",
+      "differences": "Left-leaning sources highlighted the recent Russian drone attacks and the Kremlin's skepticism about extending the truce, while right-leaning sources largely omitted details about the pre-ceasefire violence to emphasize the diplomatic success of the agreement.",
+      "spoken": "A 48-hour ceasefire between Russia and Ukraine has officially begun as both sides pause fighting for the Christmas holiday. This truce comes after nearly 24 hours of intense combat that left at least 20 people dead across Ukraine, including strikes on Kyiv and Zaporizhzhia. The agreement was brokered by the United States following calls between President Donald Trump, Ukrainian President Volodymyr Zelenskyy, and Russian President Vladimir Putin. While US officials celebrate the deal as a step toward peace, both nations have warned they will respond forcefully to any violations of the truce. This pause is the first of three planned holiday ceasefires, with additional breaks scheduled for New Year's Day and Orthodox Christmas. Despite the temporary halt in fighting, analysts note that Russia has not expressed interest in extending the agreement beyond these short periods.",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 1,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1798005720.0,
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Trump says Russia-Ukraine Christmas ceasefire is 'in effect NOW,' calls it 'step forward toward PEACE'",
+          "url": "https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace",
+          "published": 1798074472.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+          "published": 1798091104.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+          "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
+          "published": 1798005720.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump, Kushner, Witkoff commemorate start of first Russia-Ukraine holiday ceasefire",
+          "url": "https://thehill.com/policy/international/6300825-trump-administration-commemorate-ceasefire/",
+          "published": 1798084749.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Ukraine-Russia Christmas ceasefire takes effect, despite deadly parting shot from Russia",
+          "url": "https://www.cbsnews.com/video/ukraine-russia-christmas-ceasefire-takes-effect-despite-deadly-parting-shot-russia/",
+          "published": 1798071989.0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "headline": "Three killed after warehouse under construction collapses near Laredo",
+      "summary": "A warehouse under construction collapsed near Laredo, Texas, on Wednesday, killing three workers and injuring others. Emergency responders arrived shortly after the incident, which occurred just before noon. Authorities have launched an investigation to determine the cause of the structural failure.",
+      "background": "The collapse happened at a site on U.S. Highway 83 outside Laredo, prompting an emergency declaration from Mayor Victor Trevino. Three victims died at the scene while three others were transported to hospitals via helicopter and ambulance. Officials noted that high winds were forecast for the area, though the specific cause remains under investigation.",
+      "common_ground": [
+        {
+          "point": "Three people were killed in the collapse.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "Washington Times",
+            "NBC News",
+            "Washington Examiner"
+          ]
+        },
+        {
+          "point": "Three other workers were injured following the incident.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "Washington Examiner",
+            "NBC News"
+          ]
+        },
+        {
+          "point": "The building was under construction at the time of the collapse.",
+          "sources": [
+            "The Guardian",
+            "Washington Times",
+            "Washington Examiner",
+            "NBC News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The incident occurred on Wednesday shortly before 11 a.m. or 10:47 a.m.",
+          "sources": [
+            "The Guardian",
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "The location was near Laredo, Texas, on U.S. Highway 83.",
+          "sources": [
+            "The Guardian",
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "Webb County Sheriff Martin Cuellar confirmed the death toll and injuries.",
+          "sources": [
+            "The Guardian",
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "Laredo Mayor Victor Trevino issued an emergency declaration to mobilize search-and-rescue personnel.",
+          "sources": [
+            "NBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the human tragedy and the swift response of local officials, with NBC News quoting the sheriff describing the event as occurring in a matter of seconds and noting the mayor's emergency declaration.",
+      "right_framing": "Right-leaning outlets focused on the speed of the collapse and potential environmental factors, with the Washington Examiner specifically mentioning that high winds could be heard in video footage of the incident.",
+      "differences": "While all outlets reported the core facts, right-leaning sources highlighted the audible sound of falling walls and wind conditions more prominently than left-leaning or centrist reports, which focused on official statements and casualty counts.",
+      "spoken": "A warehouse under construction collapsed near Laredo, Texas, on Wednesday, killing three workers and injuring others. The incident occurred shortly before noon at a site along U.S. Highway 83, prompting an immediate response from local authorities. Three victims died at the scene while injured workers were transported to hospitals by helicopter and ambulance. Webb County Sheriff Martin Cuellar confirmed the details of the tragedy, noting that the collapse happened in just seconds. Laredo Mayor Victor Trevino issued an emergency declaration to help mobilize specialized search-and-rescue personnel. While officials have launched an investigation into the cause, some reports noted that high winds were forecast for the area and could be heard in video footage of the event.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 2,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1798060811.0,
+      "sources": [
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "3 killed, 2 injured in Texas after warehouse under construction collapses",
+          "url": "https://www.washingtontimes.com/news/2026/dec/23/3-killed-2-injured-texas-warehouse-construction-collapses/",
+          "published": 1798066704.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Three people killed after warehouse under construction in Texas collapses",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/texas-warehouse-collapses",
+          "published": 1798070182.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Texas warehouse collapses, killing three and injuring three",
+          "url": "https://www.washingtonexaminer.com/news/4844146/texas-warehouse-collapse-three-dead/",
+          "published": 1798071005.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Texas warehouse collapses with construction team still inside, killing at least 3",
+          "url": "https://www.cbsnews.com/video/texas-warehouse-collapses-construction-team-still-inside-killing-at-least-3/",
+          "published": 1798071780.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Three dead, three injured in Texas warehouse collapse",
+          "url": "https://www.nbcnews.com/news/us-news/three-dead-two-injured-texas-warehouse-collapse-rcna616203",
+          "published": 1798060811.0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "headline": "Former Oakland Mayor Sheng Thao Found Guilty on Six Bribery Charges",
+      "summary": "A federal jury in California convicted former Oakland Mayor Sheng Thao on six counts of bribery, fraud, and conspiracy. The verdict followed a trial where prosecutors alleged she traded city contracts and political influence for campaign support from a recycling company executive and his son. Thao was found guilty of all charges, including agreements to extend lucrative city contracts and provide sway over key posts in exchange for funding used against her opponents.",
+      "background": "The corruption scheme allegedly began during Thao's 2022 mayoral campaign, where she promised David Duong, CEO of California Waste Solutions, specific favors. In return, the Duongs funded negative mailers targeting her rivals and paid a salary to Thao's partner, Andre Jones, for a job he did not perform. After winning the election and serving as mayor until 2024, she was ousted in a recall vote amid public frustration over crime and budget issues. Following an FBI raid on her residence in June 2024, all co-defendants were found guilty on most charges.",
+      "common_ground": [
+        {
+          "point": "Sheng Thao was convicted by a federal jury on six counts of bribery, fraud, and conspiracy.",
+          "sources": [
+            "The Guardian",
+            "The Hill",
+            "Washington Times",
+            "New York Times",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "point": "The alleged scheme involved trading city contracts and political influence for campaign support from David Duong and his son Andy.",
+          "sources": [
+            "The Guardian",
+            "Washington Times",
+            "New York Times",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "point": "Thao was found guilty of all charges she faced during the trial.",
+          "sources": [
+            "The Guardian",
+            "The Hill",
+            "New York Times",
+            "The Daily Wire"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Former Oakland Mayor Sheng Thao was convicted on six counts including bribery, fraud, and conspiracy.",
+          "sources": [
+            "The Guardian",
+            "The Hill",
+            "Washington Times",
+            "New York Times",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "fact": "Prosecutors alleged the deal involved promises to extend city recycling contracts and provide sway over key posts in exchange for campaign funding.",
+          "sources": [
+            "The Guardian",
+            "Washington Times",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "fact": "Co-defendants David Duong, Andy Duong, and Andre Jones were also found guilty on most charges.",
+          "sources": [
+            "The Guardian",
+            "The Hill",
+            "New York Times",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "fact": "Thao faces a maximum potential sentence of 95 years in prison.",
+          "sources": [
+            "New York Times",
+            "The Daily Wire"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets described the case as a corruption trial where prosecutors portrayed Thao as prioritizing personal profits over public service, while noting her defense team's claim that she did not ask or receive bribes.",
+      "right_framing": "Right-leaning outlets emphasized Thao's status as a 'staunch leftist' who was ousted by a recall effort and highlighted the staggering potential prison term of 95 years resulting from the pay-to-play scheme.",
+      "differences": "Left-leaning sources included details about the defense team's arguments regarding her lack of intent to solicit bribes, whereas right-leaning sources focused more heavily on her political ideology and the magnitude of the potential sentence.",
+      "spoken": "A federal jury in California has found former Oakland Mayor Sheng Thao guilty on six counts of bribery, fraud, and conspiracy. Prosecutors alleged that during her 2022 campaign, Thao promised David Duong, a recycling company executive, city contracts and political influence in exchange for funding used against her opponents. The scheme also involved paying a salary to Thao's partner, Andre Jones, for a job he did not perform. After winning the election and serving as mayor until 2024, she was removed from office through a historic recall vote. Following an FBI raid on her residence in June 2024, all co-defendants were found guilty on most charges. While left-leaning outlets noted the defense team's arguments about her lack of intent to solicit bribes, right-leaning sources emphasized her political ideology and the potential for a ninety-five-year prison sentence.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 2,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1797988074.0,
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Former Oakland mayor Sheng Thao found guilty of bribery",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/former-oakland-mayor-sheng-thao-bribery-verdict",
+          "published": 1797988074.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Former Oakland mayor found guilty in corruption case",
+          "url": "https://thehill.com/regulation/court-battles/6299730-former-oakland-mayor-corruption-verdict/",
+          "published": 1798047028.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption",
+          "url": "https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html",
+          "published": 1797998282.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Ex-Oakland mayor found guilty in bribery scheme that started during her 2022 campaign",
+          "url": "https://www.washingtontimes.com/news/2026/dec/23/ex-oakland-mayor-found-guilty-bribery-scheme-started-2022-campaign/",
+          "published": 1798067177.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Ex-Dem Mayor Convicted Of Selling Political Favors Faces Staggering Prison Term",
+          "url": "https://www.dailywire.com/news/ex-dem-mayor-convicted-of-selling-political-favors-faces-staggering-prison-term",
+          "published": 1798021965.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "headline": "Hollywood mourns Clint Eastwood after his death at age 96",
+      "summary": "Clint Eastwood died Tuesday at age 96 from natural causes at his ranch in Carmel, California. Tributes have poured in from peers and fans celebrating his seven-decade career as an actor and director. Arnold Schwarzenegger highlighted their unique friendship, noting that Eastwood was both a childhood idol and a close friend who offered candid advice.",
+      "background": "Eastwood appeared in more than 60 films, gaining international recognition for roles such as the Man With No Name in Sergio Leone's Dollars trilogy and Dirty Harry. He won Academy Awards for directing Unforgiven in 1993 and Million Dollar Baby in 2005. His representative Susie Arons confirmed his death, while colleagues like Joe Russo and Barbra Streisand praised his distinct vision and authenticity.",
+      "common_ground": [
+        {
+          "point": "Eastwood died Tuesday at age 96 from natural causes at his ranch in Carmel, California.",
+          "sources": [
+            "BBC News",
+            "New York Post",
+            "Breitbart",
+            "Daily Caller",
+            "Fox News"
+          ]
+        },
+        {
+          "point": "Arnold Schwarzenegger posted tributes on X describing Eastwood as both a childhood idol and a close friend.",
+          "sources": [
+            "BBC News",
+            "New York Post",
+            "Breitbart",
+            "Fox News"
+          ]
+        },
+        {
+          "point": "Eastwood had a career spanning seven decades with more than 60 films and four Academy Awards.",
+          "sources": [
+            "BBC News",
+            "Daily Caller",
+            "Fox News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Clint Eastwood died Tuesday at age 96 from natural causes.",
+          "sources": [
+            "BBC News",
+            "New York Post",
+            "Breitbart",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "He was located at his ranch in Carmel, California when he died.",
+          "sources": [
+            "New York Post",
+            "Breitbart",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "His representative Susie Arons confirmed the cause of death as natural causes.",
+          "sources": [
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Eastwood appeared in more than 60 films over a career spanning seven decades.",
+          "sources": [
+            "BBC News",
+            "Fox News"
+          ]
+        }
+      ],
+      "left_framing": "",
+      "right_framing": "Right-leaning outlets emphasized Eastwood's embodiment of American grit, independence, and authenticity, with the Daily Caller explicitly noting he was never one to follow the crowd.",
+      "differences": "",
+      "spoken": "Hollywood is mourning the loss of Clint Eastwood, a legendary actor and filmmaker who passed away Tuesday at the age of 96. His representative confirmed that he died from natural causes at his ranch in Carmel, California. Tributes have quickly poured in from across the entertainment industry, celebrating a career that spanned seven decades with more than 60 films. Arnold Schwarzenegger shared a heartfelt message on X, recalling how Eastwood went from being a childhood idol to becoming a close friend and mentor. He noted that while they say you should never meet your heroes, he was lucky enough to turn his idol into a buddy who gave the best advice in the world. Other stars like Morgan Freeman and Joe Russo also paid tribute to his legacy as both an actor and a director. Right-leaning outlets specifically highlighted Eastwood's distinct vision and his refusal to follow the crowd.",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 4,
+        "total": 5,
+        "blindspot": "left"
+      },
+      "first_seen": 1798001492.0,
+      "sources": [
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Hollywood\u2019s biggest stars pay tribute to Clint Eastwood after his death at 96: \u2018You\u2019re nothing short of magic\u2019",
+          "url": "https://pagesix.com/2026/12/23/entertainment/clint-eastwood-mourned-by-hollywoods-biggest-stars-following-his-death-at-96/",
+          "published": 1798014777.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Arnold Schwarzenegger, Steven Spielberg, Viola Davis Pay Tribute to Clint Eastwood After His Death at 96",
+          "url": "https://www.breitbart.com/entertainment/2026/12/23/arnold-schwarzenegger-steven-spielberg-viola-davis-pay-tribute-to-clint-eastwood-after-his-death-at-96/",
+          "published": 1798019542.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Tributes Pour In As Hollywood Mourns The Loss Of American Icon Clint Eastwood",
+          "url": "https://dailycaller.com/2026/12/23/tributes-pour-in-hollywood-pays-tribute-clint-eastwood-steven-spielberg-morgan-freeman",
+          "published": 1798048526.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Hollywood mourns Clint Eastwood as stars share emotional memories of legendary actor",
+          "url": "https://www.foxnews.com/entertainment/hollywood-mourns-clint-eastwood-stars-share-emotional-memories-legendary-actor",
+          "published": 1798002692.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
+          "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+          "published": 1798001492.0
+        }
+      ]
+    }
+  ]
+}
