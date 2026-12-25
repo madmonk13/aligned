@@ -183,7 +183,10 @@ Articles are saved locally, so nothing is downloaded twice.</p>
 words. It turns each article (its headline, feed summary and opening paragraphs) into a list of numbers that
 captures its wording, weighting the distinctive words most heavily. Articles whose numbers are close are about the
 same thing. A clustering method then joins the closest articles step by step, and stops before an article would join a
-group it isn't similar enough to. Each resulting group is one story.</p>
+group it isn't similar enough to. Coverage of one event sometimes splits in two, for example obituaries and
+tributes after a death, because the two use different words. So any two groups whose overall wording is still
+close are joined. This can also fold two angles on the same running story into one. Each resulting group is one
+story.</p>
 <p>A story needs at least three different outlets to qualify. If one outlet ran several articles on it, only the
 most representative one counts, so an outlet that publishes ten pieces doesn't count ten times. Stories are ranked
 by how many outlets covered them, and the top fifteen make the report.</p>

@@ -1,0 +1,1801 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T05:45:17",
+  "model": "qwen3.5",
+  "embed_model": "tfidf",
+  "articles_considered": 663,
+  "outlets": 28,
+  "stories": [
+    {
+      "id": 1,
+      "headline": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "summary": "A U.S.-brokered 48-hour Christmas ceasefire between Russia and Ukraine took effect Wednesday evening after a period of intense fighting. Both nations immediately accused the other of violating the truce, with Moscow citing hundreds of Ukrainian attacks and Kyiv reporting Russian strikes using drones and artillery. While President Putin described any breaches as minor, President Zelenskyy stated that violations occurred in frontline communities and resulted in casualties.",
+      "background": "The agreement was negotiated by U.S. President Donald Trump following calls with both leaders on December 11. It is the first of three planned pauses intended to coincide with Christmas, New Year's, and Orthodox Christmas. The truce follows nearly a day of heavy Russian strikes that killed at least 20 people across Ukraine before the deadline.",
+      "common_ground": [
+        {
+          "point": "Both sides accused each other of violating the ceasefire shortly after it began.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Breitbart",
+            "Al Jazeera",
+            "BBC News"
+          ]
+        },
+        {
+          "point": "The truce is a 48-hour pause brokered by the United States.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Breitbart",
+            "Al Jazeera",
+            "Deutsche Welle",
+            "The Hill"
+          ]
+        },
+        {
+          "point": "The ceasefire is one of three planned for the holiday period.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Breitbart",
+            "Al Jazeera",
+            "BBC News",
+            "Fox News",
+            "Deutsche Welle",
+            "The Hill"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The ceasefire took effect at 11:01 p.m. Wednesday and is due to expire at the same time on Christmas Day.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "Russia's Defense Ministry claimed to have recorded 346 violations of the truce by Ukrainian forces.",
+          "sources": [
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "Russian strikes on Zaporizhzhia injured at least four people over the preceding 24 hours.",
+          "sources": [
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "President Putin stated that any violations were of no significant consequence.",
+          "sources": [
+            "CBS News",
+            "BBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the deadly barrage of Russian missiles and drones that preceded the truce, noting that residents in Kyiv had little faith the respite would last despite the pause.",
+      "right_framing": "Right-leaning outlets focused heavily on President Trump's role in negotiating the deal, describing it as a historic step toward peace and crediting his leadership for halting fighting after nearly five years of war.",
+      "differences": "Left-leaning sources detailed specific casualty figures and the immediate resumption of attacks near the front lines, while right-leaning sources highlighted the political achievement of the agreement and the involvement of U.S. officials like Jared Kushner.",
+      "spoken": "A new Christmas ceasefire between Russia and Ukraine has officially begun after a day of deadly strikes that killed at least twenty people across Ukraine. The forty-eight-hour truce was brokered by the United States under President Donald Trump, who called it an important step toward peace. However, tensions remain high as both nations immediately accused each other of breaking the rules. Russia claimed to have recorded hundreds of violations by Ukrainian forces, while Ukrainian President Volodymyr Zelenskyy reported Russian strikes using drones and artillery in frontline areas. Despite these accusations, President Vladimir Putin maintained that any breaches were minor and of no significant consequence. This agreement is the first of three planned pauses intended to cover Christmas, New Year's, and Orthodox Christmas. While some residents in Kyiv took advantage of the calm, many remained wary that the fighting would resume once the truce expires.",
+      "coverage": {
+        "left": 3,
+        "center": 3,
+        "right": 2,
+        "total": 8,
+        "blindspot": null
+      },
+      "first_seen": 1798074472.0,
+      "sources": [
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+          "published": 1798123234.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+          "published": 1798091104.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Ukraine and Russia Trade Accusations of Violating Christmas Ceasefire",
+          "url": "https://www.breitbart.com/europe/2026/12/24/ukraine-and-russia-trade-accusations-of-violating-christmas-ceasefire/",
+          "published": 1798115992.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Ukraine and Russia accuse each other of violating holiday truce",
+          "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+          "published": 1798134865.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Ukraine: Christmas ceasefire largely holding despite minor violations",
+          "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf",
+          "published": 1798192980.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Trump says Russia-Ukraine Christmas ceasefire is 'in effect NOW,' calls it 'step forward toward PEACE'",
+          "url": "https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace",
+          "published": 1798074472.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+          "published": 1798192645.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump, Kushner, Witkoff commemorate start of first Russia-Ukraine holiday ceasefire",
+          "url": "https://thehill.com/policy/international/6300825-trump-administration-commemorate-ceasefire/",
+          "published": 1798084749.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "headline": "Trump says he will sign unanimously passed chip export control bill",
+      "summary": "President Donald Trump stated on Thursday that he intends to sign the Export Controls Modernization Act into law, despite previously expressing reservations about its economic impact. The legislation, which was passed unanimously by both chambers of Congress, restricts the export of advanced artificial intelligence chips to China. Trump indicated he would read the bill carefully before signing it, noting that while he supports restricting top-tier processors like Nvidia's Blackwell chips, he wants to sell less advanced models globally.",
+      "background": "The bill creates a two-tier system where restricted chips cannot be exported to China without specific licenses, while covered chips require only a 15-day notice to Congress. Trump's stance shifted from uncertainty on Tuesday to a firm commitment by Thursday evening, even as he warned that the measure could drive chip stocks down and potentially spark a trade war with Beijing. Chinese officials have responded by threatening resolute countermeasures and warning against the weaponization of trade, while the currency weakened ahead of the potential restrictions.",
+      "common_ground": [
+        {
+          "point": "President Trump stated he will sign the chip export control bill into law.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "Washington Times",
+            "Al Jazeera",
+            "The Hill",
+            "NBC News",
+            "The Guardian",
+            "New York Times"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "President Trump said he would sign the bill soon after reading it carefully.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "The Hill",
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "The legislation creates two tiers of chips: restricted and covered, based on performance metrics.",
+          "sources": [
+            "ABC News",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "Restricted chips include Nvidia's advanced Blackwell processors which cannot be exported to China without licenses.",
+          "sources": [
+            "ABC News",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "China threatened resolute countermeasures in response to the potential restrictions.",
+          "sources": [
+            "Al Jazeera"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized Trump's previous misgivings about the bill causing economic problems and driving chip stocks down, highlighting his concern that the measure could spark a large-scale trade war with China.",
+      "right_framing": "Right-leaning outlets noted Trump's decision to sign the legislation despite his fears of renewed trade tensions with Beijing, framing it as an action taken against his own economic concerns.",
+      "differences": "Left-leaning sources detailed specific quotes regarding stock market crashes and trade war risks, whereas right-leaning sources focused more on the bipartisan nature of the bill and Trump's eventual compliance with Congress.",
+      "spoken": "President Donald Trump has confirmed that he will sign into law a new export control bill passed unanimously by Congress. The legislation, known as the Export Controls Modernization Act, aims to restrict China's access to advanced American artificial intelligence chips while allowing the sale of less powerful models globally. Earlier in the week, Trump expressed significant reservations, warning that the rules could hurt the economy and drive chip stocks down substantially. Despite these concerns, he told reporters on Thursday that he would read the bill carefully before signing it soon. Chinese officials have responded by threatening resolute countermeasures and accusing the United States of weaponizing trade. While some outlets highlighted Trump's fear of a trade war, others focused on his final decision to support the bipartisan measure.",
+      "coverage": {
+        "left": 5,
+        "center": 2,
+        "right": 1,
+        "total": 8,
+        "blindspot": "right"
+      },
+      "first_seen": 1798133910.0,
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Trump says he will sign export controls bill into law",
+          "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+          "published": 1798164557.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Trump says he'll sign chip export control bill that Congress passed unanimously",
+          "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+          "published": 1798177825.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "China accuses US of \u2018weaponising\u2019 trade as Trump to sign chip export bill",
+          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+          "published": 1798174362.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Trump will sign sweeping export controls bill despite reservations",
+          "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+          "published": 1798133910.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump says he will sign export control bill despite reservations",
+          "url": "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/",
+          "published": 1798136869.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+          "published": 1798158804.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
+          "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
+          "published": 1798155240.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Trump to sign AI chip export ban despite his fears of renewed trade war with China",
+          "url": "https://www.washingtontimes.com/news/2026/dec/24/trump-sign-ai-chip-export-ban-despite-fears-renewed-trade-war-china/",
+          "published": 1798139947.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "headline": "US and China extend trade truce by six months until July 2027",
+      "summary": "The United States and China have agreed to extend their existing trade truce for an additional six months, pushing the expiration date to July 10, 2027. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the deal on Wednesday, stating it avoids unnecessary economic disruption while efforts continue to restore critical industries. The agreement maintains low tariff rates and eases export restrictions that were part of the original pact signed in Busan, South Korea.",
+      "background": "The extension follows a series of high-level meetings between President Donald Trump and President Xi Jinping this year, including a recent private dinner at the G20 Leaders' Summit in Florida. While officials describe the relationship as the strongest it has ever been, the truce faces potential strain from new US legislative efforts to tighten restrictions on advanced semiconductor exports to Beijing. China confirmed the agreement through its Ministry of Commerce, emphasizing continued constructive communication.",
+      "common_ground": [
+        {
+          "point": "The US and China agreed to extend their trade truce by six months until July 10, 2027.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Breitbart",
+            "Al Jazeera",
+            "Washington Times",
+            "Deutsche Welle",
+            "NPR",
+            "New York Times"
+          ]
+        },
+        {
+          "point": "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the extension in a joint statement.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Breitbart",
+            "Al Jazeera",
+            "Deutsche Welle",
+            "NPR"
+          ]
+        },
+        {
+          "point": "The agreement aims to avoid economic disruption while safeguarding national security and restoring critical industries.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Breitbart",
+            "Al Jazeera",
+            "Deutsche Welle",
+            "NPR"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The trade truce will remain in effect until July 10, 2027.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Breitbart",
+            "Al Jazeera",
+            "Washington Times",
+            "Deutsche Welle",
+            "NPR",
+            "New York Times"
+          ]
+        },
+        {
+          "fact": "The original agreement was signed in Busan, South Korea, in October 2025.",
+          "sources": [
+            "The Guardian",
+            "Breitbart",
+            "Deutsche Welle",
+            "NPR"
+          ]
+        },
+        {
+          "fact": "US officials stated the move avoids unnecessary disruption to the economy while intensifying efforts to restore critical industries.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Al Jazeera",
+            "Deutsche Welle",
+            "NPR"
+          ]
+        },
+        {
+          "fact": "China confirmed the extension through its Ministry of Commerce on Thursday.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Al Jazeera",
+            "NPR"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the context of ongoing tensions, specifically noting that the extension occurs despite looming US legislation to curb advanced AI chip exports and China's criticism of such restrictions.",
+      "right_framing": "Right-leaning outlets highlighted the success of President Trump's leadership in securing four historic meetings with President Xi and described the relationship as the strongest it has ever been under his administration.",
+      "differences": "Left-leaning sources reported on the backdrop of new semiconductor export controls and China's potential countermeasures, whereas right-leaning sources focused primarily on the diplomatic achievements and the strength of the bilateral relationship without mentioning the chip tensions.",
+      "spoken": "The United States and China have agreed to extend their trade truce by six months, pushing the expiration date to July 10, 2027. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the deal on Wednesday in a joint statement released on social media. They said the move avoids unnecessary disruption to the economy while they intensify efforts to restore critical industries. The agreement maintains low tariff rates and eases export restrictions that were part of the original pact signed in Busan, South Korea, back in October 2025. This extension follows a series of high-level meetings between President Donald Trump and President Xi Jinping this year, including a recent private dinner at the G20 Leaders' Summit in Florida. While officials describe the relationship as the strongest it has ever been, the truce faces potential strain from new US legislative efforts to tighten restrictions on advanced semiconductor exports to Beijing. China confirmed the agreement through its Ministry of Commerce, emphasizing continued constructive communication. Left-leaning outlets noted that this extension happens even as Washington considers curbing AI chip exports, while right-leaning sources focused on the diplomatic success of President Trump's leadership.",
+      "coverage": {
+        "left": 5,
+        "center": 1,
+        "right": 2,
+        "total": 8,
+        "blindspot": null
+      },
+      "first_seen": 1798065854.0,
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "US and China agree to extend trade truce for another six months",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+          "published": 1798066092.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "US and China extend trade truce by 6 months",
+          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+          "published": 1798072220.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "US, China extend trade truce by six months amid AI chip tensions",
+          "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
+          "published": 1798083420.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "US-China trade truce extended by six months",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "published": 1798087847.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "U.S. and China agree to extend their trade truce for 6 months",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+          "published": 1798093985.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Scott Bessent, Jameison Greer Announce Six-Month Extension of China Trade Truce",
+          "url": "https://www.breitbart.com/economy/2026/12/23/scott-bessent-jameison-greer-announce-six-month-extension-of-china-trade-truce/",
+          "published": 1798065854.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Trump administration says the U.S. and China agree to extend their trade truce for 6 months",
+          "url": "https://www.washingtontimes.com/news/2026/dec/23/trump-administration-says-us-china-agree-extend-trade-truce-6-months/",
+          "published": 1798068863.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "U.S. and China Extend Trade Truce to July",
+          "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+          "published": 1798094273.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "headline": "Clint Eastwood Dies at 96; Legacy Includes Carmel River Flood Project",
+      "summary": "Clint Eastwood died peacefully at his ranch in Carmel, California, on Tuesday at the age of 96. The actor and director was known globally for iconic film roles and locally as a former mayor who served from 1986 to 1988. His passing leaves behind an unfinished environmental project aimed at reducing flood risks along the Carmel River, which faces potential funding expiration in January 2027. Tributes have poured in from colleagues and family members highlighting his significant influence on Hollywood.",
+      "background": "Eastwood's son, Scott Eastwood, shared a tribute on social media thanking supporters for their outpouring of love following the news. A family spokesperson confirmed that the actor died from natural causes at his property surrounded by old growth oaks and pines. While many outlets focus on his cinematic achievements, others highlight his political service in Carmel and his recent environmental efforts to modify the Carmel River levee system.",
+      "common_ground": [
+        {
+          "point": "Clint Eastwood died on Tuesday at age 96 from natural causes at his ranch in Carmel, California.",
+          "sources": [
+            "New York Times",
+            "CBS News",
+            "Fox News",
+            "The Guardian",
+            "BBC News",
+            "Newsweek"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Clint Eastwood died at age 96 from natural causes at his ranch in Carmel, California.",
+          "sources": [
+            "New York Times",
+            "Fox News",
+            "The Guardian",
+            "BBC News",
+            "Newsweek"
+          ]
+        },
+        {
+          "fact": "Eastwood served as mayor of Carmel-by-the-Sea from 1986 to 1988.",
+          "sources": [
+            "New York Times",
+            "The Guardian",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "An unfinished $27 million federal grant for the Carmel River FREE flood mitigation project expires on January 29, 2027.",
+          "sources": [
+            "Newsweek"
+          ]
+        },
+        {
+          "fact": "Eastwood's son Scott Eastwood shared a childhood photo and thanked followers for support on Instagram.",
+          "sources": [
+            "Fox News",
+            "CBS News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized Eastwood's local community ties in Carmel, describing him as a quiet giant who was not showy, while also noting his role as mayor in a quaint town with art-colony roots.",
+      "right_framing": "Right-leaning outlets focused on the immediate family reaction and confirmed details of his death from natural causes at his ranch without elaborating on local community impact.",
+      "differences": "Left-leaning sources provided detailed descriptions of Carmel's atmosphere and Eastwood's low-key local presence, whereas right-leaning coverage concentrated primarily on the son's statement and basic biographical facts regarding his career start.",
+      "spoken": "Hollywood legend Clint Eastwood has died at the age of 96 from natural causes at his ranch in Carmel, California. The news came on Tuesday as tributes began to flow from across the entertainment industry and local communities. His son Scott Eastwood shared a photo of himself sitting on his father's shoulders and thanked followers for their support following the loss. Beyond his famous film roles, Eastwood served as mayor of Carmel-by-the-Sea during the 1980s and was known locally as simply Clint. Now, attention is turning to an unfinished environmental project he championed that aims to reduce flood risks along the Carmel River. A pending federal grant for this initiative faces a deadline in January 2027, leaving the future of the plan uncertain.",
+      "coverage": {
+        "left": 2,
+        "center": 3,
+        "right": 1,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1798066605.0,
+      "sources": [
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Clint Eastwood Found Paradise in Carmel, a Town Far From Hollywood",
+          "url": "https://www.nytimes.com/2026/12/23/us/clint-eastwood-carmel-california.html",
+          "published": 1798079670.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Hollywood legends remember Clint Eastwood",
+          "url": "https://www.cbsnews.com/video/hollywood-legends-remember-clint-eastwood/",
+          "published": 1798072080.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Clint Eastwood's son breaks silence following legendary actor's death",
+          "url": "https://www.foxnews.com/entertainment/scott-eastwood-breaks-silence-clint-eastwood-death",
+          "published": 1798179668.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "The complicated politics of Clint Eastwood",
+          "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
+          "published": 1798066605.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Clint Eastwood\u2019s Final Legacy Faces a Race Against Time",
+          "url": "https://www.newsweek.com/clint-eastwoods-final-legacy-faces-a-race-against-time-12865928",
+          "published": 1798080002.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "The quaint California enclave where Clint Eastwood served as mayor",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/clint-eastwood-carmel-california-mayor",
+          "published": 1798126227.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "headline": "Trump and First Lady Answer Children's Calls on NORAD Santa Tracker",
+      "summary": "President Donald Trump and First Lady Melania Trump participated in the annual NORAD Santa Tracker tradition by answering calls from children on Christmas Eve. The event took place at their Mar-a-Lago estate in Florida, where they spoke with kids about Santa's journey around the world. This long-standing holiday custom involves military officials tracking Santa's route to share updates with families globally.",
+      "background": "The tradition originated in 1955 when a child accidentally dialed a military hotline, leading NORAD to begin tracking Santa's sleigh for over 70 years. On this Christmas Eve, the President and First Lady joined the effort by taking calls alongside service members while at Mar-a-Lago. While most outlets focused on the festive nature of the event, some reports noted that Trump mixed holiday greetings with political messages about peace and prosperity.",
+      "common_ground": [
+        {
+          "point": "President Trump and First Lady Melania Trump answered children's calls regarding Santa's location on Christmas Eve.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "Breitbart",
+            "BBC News",
+            "Newsweek",
+            "The Hill"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Trump and Melania Trump took calls from children while at Mar-a-Lago in Florida on Christmas Eve.",
+          "sources": [
+            "CBS News",
+            "Newsweek",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "NORAD has been tracking Santa since 1955 following an accidental phone call to a military operations center.",
+          "sources": [
+            "CBS News",
+            "Breitbart",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Trump told one caller that Santa was heading to Switzerland before making a turn toward their chimney.",
+          "sources": [
+            "Newsweek"
+          ]
+        },
+        {
+          "fact": "NORAD advises children to be in bed by 9 p.m. to ensure ample time for Santa's delivery.",
+          "sources": [
+            "CBS News",
+            "Breitbart"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets like ABC News focused on the preparation and community aspect of the event without highlighting political commentary from the President.",
+      "right_framing": "Right-leaning outlets emphasized the festive magic of the tradition, while centrist and right-leaning sources noted Trump's specific remarks about peace and prosperity during the calls.",
+      "differences": "Centrist and right-leaning outlets reported that Trump mixed holiday greetings with political talking points about American standing and peace, whereas left-leaning coverage did not mention these specific exchanges.",
+      "spoken": "On Christmas Eve, President Donald Trump and First Lady Melania Trump joined a decades-old tradition by answering calls from children on the NORAD Santa Tracker hotline. The event took place at their Mar-a-Lago estate in Florida, where they spoke with kids about Santa's journey around the globe. This custom began in 1955 when a child accidentally dialed a military number, leading NORAD to track Santa's route for over 70 years. While most reports highlighted the festive nature of the calls, some noted that President Trump mixed holiday greetings with political messages about peace and prosperity. He told one caller that Santa was heading to Switzerland before making a turn toward their chimney. Other outlets focused on the technical details of how NORAD uses satellites and radar to track the sleigh.",
+      "coverage": {
+        "left": 1,
+        "center": 4,
+        "right": 1,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1798133207.0,
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "NORAD tracks Santa on his trip around the globe",
+          "url": "https://www.cbsnews.com/news/santa-tracker-2026/",
+          "published": 1798153240.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+          "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+          "published": 1798152949.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "From Santa to War: Trump's Christmas Eve Calls Take a Turn",
+          "url": "https://www.newsweek.com/from-santa-to-war-trumps-christmas-eve-calls-take-a-turn-12872010",
+          "published": 1798157616.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "WATCH -- Christmas Eve: NORAD Helps Children Track Santa Claus and His Magic Reindeer",
+          "url": "https://www.breitbart.com/national-security/2026/12/24/watch-christmas-eve-norad-helps-children-track-santa-claus-his-magic-reindeer/",
+          "published": 1798133355.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump, first lady field NORAD Santa Tracker calls from Mar-a-Lago",
+          "url": "https://thehill.com/homenews/administration/6301880-trump-melania-santa-tracker-calls/",
+          "published": 1798153019.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "WATCH: NORAD gearing up to track Santa",
+          "url": "https://abcnews.com/video/139165895/",
+          "published": 1798133207.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "headline": "Severe storms disrupt US holiday travel with thousands of flight delays",
+      "summary": "Thousands of flights across the United States were delayed or canceled on Christmas Eve due to severe winter storms and heavy rain. Blizzard conditions in the Midwest and flooding risks on the East Coast grounded aircraft at major hubs including Boston, New York, and Newark. Federal officials warned that bad weather was likely to be the leading cause of delays during this busy travel period.",
+      "background": "The disruptions occurred as more than 100 million Americans prepared for the festive season, with flight tracking data showing over 4,400 delayed flights and hundreds canceled. New Jersey Governor Mikie Sherrill declared a state of emergency and urged residents to postpone travel plans until Christmas Day. The Federal Aviation Administration noted that Wednesday was expected to be the busiest travel day of the year with nearly 50,000 scheduled flights.",
+      "common_ground": [
+        {
+          "point": "Severe weather caused widespread flight delays and cancellations on Christmas Eve across the United States.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "Al Jazeera",
+            "The Guardian",
+            "Washington Examiner"
+          ]
+        },
+        {
+          "point": "The National Weather Service reported blizzard conditions in the Midwest and heavy rain with flooding risks in the Northeast.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "Al Jazeera",
+            "The Guardian"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "More than 4,400 flights experienced delays nationwide with over 563 cancellations reported by FlightAware.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "New Jersey Governor Mikie Sherrill declared a state of emergency starting at 22:00 local time on Wednesday.",
+          "sources": [
+            "BBC News",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "The Federal Aviation Administration predicted over 305,000 flights were scheduled between December 21 and 27.",
+          "sources": [
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Up to two inches of snow fell per hour in parts of Iowa and Minnesota during the storm.",
+          "sources": [
+            "Deutsche Welle",
+            "Breitbart",
+            "Al Jazeera"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the scale of disruption affecting millions of travelers and highlighted specific safety warnings from officials like New Jersey Governor Mikie Sherrill.",
+      "right_framing": "Right-leaning outlets focused on the prediction that this would be the busiest travel period in 20 years unless weather intervened, while also detailing stranded drivers and stalled vehicles.",
+      "differences": "Left-leaning sources provided more specific details on state emergency declarations and utility outages, whereas right-leaning sources stressed the historical significance of the travel volume being disrupted.",
+      "spoken": "Severe storms swept across the United States on Christmas Eve, causing widespread chaos for holiday travelers. Thousands of flights were delayed or canceled as heavy rain, strong winds, and snow hit major hubs from the Northeast to the Midwest. Blizzard conditions in Iowa and Minnesota stranded drivers, while flooding risks grounded dozens of planes at airports like Boston Logan and New York's LaGuardia. Federal officials warned that bad weather was likely to be the leading cause of delays during this busy travel period. New Jersey Governor Mikie Sherrill declared a state of emergency and urged residents to postpone their travel plans until Christmas Day. Flight tracking data showed over 4,400 delayed flights and hundreds of cancellations across the country. While all outlets agreed on the severity of the weather and the disruption to travel, some focused more on the historical context of the busy travel season while others highlighted specific safety measures taken by state officials.",
+      "coverage": {
+        "left": 3,
+        "center": 1,
+        "right": 2,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1798076772.0,
+      "sources": [
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Storms spark US holiday travel chaos",
+          "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf",
+          "published": 1798147860.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Holiday travellers face delays as storms sweep across US",
+          "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us",
+          "published": 1798106373.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Christmas Eve Travelers Warned: Heavy Rain, Flooding and Snow to Swamp U.S.",
+          "url": "https://www.breitbart.com/weather/2026/12/24/christmas-eve-travelers-warned-heavy-rain-flooding-and-snow-to-swamp-u-s/",
+          "published": 1798112882.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+          "published": 1798151427.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+          "published": 1798076772.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Travelers face holiday headaches as thousands of flights delayed and canceled on Christmas Eve",
+          "url": "https://www.washingtonexaminer.com/policy/infrastructure/4844481/holiday-travel-flights-delayed-cancelled-christmas-eve/",
+          "published": 1798148422.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "headline": "Federal Judge Dismisses Lawsuit Challenging Trump's Planned Miami Library",
+      "summary": "A federal judge in Florida dismissed a lawsuit filed by local residents and a nonprofit group seeking to block Donald Trump's planned presidential library in Miami. U.S. District Judge Rodolfo Ruiz ruled that the plaintiffs lacked legal standing because they failed to demonstrate actual and imminent harm from the project. The court also noted that the library plans remain speculative and are still in flux.",
+      "background": "The lawsuit, filed in May, challenged a 2025 state cabinet gift of a 2.63-acre parcel from Miami Dade College to Trump's foundation. Plaintiffs included an urban farming nonprofit, a college student, and two condo residents who argued the transfer violated the Domestic Emoluments Clause and would negatively impact views and traffic. Judge Ruiz, a Trump appointee, described the plaintiffs' concerns as hypothetical while noting that social media renderings do not constitute final architectural plans.",
+      "common_ground": [
+        {
+          "point": "A federal judge dismissed the lawsuit challenging the land transfer for the library.",
+          "sources": [
+            "ABC News",
+            "The Hill",
+            "Breitbart",
+            "The Guardian",
+            "Fox News",
+            "Washington Times"
+          ]
+        },
+        {
+          "point": "The plaintiffs included a nonprofit, a student, and two residents who lacked standing to sue.",
+          "sources": [
+            "ABC News",
+            "The Hill",
+            "Breitbart",
+            "The Guardian",
+            "Fox News",
+            "Washington Times"
+          ]
+        },
+        {
+          "point": "Judge Ruiz cited the lack of actual and imminent harm as the reason for dismissal.",
+          "sources": [
+            "ABC News",
+            "The Guardian",
+            "Fox News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "U.S. District Judge Rodolfo Ruiz dismissed the lawsuit on Tuesday or Wednesday.",
+          "sources": [
+            "ABC News",
+            "The Hill",
+            "Breitbart",
+            "The Guardian",
+            "Fox News",
+            "Washington Times"
+          ]
+        },
+        {
+          "fact": "The suit challenged a 2.63-acre land transfer from Miami Dade College to Trump's foundation.",
+          "sources": [
+            "ABC News",
+            "The Guardian",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "Plaintiffs argued the project violated the Domestic Emoluments Clause and would hurt property values or views.",
+          "sources": [
+            "ABC News",
+            "Breitbart",
+            "The Guardian",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "Judge Ruiz noted the plans are speculative and remain in preliminary stages.",
+          "sources": [
+            "ABC News",
+            "Breitbart",
+            "Fox News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets described the ruling as a legal victory for Trump's foundation and highlighted the judge's description of the project as a 'shrine' or noted the controversy surrounding similar deals.",
+      "right_framing": "Right-leaning outlets emphasized the commonsense nature of the decision, quoting the judge directly to suggest that dislike alone does not justify litigation against proposed projects.",
+      "differences": "Left-leaning sources included specific names of the plaintiffs and details about the farming nonprofit's hopes, while right-leaning sources focused heavily on the judge's rhetorical comments regarding emotional motivations and speculative plans.",
+      "spoken": "A federal judge in Florida has dismissed a lawsuit attempting to block Donald Trump's planned presidential library in Miami. U.S. District Judge Rodolfo Ruiz ruled that a group of local residents and a nonprofit did not have the legal standing to sue over the project. The plaintiffs, which included an urban farming group, a college student, and two condo owners, argued that transferring public land to Trump's foundation violated the Constitution. However, Judge Ruiz stated that their concerns were merely hypothetical because the library plans are still in flux and too speculative to prove actual harm. He noted that social media renderings do not amount to final architectural plans for the proposed 47-story tower. This decision comes after a lawsuit was filed in May challenging the state's donation of the land. While left-leaning outlets focused on the legal victory for the foundation, right-leaning coverage highlighted the judge's comments about how dislike alone does not justify stopping a project.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 3,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1798099448.0,
+      "sources": [
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Judge tosses lawsuit challenging Trump\u2019s planned presidential library tower in Miami",
+          "url": "https://abcnews.com/Politics/wireStory/judge-throws-lawsuit-challenging-donald-trumps-planned-presidential-139170429",
+          "published": 1798134624.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Judge tosses legal challenge to Trump\u2019s planned Miami presidential library",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami",
+          "published": 1798124796.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Federal Judge Uses Plain English to Dismiss Lawsuit Against Trump's Presidential Library in Miami",
+          "url": "https://www.breitbart.com/politics/2026/12/24/federal-judge-uses-plain-english-dismiss-lawsuit-against-trumps-presidential-library-miami/",
+          "published": 1798135586.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Federal judge tosses lawsuit seeking to block Trump's Miami presidential library",
+          "url": "https://www.foxnews.com/politics/trump-miami-presidential-library-lawsuit-dismissed",
+          "published": 1798099448.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Judge throws out lawsuit challenging Donald Trump's planned presidential library tower in Miami",
+          "url": "https://www.washingtontimes.com/news/2026/dec/24/judge-tosses-lawsuit-challenging-donald-trumps-planned-presidential/",
+          "published": 1798133310.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Judge dismisses challenge to planned Trump library in Miami",
+          "url": "https://thehill.com/regulation/court-battles/6301047-judge-dismisses-trump-library-lawsuit/",
+          "published": 1798122312.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "headline": "SpaceX confirms it slowed Starlink speeds in Ukraine over drone use",
+      "summary": "SpaceX stated on Wednesday that it imposed speed limits on Ukraine's Starlink satellite internet service in October after learning the system was being used for unauthorized drone operations. The company explained that its contracts with the US Air Force explicitly prohibited using the civilian network for offensive military attacks, leading to a dispute involving Ukrainian officials and the White House. Ukraine rejected this explanation, asserting that drone use was incorporated into their contracts and that they had never been informed of such restrictions. The speed caps reportedly hindered Ukraine's ability to intercept fast-moving Russian drones during a critical period of the conflict.",
+      "background": "The controversy centers on the distinction between SpaceX's commercial Starlink service and its military-grade Starshield system, which is being developed for the Pentagon. While SpaceX allowed limited government use of Starlink under a specific roaming contract, it maintained that extensive drone warfare violated the terms of the US Air Force agreement. The restrictions were lifted in areas not controlled by Russia but remain active in Russian-occupied territories to prevent offensive operations there. This situation has created tension between Elon Musk, President Volodymyr Zelenskyy, and the US administration regarding who ordered the slowdown and how it impacted the war effort.",
+      "common_ground": [
+        {
+          "point": "SpaceX confirmed it imposed speed limits on Starlink in Ukraine in October due to concerns over unauthorized drone use.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "The Guardian",
+            "CBS News",
+            "Axios",
+            "The Hill"
+          ]
+        },
+        {
+          "point": "Ukrainian officials dispute SpaceX's claim, stating they had permission for drone use under their contracts.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "CBS News",
+            "Axios"
+          ]
+        },
+        {
+          "point": "The speed restrictions reportedly hampered Ukraine's ability to intercept Russian jet-powered drones.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "The Guardian"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "SpaceX stated it set the default speed limit for Starlink in Ukraine at 80 mph (128 km/h).",
+          "sources": [
+            "The Guardian",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "The US Air Force contract explicitly prohibited using Starlink for aircraft or offensive drone operations.",
+          "sources": [
+            "Al Jazeera",
+            "The Guardian",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "SpaceX said it voluntarily lifted the speed constraints in areas not controlled by Russia but kept them in Russian-occupied territories.",
+          "sources": [
+            "CBS News",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "The dispute involves President Volodymyr Zelenskyy, the White House, and Elon Musk regarding who ordered the slowdown.",
+          "sources": [
+            "Al Jazeera",
+            "The Guardian"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the disruption to Ukraine's defense capabilities and highlighted the contradiction between SpaceX's commercial service and military needs. They focused on how the speed limits made Ukrainian drones slower targets for Russian defenses.",
+      "right_framing": "",
+      "differences": "There are no significant differences in reporting between the available outlets regarding the core facts of the event, though some provide more detail on the specific speed limits and contract terms than others.",
+      "spoken": "SpaceX has confirmed that it slowed down internet speeds for Ukraine's Starlink service back in October. The company says it did this because it found evidence that the civilian network was being used for drone attacks, which violates their contract with the US Air Force. This decision sparked a major dispute involving Ukrainian President Volodymyr Zelenskyy and the White House, who disagree on whether the drone use was authorized. Ukraine insists they never received notice that such operations were forbidden and claim their contracts included drone usage. The speed caps reportedly made it harder for Ukrainian forces to catch fast-moving Russian drones in mid-October. While SpaceX has since lifted these limits in areas not held by Russia, they remain active in Russian-controlled territories. This story highlights the growing tension between private tech companies and military operations in modern warfare.",
+      "coverage": {
+        "left": 2,
+        "center": 4,
+        "right": 0,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1798066155.0,
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "SpaceX says it slowed Starlink in Ukraine over \u2018unauthorized drone use\u2019",
+          "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+          "published": 1798078217.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+          "published": 1798088576.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "published": 1798070042.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "SpaceX offers new details on why it restricted Starlink in Ukraine",
+          "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
+          "published": 1798077006.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "SpaceX admits to throttling Ukraine's Starlink, hampering its defenses",
+          "url": "https://www.axios.com/2026/12/24/spacex-admits-throttling-ukraine-starlink",
+          "published": 1798071074.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "SpaceX responsible for Ukraine Starlink restrictions",
+          "url": "https://thehill.com/newsletters/defense-national-security/6300629-spacex-responsible-for-ukraine-starlink-restrictions/",
+          "published": 1798066155.0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "headline": "Trump says US will decide on possible military action against Cuba within weeks",
+      "summary": "US President Donald Trump stated on Thursday that the United States would review the need for military action against Cuba over the next few weeks. He told reporters at Mar-a-Lago and later confirmed to NBC News that a decision would be made soon, citing concerns about potential threats from weapons or military capabilities. Secretary of State Marco Rubio has been in contact with Havana regarding these discussions, though no specific timeline was provided. Cuban President Miguel Diaz-Canel warned that any US attack would result in a severe response.",
+      "background": "The Trump administration has intensified pressure on Cuba through tightened sanctions and an oil blockade, which has deepened the island's economic crisis involving power outages and food shortages. These measures aim to force the Cuban government to back down without achieving their stated goals. Speculation regarding further intervention grew after reports of US military training exercises near Cuban waters in late December. Rubio, a son of Cuban immigrants who has long advocated for regime change, declined to elaborate on his recent diplomatic talks with Havana.",
+      "common_ground": [
+        {
+          "point": "President Trump stated the US would decide on potential military action against Cuba within the next few weeks.",
+          "sources": [
+            "Deutsche Welle",
+            "The Hill",
+            "Washington Examiner",
+            "BBC News",
+            "Newsmax"
+          ]
+        },
+        {
+          "point": "Secretary of State Marco Rubio has been speaking to Havana regarding the situation.",
+          "sources": [
+            "Deutsche Welle",
+            "The Hill",
+            "Washington Examiner",
+            "BBC News",
+            "Newsmax"
+          ]
+        },
+        {
+          "point": "Cuban President Miguel Diaz-Canel warned that any US military attack would trigger a fierce response.",
+          "sources": [
+            "Deutsche Welle",
+            "The Hill",
+            "Washington Examiner",
+            "BBC News",
+            "Newsmax"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "President Trump told reporters at Mar-a-Lago on Thursday that a decision on military action would be made in the next couple of weeks.",
+          "sources": [
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "Trump confirmed to NBC News on Christmas Eve that the administration would figure out the need for military action over the next few weeks.",
+          "sources": [
+            "The Hill",
+            "Washington Examiner",
+            "BBC News",
+            "Newsmax"
+          ]
+        },
+        {
+          "fact": "Secretary of State Marco Rubio has been speaking to Havana but declined to elaborate on the discussions or provide a timeline.",
+          "sources": [
+            "Deutsche Welle",
+            "The Hill",
+            "Washington Examiner",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Cuban President Miguel Diaz-Canel warned that any US military attack would trigger a response described as hell on Earth.",
+          "sources": [
+            "Deutsche Welle",
+            "The Hill",
+            "Washington Examiner",
+            "BBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the context of the Trump administration's 'maximum pressure' campaign, including tightened sanctions and oil blockades that have plunged Cuba into an economic crisis.",
+      "right_framing": "Right-leaning outlets focused on Trump's statement that he would determine if military action is necessary within weeks, without detailing the broader economic pressures on Cuba.",
+      "differences": "Left-leaning sources provided background on the existing sanctions and oil blockade intended to force the Cuban government to back down, while right-leaning sources concentrated primarily on the timeline for the potential military decision.",
+      "spoken": "President Donald Trump has indicated that the United States will review whether military action against Cuba is necessary over the next few weeks. Speaking at his Mar-a-Lago estate in Florida, he told reporters that a decision would be made soon, citing concerns about weapons and military threats to the US. Later, during a phone call with NBC News on Christmas Eve, Trump reiterated that the administration would figure out the situation within the coming days. Secretary of State Marco Rubio has been in contact with Havana, though he declined to provide details or a specific timeline for any potential action. Cuban President Miguel Diaz-Canel responded by warning that any US attack would trigger a fierce retaliation described as hell on Earth. This announcement comes as speculation grows following reports of US military training exercises near Cuban waters and the continuation of economic sanctions.",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 2,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1798140636.0,
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Trump plans to \u2018figure out\u2019 need for military action against Cuba over next few weeks",
+          "url": "https://www.washingtonexaminer.com/policy/defense/4844511/trump-plans-figure-out-need-military-action-cuba-next-few-weeks/",
+          "published": 1798152571.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump says US will \u2018figure out\u2019 in next few weeks whether to take military action against Cuba",
+          "url": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/",
+          "published": 1798144010.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Why talk of US military action against Cuba is growing",
+          "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+          "published": 1798140636.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Trump doesn't rule out US military action against Cuba",
+          "url": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
+          "published": 1798172940.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Trump: Decision on Cuba Within Weeks",
+          "url": "https://www.newsmax.com/newsfront/donald-trump-cuba-marco-rubio/2026/12/24/id/1280671",
+          "published": 1798147064.0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "headline": "Pentagon approves military support for ICE deportation flights",
+      "summary": "Defense Secretary Pete Hegseth approved Pentagon assistance for U.S. Immigration and Customs Enforcement (ICE) deportation flights, including up to 800 flight mission hours for the fiscal year 2027. The agreement covers non-reimbursable domestic flights and reimbursable international missions to transport migrants from Texas to Honduras. This decision follows a September arrangement allowing up to 5,000 National Guard troops to support ICE administrative functions.",
+      "background": "The internal memo was signed by Col. Anthony Fuscellaro, the Pentagon's executive secretary, and details specific weekly flight limits for both domestic and international operations. While some reports note that ICE primarily uses contracted charter airlines, this deal expands the use of military aircraft to fill operational gaps where commercial flights face legal or mechanical issues. A separate audit indicates the Pentagon had already committed over $113 million to National Guard support by May 2025, with reimbursement obligations extending through fiscal year 2035.",
+      "common_ground": [
+        {
+          "point": "Defense Secretary Pete Hegseth approved Pentagon assistance for ICE deportation flights via an internal memo signed by Col. Anthony Fuscellaro.",
+          "sources": [
+            "The Guardian",
+            "Newsweek",
+            "Breitbart",
+            "CBS News",
+            "The Hill"
+          ]
+        },
+        {
+          "point": "The agreement includes up to 800 flight mission hours for fiscal year 2027, covering six non-reimbursable domestic flights and three reimbursable international flights per week.",
+          "sources": [
+            "The Guardian",
+            "Newsweek",
+            "Breitbart",
+            "CBS News",
+            "The Hill"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The approval covers up to 800 flight mission hours for fiscal year 2027.",
+          "sources": [
+            "The Guardian",
+            "Newsweek",
+            "Breitbart",
+            "CBS News",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "The Pentagon will fund up to six domestic flights per week that ICE does not reimburse.",
+          "sources": [
+            "The Guardian",
+            "Newsweek",
+            "Breitbart",
+            "CBS News",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "Three reimbursable international flights per week are authorized to transport migrants from Harlingen, Texas, to San Pedro Sula, Honduras.",
+          "sources": [
+            "The Guardian",
+            "Breitbart",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "A separate September memo approved the use of up to 5,000 National Guard troops for ICE administrative support.",
+          "sources": [
+            "The Guardian",
+            "Newsweek",
+            "CBS News",
+            "The Hill"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the controversial nature of the crossover between military and immigration enforcement, highlighting operational breakdowns in previous deportation attempts and citing Democratic lawmakers who argue the funds should support core national security missions.",
+      "right_framing": "Right-leaning outlets framed the agreement as a necessary measure to accelerate deportations of individuals from countries that refuse repatriation, describing the process as helping to clear blocks caused by foreign governments.",
+      "differences": "Left-leaning sources focused on the legal challenges and mechanical failures of previous flights, while right-leaning sources highlighted the specific destinations like Honduras and the removal of criminals from recalcitrant nations.",
+      "spoken": "Defense Secretary Pete Hegseth has approved Pentagon support for U.S. Immigration and Customs Enforcement deportation flights for the upcoming fiscal year. An internal memo obtained by multiple news organizations reveals that up to 800 flight mission hours have been authorized for aviation transportation support. This agreement allows for up to six non-reimbursable domestic flights per week and three reimbursable international missions to transport migrants from Texas to Honduras. The decision follows a September arrangement that permitted the deployment of up to 5,000 National Guard troops to assist with administrative processing at ICE facilities. While some reports note that ICE primarily relies on contracted charter airlines, this deal expands the use of military aircraft to address operational gaps. A separate audit indicates the Pentagon had already committed over $113 million to National Guard support by May 2025, with reimbursement obligations extending through fiscal year 2035. Different outlets have framed the story differently, with some focusing on the controversial nature of the military-immigration crossover and others emphasizing the necessity of removing individuals from countries that refuse repatriation.",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 1,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1798133293.0,
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
+          "published": 1798153005.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Pentagon Approves 800 Flight Hours, 5,000 Guard for ICE",
+          "url": "https://www.newsweek.com/pentagon-approves-800-flight-hours-5000-guard-for-ice-12872442",
+          "published": 1798165930.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "U.S. military to provide planes to support Trump's deportation efforts",
+          "url": "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/",
+          "published": 1798153980.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Hegseth Helps DHS Mullin Accelerate Deportations",
+          "url": "https://www.breitbart.com/economy/2026/12/24/hegseth-helps-mullin-expand-deportations/",
+          "published": 1798161704.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Hegseth approves Pentagon assistance to ICE for deportation flights",
+          "url": "https://thehill.com/policy/defense/6301455-hegseth-authorizes-military-immigration-support/",
+          "published": 1798133293.0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "headline": "Federal Court Blocks USDA Secretary from Sending Religious Christmas Emails",
+      "summary": "A divided federal appeals court refused to lift an injunction preventing Agriculture Secretary Brooke Rollins from sending a religiously themed Christmas message to 100,000 federal employees. The 2-1 decision by the Ninth Circuit Court of Appeals upheld a lower court ruling that found her holiday emails likely violated constitutional protections against establishing a state religion. While the majority cited a lack of emergency regarding work-related duties, a dissenting judge argued the ruling ignored the nation's historical Christian character.",
+      "background": "The dispute stems from an earlier lawsuit filed by Department of Agriculture workers and a federal employees union after Rollins sent a similar religiously toned Easter message in April. The lower court issued an injunction stating the emails likely violated the First Amendment, prompting Rollins to seek emergency relief before Christmas. In a 2-1 vote, Judges Danielle Forrest and Michelle Friedland maintained the block, while Judge Lawrence VanDyke dissented, accusing his colleagues of stealing the true meaning of Christmas.",
+      "common_ground": [],
+      "key_facts": [
+        {
+          "fact": "Judge Lawrence VanDyke dissented from the majority opinion in the 2-1 decision.",
+          "sources": [
+            "Breitbart",
+            "The Daily Wire",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "The court noted that Rollins can still communicate her religious beliefs personally but not through official department channels.",
+          "sources": [
+            "Breitbart",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "Rollins previously sent a religiously toned Easter message in April 2025 which triggered the initial lawsuit.",
+          "sources": [
+            "The Daily Wire",
+            "Fox News"
+          ]
+        }
+      ],
+      "left_framing": "",
+      "right_framing": "Right-leaning outlets emphasized Judge VanDyke's dissent, highlighting his description of the majority as 'lawless' and accusing them of stealing the 'true meaning of Christmas.' They focused on the argument that the nation has a historically Christian character.",
+      "differences": "Right-leaning sources detailed the specific language used by Judge VanDyke regarding the 'Christian nation' concept and described the dissenting judge's tone as fiery, whereas left-leaning or centrist coverage was absent from the provided articles.",
+      "spoken": "A federal appeals court has blocked Agriculture Secretary Brooke Rollins from sending a Christmas message to roughly 100,000 federal employees. The Ninth Circuit Court of Appeals voted 2-1 to keep an injunction in place that prevents her from using official department channels for religiously themed holiday communications. This decision upholds a lower court ruling which found that her previous Easter and Christmas emails likely violated the Constitution's ban on establishing a state religion. While the majority judges stated there was no emergency justifying immediate relief, dissenting Judge Lawrence VanDyke argued strongly against the ruling. He accused his colleagues of ignoring the historically Christian nature of the nation and claimed they were stealing the true meaning of Christmas. The court clarified that while Rollins cannot send official religious messages to staff, she remains free to share her faith personally outside of work duties.",
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 5,
+        "total": 5,
+        "blindspot": "left"
+      },
+      "first_seen": 1798124426.0,
+      "sources": [
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Court Blocks Brooke Rollins from Sending Christmas Message to Federal Employees",
+          "url": "https://www.breitbart.com/politics/2026/12/24/court-blocks-brooke-rollins-from-sending-christmas-message-to-federal-employees/",
+          "published": 1798149229.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Judge Finds Clever Way Around Court\u2019s Christmas Crackdown",
+          "url": "https://www.dailywire.com/news/judge-finds-clever-way-around-courts-christmas-crackdown",
+          "published": 1798124426.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "GRINCH\u2019D: Trump official blocked by judge from sending Christmas wishes to federal workers",
+          "url": "https://www.foxnews.com/politics/grinchd-trump-official-blocked-judge-sending-christmas-wishes-federal-workers",
+          "published": 1798132267.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "USDA secretary speaks out after court blocks Christmas emails to federal workers",
+          "url": "https://www.washingtonexaminer.com/news/justice/4844487/brooke-rollins-appeals-court-christmas-emails-usda/",
+          "published": 1798151180.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Agriculture Secretary Rollins' religious emails continue to be blocked by court before Christmas",
+          "url": "https://www.washingtontimes.com/news/2026/dec/24/agriculture-secretary-rollins-religious-emails-continue-blocked-court/",
+          "published": 1798133855.0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "headline": "Federal judge blocks Trump administration plan to deport Somali refugees",
+      "summary": "A federal judge in Boston has issued an order temporarily halting the Trump administration's directive to deport more than 4,400 Somali refugees who lack permanent residency. The ruling grants an administrative stay through January 8 to allow time for a broader constitutional challenge to the government's decision. This legal intervention follows a lawsuit filed by three advocacy groups arguing that the deportation order violates due process and equal protection rights.",
+      "background": "The directive was announced by Secretary of State Marco Rubio, who cited potential foreign policy consequences without providing evidence, while Assistant Secretary Dylan Johnson claimed a terrorist threat from Somalia without citing intelligence data. Homeland Security Secretary Markwayne Mullin set an ultimatum for refugees to self-deport or face removal by February 15. White House chief of staff Stephen Miller rejected the judge's ruling, stating that preventing deportations undermines democracy.",
+      "common_ground": [
+        {
+          "point": "A federal judge issued a temporary order blocking the deportation of over 4,400 Somali refugees.",
+          "sources": [
+            "Al Jazeera",
+            "Breitbart",
+            "The Guardian",
+            "Newsmax",
+            "New York Times"
+          ]
+        },
+        {
+          "point": "The affected group consists of Somali nationals admitted as refugees who have resided in the US for at least a year without obtaining green cards.",
+          "sources": [
+            "Al Jazeera",
+            "Breitbart",
+            "New York Times"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "US District Judge Myong Joun granted an administrative stay blocking the directive through January 8.",
+          "sources": [
+            "Al Jazeera",
+            "Breitbart",
+            "New York Times"
+          ]
+        },
+        {
+          "fact": "The State Department stated that Somali nationals are inherently impossible to screen or vet properly due to the lack of a functioning government in Somalia.",
+          "sources": [
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Homeland Security Secretary Markwayne Mullin directed refugees to use the CBP Home app to self-deport by February 15.",
+          "sources": [
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "White House chief of staff Stephen Miller criticized the ruling on X, calling it an attack on democracy.",
+          "sources": [
+            "Breitbart"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the lack of evidence provided by officials regarding foreign policy consequences or terrorist threats and highlighted the constitutional arguments made by the advocacy groups.",
+      "right_framing": "Right-leaning outlets focused on the White House's rejection of the ruling, the specific ultimatum given to refugees to self-deport, and claims that the policy targets a specific nationality.",
+      "differences": "Left-leaning sources noted the absence of supporting intelligence or data for the administration's security claims, whereas right-leaning sources stressed the administration's legal arguments regarding foreign policy and national security without mentioning the lack of evidence.",
+      "spoken": "A federal judge in Boston has temporarily blocked a Trump administration order that sought to deport more than 4,400 Somali refugees who do not have permanent residency. The ruling, issued by Judge Myong Joun on Wednesday, grants an administrative stay through January 8 to allow time for a broader legal challenge. This decision comes after Secretary of State Marco Rubio announced the directive, citing potential foreign policy consequences without providing specific evidence. Assistant Secretary Dylan Johnson also claimed a persistent terrorist threat from Somalia but offered no supporting intelligence data. In response, three advocacy groups filed a lawsuit arguing that the order violates due process and equal protection rights. White House chief of staff Stephen Miller rejected the ruling on social media, stating that preventing deportations undermines democracy. Meanwhile, Homeland Security Secretary Markwayne Mullin had set an earlier deadline for refugees to self-deport or face removal by February 15.",
+      "coverage": {
+        "left": 3,
+        "center": 0,
+        "right": 2,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1798070757.0,
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "US judge halts Trump administration\u2019s bid to expel Somali refugees",
+          "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees",
+          "published": 1798074761.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Biden Judge Blocks State Department from Deporting 4,400 Somali Refugees",
+          "url": "https://www.breitbart.com/politics/2026/12/23/biden-judge-blocks-state-department-from-deporting-4400-somali-refugees/",
+          "published": 1798086238.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Federal judge temporarily blocks Trump administration\u2019s effort to deport Somali refugees \u2013 as it happened",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+          "published": 1798073339.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
+          "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
+          "published": 1798070757.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Catholic Bishop Condemns Somali Deportation Plan",
+          "url": "https://www.newsmax.com/newsfront/catholic-bishops-somali-refugees-deportation/2026/12/24/id/1280665",
+          "published": 1798143265.0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "headline": "Trump signs five-year farm bill delaying SNAP changes",
+      "summary": "President Donald Trump signed a comprehensive five-year farm bill into law on Wednesday at his Mar-a-Lago estate in Florida. The legislation, which is projected to cost roughly $1.4 trillion over the next decade, includes subsidies for farmers and reauthorizes nutrition assistance through the Supplemental Nutrition Assistance Program (SNAP). To secure final passage, lawmakers agreed to delay a requirement that would have forced states to pay some costs of SNAP benefits unless they reduced error rates. Trump also signed an executive order aimed at reducing fraud within the program.",
+      "background": "The bill is the first fully passed farm legislation since 2018, following a period where previous measures had expired in 2023 and were continued by other laws. While the package received strong bipartisan congressional support, some Republicans opposed the delay of the SNAP cost-sharing requirement, which had been a centerpiece of a tax-and-spend package signed the previous year. The signing event featured farmers, cabinet members, and Republican officials on the lawn of Mar-a-Lago, where Trump spoke in front of John Deere tractors and hay bales.",
+      "common_ground": [
+        {
+          "point": "Trump signed a five-year farm bill into law on Wednesday at Mar-a-Lago.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "Washington Examiner",
+            "Al Jazeera",
+            "New York Times"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The legislation sets agricultural and nutrition policy for five years at a time.",
+          "sources": [
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "The bill allows higher-ethanol gas to be sold year-round and includes loan support for farmers.",
+          "sources": [
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "Trump signed an executive order requiring states to audit eligibility to reduce fraud in SNAP.",
+          "sources": [
+            "The Guardian",
+            "New York Times"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the delay of Republican-led cuts to food assistance programs as a key component necessary for the bill's passage. They also highlighted Trump's executive order aimed at rooting out fraud within the system.",
+      "right_framing": "Right-leaning outlets focused on the move as a significant win for the agriculture industry, noting that it hands the sector a much-needed victory after previous policies were perceived as crushing farmers.",
+      "differences": "Left-leaning sources detailed the specific political compromise regarding SNAP cost-sharing requirements and fraud reduction, while right-leaning coverage stressed the legislative victory for farmers without detailing the delayed cuts.",
+      "spoken": "President Donald Trump signed a sweeping five-year farm bill into law on Wednesday at his Mar-a-Lago estate in Florida. The legislation, which is projected to cost roughly $1.4 trillion over the next decade, includes subsidies for farmers and reauthorizes nutrition assistance through the Supplemental Nutrition Assistance Program. To secure final passage, lawmakers agreed to delay a requirement that would have forced states to pay some costs of SNAP benefits unless they reduced error rates. Trump also signed an executive order aimed at reducing fraud within the program by requiring states to audit eligibility. The signing event featured farmers, cabinet members, and Republican officials on the lawn of Mar-a-Lago, where Trump spoke in front of John Deere tractors and hay bales. This is the first fully passed farm legislation since 2018, following a period where previous measures had expired in 2023 and were continued by other laws. While left-leaning outlets emphasized the delay of cuts to food assistance as a necessary compromise, right-leaning sources focused on the move as a significant win for the agriculture industry.",
+      "coverage": {
+        "left": 3,
+        "center": 1,
+        "right": 1,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1798065515.0,
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Trump signs farm bill, delaying SNAP cuts for two years",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4843438/trump-signs-farm-bill-delaying-snap-cuts/",
+          "published": 1798065515.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Trump signs sweeping farm bill",
+          "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
+          "published": 1798075220.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Trump signs sweeping farm bill into law as Snap cuts delayed",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill",
+          "published": 1798120193.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Trump signs $1.4 trillion farm bill into law",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law",
+          "published": 1798083821.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
+          "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
+          "published": 1798071013.0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "headline": "Pope Leo XIV calls for global peace and urges Ukrainian truce",
+      "summary": "Pope Leo XIV delivered a message of hope and peace during Christmas Eve Mass at the Vatican. In a separate telephone call, he urged Ukrainian President Volodymyr Zelenskyy to extend holiday ceasefires in the ongoing war with Russia. The Pope also expressed hopes that the 'peace of Christmas' would spread around the world.",
+      "background": "Preparations are underway for the Pope to preside over the traditional Christmas Midnight Mass at the Vatican. During his address, he called for peace globally while specifically addressing the conflict in Ukraine through a direct communication with President Zelenskyy. Reports indicate that people in Bethlehem celebrated the holiday with hopes for a better future following years of war.",
+      "common_ground": [
+        {
+          "point": "Pope Leo XIV delivered a message of hope and peace during Christmas celebrations.",
+          "sources": [
+            "Al Jazeera",
+            "CBS News",
+            "Newsmax"
+          ]
+        },
+        {
+          "point": "The Pope made specific appeals regarding the war in Ukraine during the holiday season.",
+          "sources": [
+            "Al Jazeera",
+            "Washington Times",
+            "Newsmax"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Pope Leo XIV presided over Christmas Eve Mass at the Vatican.",
+          "sources": [
+            "Al Jazeera",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "The Pope called on Ukrainian President Volodymyr Zelenskyy to extend holiday ceasefires via telephone call.",
+          "sources": [
+            "Washington Times"
+          ]
+        },
+        {
+          "fact": "The Pope prayed for the 'peace of Christmas' to spread around the world.",
+          "sources": [
+            "Newsmax"
+          ]
+        }
+      ],
+      "left_framing": "Al Jazeera emphasized the Pope's message of hope and peace delivered during the Christmas Eve Mass, framing it as a call for global reconciliation.",
+      "right_framing": "Newsmax highlighted the Pope's specific prayer for the 'peace of Christmas' to spread globally, while the Washington Times focused on his direct urging of President Zelenskyy regarding holiday truces.",
+      "differences": "The Washington Times uniquely reported the specific action of calling President Zelenskyy to extend ceasefires, whereas other outlets focused more broadly on the general message of peace or the mass itself.",
+      "spoken": "Pope Leo XIV delivered a message of hope and peace during Christmas Eve Mass at the Vatican. During this service, he called for peace around the world and specifically addressed the ongoing conflict in Ukraine. In a telephone call made Wednesday, the Pope urged Ukrainian President Volodymyr Zelenskyy to extend holiday ceasefires in his nation's war with Russia. Preparations are currently underway for the Pope to preside over the traditional Christmas Midnight Mass at the Vatican. While people in Bethlehem celebrated the holiday with hopes for a better future after years of war, the Pope also expressed hopes that the peace of Christmas would spread around the world. Different outlets framed the story slightly differently, with some focusing on the general message of hope and others highlighting the specific diplomatic call to Ukraine.",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 2,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798137902.0,
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass",
+          "published": 1798188561.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Pope Leo XIV presses Ukrainian leader Zelenskyy to extend holiday truces",
+          "url": "https://www.washingtontimes.com/news/2026/dec/24/pope-leo-xiv-presses-ukrainian-leader-volodymyr-zelenskyy-extend/",
+          "published": 1798137902.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Pope Hopes 'Peace of Christmas' Will Spread Around the World",
+          "url": "https://www.newsmax.com/newsfront/pope-christmas-bethlehem/2026/12/24/id/1280686",
+          "published": 1798160590.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Pope Leo to deliver Christmas Midnight Mass at Vatican",
+          "url": "https://www.cbsnews.com/video/pope-leo-to-deliver-christmas-midnight-mass-at-vatican/",
+          "published": 1798140887.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "headline": "Jake Paul knocked out by C\u00e9dric Doumb\u00e9 in sixth round of Dubai bout",
+      "summary": "YouTuber Jake Paul was knocked out in the sixth round of a cruiserweight boxing match against C\u00e9dric Doumb\u00e9 on Christmas Eve in Dubai. The fight, which began late at night to accommodate US television audiences, ended with one punch just before the bell after Paul had vowed to retire if he lost. This loss marks Paul's second consecutive knockout defeat in the sixth round, following his earlier bout against Anthony Joshua.",
+      "background": "Paul, who is 29 years old and has a record of 12 wins and three losses, was returning to the ring for the first time since his jaw was broken in two places during the fight with Joshua last December. He had undergone two operations to repair his jaw with titanium plates and screws before competing in this event. Doumb\u00e9, a 34-year-old former kickboxing world champion from Cameroon, made his professional boxing debut in this match after spending most of his career at a lower weight class.",
+      "common_ground": [
+        {
+          "point": "The fight took place on Christmas Eve in Dubai at the Coca-Cola Arena.",
+          "sources": [
+            "The Guardian",
+            "Al Jazeera",
+            "Fox News"
+          ]
+        },
+        {
+          "point": "C\u00e9dric Doumb\u00e9 defeated Jake Paul via knockout in the sixth round.",
+          "sources": [
+            "The Guardian",
+            "Daily Caller",
+            "Al Jazeera",
+            "Fox News"
+          ]
+        },
+        {
+          "point": "Jake Paul had previously suffered a sixth-round knockout loss to Anthony Joshua involving a broken jaw.",
+          "sources": [
+            "The Guardian",
+            "Daily Caller",
+            "Al Jazeera"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The bout was scheduled for eight rounds but ended in the sixth round.",
+          "sources": [
+            "The Guardian",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "Paul changed his Instagram profile picture to an image captured immediately after his knockout.",
+          "sources": [
+            "Daily Caller"
+          ]
+        },
+        {
+          "fact": "Doumb\u00e9 had competed in only one professional boxing match prior to this fight.",
+          "sources": [
+            "The Guardian"
+          ]
+        },
+        {
+          "fact": "Paul was fighting for the first time since his jaw was broken in two places last December.",
+          "sources": [
+            "The Guardian",
+            "Daily Caller",
+            "Al Jazeera"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the brutality of the knockout and described Paul's limitations as being brutally exposed, noting that Doumb\u00e9 landed a perfect punch to his previously broken jaw.",
+      "right_framing": "Right-leaning outlets highlighted the shock value of the upset and noted specific details such as the fight starting at 2:00 p.m. ET or the fact that Doumb\u00e9 was knocked down in the first round before being ruled not knocked down.",
+      "differences": "Left-leaning sources focused on the narrative of Paul's repeated failures against professional boxers and the physical toll on his jaw, while right-leaning sources provided more granular details about the fight sequence, including the overturned knockdown in the first round and the specific time the event started for US audiences.",
+      "spoken": "Jake Paul's boxing career hit a difficult moment after he was knocked out by C\u00e9dric Doumb\u00e9 on Christmas Eve in Dubai. The YouTuber-turned-boxer had vowed to retire if he lost, but Doumb\u00e9 ended the fight with a single left hand just before the bell in the sixth round. This match took place at the Coca-Cola Arena and began late at night to accommodate television audiences in the United States. Paul was returning to the ring for the first time since his jaw was broken in two places during a previous loss to Anthony Joshua last December. While some accounts noted that Doumb\u00e9 had only one prior professional boxing victory, others highlighted the specific sequence of events leading up to the knockout. Following the match, Paul posted a video from the hospital asking if he won, and his record now stands at twelve wins and three losses.",
+      "coverage": {
+        "left": 2,
+        "center": 0,
+        "right": 2,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798154720.0,
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Jake Paul\u2019s boxing career at a crossroads after brutal knockout by C\u00e9dric Doumb\u00e9",
+          "url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
+          "published": 1798154720.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Jake Paul Knocked Out Cold In 6th Round Of Christmas Eve Bout",
+          "url": "https://dailycaller.com/2026/12/24/jake-paul-knocked-out-cold",
+          "published": 1798168613.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
+          "url": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi",
+          "published": 1798178139.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Jake Paul suffers second straight sixth-round loss in shocking Christmas Eve knockout",
+          "url": "https://www.foxnews.com/outkick-sports/jake-paul-suffers-second-straight-sixth-round-loss-shocking-christmas-eve-knockout",
+          "published": 1798155157.0
+        }
+      ]
+    }
+  ]
+}
