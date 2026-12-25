@@ -225,7 +225,32 @@ def vectors(db, arts, embed_model):
     return X / np.where(n == 0, 1, n)
 
 
-def cluster(arts, X, threshold):
+def _merge_related(groups, arts, X, min_sim, min_outlets):
+    """Join groups covering the same event in different words (obituaries and tributes, say).
+
+    Word-level clustering can split one story in two; their centres stay close, though. Measured on
+    saved reports with TF-IDF: same-event pairs scored 0.40-0.56, different stories 0.29 or lower.
+    """
+    big = [g for g in groups if len({outlet for outlet, _ in g}) >= min_outlets]
+    rest = [g for g in groups if g not in big]
+
+    def centre(g):
+        c = X[[i for _, i in g]].mean(axis=0)
+        return c / (np.linalg.norm(c) or 1)
+    while len(big) > 1:
+        C = np.array([centre(g) for g in big])
+        M = C @ C.T
+        np.fill_diagonal(M, -1)
+        i, j = np.unravel_index(np.argmax(M), M.shape)
+        if M[i, j] < min_sim:
+            break
+        log(f"  merged ({M[i, j]:.2f}): {arts[big[i][0][1]]['title'][:60]!r} + {arts[big[j][0][1]]['title'][:60]!r}")
+        big[i] = big[i] + big[j]
+        del big[j]
+    return big + rest
+
+
+def cluster(arts, X, threshold, merge=None, min_outlets=3):
     # An article sharing no words with any other (a bare "A poem" teaser) has an all-zero vector.
     # It can't match a story, and cosine clustering refuses to run with one present.
     usable = np.linalg.norm(X, axis=1) > 0
@@ -235,10 +260,14 @@ def cluster(arts, X, threshold):
     labels = AgglomerativeClustering(n_clusters=None, metric="cosine", linkage="average",
                                      distance_threshold=threshold).fit_predict(X)
     groups = {}
-    for a, lab, vec in zip(arts, labels, X):
-        groups.setdefault(lab, []).append((a, vec))
+    for i, (a, lab) in enumerate(zip(arts, labels)):
+        groups.setdefault(lab, []).append((a["outlet"], i))
+    groups = list(groups.values())
+    if merge:
+        groups = _merge_related(groups, arts, X, merge, min_outlets)
     stories = []
-    for members in groups.values():
+    for g in groups:
+        members = [(arts[i], X[i]) for _, i in g]
         # one article per outlet: the one closest to the cluster centre, preferring full text
         centre = np.mean([v for _, v in members], axis=0)
         by_outlet = {}
@@ -388,6 +417,8 @@ def main():
     ap.add_argument("--blindspot-share", type=float, default=0.8, help="One side's share of L+R coverage to flag a blindspot")
     ap.add_argument("--no-fetch", action="store_true", help="Skip RSS/network; reuse what's in the database")
     ap.add_argument("--no-text", action="store_true", help="Don't download full articles (faster, thinner summaries)")
+    ap.add_argument("--merge", type=float,
+                    help="Join story groups whose centres are at least this similar (default: 0.35 TF-IDF, off with embeddings)")
     ap.add_argument("--clusters-only", action="store_true", help="Print clusters and stop (for tuning --threshold)")
     ap.add_argument("--date", default=dt.date.today().isoformat(), help="Report date label (YYYY-MM-DD)")
     ap.add_argument("--rebuild-site", action="store_true", help="Only re-render the site from saved reports/*.json")
@@ -415,7 +446,8 @@ def main():
 
     log(f"clustering {len(arts)} articles (threshold {threshold})")
     X = vectors(db, arts, embed_model)
-    stories = [s for s in cluster(arts, X, threshold) if len(s) >= args.min_outlets]
+    merge = args.merge if args.merge is not None else (None if embed_model else 0.35)
+    stories = [s for s in cluster(arts, X, threshold, merge, args.min_outlets) if len(s) >= args.min_outlets]
     stories.sort(key=lambda s: (-len(s), -max(a["published"] for a in s)))
     log(f"  {len(stories)} stories covered by {args.min_outlets}+ outlets")
 

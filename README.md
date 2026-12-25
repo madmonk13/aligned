@@ -46,7 +46,7 @@ stays local and goes out with the next successful push. Results are in that day'
 ## Tuning
 
 - **Outlets:** `feeds.json` (`"enabled": false` skips a feed). **Bias ratings:** `ratings.json`, from Media Bias/Fact Check and Ad Fontes Media with links to each source page; `ratings.py` converts both to one scale and averages them (method on the About page). Re-check the raters' pages now and then and update the scores.
-- **Clustering:** with no embedding model it uses TF-IDF, which works well. `ollama pull nomic-embed-text` switches to embeddings automatically (threshold default changes from 0.80 to 0.30). Check grouping with `--clusters-only` and adjust `--threshold` (lower = stricter).
+- **Clustering:** with no embedding model it uses TF-IDF, which works well. `ollama pull nomic-embed-text` switches to embeddings automatically (threshold default changes from 0.80 to 0.30). Check grouping with `--clusters-only` and adjust `--threshold` (lower = stricter). A second pass joins groups whose centres are still close (`--merge`, default 0.35 with TF-IDF), so one event written about in two ways, such as obituaries and tributes, isn't listed twice; each join is logged.
 - **Speed:** ~60 s per story on a recent Apple Silicon machine with qwen3.5 (first story also loads the model). The default 15 stories ≈ 15–20 min. Article text is cached in `data/articles.sqlite`, and `--no-fetch` re-runs the LLM step on what's already there.
 - **Blindspot:** flagged when ≥80% of left+right coverage comes from one side and the other side has ≤1 outlet (`--blindspot-share`).
 
