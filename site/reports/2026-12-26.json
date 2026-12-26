@@ -1,0 +1,1801 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T05:44:47",
+  "model": "qwen3.5",
+  "embed_model": "tfidf",
+  "articles_considered": 547,
+  "outlets": 29,
+  "stories": [
+    {
+      "id": 1,
+      "headline": "Russia resumes strikes on Kyiv after Christmas ceasefire expires",
+      "summary": "Russian forces launched ballistic missile attacks on Kyiv shortly after a 48-hour Christmas ceasefire brokered by the United States expired. The strikes injured at least one person and cut off water supplies to large parts of the city, according to Ukrainian officials. While the truce held for most of the holiday period with no major assaults, fighting resumed immediately upon its conclusion.",
+      "background": "The first of three planned temporary pauses in fighting was set to last until 11:01 p.m. local time on Friday. President Volodymyr Zelenskyy had called for the truce to be extended through January, but Russia refused, stating it received no concrete proposals to prolong the agreement. European nations including France, Germany, and the United Kingdom later echoed calls for an extension. Two additional 48-hour truces are scheduled for New Year's Day and Orthodox Christmas.",
+      "common_ground": [
+        {
+          "point": "Russia launched ballistic missile attacks on Kyiv shortly after the ceasefire expired.",
+          "sources": [
+            "NBC News",
+            "Newsweek",
+            "Washington Examiner",
+            "NPR",
+            "CBS News",
+            "New York Post",
+            "Deutsche Welle",
+            "BBC News"
+          ]
+        },
+        {
+          "point": "The ceasefire was a 48-hour truce brokered by the United States.",
+          "sources": [
+            "NBC News",
+            "Newsweek",
+            "NPR",
+            "CBS News",
+            "New York Post",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "point": "Two more ceasefires are planned for New Year's Day and Orthodox Christmas.",
+          "sources": [
+            "NBC News",
+            "NPR",
+            "New York Post",
+            "Deutsche Welle",
+            "BBC News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The ceasefire officially ended at 11:01 p.m. local time on Friday.",
+          "sources": [
+            "Newsweek",
+            "NPR"
+          ]
+        },
+        {
+          "fact": "Ukrainian authorities reported that the attacks cut off water supplies to large parts of Kyiv.",
+          "sources": [
+            "NBC News",
+            "NPR",
+            "CBS News",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Kyiv Mayor Vitali Klitschko confirmed at least one death and multiple injuries from the strikes.",
+          "sources": [
+            "NPR",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Russia's Ministry of Defense claimed it hit a combined heat and power plant supplying the Ukrainian military.",
+          "sources": [
+            "NPR"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the humanitarian impact, noting that the attacks killed one person, wounded over a dozen, and disrupted water supplies for residents on both sides of the Dnieper River.",
+      "right_framing": "Right-leaning outlets highlighted the timing of the strikes relative to the expiration of the truce and noted that Moscow had rejected Ukrainian and European calls to extend the pause in fighting.",
+      "differences": "Left-leaning sources provided specific details on casualties and infrastructure damage, while right-leaning sources focused more on Russia's refusal to extend the truce and accusations of ceasefire violations by both sides.",
+      "spoken": "Russia resumed its strikes across Ukraine immediately after a two-day Christmas ceasefire expired late Friday night. The United States had brokered the 48-hour truce, which was intended to be the first of three planned pauses over the holiday period. Kyiv Mayor Vitali Klitschko warned residents to take shelter as ballistic missiles hit the capital shortly after midnight on Saturday. Ukrainian authorities reported that the attacks injured at least one person and cut off water supplies to large parts of the city. While the truce held for most of the holiday with no major assaults, fighting resumed right away. President Volodymyr Zelenskyy had called for the truce to be extended through January, but Russia refused, stating it received no concrete proposals to prolong the agreement. Two additional 48-hour truces are still scheduled for New Year's Day and Orthodox Christmas.",
+      "coverage": {
+        "left": 5,
+        "center": 3,
+        "right": 4,
+        "total": 12,
+        "blindspot": null
+      },
+      "first_seen": 1798192980.0,
+      "sources": [
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Kyiv Mayor Warns of Ballistic Missile Attack as Russia Christmas Truce Ends",
+          "url": "https://www.newsweek.com/kyiv-mayor-warns-of-ballistic-missile-attack-as-russia-christmas-truce-ends-12874494",
+          "published": 1798240671.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+          "published": 1798271210.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Kyiv hit with new attacks as Russia-Ukraine ceasefire ends",
+          "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
+          "published": 1798197631.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Russia launches strikes on Kyiv shortly after Christmas ceasefire ends",
+          "url": "https://www.washingtonexaminer.com/news/4844800/russia-launches-strikes-on-kyiv-shortly-after-christmas-ceasefire-ends/",
+          "published": 1798265278.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+          "published": 1798276197.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Ukraine: 48-hour Christmas ceasefire with Russia comes to an end",
+          "url": "https://www.dw.com/en/ukraine-48-hour-christmas-ceasefire-with-russia-comes-to-an-end/live-80289926?maca=en-rss-en-all-1573-rdf",
+          "published": 1798192980.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "published": 1798277719.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Russia bombards Ukrainian capital with ballistic missiles minutes after cease-fire ends",
+          "url": "https://nypost.com/2026/12/25/us-news/russia-bombards-ukrainian-capital-with-ballistic-missiles-minutes-after-cease-fire-ends/",
+          "published": 1798259333.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends",
+          "published": 1798255591.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
+          "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
+          "published": 1798279932.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+          "url": "https://www.washingtontimes.com/news/2026/dec/25/russian-attack-kills-two-moscow-kyiv-trade-accusations-christmas/",
+          "published": 1798218347.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Explosions Rock Kyiv After Christmas Truce Ends",
+          "url": "https://www.newsmax.com/newsfront/russia-ukraine-kyiv/2026/12/25/id/1280729",
+          "published": 1798235744.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "headline": "Pope Leo XIV calls for global conscience awakening in Christmas message",
+      "summary": "Pope Leo XIV delivered his traditional Christmas address from St. Peter's Square, urging humanity to wake up from a state of moral slumber amid global suffering. He specifically highlighted the plight of children facing darkness and cold in Ukraine, Gaza, and Sudan while criticizing the prioritization of profit over human dignity. The pontiff also warned against the dangers posed by rapid technological advances and artificial intelligence. His message emphasized the need to recover awareness of what it means to be human and act with humanity.",
+      "background": "The first American pope addressed approximately 25,000 faithful gathered in St. Peter's Square for the Urbi et Orbi address on Friday. He referenced his encyclical Magnifica Humanitas when discussing the need to rouse human dignity within consciences. While he did not specify which wars involved grave violations of international humanitarian law, he noted that recent rains have worsened conditions for Palestinians in Gaza where millions lack food or medicine.",
+      "common_ground": [
+        {
+          "point": "Pope Leo XIV delivered his traditional Christmas message from the balcony of St. Peter's Basilica to approximately 25,000 people.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Daily Caller",
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "The Hill"
+          ]
+        },
+        {
+          "point": "The Pope specifically mentioned the suffering of children in Ukraine, Gaza, and Sudan during his address.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Daily Caller",
+            "Deutsche Welle",
+            "BBC News",
+            "The Hill"
+          ]
+        },
+        {
+          "point": "Pope Leo XIV called for an awakening of conscience to counter the darkness and contradictions of the current age.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Daily Caller",
+            "Deutsche Welle",
+            "Breitbart",
+            "The Hill"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Pope Leo XIV is the first American pope to deliver a Christmas message.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Daily Caller"
+          ]
+        },
+        {
+          "fact": "The Pope cited Saint Augustine's quote, 'Wake up, o man. For you God became man!' in his address.",
+          "sources": [
+            "Daily Caller",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Recent rains have worsened the plight of Palestinians in Gaza according to the Pontiff.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "The Pope warned that technological advances must not subjugate human life to economic interests.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News"
+          ]
+        }
+      ],
+      "left_framing": "Lean left outlets like NPR and Deutsche Welle emphasized the Pope's specific warnings about artificial intelligence and violations of international humanitarian law alongside his comments on war.",
+      "right_framing": "Right-leaning outlets such as the Daily Caller and Breitbart focused heavily on the Pope's call for an awakening of conscience, the sanctity of unborn children, and the need to rediscover family life.",
+      "differences": "Left-leaning sources highlighted specific mentions of AI risks and unspecified violations of international law, whereas right-leaning sources stressed the theological aspects of the message and the plight of the unborn.",
+      "spoken": "Pope Leo XIV delivered his traditional Christmas message from the balcony of St. Peter's Basilica to a crowd of about 25,000 people on Friday. He urged humanity to wake up from a state of moral slumber and recover awareness of what it means to be human. The first American pope specifically highlighted the suffering of children in Ukraine, Gaza, and Sudan who are facing darkness and cold. He criticized societies driven by profit and warned that technological advances must not subjugate human life to economic interests. During his address, he also referenced Saint Augustine to call for a renewed awakening of conscience. While some reports noted his specific warnings about artificial intelligence and violations of international law, others focused on the theological themes of family and the unborn. The message served as both a blessing and a critique of the current age marked by contradictions.",
+      "coverage": {
+        "left": 3,
+        "center": 3,
+        "right": 4,
+        "total": 10,
+        "blindspot": null
+      },
+      "first_seen": 1798188561.0,
+      "sources": [
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+          "published": 1798201297.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Pope Leo XIV marks Christmas with AI warning, hope for peace",
+          "url": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf",
+          "published": 1798201800.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Pope Leo Decries Plight Of Unborn Children, Victims Of War In Christmas Message",
+          "url": "https://dailycaller.com/2026/12/25/pope-leo-abortion-gaza-ukraine-christmas-message-urbi-orbi",
+          "published": 1798218340.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Pope Leo makes appeal for human dignity amid wars, rise in AI",
+          "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai/",
+          "published": 1798208421.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+          "published": 1798214940.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address",
+          "url": "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/",
+          "published": 1798215002.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "VIDEO \u2014 Christmas Day: Pope Calls for 'Renewed Awakening of Conscience' During Tech Advances",
+          "url": "https://www.breitbart.com/faith/2026/12/25/video-christmas-day-pope-calls-for-renewed-awakening-of-conscience-during-tech-advances/",
+          "published": 1798213539.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Pope Leo asks world to \u2018wake up\u2019 about AI during Christmas address",
+          "url": "https://www.washingtonexaminer.com/policy/technology/4844713/pope-leo-asks-world-wake-up-ai-christmas-address/",
+          "published": 1798224606.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Pope Leo XIV calls birth of Jesus 'wake-up call' to overcome war, AI",
+          "url": "https://www.washingtontimes.com/news/2026/dec/25/pope-leo-xiv-calls-birth-jesus-wake-call-overcome-war-ai/",
+          "published": 1798212249.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass",
+          "published": 1798188561.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "headline": "Trump says he will sign chip export control bill passed by Congress",
+      "summary": "President Donald Trump stated on Thursday that he intends to sign the Export Controls Modernization Act into law after it passed both chambers of Congress unanimously. While expressing reservations about potential economic impacts, he confirmed he would not veto the legislation and noted that implementation details remain up to his discretion. The bill establishes a two-tier system restricting the export of advanced chips like Nvidia's Blackwell processors to China while allowing older models under specific conditions.",
+      "background": "The legislation was passed by the House on Monday and the Senate on Sunday, just before lawmakers left Washington for the holiday break. Trump initially expressed uncertainty about signing the bill on Tuesday but became more definitive after receiving it at his Mar-a-Lago resort in Florida. Chinese officials have warned of resolute countermeasures and potential supply chain disruption if the law is enacted. The move occurs alongside a fragile trade truce between the US and China that was recently extended through July 2027.",
+      "common_ground": [
+        {
+          "point": "Congress passed the Export Controls Modernization Act unanimously in both the House and Senate.",
+          "sources": [
+            "ABC News",
+            "Al Jazeera",
+            "BBC News",
+            "NPR",
+            "The Hill",
+            "New York Times"
+          ]
+        },
+        {
+          "point": "President Trump stated he would sign the bill into law on Thursday.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "Al Jazeera",
+            "BBC News",
+            "NPR",
+            "The Hill",
+            "New York Times"
+          ]
+        },
+        {
+          "point": "The legislation targets advanced artificial intelligence chips, specifically mentioning Nvidia's Blackwell processors.",
+          "sources": [
+            "ABC News",
+            "Al Jazeera",
+            "BBC News",
+            "NPR",
+            "The Hill",
+            "New York Times"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The House passed the Export Controls Modernization Act unanimously on Monday, and the Senate passed it unanimously on Sunday.",
+          "sources": [
+            "ABC News",
+            "Al Jazeera",
+            "BBC News",
+            "NPR"
+          ]
+        },
+        {
+          "fact": "Trump told reporters at Mar-a-Lago on Christmas Eve that he would read the bill shortly before signing it.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "The bill creates two tiers of chips: restricted chips like Nvidia's Blackwell and covered chips like the older H200.",
+          "sources": [
+            "ABC News",
+            "NPR"
+          ]
+        },
+        {
+          "fact": "China warned it would take resolute countermeasures if the legislation is implemented.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the context of the bill landing on Trump's desk during a fragile trade truce and highlighted the bipartisan nature of the congressional vote. They also noted Trump's earlier misgivings about the legislation while he sought to maintain stable relations with Beijing.",
+      "right_framing": "",
+      "differences": "Left-leaning sources contextualized the signing within ongoing trade negotiations and Nvidia scandals, whereas center-leaning sources focused more heavily on Trump's specific comments about economic risks and his assertion that implementation details remain up to him.",
+      "spoken": "President Donald Trump has confirmed he will sign a new chip export control bill into law after Congress passed it unanimously. Speaking at his Mar-a-Lago resort on Christmas Eve, the president said he would read the document shortly before signing it, though he noted that many implementation details remain up to his discretion. The legislation, known as the Export Controls Modernization Act, was approved by both the House and Senate earlier in the week just before lawmakers left Washington for the holidays. While Trump expressed reservations about potential economic consequences and warned of possible trade war risks, he stated he would not veto the measure. The bill establishes a two-tier system that restricts exports of advanced artificial intelligence chips to China while allowing older models under specific conditions. Chinese officials have responded by warning of resolute countermeasures and predicting massive disruption to global supply chains if the law takes effect.",
+      "coverage": {
+        "left": 4,
+        "center": 3,
+        "right": 0,
+        "total": 7,
+        "blindspot": "right"
+      },
+      "first_seen": 1798155240.0,
+      "sources": [
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Trump says he'll sign chip export control bill that Congress passed unanimously",
+          "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+          "published": 1798177825.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "China accuses US of \u2018weaponising\u2019 trade as Trump to sign chip export bill",
+          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+          "published": 1798174362.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Trump says he will sign export controls bill into law",
+          "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+          "published": 1798164557.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "published": 1798196202.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
+          "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
+          "published": 1798155240.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "China warns of global economic chaos over US chip law",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "published": 1798207280.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump says he\u2019ll sign chip export bill, but \u2018details\u2019 are up to him",
+          "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
+          "published": 1798155683.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "headline": "Trinidad and Tobago downgrades ties with Cuba amid US tensions",
+      "summary": "Trinidad and Tobago announced on Thursday that it is immediately downgrading diplomatic relations with Cuba and withdrawing its diplomatic personnel from Havana. The decision follows growing fears of potential U.S. military intervention in the Caribbean, including recent military drills near Cuba. Cuban officials condemned the move as a submission to U.S. pressure, while Trinidad and Tobago stated the action relates exclusively to diplomatic ties.",
+      "background": "The two nations have maintained diplomatic relations since 1972, marking a significant shift after Trinidad and Tobago became the only CARICOM member to vote against a UN resolution ending the U.S. embargo on Cuba in October. Prime Minister Kamla Persad-Bissessar, a vocal supporter of President Donald Trump, led the decision which aligns with Washington's stance against Havana. While Trinidad and Tobago confirmed consular relations remain intact, Cuba accused its counterpart of complicity in aggression against Cuban people.",
+      "common_ground": [
+        {
+          "point": "Trinidad and Tobago announced an immediate downgrade of diplomatic relations with Cuba and withdrawal of diplomatic personnel from Havana.",
+          "sources": [
+            "Al Jazeera",
+            "CBS News",
+            "Fox News",
+            "Newsweek",
+            "Newsmax",
+            "Washington Times"
+          ]
+        },
+        {
+          "point": "The decision coincides with heightened U.S. military tensions in the Caribbean, including Southern Command drills near Cuba and a spotted U.S. warship.",
+          "sources": [
+            "Al Jazeera",
+            "CBS News",
+            "Fox News",
+            "Newsweek",
+            "Washington Times"
+          ]
+        },
+        {
+          "point": "Trinidad and Tobago stated that consular relations remain intact despite the diplomatic downgrade.",
+          "sources": [
+            "Al Jazeera",
+            "Fox News",
+            "Newsweek"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Trinidad and Tobago announced the immediate withdrawal of diplomatic personnel from Havana on Thursday.",
+          "sources": [
+            "Al Jazeera",
+            "CBS News",
+            "Fox News",
+            "Newsweek",
+            "Newsmax",
+            "Washington Times"
+          ]
+        },
+        {
+          "fact": "The two nations have maintained diplomatic ties since 1972.",
+          "sources": [
+            "CBS News",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "Trinidad and Tobago was the only CARICOM member to vote against a UN resolution calling for an end to the U.S. embargo on Cuba in October.",
+          "sources": [
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "A U.S. warship, the USS Hershel Woody Williams, carrying helicopters was spotted off the coast of Cuba.",
+          "sources": [
+            "Newsweek"
+          ]
+        }
+      ],
+      "left_framing": "Al Jazeera emphasized that Cuban officials condemned the move as alignment with a U.S. pressure campaign and accused Trinidad and Tobago of complicity in aggression against the Cuban people.",
+      "right_framing": "Right-leaning outlets such as Fox News, Newsmax, and the Washington Times highlighted the decision as a principled stand against the Cuban dictatorship and noted the growing alignment with U.S. policy over traditional CARICOM solidarity.",
+      "differences": "Left-leaning sources focused on Cuba's condemnation of the move as submission to U.S. imperialism, while right-leaning outlets emphasized the strategic shift away from Caribbean Community unity and framed the action as a necessary break from a failed regime.",
+      "spoken": "Trinidad and Tobago has announced it is immediately downgrading diplomatic relations with Cuba and withdrawing its diplomats from Havana. This decision comes as tensions rise between Washington and Havana, fueled by fears of potential U.S. military intervention in the Caribbean. Cuban officials have strongly condemned the move, accusing Trinidad and Tobago of aligning with American pressure campaigns against their government. Meanwhile, Trinidad and Tobago stated that while diplomatic ties are being downgraded, consular relations remain intact and citizens will continue to be protected. The announcement marks a significant shift for the Caribbean nation, which has maintained ties with Cuba since 1972. Reports also note that a U.S. warship carrying helicopters was recently spotted off the Cuban coast, adding to the regional unease.",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 3,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1798172189.0,
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Trinidad and Tobago recalls its diplomats from Cuba",
+          "url": "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/",
+          "published": 1798240629.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+          "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount",
+          "published": 1798172189.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
+          "url": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount",
+          "published": 1798240550.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "US Warship Spotted Off Cuba as Trinidad and Tobago Pulls Diplomats",
+          "url": "https://www.newsweek.com/us-warship-spotted-off-cuba-as-trinidad-and-tobago-pulls-diplomats-12874746",
+          "published": 1798260805.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Trinidad and Tobago Downgrades Diplomatic Ties With Cuba",
+          "url": "https://www.newsmax.com/newsfront/cuba-trinidad-and-tobago-trump/2026/12/25/id/1280718",
+          "published": 1798222546.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a U.S. military intervention",
+          "url": "https://www.washingtontimes.com/news/2026/dec/25/trinidad-tobago-pulls-diplomatic-personnel-cuba-amid-fears-us/",
+          "published": 1798228159.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "headline": "Fans and Creator React to New Harry Potter HBO Series Premiere",
+      "summary": "HBO released the first two episodes of its new Harry Potter series on Christmas Day, receiving cautiously enthusiastic reactions from many longtime fans. J.K. Rowling, who serves as an executive producer, publicly praised the adaptation while seemingly distinguishing it from the original films. Critics and viewers noted that the show attempts to capture a different emotional tone than previous media adaptations.",
+      "background": "The eight-episode series adapts the first book in the series with a new cast including Dominic McLaughlin as Harry Potter and John Lithgow as Albus Dumbledore. The project is part of a larger plan to retell all seven novels over multiple seasons, a process expected to take ten years. While some fans found the show better than expected, others remain skeptical about whether it can recapture the magic of the original books and films.",
+      "common_ground": [
+        {
+          "point": "The new series features a completely new cast replacing the actors from the original films.",
+          "sources": [
+            "NBC News",
+            "Newsweek",
+            "The Atlantic",
+            "New York Post",
+            "BBC News"
+          ]
+        },
+        {
+          "point": "The first two episodes premiered on Christmas Day, with subsequent episodes releasing weekly.",
+          "sources": [
+            "NBC News",
+            "Newsweek",
+            "New York Post",
+            "BBC News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "J.K. Rowling stated to her family that the new series was done right before watching it.",
+          "sources": [
+            "Newsweek"
+          ]
+        },
+        {
+          "fact": "The first two episodes were released simultaneously on HBO Max in multiple time zones.",
+          "sources": [
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "John Lithgow is cast as Albus Dumbledore and Dominic McLaughlin is cast as Harry Potter.",
+          "sources": [
+            "New York Post"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the dilemma fans face regarding Rowling's controversial public stance versus the quality of the new show, with one noting the author has alienated many supporters.",
+      "right_framing": "Right-leaning outlets focused on practical viewing details and provided a cast guide without mentioning the creator's personal controversies.",
+      "differences": "Left-leaning sources highlighted the tension between the creator's reputation and the project, while right-leaning sources concentrated on release times and casting lists.",
+      "spoken": "HBO has launched its new Harry Potter series with the first two episodes dropping on Christmas Day. The show features a fresh cast including Dominic McLaughlin as Harry Potter and John Lithgow as Albus Dumbledore, aiming to retell the story from the books rather than the films. Reactions have been mixed but generally positive among fans who feel the adaptation captures the source material well. Creator J.K. Rowling publicly endorsed the series, telling her family she believed they had finally done it right. However, some critics argue the show lacks the magic of the original movies. The project is part of a larger ten-year plan to adapt all seven novels across multiple seasons.",
+      "coverage": {
+        "left": 3,
+        "center": 2,
+        "right": 1,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1798171200.0,
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "\u2018Harry Potter\u2019 returns to Hogwarts: Here\u2019s what fans are saying about the HBO show",
+          "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/harry-potter-tv-series-hbo-fan-reactions-early-reviews-rcna614626",
+          "published": 1798247363.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "How to watch the new \u2018Harry Potter\u2019 series premiere for free: Release time, cast",
+          "url": "https://pagesix.com/2026/12/24/entertainment/how-to-watch-the-new-harry-potter-series-premiere-for-free/",
+          "published": 1798171200.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "J.K. Rowling Praises New Harry Potter Series With Apparent Dig at Films",
+          "url": "https://www.newsweek.com/entertainment/j-k-rowling-praises-new-harry-potter-series-with-apparent-dig-at-films-12874660",
+          "published": 1798252256.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Harry Potter fans and critics give their verdicts on new TV show",
+          "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+          "published": 1798220562.0
+        },
+        {
+          "outlet": "The Atlantic",
+          "bias": -0.8,
+          "side": "left",
+          "title": "The Surprising Thing About the New Harry Potter Series",
+          "url": "https://www.theatlantic.com/culture/2026/12/harry-potter-hbo-show-tv-review/689918/",
+          "published": 1798200000.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "\u2018Harry Potter\u2019 Used to Be Magic. Now It\u2019s a Dilemma.",
+          "url": "https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html",
+          "published": 1798219813.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "headline": "Finland shoots down suspected Russian cruise missile in airspace incident",
+      "summary": "Finnish President Alexander Stubb stated that an object shot down by Finnish air forces on Wednesday was highly likely a Russian cruise missile carrying explosives. While the incident sparked anger among Finland's allies, Stubb emphasized there is no evidence of a deliberate directed attack against Finland at this time. The object was intercepted shortly after crossing the eastern border over central Finland where risk to civilians was minimal. An investigation into the event has been initiated by Finnish authorities.",
+      "background": "The airspace breach lasted approximately 35 minutes, prompting Finnish F/A-18 Hornet jets to scramble and track the object. Foreign Minister Elina Valtonen summoned Russia's ambassador to demand an explanation for the violation of Finnish airspace on December 23. Kremlin spokesman Dmitry Peskov declined to comment until a proper investigation is conducted. NATO Secretary General Mark Rutte has been contacted by Stubb regarding the serious and exceptional nature of the incident.",
+      "common_ground": [
+        {
+          "point": "Finnish President Alexander Stubb identified the downed object as highly likely being a Russian cruise missile carrying explosives.",
+          "sources": [
+            "Deutsche Welle",
+            "The Hill",
+            "Breitbart",
+            "New York Times",
+            "Washington Times",
+            "Washington Examiner"
+          ]
+        },
+        {
+          "point": "Stubb stated there is no reason to believe the incident was a deliberate directed act against Finland at this stage.",
+          "sources": [
+            "Deutsche Welle",
+            "The Hill",
+            "Breitbart",
+            "New York Times",
+            "Washington Times"
+          ]
+        },
+        {
+          "point": "An investigation into the airspace violation has been initiated by Finnish authorities.",
+          "sources": [
+            "Deutsche Welle",
+            "The Hill",
+            "Breitbart",
+            "New York Times",
+            "Washington Times",
+            "Washington Examiner"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Finnish President Alexander Stubb announced the downing of a suspected Russian cruise missile on Friday.",
+          "sources": [
+            "Deutsche Welle",
+            "The Hill",
+            "Breitbart",
+            "New York Times",
+            "Washington Times",
+            "Washington Examiner"
+          ]
+        },
+        {
+          "fact": "The object was shot down by Finnish F/A-18 Hornet jets over central Finland shortly after crossing the eastern border.",
+          "sources": [
+            "Deutsche Welle",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "The airspace breach lasted roughly 35 minutes according to the Finnish Border Guard.",
+          "sources": [
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "Foreign Minister Elina Valtonen summoned Russia's ambassador to demand an explanation for the violation of Finnish airspace on December 23.",
+          "sources": [
+            "Deutsche Welle",
+            "Breitbart"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized Stubb's statement that the incident was not a deliberate directed act and noted it as part of the broader Russia-Ukraine war spilling over into other countries.",
+      "right_framing": "Right-leaning outlets highlighted Stubb's identification of the missile type, specifically noting it as a Kh-101 weapon extensively used in attacks on Ukraine, while also reporting on Poland urging allies to shoot down threatening missiles.",
+      "differences": "Right-leaning sources provided specific details about the Kh-101 missile capabilities and included statements from Polish Prime Minister Petteri Orpo regarding escalation risks, whereas left-leaning sources focused more on Stubb's reassurance that it was not a deliberate attack against Finland.",
+      "spoken": "Finnish President Alexander Stubb announced on Friday that an object shot down by Finnish air forces was highly likely a Russian cruise missile carrying explosives. The interception took place over central Finland shortly after the object crossed the eastern border, with fighter jets scrambling to track it during a thirty-five-minute airspace breach. While Stubb stated there is no evidence of a deliberate directed attack against Finland, he described the incident as very serious and exceptional. Foreign Minister Elina Valtonen summoned Russia's ambassador to demand an explanation for the violation that occurred on December 23. Kremlin spokesman Dmitry Peskov declined to comment until a proper investigation is conducted. NATO Secretary General Mark Rutte has been contacted regarding the situation. Left-leaning outlets focused on Stubb's reassurance that this was not a deliberate act, while right-leaning sources highlighted specific details about the missile type and included warnings from Polish officials about escalation risks.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 3,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1798203482.0,
+      "sources": [
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Finland Claims Russian Cruise Missile Shot Down over Its Territory",
+          "url": "https://www.breitbart.com/europe/2026/12/25/finland-claims-russian-cruise-missile-shot-down-over-its-territory/",
+          "published": 1798209036.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Finnish president says downed object was likely a Russian cruise missile",
+          "url": "https://www.washingtontimes.com/news/2026/dec/25/finnish-president-alexander-stubb-downed-object-likely-russian-cruise/",
+          "published": 1798211755.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Finnish president: Object shot down in Finnish airspace \u2018highly likely\u2019 Russian cruise missile",
+          "url": "https://thehill.com/homenews/6302150-finland-shoots-down-russian-missile/",
+          "published": 1798203482.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Finland downed suspected Russian cruise missile, Stubb says",
+          "url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf",
+          "published": 1798206300.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "EU and NATO decry suspected Russian missile incursion into Finnish airspace",
+          "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4844724/eu-nato-decry-suspected-russian-missile-incursion-finnish-airspace/",
+          "published": 1798231372.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Finland Says Downed Object Was \u2018Likely\u2019 a Russian Cruise Missile",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+          "published": 1798220836.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "headline": "LeBron and Bronny James become first father and son to play against each other in NBA",
+      "summary": "LeBron James and his son Bronny became the first father and son duo to face one another in an NBA game during a Christmas Day matchup between the Philadelphia 76ers and Los Angeles Lakers. The historic moment occurred late in the fourth quarter when both players were on the court simultaneously after LeBron returned from the bench. The 76ers defeated the Lakers 126-104, with LeBron scoring 24 points while Bronny contributed seven points in his brief appearance. The pair guarded each other during the final possessions before meeting for a hug after the game.",
+      "background": "LeBron James and Bronny previously played together as teammates on the Los Angeles Lakers for two seasons before LeBron signed with the Philadelphia 76ers this offseason. Head coach Nick Nurse of the 76ers decided to sub LeBron back into the game with 4:44 remaining, while Bronny had already entered to replace Austin Reaves. The matchup took place at Crypto.com Arena in Los Angeles, where fans witnessed the father and son guarding each other for a handful of possessions. LeBron scored 24 points, grabbed 12 rebounds, and dished out six assists, while Bronny recorded seven points and one rebound.",
+      "common_ground": [
+        {
+          "point": "LeBron James and Bronny James became the first father and son to play against each other in an NBA game.",
+          "sources": [
+            "The Guardian",
+            "Newsweek",
+            "Fox News",
+            "ABC News"
+          ]
+        },
+        {
+          "point": "The Philadelphia 76ers defeated the Los Angeles Lakers with a score of 126-104 on Christmas Day.",
+          "sources": [
+            "The Guardian",
+            "Newsweek",
+            "Fox News",
+            "ABC News"
+          ]
+        },
+        {
+          "point": "LeBron James played for the Philadelphia 76ers while his son Bronny played for the Los Angeles Lakers during the game.",
+          "sources": [
+            "The Guardian",
+            "Newsweek",
+            "Fox News",
+            "ABC News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "LeBron James and Bronny James became the first father and son to play in an NBA game at the same time.",
+          "sources": [
+            "The Guardian",
+            "Newsweek",
+            "Fox News",
+            "ABC News"
+          ]
+        },
+        {
+          "fact": "The 76ers won the Christmas Day game against the Lakers with a final score of 126-104.",
+          "sources": [
+            "The Guardian",
+            "Newsweek",
+            "Fox News",
+            "ABC News"
+          ]
+        },
+        {
+          "fact": "LeBron James scored 24 points, grabbed 12 rebounds, and recorded six assists in the game.",
+          "sources": [
+            "Newsweek"
+          ]
+        },
+        {
+          "fact": "Bronny James scored seven points and recorded one rebound during his time on the court.",
+          "sources": [
+            "Newsweek"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the emotional significance of the moment, describing it as family time and highlighting LeBron's praise for Bronny making his dream come true. They focused on the wholesome nature of the father-son interaction and the crowd's delight at seeing them guard each other.",
+      "right_framing": "Right-leaning outlets highlighted the historic nature of the matchup across all four major U.S. pro sports leagues while noting that both players tried to downplay the event as just another game.",
+      "differences": "Left-leaning sources focused on the emotional and family aspects of the story, whereas right-leaning sources noted the broader context of the event being a holiday spectacle and included a disclaimer about affiliate links for legal sports betting partners.",
+      "spoken": "LeBron James and his son Bronny made history on Christmas Day by becoming the first father and son duo to play against each other in an NBA game. The historic moment happened late in the fourth quarter during a matchup between the Philadelphia 76ers and Los Angeles Lakers at Crypto.com Arena. LeBron, who had previously played for the Lakers with his son for two seasons, returned to the court after starting on the bench for the 76ers. Bronny entered the game earlier to replace Austin Reaves, and the two ended up guarding each other during the final possessions. The 76ers won the game 126-104, with LeBron scoring 24 points and Bronny contributing seven points in his brief appearance. After the game, the father and son met for a hug, marking the end of their historic on-court encounter. Both players had previously tried to downplay the significance of the matchup, though it clearly resonated with fans watching the holiday clash.",
+      "coverage": {
+        "left": 3,
+        "center": 1,
+        "right": 1,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1798250068.0,
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "\u2018Tonight, he won\u2019: LeBron and Bronny James become first father and son to face off in NBA",
+          "url": "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers",
+          "published": 1798250303.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Christmas family time: LeBron and Bronny James guard each other in another NBA first",
+          "url": "https://abcnews.com/Sports/wireStory/christmas-family-time-lebron-bronny-james-guard-nba-139183173",
+          "published": 1798254931.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "LeBron Makes NBA History With Bronny James in 76ers-Lakers Christmas Clash",
+          "url": "https://www.newsweek.com/sports/nba/lebron-makes-nba-history-with-bronny-james-in-76ers-lakers-christmas-clash-12874707",
+          "published": 1798250118.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "LeBron and Bronny James make history as first father-son duo to face each other on Christmas Day",
+          "url": "https://www.foxnews.com/outkick-sports/lebron-bronny-james-make-history-first-father-son-duo-face-each-other-christmas-day",
+          "published": 1798250068.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history",
+          "url": "https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba",
+          "published": 1798268662.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "headline": "Democrats clash with DOJ over Epstein files release after new law",
+      "summary": "Representative Robert Garcia, the incoming chair of the House Oversight Committee, accused the Trump administration of a cover-up after the Justice Department refused to provide requested documents regarding Jeffrey Epstein. This dispute occurred shortly after Congress overrode President Trump's veto of the Epstein Files Transparency Act II, which mandates the release of government files on the late sex offender. The Justice Department declined the request for copies of records, stating it has complied with its legal obligations. Garcia criticized the refusal as a signal of intent to continue withholding information despite the new law.",
+      "background": "The conflict arose after the House and Senate overrode President Donald Trump's veto of the Epstein Files Transparency Act II in November 2025. The newly enacted law allows victims, prosecutors, and members of Congress to sue the Justice Department for failing to comply with disclosure requests. On Christmas Eve, Associate Attorney General Stanley Woodward Jr. sent a letter to Garcia stating that the department had not refused its legal obligations. Woodward noted that Garcia had visited the DOJ reading room only twice in 11 months, arguing his criticism resembled political theater rather than serious truth-seeking.",
+      "common_ground": [
+        {
+          "point": "Congress overrode President Trump's veto of the Epstein Files Transparency Act II.",
+          "sources": [
+            "NBC News",
+            "Fox News",
+            "The Hill"
+          ]
+        },
+        {
+          "point": "Representative Robert Garcia requested additional Jeffrey Epstein records from the Justice Department.",
+          "sources": [
+            "NBC News",
+            "Newsweek",
+            "Fox News",
+            "The Hill",
+            "Newsmax"
+          ]
+        },
+        {
+          "point": "The Justice Department rejected or declined Garcia's request for documents.",
+          "sources": [
+            "NBC News",
+            "Newsweek",
+            "Fox News",
+            "The Hill",
+            "Newsmax"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Representative Robert Garcia is the incoming chair of the House Oversight Committee.",
+          "sources": [
+            "NBC News",
+            "Newsweek",
+            "Fox News",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "Congress voted 415-5 in the House and 98-1 in the Senate to override President Trump's veto.",
+          "sources": [
+            "Fox News",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "Associate Attorney General Stanley Woodward Jr. signed the letter rejecting Garcia's request.",
+          "sources": [
+            "Newsweek",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "Woodward stated Garcia had visited the DOJ reading room only twice in 11 months.",
+          "sources": [
+            "Fox News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized Garcia's accusation that the administration is engaging in an illegal cover-up and highlighted his claim that members of Congress found massive amounts of redacted information. The tone focused on the defiance of the newly passed transparency law.",
+      "right_framing": "Right-leaning outlets stressed Woodward's rebuttal regarding Garcia's limited review of the records, characterizing his claims as performative political theatre based on visiting the reading room only twice in 11 months.",
+      "differences": "Left-leaning sources reported Garcia's assertion that the DOJ is withholding documents and found redacted information, while right-leaning sources highlighted Woodward's specific data points about the frequency of Garcia's visits to dispute those claims.",
+      "spoken": "A clash has erupted between Democrats and the Justice Department over the release of records related to Jeffrey Epstein. Representative Robert Garcia, who will lead the House Oversight Committee starting in January, accused the Trump administration of a cover-up after the Justice Department refused his request for documents. This confrontation happened just days after Congress overrode President Donald Trump's veto of the Epstein Files Transparency Act II. The new law was designed to compel the release of government files and allow officials to sue the department if they fail to comply. On Christmas Eve, Associate Attorney General Stanley Woodward Jr. sent a letter rejecting Garcia's request. Woodward argued that the department had complied with its legal obligations and pointed out that Garcia had visited the reading room only twice in 11 months. While left-leaning outlets focused on the accusation of an illegal cover-up, right-leaning outlets emphasized the limited access Garcia actually had to the files.",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 2,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1798228741.0,
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "New law on Epstein files sparks fight between Democrats and DOJ",
+          "url": "https://www.nbcnews.com/politics/congress/new-epstein-files-law-democrats-doj-robert-garcia-stanley-woodward-rcna616414",
+          "published": 1798228741.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Top Democrat Accuses Trump's DOJ of Defying New Epstein Files Law",
+          "url": "https://www.newsweek.com/top-democrat-accuses-trumps-doj-of-defying-new-epstein-files-law-12874347",
+          "published": 1798240420.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Top House Democrat clashes with Justice Department over Epstein files",
+          "url": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/",
+          "published": 1798236385.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "DOJ exposes Rep. Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
+          "url": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months",
+          "published": 1798252938.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "DOJ Rejects Rep. Garcia's Request for More Epstein Records",
+          "url": "https://www.newsmax.com/newsfront/robert-garcia-jeffrey-epstein-doj/2026/12/25/id/1280723",
+          "published": 1798230223.0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "headline": "Trump posts Christmas message highlighting crime stats and midterm losses",
+      "summary": "President Donald Trump issued a lengthy holiday message on Truth Social that wished a Merry Christmas to everyone except those he described as criminals. He cited national crime statistics showing murder rates at historic lows while contrasting this with rising crime in Democratic-led cities like New York, Chicago, and Los Angeles. The post also addressed the Republican Party's heavy losses in recent midterm elections and called for the removal of immigrants he labeled as 'sickos' and 'barbarians.' Trump took credit for record numbers of deportations while acknowledging that his administration has implemented hard-line immigration policies.",
+      "background": "The message was posted on Friday, marking a shift from previous years where Trump typically extended greetings to all. While some outlets focused on the crime statistics and economic performance, others highlighted the specific language used regarding immigrants and the exclusionary nature of the greeting. NBC News reported that exit polling indicated a majority of voters objected to his immigration crackdown following the election losses. The administration has deployed the National Guard to several cities, including Washington, D.C., Memphis, and New Orleans, as part of its strategy to address local crime issues.",
+      "common_ground": [
+        {
+          "point": "Trump posted a Christmas message on Truth Social excluding those he called criminals.",
+          "sources": [
+            "NBC News",
+            "The Hill",
+            "Breitbart",
+            "Fox News",
+            "Washington Examiner"
+          ]
+        },
+        {
+          "point": "The message included specific references to crime statistics and Democratic-led cities.",
+          "sources": [
+            "NBC News",
+            "The Hill",
+            "Breitbart",
+            "Fox News",
+            "Washington Examiner"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Trump wished a Merry Christmas to everyone except those who rob, murder, and kill innocent people.",
+          "sources": [
+            "NBC News",
+            "The Hill",
+            "Breitbart",
+            "Fox News",
+            "Washington Examiner"
+          ]
+        },
+        {
+          "fact": "The post claimed the national murder rate is at its lowest level since 1900.",
+          "sources": [
+            "Breitbart",
+            "Fox News",
+            "Washington Examiner"
+          ]
+        },
+        {
+          "fact": "Trump specifically named New York City, Chicago, and Los Angeles as cities where crime is getting worse.",
+          "sources": [
+            "NBC News",
+            "The Hill",
+            "Breitbart",
+            "Fox News",
+            "Washington Examiner"
+          ]
+        },
+        {
+          "fact": "The Republican Party suffered heavy losses in the 2026 midterm elections according to NBC News exit polling.",
+          "sources": [
+            "NBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the exclusionary language used against immigrants and noted that voters objected to his immigration crackdown following the election losses. They highlighted the potential decline in the U.S. population due to deportation policies.",
+      "right_framing": "Right-leaning outlets focused on the reduction of crime in cities like Washington, D.C., and New Orleans, citing specific statistics about murder rates and economic improvements. They framed the message as a celebration of law and order and successful administration achievements.",
+      "differences": "Left-leaning sources reported on voter objections to immigration policies and the potential population decline, while right-leaning sources stressed crime reduction figures and economic recovery in specific cities without mentioning the electoral losses or demographic concerns.",
+      "spoken": "President Donald Trump posted a lengthy Christmas message on Truth Social this Friday that took an unusual turn by excluding those he labeled as criminals from his holiday greetings. He wished a Merry Christmas to everyone except people who rob, murder, and kill innocent individuals, describing them as having confused brains. The post highlighted national crime statistics claiming murder rates are at their lowest since 1900 while contrasting this with reports of rising crime in Democratic-led cities like New York, Chicago, and Los Angeles. Trump also addressed the Republican Party's heavy losses in recent midterm elections and called for the removal of immigrants he referred to as sickos and barbarians. He took credit for record numbers of deportations under his administration which has implemented hard-line immigration policies. Some reports noted that exit polling found a majority of voters objected to this immigration crackdown following the election. Meanwhile, other outlets focused on crime reductions in cities like Washington D.C. and New Orleans where Trump deployed the National Guard.",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 3,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1798217308.0,
+      "sources": [
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Trump Issues Christmas Message Focused on Crime",
+          "url": "https://www.breitbart.com/politics/2026/12/25/trump-issues-christmas-message-focused-on-crime/",
+          "published": 1798219113.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Trump says \u2018America is Great Again\u2019 while calling out blue state crime in Christmas post",
+          "url": "https://www.foxnews.com/politics/trump-says-america-is-great-again-calling-out-blue-state-crime-christmas-post",
+          "published": 1798217308.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Trump posts Christmas message focused on crime, immigration and midterm elections",
+          "url": "https://www.nbcnews.com/politics/donald-trump/president-posts-christmas-message-focused-crime-immigration-midterms-rcna616410",
+          "published": 1798223516.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Trump calls for crackdown on \u2018sickos\u2019 and \u2018barbarians\u2019 in Christmas message",
+          "url": "https://www.washingtonexaminer.com/politics/4844706/trump-crackdown-on-sickos-barbarians-in-christmas-message/",
+          "published": 1798221313.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump shares Christmas message on crime, midterm losses",
+          "url": "https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/",
+          "published": 1798222280.0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "headline": "Trump and First Lady Join NORAD to Answer Children's Santa Tracker Calls",
+      "summary": "President Donald Trump and First Lady Melania Trump participated in the annual NORAD Santa Tracker event on Christmas Eve by answering calls from children. The couple, located at Mar-a-Lago, informed callers about Santa's progress while mixing holiday greetings with political messages regarding peace and prosperity. This tradition involves tracking Santa's journey using military assets to reach millions of families across North America.",
+      "background": "The NORAD tradition originated 71 years ago when a child accidentally dialed a military hotline after seeing a department store advertisement. Since then, the organization has tracked Santa using satellites, fighter jets, and radar systems across Canada and Alaska. During this year's event, Trump used the platform to promote his administration's achievements while discussing his plans for the holidays.",
+      "common_ground": [
+        {
+          "point": "President Trump and First Lady Melania Trump took calls from children on Christmas Eve as part of the NORAD Santa Tracker tradition.",
+          "sources": [
+            "BBC News",
+            "Breitbart",
+            "The Hill",
+            "CBS News",
+            "Newsweek"
+          ]
+        },
+        {
+          "point": "The event took place while the couple was at Mar-a-Lago in Florida.",
+          "sources": [
+            "Breitbart",
+            "The Hill",
+            "CBS News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Trump and the First Lady fielded calls from children while seated at Mar-a-Lago.",
+          "sources": [
+            "Breitbart",
+            "The Hill",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "NORAD tracks Santa using satellites, fighter jets, and a radar system with 49 installations across Canada's north and Alaska.",
+          "sources": [
+            "BBC News",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "Trump told one family he was excited for peace and prosperity for the country.",
+          "sources": [
+            "Breitbart",
+            "Newsweek"
+          ]
+        }
+      ],
+      "left_framing": "",
+      "right_framing": "Right-leaning outlets like Breitbart emphasized Trump's political messaging, describing him as a 'promoter' who used the event to tout his administration and claim respect from everyone.",
+      "differences": "Right-leaning outlets focused on Trump's specific claims about peace and prosperity and his description of himself as working at levels never seen before, whereas center-leaning outlets largely omitted these political remarks or framed them simply as mixing festive predictions with talking points.",
+      "spoken": "On Christmas Eve, President Donald Trump and First Lady Melania Trump joined the North American Aerospace Defense Command to answer calls from children tracking Santa Claus. The couple participated in this annual tradition while staying at Mar-a-Lago in Florida, informing callers about Santa's location on an aerial map. This event marks 71 years since a child accidentally called a military hotline after seeing a misprinted advertisement for Santa. During the calls, Trump mixed holiday greetings with political messages, telling families he was excited for peace and prosperity for the country. While most outlets reported the basic facts of the call-in event, some right-leaning sources highlighted how the President used the occasion to promote his administration's achievements.",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 1,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1798152949.0,
+      "sources": [
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "WATCH: Trump and the First Lady Field Calls from Kids Wondering When Santa Will Arrive",
+          "url": "https://www.breitbart.com/entertainment/2026/12/25/34429172watch-trump-and-the-first-lady-field-calls-from-kids-wondering-when-santa-will-arrive/",
+          "published": 1798204637.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+          "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+          "published": 1798152949.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump, first lady field NORAD Santa Tracker calls from Mar-a-Lago",
+          "url": "https://thehill.com/homenews/administration/6301880-trump-melania-santa-tracker-calls/",
+          "published": 1798153019.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "NORAD tracks Santa on his trip around the globe",
+          "url": "https://www.cbsnews.com/news/santa-tracker-2026/",
+          "published": 1798153240.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "From Santa to War: Trump's Christmas Eve Calls Take a Turn",
+          "url": "https://www.newsweek.com/from-santa-to-war-trumps-christmas-eve-calls-take-a-turn-12872010",
+          "published": 1798157616.0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "headline": "US Warship Spotted Near Cuba as Military Action Fears Rise",
+      "summary": "A U.S. Navy warship, the USS Hershel Woody Williams, was spotted off the coast of Cuba on Thursday by passengers on a cruise ship. The Pentagon stated that U.S. Southern Command is conducting routine maritime and amphibious training events in the Caribbean region. This movement occurs as President Trump has issued new threats regarding potential military operations against the island nation.",
+      "background": "The vessel was videoed near Playa Covarrubias on the north coast of eastern Cuba, an area close to U.S. Naval Station Guantanamo Bay. A Department of Defense official described the deployment of forces for training as a standard part of maintaining military readiness without speculating on future missions. Meanwhile, President Trump indicated he would decide within the next couple of weeks whether launching military operations is necessary, citing concerns about Cuba's potential offensive weapons.",
+      "common_ground": [
+        {
+          "point": "A U.S. Navy warship was spotted off the coast of Cuba by cruise ship passengers on Thursday.",
+          "sources": [
+            "ABC News",
+            "The Hill",
+            "Newsmax",
+            "Al Jazeera"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The ship identified was the USS Hershel Woody Williams, an expeditionary sea base.",
+          "sources": [
+            "ABC News",
+            "The Hill",
+            "Newsmax",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "Videos of the ship were captured and shared on social media by passengers on a cruise ship.",
+          "sources": [
+            "ABC News",
+            "The Hill",
+            "Newsmax",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "President Trump stated he would decide in the next couple of weeks whether to launch military operations against Cuba.",
+          "sources": [
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "The ship was seen near Playa Covarrubias on the north coast of eastern Cuba.",
+          "sources": [
+            "Al Jazeera"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the routine nature of military training and noted that the Pentagon does not speculate on future operations, while also highlighting the context of an existing oil blockade.",
+      "right_framing": "Right-leaning outlets focused heavily on the growing fears of a possible U.S. military strike against the communist-run island nation.",
+      "differences": "Right-leaning sources stressed the threat of imminent military action and the political implications for Cuba's leadership, whereas left-leaning sources provided more detail on the specific training exercises and the Pentagon's official statements regarding routine readiness.",
+      "spoken": "A U.S. Navy warship was spotted off the coast of Cuba on Thursday, sparking concerns about potential military action against the island nation. Passengers on a cruise ship captured videos showing the USS Hershel Woody Williams near Playa Covarrubias on the north coast of eastern Cuba. The Pentagon stated that U.S. Southern Command is conducting routine maritime and amphibious training events in the Caribbean region, including near Guantanamo Bay. A Department of Defense official described these movements as a standard part of maintaining military readiness without speculating on future missions. However, President Trump has issued new threats, indicating he will decide within the next couple of weeks whether to launch military operations against Cuba. He cited concerns about potential offensive weapons and mentioned that Secretary of State Marco Rubio has been speaking frequently with Cuban officials. While left-leaning outlets highlighted the routine nature of the training and the existing oil blockade, right-leaning sources focused heavily on the fear of an imminent strike.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 1,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798245732.0,
+      "sources": [
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "US Warship Spotted Off Cuba as Strike Fears Grow",
+          "url": "https://www.newsmax.com/newsfront/navy-warship-cuba/2026/12/25/id/1280737",
+          "published": 1798245732.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "US Navy warship spotted off the coast of Cuba",
+          "url": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/",
+          "published": 1798258173.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "US warship spotted headed for Cuba",
+          "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+          "published": 1798259035.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "US warship seen near Cuba after Trump\u2019s latest threat: What we know so far",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far",
+          "published": 1798277741.0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "headline": "Winter storm causes widespread power outages and flight cancellations across the US",
+      "summary": "A severe winter storm disrupted travel and left hundreds of thousands without power across the eastern United States on Christmas Eve and into Christmas Day. The system brought heavy rain, gusty winds, and snow to multiple states, causing significant delays and cancellations for airlines. Utility crews worked through the night to restore electricity as flooding concerns persisted in several regions.",
+      "background": "The storm impacted over 200,000 customers initially, with Maine alone losing more than 118,000 homes to outages. While flight numbers improved by Friday, hundreds of thousands remained without power early Saturday morning. Officials warned residents to avoid travel in affected areas like Erie County, New York, and issued flood watches for parts of New Jersey.",
+      "common_ground": [
+        {
+          "point": "The storm caused widespread power outages affecting over 200,000 customers across the eastern US.",
+          "sources": [
+            "NBC News",
+            "BBC News",
+            "The Guardian",
+            "CBS News"
+          ]
+        },
+        {
+          "point": "Hundreds of flights were canceled and thousands delayed due to the severe weather conditions.",
+          "sources": [
+            "NBC News",
+            "BBC News",
+            "The Guardian",
+            "CBS News"
+          ]
+        },
+        {
+          "point": "The National Weather Service warned of continued impacts including potential snow in multiple states.",
+          "sources": [
+            "BBC News",
+            "The Guardian",
+            "CBS News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "More than 200,000 customers were without power on Friday morning before service began to be restored.",
+          "sources": [
+            "NBC News",
+            "BBC News",
+            "The Guardian",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "Over 450 flights in the US were canceled and more than 3,500 were delayed as of Friday.",
+          "sources": [
+            "NBC News",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "Maine had over 118,000 customers without power while Connecticut saw more than 22,000 affected.",
+          "sources": [
+            "BBC News",
+            "The Guardian"
+          ]
+        },
+        {
+          "fact": "The Federal Aviation Administration reported that high winds grounded planes at all three major New York City area airports on Thursday.",
+          "sources": [
+            "CBS News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the severity of the disruption to holiday travel and the specific impact on residents in states like Maine and New York, using terms like 'potent' storm and highlighting the human element of families stranded.",
+      "right_framing": "",
+      "differences": "There were no notable differences in the core reporting between the outlets provided; all covered the power outages, flight cancellations, and weather impacts similarly without significant omission or contrasting emphasis.",
+      "spoken": "A severe winter storm swept across the eastern United States on Christmas Eve, causing widespread disruption to travel and leaving hundreds of thousands of people without power. The system brought heavy rain, gusty winds, and snow to multiple states, grounding planes at major airports and canceling hundreds of flights. By Friday morning, more than 200,000 customers were still in the dark, with Maine alone losing over 118,000 homes to outages. While flight numbers began to improve by Friday, utility crews worked through the night to restore electricity as flooding concerns persisted in several regions. Officials warned residents to avoid travel in affected areas like Erie County, New York, and issued flood watches for parts of New Jersey. News outlets across the spectrum reported on the power outages, flight cancellations, and weather impacts with similar focus.",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 0,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798210848.0,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+          "published": 1798233305.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Hundreds of flights canceled and thousands without power as storm tears through U.S.",
+          "url": "https://www.nbcnews.com/news/us-news/flights-canceled-thousands-power-storms-christmas-day-rcna616400",
+          "published": 1798214785.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
+          "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
+          "published": 1798261639.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Potent US Christmas storm knocks out power and disrupts travel",
+          "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
+          "published": 1798210848.0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "headline": "Trump Questions Russian Link to Deadly Serbian Explosions",
+      "summary": "President Donald Trump expressed skepticism regarding reports that Russia was responsible for deadly explosions at a Serbian explosives plant, asking why Moscow would be the culprit. While U.S. and allied intelligence agencies have preliminarily suspected Russian sabotage, Trump stated that no one knows if the incident was an accident or intentional. The blasts on December 12 killed twenty people and injured more than 1,700.",
+      "background": "The New York Times reported that the U.S. intelligence community blamed Russia's military spy agency, the GRU, citing American officials and an allied intelligence source. The Associated Press noted that findings were still preliminary based on a Western government official and another person familiar with the investigation. Trump made these comments while speaking by video with members of the U.S. military as part of a holiday tradition.",
+      "common_ground": [
+        {
+          "point": "President Trump questioned whether Russia was responsible for the deadly blasts in Serbia.",
+          "sources": [
+            "NBC News",
+            "The Hill",
+            "Washington Times"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Twenty people were killed and more than 1,700 were injured during the December 12 blasts.",
+          "sources": [
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "Trump stated that he does not know if the blasts were caused by a missile or an accident.",
+          "sources": [
+            "NBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the intelligence community's conclusion that Russia was likely responsible, framing the event as a signal that no one is safe even for former allies.",
+      "right_framing": "Right-leaning outlets highlighted Trump's skepticism and characterized his comments as continuing a pattern of deference toward Moscow and Vladimir Putin.",
+      "differences": "Left-leaning sources reported the intelligence findings as established facts, while right-leaning sources focused on Trump's doubt and the implications of his stance toward Russia.",
+      "spoken": "President Donald Trump has cast doubt on reports suggesting Russia was behind deadly explosions at a Serbian explosives plant. During a video call with U.S. military members, he asked why it would be Russia or any known adversary responsible for the attack. Intelligence agencies from the United States and its allies have preliminarily suspected Russian sabotage, specifically blaming the GRU spy agency. The Associated Press noted that these findings remain preliminary while the New York Times reported on American officials backing the accusation. The blasts on December 12 resulted in twenty deaths and over 1,700 injuries at the Prva Iskra facility. While some media outlets focus on the intelligence conclusions, others highlight Trump's skepticism and his history of deference toward Moscow.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 1,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798162119.0,
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "\u2018Why would it be Russia?\u2019: Trump questions cause of deadly Serbia blasts",
+          "url": "https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391",
+          "published": 1798207188.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Trump questions suspected sabotage behind Serbia blasts: 'Why would it be Russia?'",
+          "url": "https://www.washingtontimes.com/news/2026/dec/24/trump-questions-suspected-russian-sabotage-behind-serbia-blasts/",
+          "published": 1798162119.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump questions Serbia explosions: \u2018Why would it be Russia?\u2019",
+          "url": "https://thehill.com/homenews/administration/6302356-trump-serbia-explosions-russia-involvement/",
+          "published": 1798225475.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Blasts in Serbia Send Message to Russia\u2019s Onetime Friends: No One Is Safe",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
+          "published": 1798174888.0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "headline": "King Charles delivers Christmas message from Highgrove House emphasizing humanity over technology",
+      "summary": "King Charles III delivered his annual Christmas message for the first time from his private residence at Highgrove House, urging people to prioritize selfless humanity as technology advances rapidly. He warned that while new technologies hold limitless potential for both good and harm, they cannot replicate the moral choices guided by human compassion. The monarch referenced the teachings of Jesus Christ as a pattern for making choices that distinguish humans from machines.",
+      "background": "This broadcast marked the fifth annual Christmas address given by Charles since his mother's death in September 2022. He noted that his great-grandfather, King George V, made the first such broadcast nearly a century ago. The speech was recorded at Highgrove House, a country mansion where the king has lived for four decades and which he developed into a community focused on nature-led learning.",
+      "common_ground": [
+        {
+          "point": "King Charles delivered his fifth annual Christmas message from his private residence at Highgrove House.",
+          "sources": [
+            "NBC News",
+            "CBS News",
+            "Breitbart",
+            "Washington Times"
+          ]
+        },
+        {
+          "point": "The King warned that new technologies have the power to revolutionize the world with both tremendous good and great harm.",
+          "sources": [
+            "NBC News",
+            "CBS News",
+            "Breitbart",
+            "Washington Times"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "This was the first time King Charles delivered his Christmas message from Highgrove House instead of a public location.",
+          "sources": [
+            "NBC News",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "The King is 78 years old and has lived at Highgrove since 1980.",
+          "sources": [
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "King Charles hosted a conference with tech leaders from Nvidia, Google DeepMind, OpenAI, and Anthropic in September regarding AI regulation.",
+          "sources": [
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "The broadcast was the fifth holiday address given by the monarch since his mother died in September 2022.",
+          "sources": [
+            "CBS News",
+            "Breitbart"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the personal touch of the message delivered from a private home and highlighted the specific warning against technology eclipsing human connection.",
+      "right_framing": "Right-leaning outlets focused heavily on the religious aspect, specifically noting that the King pointed to the life and teachings of Jesus Christ as the guide for humanity through technological change.",
+      "differences": "Left-leaning sources described the setting as imbuing a personal touch, while right-leaning sources stressed the spiritual guidance provided by Christianity in contrast to machines.",
+      "spoken": "King Charles III delivered his annual Christmas message from his private residence at Highgrove House for the first time. Speaking to the United Kingdom and the Commonwealth, he called for selfless humanity in the face of rapid technological progress. The seventy-eight-year-old monarch warned that new technologies are developing at an ever faster rate with potential for both tremendous good and great harm. He stated that while mankind is flawed, the life and teaching of Jesus provide a pattern to follow in the choices we make. This broadcast marked his fifth holiday address since his mother died in September 2022. While some outlets focused on the personal nature of speaking from home, others emphasized the religious guidance offered by the King.",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 2,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798210900.0,
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "King Charles delivers Christmas message from his home for the first time",
+          "url": "https://www.nbcnews.com/world/united-kingdom/king-charles-christmas-message-private-home-highgrove-rcna616276",
+          "published": 1798210900.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "King's Christmas Address: Example of Jesus Christ Will Guide Humanity Through Age of Technological Change",
+          "url": "https://www.breitbart.com/europe/2026/12/25/kings-christmas-address-example-of-jesus-christ-will-guide-humanity-through-age-of-technological-change/",
+          "published": 1798212994.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "King Charles says tech must not eclipse humanity, compassion",
+          "url": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
+          "published": 1798216849.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "King Charles III's Christmas speech calls for compassion in an age of rapid tech advances",
+          "url": "https://www.washingtontimes.com/news/2026/dec/25/king-charles-iiis-christmas-speech-calls-compassion-age-rapid-tech/",
+          "published": 1798215055.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "headline": "Clint Eastwood Dies at 96 After Iconic Career in Film",
+      "summary": "Hollywood legend Clint Eastwood died peacefully at his California ranch on Christmas Eve at the age of 96. His son, Scott Eastwood, shared a tribute and childhood photo following the announcement of the death. Family spokesperson Susie Arons confirmed that the actor passed away from natural causes surrounded by family.",
+      "background": "Eastwood began his career in 1954 after being discharged from the Army, with his first role appearing in the 1955 film \"Revenge of the Creature.\" He later gained international fame starring in the television series \"Rawhide\" and a series of Spaghetti Westerns that included the \"Dollars Trilogy.\" Tributes have poured in from across the industry as he leaves behind a legacy described as incomparable by various outlets.",
+      "common_ground": [],
+      "key_facts": [
+        {
+          "fact": "Clint Eastwood died peacefully at his ranch in Carmel, California, surrounded by family.",
+          "sources": [
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "The actor began his career in 1954 after being discharged from the Army following service in the Korean War.",
+          "sources": [
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "His son Scott Eastwood posted a tribute on Instagram thanking followers for their support of the family.",
+          "sources": [
+            "Fox News",
+            "Breitbart"
+          ]
+        }
+      ],
+      "left_framing": "The New York Times framed Eastwood's career by highlighting that many of his films featured lone white male protagonists who faced down diverse groups including hippies, radicals, feminists, minorities, and women.",
+      "right_framing": "Breitbart focused on compiling a list of his top ten iconic quotes while Fox News emphasized the personal nature of the tribute from his son and the peaceful circumstances of his passing.",
+      "differences": "The New York Times offered a critical analysis of his filmography's demographic themes, whereas right-leaning outlets like Breitbart and Fox News concentrated on celebrating his legacy, listing his quotes, or reporting on family tributes without mentioning the critique of his casting choices.",
+      "spoken": "Hollywood legend Clint Eastwood has died at the age of 96 from natural causes at his ranch in Carmel, California. His son, Scott Eastwood, broke his silence late on Christmas Eve to share a tribute and a childhood photo with fans on social media. A family spokesperson confirmed that the actor passed away peacefully surrounded by loved ones. Eastwood began his career in 1954 after being discharged from the Army, eventually becoming an international superstar known for roles in Spaghetti Westerns and television series like Rawhide. While right-leaning outlets have focused on celebrating his iconic quotes and reporting on the family's grief, other media coverage has analyzed the demographic themes present in his early films.",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 2,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798168428.0,
+      "sources": [
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Clint Eastwood Movies: 8 Classics Streaming Right Now",
+          "url": "https://www.newsweek.com/entertainment/clint-eastwood-movies-8-classics-streaming-right-now-12872496",
+          "published": 1798168428.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Bois: Top 10 Most Iconic Clint Eastwood Quotes of All Time",
+          "url": "https://www.breitbart.com/entertainment/2026/12/25/top-10-most-iconic-clint-eastwood-quotes-of-all-time/",
+          "published": 1798207233.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Clint Eastwood's son breaks silence following legendary actor's death",
+          "url": "https://www.foxnews.com/entertainment/scott-eastwood-breaks-silence-clint-eastwood-death",
+          "published": 1798179668.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Clint Eastwood Was the Original Embattled White Man",
+          "url": "https://www.nytimes.com/2026/12/24/opinion/clint-eastwood-bro-culture-white-man.html",
+          "published": 1798179376.0
+        }
+      ]
+    }
+  ]
+}
