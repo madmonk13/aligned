@@ -1,0 +1,1818 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T05:45:49",
+  "model": "qwen3.5",
+  "embed_model": "tfidf",
+  "articles_considered": 516,
+  "outlets": 27,
+  "stories": [
+    {
+      "id": 1,
+      "headline": "Russia strikes Kyiv with missiles after Christmas ceasefire ends",
+      "summary": "Russian forces launched ballistic missiles and drones against Kyiv shortly after a U.S.-brokered 48-hour Christmas ceasefire expired. The attack killed at least one person, injured over a dozen others, and disrupted water supplies to large parts of the city. Ukrainian authorities reported that infrastructure facilities were hit, while Russia claimed it targeted a power plant supplying the military.",
+      "background": "The strikes occurred less than an hour after the truce officially ended at 21:01 GMT on Friday. Kyiv Mayor Vitali Klitschko confirmed the attack and urged residents to take shelter. Two additional pauses in fighting are scheduled for the New Year and Orthodox Christmas, though Moscow has refused to extend the current agreement.",
+      "common_ground": [
+        {
+          "point": "Russia launched a missile and drone attack on Kyiv shortly after the Christmas ceasefire ended.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Washington Examiner",
+            "ABC News",
+            "Newsweek",
+            "The Daily Wire",
+            "Al Jazeera",
+            "BBC News"
+          ]
+        },
+        {
+          "point": "The attack resulted in at least one death and multiple injuries, with water supplies cut off in parts of the city.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "ABC News",
+            "The Daily Wire",
+            "BBC News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The attack occurred shortly after the 48-hour truce ended at 21:01 GMT on Friday.",
+          "sources": [
+            "NPR",
+            "ABC News",
+            "Newsweek"
+          ]
+        },
+        {
+          "fact": "Ukrainian authorities reported one death and over a dozen injuries, while Russia claimed to have hit a combined heat and power plant.",
+          "sources": [
+            "NPR",
+            "ABC News",
+            "The Daily Wire",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Water supplies were cut off on both the left and right banks of the Dnieper River in Kyiv.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "ABC News",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Ukraine's air force reported that 73 drones were launched, with 56 shot down, while Russia claimed to have intercepted 87 Ukrainian drones.",
+          "sources": [
+            "NPR",
+            "The Daily Wire",
+            "BBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the specific casualty figures reported by Ukrainian authorities and detailed the disruption of water supplies affecting residents on both sides of the river. They also highlighted the broader context of Finland investigating a suspected Russian airspace breach.",
+      "right_framing": "Right-leaning outlets focused on the timing of the attack immediately following the truce expiration and noted Russia's claim that the targeted power plant supplied the Ukrainian military. Some reports stressed the damage to residential buildings and heating in apartment complexes.",
+      "differences": "Left-leaning sources provided more specific details on casualty counts and the impact on water infrastructure, while right-leaning sources placed greater emphasis on Russia's justification for targeting the energy facility and the broader context of drone interceptions.",
+      "spoken": "Russian forces struck the Ukrainian capital of Kyiv with missiles and drones just hours after a Christmas ceasefire officially ended. The attack killed at least one person and injured more than a dozen others, while cutting off water supplies to large parts of the city. Kyiv Mayor Vitali Klitschko confirmed the strikes shortly after midnight local time, urging residents to take shelter. Russia stated it hit a combined heat and power plant, claiming it supplied electricity to the military. While Ukraine reported significant civilian harm, Moscow maintained its actions targeted military infrastructure. This assault came as two additional holiday truces were scheduled for the coming days.",
+      "coverage": {
+        "left": 4,
+        "center": 4,
+        "right": 5,
+        "total": 13,
+        "blindspot": null
+      },
+      "first_seen": 1798240671.0,
+      "sources": [
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+          "published": 1798276197.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Russia launches strikes on Kyiv shortly after Christmas ceasefire ends",
+          "url": "https://www.washingtonexaminer.com/news/4844800/russia-launches-strikes-on-kyiv-shortly-after-christmas-ceasefire-ends/",
+          "published": 1798265278.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+          "published": 1798271210.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Kyiv Mayor Warns of Ballistic Missile Attack as Russia Christmas Truce Ends",
+          "url": "https://www.newsweek.com/kyiv-mayor-warns-of-ballistic-missile-attack-as-russia-christmas-truce-ends-12874494",
+          "published": 1798240671.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
+          "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
+          "published": 1798279932.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "published": 1798277719.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends",
+          "url": "https://www.dailywire.com/news/russia-renews-strikes-on-kyiv-immediately-after-christmas-truce-ends",
+          "published": 1798278283.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends",
+          "published": 1798255591.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+          "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
+          "published": 1798283822.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+          "url": "https://www.washingtontimes.com/news/2026/dec/26/russia-hits-kyiv-missiles-christmas-truce-ends-killing-1/",
+          "published": 1798294618.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Kyiv mayor says city was struck by Russia minutes after Christmas ceasefire ended",
+          "url": "https://thehill.com/policy/international/6302582-russia-attacks-ukraine-capital/",
+          "published": 1798293514.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Russia Strikes Kyiv After Christmas Truce, Killing 1",
+          "url": "https://www.newsmax.com/newsfront/russia-ukraine-christmas/2026/12/26/id/1280744",
+          "published": 1798272055.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Ukraine War Immediately Resumes on Expiration of U.S.-Negotiated Christmas Ceasefire",
+          "url": "https://www.breitbart.com/europe/2026/12/26/ukraine-war-immediately-resumes-on-expiration-of-u-s-negotiated-christmas-ceasefire/",
+          "published": 1798289680.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "headline": "US Ambassador Says Cuban Regime Is Shaky Amid Warship Spotting",
+      "summary": "US Ambassador to the UN Mike Waltz stated that Cuba's government is shaky and diplomatically isolated as a US Navy warship was spotted off its coast. This development occurs while speculation grows regarding potential military action by the Trump administration against the communist-led island nation. Cuban President Miguel D\u00edaz-Canel responded by stating his country would not surrender in the face of latent danger. Meanwhile, US Southern Command confirmed that the ship's presence is part of routine maritime and amphibious training exercises.",
+      "background": "The incident involves the USS Hershel Woody Williams, which was filmed by a cruise ship passenger approximately 7.5 miles off the eastern tip of Cuba on December 24. While Waltz characterized the regime as crumbling after nearly seven decades, US officials maintain that the military movements are standard readiness activities. Lawmakers have expressed concern over the lack of a clear national security case for intervention, though some representatives support the administration's stance.",
+      "common_ground": [
+        {
+          "point": "A US Navy warship was spotted off the coast of Cuba on December 24.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Fox News",
+            "ABC News",
+            "The Hill",
+            "Daily Caller",
+            "Newsweek",
+            "Newsmax"
+          ]
+        },
+        {
+          "point": "US Ambassador Mike Waltz stated the Cuban regime is shaky and diplomatically isolated.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Fox News",
+            "The Hill",
+            "Daily Caller",
+            "Newsweek"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Ambassador Mike Waltz described the Cuban regime as losing its footing and being the most diplomatically isolated it has ever been.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Fox News",
+            "The Hill",
+            "Daily Caller"
+          ]
+        },
+        {
+          "fact": "The USS Hershel Woody Williams was filmed off the eastern tip of Cuba on December 24 by a cruise ship passenger.",
+          "sources": [
+            "BBC News",
+            "ABC News",
+            "Newsweek",
+            "Newsmax"
+          ]
+        },
+        {
+          "fact": "Cuban President Miguel D\u00edaz-Canel stated his country would not surrender in the face of aggression.",
+          "sources": [
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "US Southern Command confirmed hundreds of Marines are being dispatched to Guantanamo Bay for training exercises.",
+          "sources": [
+            "The Hill",
+            "ABC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the ambiguity of the situation, noting that US officials have not linked the warship's presence to specific attack plans and characterizing the military movements as routine training exercises.",
+      "right_framing": "Right-leaning outlets focused heavily on Waltz's claims that the regime is crumbling and highlighted the contrast between past diplomatic support under Obama and current isolation, framing the situation as a victory against decades of communist propaganda.",
+      "differences": "Left-leaning sources stressed the lack of official confirmation regarding an imminent attack, while right-leaning sources amplified the rhetoric about the regime's collapse and the potential for military intervention without equally emphasizing the routine nature of the exercises.",
+      "spoken": "US Ambassador to the United Nations Mike Waltz has declared that Cuba is facing its most severe diplomatic isolation in history. He described the Cuban government as shaky and losing its footing, suggesting that the propaganda supporting the regime is finally crumbling. These comments follow reports that a US Navy warship was spotted off the coast of Cuba on Christmas Eve. While speculation mounts about possible military action by the Trump administration, Pentagon officials have stated the ship's presence is part of routine training exercises near Guantanamo Bay. Cuban President Miguel D\u00edaz-Canel has vowed that his nation will not surrender to any latent danger of aggression. Meanwhile, some lawmakers are questioning whether there is a sufficient national security case for intervention, while others support the administration's stance.",
+      "coverage": {
+        "left": 2,
+        "center": 4,
+        "right": 5,
+        "total": 11,
+        "blindspot": null
+      },
+      "first_seen": 1798245732.0,
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
+          "url": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
+          "published": 1798298728.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+          "published": 1798360391.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "US ambassador says Cuba is the \u2018most isolated\u2019 it has ever been",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been",
+          "published": 1798347972.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Sunday shows preview: lawmakers speak out as Trump weighs Cuba intervention, Congress prepares for changing leadership",
+          "url": "https://thehill.com/homenews/sunday-talk-shows/6302783-sunday-shows-cuba-trump-congress/",
+          "published": 1798320970.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "US warship spotted headed for Cuba",
+          "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+          "published": 1798259035.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Map Shows US Military Presence Around Cuba",
+          "url": "https://www.newsweek.com/map-shows-us-military-presence-around-cuba-12876267",
+          "published": 1798346583.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "UN Ambassador Mike Waltz Highlights \u2018Shaky\u2019 Cuban Regime As US Ratchets Up Military Exercises Near Communist Island",
+          "url": "https://dailycaller.com/2026/12/26/mike-waltz-video-highlights-shaky-cuban-regime-united-states-ratchets-up-military-exercises-near-cuba",
+          "published": 1798331776.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "US Warship Spotted Off Cuba as Strike Fears Grow",
+          "url": "https://www.newsmax.com/newsfront/navy-warship-cuba/2026/12/25/id/1280737",
+          "published": 1798245732.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Trump Says He Will Decide on Cuba Strike in 'Next Couple of Weeks'",
+          "url": "https://www.breitbart.com/politics/2026/12/26/ttrump-says-he-will-decide-on-cuba-strike-in-next-couple-of-weeks/",
+          "published": 1798335731.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Tensions between U.S., Cuba continue to rise",
+          "url": "https://www.cbsnews.com/video/tensions-between-us-cuba-continue-to-rise/",
+          "published": 1798336143.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Waltz: Cuban regime about to collapse",
+          "url": "https://www.washingtontimes.com/news/2026/dec/26/waltz-cuban-regime-collapse/",
+          "published": 1798297849.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "headline": "Israeli airstrike kills Hezbollah chief of staff near Beirut",
+      "summary": "Israel confirmed that an airstrike south of Beirut killed Bilal Abu Issa, the chief of staff for Hezbollah. Hezbollah acknowledged the death of its senior commander and announced plans for a public funeral in southern Lebanon. The attack occurred at an apartment building in Dohet al-Hoss, marking the first strike on a senior Hezbollah figure since Israeli Prime Minister Gadi Eisenkot took office.",
+      "background": "Israeli officials stated that Abu Issa was targeted to remove an immediate threat and accused him of directing combat operations and rebuilding the group's military capabilities. He assumed his role approximately one year ago after his predecessor was killed in a previous Israeli strike. The incident follows a ceasefire agreement from November 2024, which ended when fighting resumed in March following the killing of Iran's supreme leader.",
+      "common_ground": [
+        {
+          "point": "The strike targeted Bilal Abu Issa, identified as Hezbollah's chief of staff or top military commander.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Fox News",
+            "Deutsche Welle",
+            "CBS News",
+            "Breitbart",
+            "Axios",
+            "New York Post"
+          ]
+        },
+        {
+          "point": "The attack took place in an apartment building or hideout south of Beirut in the Mount Lebanon area.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Fox News",
+            "Deutsche Welle",
+            "CBS News",
+            "Breitbart",
+            "Axios",
+            "New York Post"
+          ]
+        },
+        {
+          "point": "Abu Issa is the third Hezbollah military chief killed by Israel since October 2023.",
+          "sources": [
+            "BBC News",
+            "CBS News",
+            "Breitbart",
+            "Axios",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The strike occurred on Saturday at an apartment building in Dohet al-Hoss, south of Beirut.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "CBS News",
+            "Deutsche Welle",
+            "Axios",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Israeli officials stated the target was removed to eliminate an immediate threat to Israeli civilians and security.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Fox News",
+            "CBS News",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Abu Issa assumed his position about one year ago after the death of his predecessor, Haytham Ali Tabatabai.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "CBS News",
+            "Deutsche Welle",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Hezbollah confirmed the death and announced a public funeral would be held in southern Lebanon on Sunday.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Fox News",
+            "Deutsche Welle",
+            "CBS News",
+            "Axios"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the description of the strike as a 'treacherous' attack and highlighted the location within a residential complex, noting the proximity to Beirut.",
+      "right_framing": "Right-leaning outlets focused on labeling Hezbollah as a terrorist organization and stressed that the strike was necessary to remove an immediate threat posed by the group's rearmament efforts.",
+      "differences": "Left-leaning sources described the event using terms like 'treacherous attack' while right-leaning sources emphasized the target's role in restoring military capabilities and advancing operational plans against Israel.",
+      "spoken": "An Israeli airstrike has killed Bilal Abu Issa, who served as the chief of staff for Hezbollah. The attack took place on Saturday at an apartment building south of Beirut in the Mount Lebanon area. Both the Israeli Defense Forces and Hezbollah confirmed the death of the senior commander. Israeli officials stated that Abu Issa was targeted because he posed an immediate threat to Israeli civilians and security. They accused him of directing combat operations and rebuilding the group's military capabilities over the past several months. This strike marks the first on a senior Hezbollah figure since Prime Minister Gadi Eisenkot took office earlier this month. While some outlets described the event as a treacherous attack, others focused on the necessity of removing a threat to regional stability.",
+      "coverage": {
+        "left": 2,
+        "center": 3,
+        "right": 5,
+        "total": 10,
+        "blindspot": null
+      },
+      "first_seen": 1798311688.0,
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Israeli strike kills Hezbollah\u2019s chief of staff near Beirut",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+          "published": 1798341119.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Hezbollah's top military commander killed in Israeli air strike",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "published": 1798354097.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+          "url": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
+          "published": 1798339353.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Israel kills Hezbollah chief of staff in strike south of Beirut",
+          "url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf",
+          "published": 1798352220.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Israel Strikes Hezbollah Military Chief Near Beirut \u2014 Third Successive Commander Believed Killed",
+          "url": "https://www.breitbart.com/politics/2026/12/26/srael-strikes-hezbollah-military-chief-near-beirut-third-successive-commander-believed-killed/",
+          "published": 1798333074.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Israel says it targeted Hezbollah's chief of staff in strike",
+          "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
+          "published": 1798347012.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "IDF confirms killing of Hezbollah military chief Bilal Abu Issa",
+          "url": "https://nypost.com/2026/12/27/world-news/idf-confirms-killing-of-hezbollah-military-chief-bilal-abu-issa/",
+          "published": 1798359187.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "Hezbollah confirms its top military commander was assassinated by Israel",
+          "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander",
+          "published": 1798345372.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Israel Targets Hezbollah Military Official, the First Strike Near Lebanese Capital in Months",
+          "url": "https://www.newsmax.com/newsfront/israel-strike-hezbollah/2026/12/26/id/1280774",
+          "published": 1798311688.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+          "url": "https://www.washingtontimes.com/news/2026/dec/26/israel-says-targets-hezbollah-official-first-strike-near-lebanese/",
+          "published": 1798317151.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "headline": "Violent clashes erupt at pro-Netanyahu protests against Israel's new government",
+      "summary": "Thousands of right-wing protesters gathered in Tel Aviv to oppose Prime Minister Gadi Eisenkot's new minority government, leading to violent confrontations with police. Demonstrators blocked a major highway, threw rocks and firecrackers, and set fires, resulting in injuries for both officers and civilians. Israeli police deployed water cannons and stun grenades to disperse the crowd, arresting approximately 100 people before restoring order.",
+      "background": "The demonstrations were called by former Prime Minister Benjamin Netanyahu, who has denounced the new coalition as illegitimate due to its inclusion of Arab-led parties. Eisenkot had warned against dangerous incitement prior to the event, noting that several individuals were arrested for threatening elected officials and plotting murder. In response to the violence, the new prime minister announced a special National Security Council meeting scheduled for Sunday to address the issue of hatred and violence in society.",
+      "common_ground": [],
+      "key_facts": [
+        {
+          "fact": "Israeli police reported that 31 officers were injured during the clashes.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "Deutsche Welle",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "Approximately 100 people were arrested by police before order was restored.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "The Ayalon Highway in Tel Aviv was blocked for seven hours due to the protests.",
+          "sources": [
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "Emergency services treated 74 people, including 23 police officers, with some requiring hospitalization.",
+          "sources": [
+            "BBC News",
+            "CBS News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the anti-Arab sentiments expressed by protesters and the former prime minister's rhetoric describing the new coalition as relying on enemies or supporting terrorism. They highlighted warnings from Prime Minister Eisenkot regarding dangerous incitement and threats against elected officials.",
+      "right_framing": "Right-leaning outlets focused on the warning issued by the new prime minister against immediate threats and the arrest of individuals plotting murder, framing the event through the lens of security concerns raised by the former leader.",
+      "differences": "Left-leaning sources detailed specific anti-Arab chants and the political context regarding Arab-led parties in the coalition, while right-leaning coverage focused more on the security warnings and the threat to elected officials without mentioning the demographic targeting.",
+      "spoken": "Thousands of people gathered in Tel Aviv on Saturday to protest against Israel's new government led by Prime Minister Gadi Eisenkot. The demonstration quickly turned violent as right-wing demonstrators clashed with police, blocking a major highway and throwing rocks and firecrackers. Police responded with water cannons and stun grenades, deploying nearly 2,000 officers to restore order. At least 31 officers were injured, and emergency services treated dozens of civilians and police personnel, while approximately 100 protesters were arrested. Former Prime Minister Benjamin Netanyahu had called for the rally, denouncing the new coalition as illegitimate, while Eisenkot warned beforehand against dangerous incitement. In response to the violence, the new prime minister announced a special security meeting scheduled for Sunday to address the rising tensions.",
+      "coverage": {
+        "left": 4,
+        "center": 2,
+        "right": 1,
+        "total": 7,
+        "blindspot": "right"
+      },
+      "first_seen": 1798313768.0,
+      "sources": [
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+          "published": 1798345520.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+          "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf",
+          "published": 1798361040.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+          "published": 1798362838.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
+          "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
+          "published": 1798366813.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Clashes erupt at anti-government protests in Israel",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel",
+          "published": 1798335424.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel\u2019s New Government",
+          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+          "published": 1798355841.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Israeli leader warns against 'immediate threat' as latest anti-government protest begins",
+          "url": "https://www.washingtontimes.com/news/2026/dec/26/israeli-leader-warns-immediate-threat-anti-government-protest/",
+          "published": 1798313768.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "headline": "Four killed in Florida apartment stabbing after suspect called 911",
+      "summary": "Police in St. Petersburg, Florida, responded to a 911 call on Saturday morning where a man reported killing his family before officers arrived. Inside the Marisol Vista Apartments, they found a woman and three children stabbed to death while two other children were seriously injured. The suspect, identified as Jonathan Gilmore Haight, was hospitalized in critical condition after attempting to stab himself.",
+      "background": "St. Petersburg Assistant Police Chief Mike Kovacsev stated that the incident occurred around 6 a.m., noting it was one of the most horrific cases they have handled in a long time. Authorities are currently investigating whether the family had a history of domestic violence and if the tragedy could have been prevented. Kovacsev also highlighted the difficulty of such events during the holiday season and encouraged those with mental health issues to seek assistance.",
+      "common_ground": [
+        {
+          "point": "Four people, including three children, were killed in a stabbing at an apartment complex in St. Petersburg, Florida.",
+          "sources": [
+            "ABC News",
+            "Newsweek",
+            "Fox News",
+            "NBC News",
+            "Newsmax",
+            "The Guardian"
+          ]
+        },
+        {
+          "point": "The suspect called 911 to report that he had killed his family before police arrived.",
+          "sources": [
+            "ABC News",
+            "Newsweek",
+            "Fox News",
+            "NBC News",
+            "Newsmax",
+            "The Guardian"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The victims included a 34-year-old woman and three children aged 7, 9, and 10.",
+          "sources": [
+            "ABC News",
+            "Newsweek",
+            "NBC News",
+            "The Guardian"
+          ]
+        },
+        {
+          "fact": "Two other children, a 7-year-old twin brother of one victim and a 13-year-old boy, were seriously injured.",
+          "sources": [
+            "ABC News",
+            "Newsweek",
+            "NBC News",
+            "The Guardian"
+          ]
+        },
+        {
+          "fact": "The incident took place at the Marisol Vista Apartments in St. Petersburg on Saturday morning.",
+          "sources": [
+            "ABC News",
+            "Newsweek",
+            "Fox News",
+            "NBC News",
+            "Newsmax",
+            "The Guardian"
+          ]
+        },
+        {
+          "fact": "Police are investigating whether the family had a history of domestic violence.",
+          "sources": [
+            "ABC News",
+            "The Guardian"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the suspect's attempt to kill himself and included details about his hospitalization in critical condition alongside the victims. They also highlighted the police chief's comments on mental health challenges during the holidays.",
+      "right_framing": "Right-leaning outlets focused heavily on the fact that the suspect called 911 to report the killings before police arrived, describing the event as an isolated domestic incident.",
+      "differences": "Left-leaning sources provided more detail regarding the specific ages of the victims and the suspect's self-inflicted wounds, while right-leaning sources stressed the sequence of events involving the 911 call and characterized the nature of the crime as isolated.",
+      "spoken": "Police in St. Petersburg responded to a horrific stabbing at an apartment complex on Saturday morning after receiving a distressing 911 call. The caller, later identified as Jonathan Gilmore Haight, told dispatchers he had killed his family before officers arrived. Inside the Marisol Vista Apartments, they found a woman and three children dead from stab wounds while two other children were seriously injured. Haight was taken to the hospital in critical condition after attempting to stab himself. Assistant Police Chief Mike Kovacsev called it one of the most horrific incidents they have dealt with in a long time. Authorities are now investigating whether there was a history of domestic violence and if the tragedy could have been prevented. Kovacsev also noted the difficulty of such events during the holiday season.",
+      "coverage": {
+        "left": 3,
+        "center": 1,
+        "right": 2,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1798299766.0,
+      "sources": [
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Four killed, including three children, in stabbing in Florida apartment",
+          "url": "https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590",
+          "published": 1798323019.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Four dead after Florida man told 911 he \u2018killed his family\u2019 in stabbing, police say",
+          "url": "https://www.nbcnews.com/news/us-news/four-dead-florida-man-told-911-killed-family-stabbing-christmas-weeken-rcna616315",
+          "published": 1798299766.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Three children are among four killed in stabbing at apartment in Florida",
+          "url": "https://www.theguardian.com/us-news/2026/dec/26/florida-stabbing-deaths-three-children",
+          "published": 1798330301.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Woman and Three Children Stabbed to Death in Florida Apartment",
+          "url": "https://www.newsweek.com/woman-and-three-children-stabbed-to-death-in-florida-apartment-12876552",
+          "published": 1798362137.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Police find 3 children, woman stabbed to death in Florida apartment complex after 911 call: 'Horrific'",
+          "url": "https://www.foxnews.com/us/police-find-3-children-woman-stabbed-death-florida-apartment-complex-911-call-horrific",
+          "published": 1798324605.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Three Children, One Woman Killed in Florida Mass Stabbing",
+          "url": "https://www.newsmax.com/newsfront/mass-stabbing-deaths-saint-petersburg/2026/12/26/id/1280776",
+          "published": 1798320545.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "headline": "Iraq deploys forces after Kataib Hezbollah warns residents near US embassy",
+      "summary": "Tensions escalated in Baghdad on Saturday as the Iran-aligned Kataib Hezbollah militia ordered residents near the US Embassy to stay at least 250 meters away and issued a three-day ultimatum regarding funds linked to Prime Minister Ali al-Zaidi. In response, Iraqi security forces were deployed nationwide under Interior Minister Yasser al-Maliki's direction to raise alert levels to their highest point. The confrontation follows a wave of government arrests targeting Kataib Hezbollah leaders and members of the Huqooq Movement parliamentary bloc.",
+      "background": "The crisis unfolded after Prime Minister Ali al-Zaidi, described as a political novice and multimillionaire business figure, intensified his campaign against unofficial armed groups by ordering arrests of militia leaders. Kataib Hezbollah's security chief, Abu Mujahid al-Assaf, signed the warning which also demanded employees at companies linked to the prime minister quit their jobs. The US Embassy is located in Baghdad's heavily fortified Green Zone, and the government stated it would continue arrest operations until all leaders were detained.",
+      "common_ground": [
+        {
+          "point": "Kataib Hezbollah warned residents near the US Embassy in Baghdad to stay at least 250 meters away starting at 6 p.m. local time on Saturday.",
+          "sources": [
+            "Al Jazeera",
+            "Deutsche Welle",
+            "New York Post",
+            "Washington Examiner"
+          ]
+        },
+        {
+          "point": "The Iraqi government deployed security forces across the country and raised alert levels to the highest point in response to the militia's threats.",
+          "sources": [
+            "Al Jazeera",
+            "The Hill",
+            "New York Post",
+            "Deutsche Welle",
+            "Washington Examiner"
+          ]
+        },
+        {
+          "point": "Prime Minister Ali al-Zaidi is accused by Kataib Hezbollah of ordering arrests against the group and its associated parliamentary bloc.",
+          "sources": [
+            "Al Jazeera",
+            "New York Post",
+            "Deutsche Welle",
+            "Newsmax"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Kataib Hezbollah issued a three-day deadline for depositors at a bank linked to Prime Minister Ali al-Zaidi to withdraw funds.",
+          "sources": [
+            "Al Jazeera",
+            "New York Post",
+            "Newsmax"
+          ]
+        },
+        {
+          "fact": "Interior Minister Yasser al-Maliki directed security forces to deploy in large numbers across Baghdad.",
+          "sources": [
+            "The Hill",
+            "Washington Examiner"
+          ]
+        },
+        {
+          "fact": "Security forces carried out arrests targeting leaders of Kataib Hezbollah and the Huqooq Movement parliamentary bloc.",
+          "sources": [
+            "Al Jazeera",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "Kataib Hezbollah's security chief, Abu Mujahid al-Assaf, signed the statement warning residents to leave the area.",
+          "sources": [
+            "New York Post",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets such as Al Jazeera and Deutsche Welle emphasized the context of government arrests against the militia and described the situation as an escalation in tensions between the state and armed factions. They highlighted the specific demands regarding bank deposits and job resignations linked to Prime Minister al-Zaidi.",
+      "right_framing": "Right-leaning outlets like Newsmax and the Washington Examiner focused heavily on the threat to the US Embassy and characterized Prime Minister al-Zaidi as a Washington-backed leader attempting to rein in Iran-backed groups. The New York Post also noted al-Zaidi's background as a political novice seen as pro-US.",
+      "differences": "Right-leaning outlets frequently describe Prime Minister al-Zaidi as 'Washington-backed' or a 'political novice,' whereas left-leaning and centrist reports focus more on the domestic power struggle and the specific operational details of the arrests without emphasizing his foreign alignment. Left-leaning sources provide more detail on the Huqooq Movement's involvement in the arrests.",
+      "spoken": "Tensions have reached a fever pitch in Iraq as the Iran-aligned Kataib Hezbollah militia ordered residents living near the United States Embassy in Baghdad to avoid the area. The group issued a warning starting at 6 p.m. local time on Saturday, demanding people stay at least 250 meters away and giving a three-day deadline for bank depositors linked to Prime Minister Ali al-Zaidi to withdraw funds. In response, Iraqi security forces were deployed across the country under orders from Interior Minister Yasser al-Maliki to raise alert levels to their highest point. This confrontation follows a wave of government arrests targeting Kataib Hezbollah leaders and members of the Huqooq Movement parliamentary bloc. Left-leaning outlets highlighted the escalation between the state and armed factions, while right-leaning sources emphasized the threat to the US Embassy and al-Zaidi's ties to Washington.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 3,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1798293396.0,
+      "sources": [
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Iraq puts forces on highest alert after Kataib Hezbollah warns residents near US Embassy to leave",
+          "url": "https://nypost.com/2026/12/27/world-news/iraq-puts-forces-on-highest-alert-after-militia-warns-residents-near-us-embassy-to-leave/",
+          "published": 1798349733.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Iraq deploys security forces on highest alert after militia threatens US Embassy",
+          "url": "https://www.washingtonexaminer.com/policy/defense/4844887/iraq-deploy-security-force-highest-alert-militia-threat-us-embassy/",
+          "published": 1798306822.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+          "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know",
+          "published": 1798329183.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Iraq Militia Warns Residents Near U.S. Embassy to Leave",
+          "url": "https://www.newsmax.com/newsfront/iraq-militia-us/2026/12/26/id/1280752",
+          "published": 1798293396.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Iraq vows 'iron fist' response as militia threatens US embassy",
+          "url": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf",
+          "published": 1798299900.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
+          "url": "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/",
+          "published": 1798297084.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "headline": "Ousted Bangladeshi Prime Minister Sheikh Hasina Plans Return Despite Death Sentence",
+      "summary": "Sheikh Hasina, the former Prime Minister of Bangladesh who was ousted in 2024, plans to return to her country on Monday despite facing a death sentence in absentia. Her Awami League party announced she will attempt to cross the border through Benapole or Petrapole, urging supporters to welcome her. In response, Bangladeshi authorities have tightened security along the India-Bangladesh border and warned of immediate arrest upon her return.",
+      "background": "Hasina fled to India in August 2024 following a student-led uprising that ended her 15-year rule and resulted in an estimated 1,400 deaths according to the UN. She was sentenced to death last year for crimes against humanity related to the crackdown on protesters. While she previously stated she would not disclose arrival dates to avoid sabotage, her party confirmed plans for a return by late December. Recent clashes between her supporters and security forces have already killed at least nine people in Gopalganj and Madaripur districts.",
+      "common_ground": [
+        {
+          "point": "Sheikh Hasina is an ousted former Prime Minister of Bangladesh who was sentenced to death in absentia.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "New York Post",
+            "Deutsche Welle",
+            "Washington Times"
+          ]
+        },
+        {
+          "point": "Hasina plans to return to Bangladesh via a land border crossing on Monday, December 28.",
+          "sources": [
+            "Al Jazeera",
+            "New York Post",
+            "Deutsche Welle",
+            "Washington Times"
+          ]
+        },
+        {
+          "point": "Bangladeshi authorities have tightened security and increased patrols along the India-Bangladesh border in anticipation of her return.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "New York Post",
+            "Deutsche Welle",
+            "Washington Times"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Sheikh Hasina is 79 years old and served as Prime Minister for a total of 20 years.",
+          "sources": [
+            "Al Jazeera",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "The United Nations estimated that up to 1,400 people were killed during the violent crackdown on protests in 2024.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Recent clashes between Hasina's supporters and security forces have killed at least nine people and injured nearly 100 others.",
+          "sources": [
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "Bangladesh has deployed additional border guards and set up 43 checkpoints along the highway leading to Benapole.",
+          "sources": [
+            "BBC News",
+            "New York Post"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized Hasina's history as a founding leader, noting her father was Bangladesh's founding father and she was the world's longest-serving female head of government. They also highlighted the context of the student-led uprising that toppled her rule.",
+      "right_framing": "Right-leaning outlets focused on the immediate political tension and the defiance of the death warrant without providing extensive background on her tenure or the specific details of the 2024 uprising casualties.",
+      "differences": "Left-leaning outlets provided more detail on Hasina's past service and the scale of the 2024 violence, while right-leaning outlets concentrated primarily on the security measures and the timing of the planned return without mentioning her previous record or the death sentence context as deeply.",
+      "spoken": "Ousted Bangladeshi Prime Minister Sheikh Hasina is planning to return to her country this Monday despite facing a death sentence in absentia. Her party announced she will attempt to cross the border through Benapole or Petrapole, urging supporters to gather and welcome her. In response, Bangladeshi authorities have tightened security along the India-Bangladesh border and warned of immediate arrest upon her return. Hasina fled to India in August 2024 following a student-led uprising that ended her fifteen-year rule and resulted in an estimated one thousand four hundred deaths according to the United Nations. She was sentenced to death last year for crimes against humanity related to the crackdown on protesters. While she previously stated she would not disclose arrival dates to avoid sabotage, her party confirmed plans for a return by late December. Recent clashes between her supporters and security forces have already killed at least nine people in Gopalganj and Madaripur districts.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 2,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1798268940.0,
+      "sources": [
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Bangladesh\u2019s ousted leader Hasina to return home as tensions rise in the country",
+          "url": "https://nypost.com/2026/12/26/world-news/bangladeshs-ousted-prime-minister-sheikh-hasina-to-return-after-exile/",
+          "published": 1798272322.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+          "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence",
+          "published": 1798355823.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Sheikh Hasina plans to return to Bangladesh on December 28",
+          "url": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf",
+          "published": 1798268940.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+          "published": 1798301663.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Bangladesh's ousted leader Hasina to return home Monday as tensions rise",
+          "url": "https://www.washingtontimes.com/news/2026/dec/26/bangladeshs-ousted-leader-hasina-return-home-monday-tensions-rise/",
+          "published": 1798292365.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "headline": "Federal officials warn they will intervene if NYC fails to curb subway crime",
+      "summary": "Director of National Intelligence Jay Clayton stated that the federal government would step in to address crime in New York City if local authorities cannot ensure public safety. This warning follows a fatal beating on the subway system that sparked national outrage and marked the 11th transit homicide this year. Clayton emphasized during an interview that safety is not a partisan issue and described the situation as a critical priority for the nation.",
+      "background": "Clayton made these remarks during a sit-down with radio host John Catsimatidis, noting that federal tools were already being applied to parks before expanding to the subway system. Attorney General Todd Blanche also reiterated an offer to send federal agents to assist city leaders, stating the proposal remains open after recent violence. Clayton did not name specific local officials but referenced the need for a safe environment to project peace globally.",
+      "common_ground": [
+        {
+          "point": "The federal government is prepared to intervene in New York City crime if local systems fail.",
+          "sources": [
+            "The Hill",
+            "New York Post",
+            "Fox News",
+            "Newsmax",
+            "Washington Examiner"
+          ]
+        },
+        {
+          "point": "The warning follows the fatal beating of Jacky Liang on a subway platform.",
+          "sources": [
+            "The Hill",
+            "New York Post",
+            "Fox News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Director of National Intelligence Jay Clayton warned federal intervention if local officials cannot deliver safety.",
+          "sources": [
+            "The Hill",
+            "New York Post",
+            "Fox News",
+            "Newsmax",
+            "Washington Examiner"
+          ]
+        },
+        {
+          "fact": "The incident involved the fatal beating of Jacky Liang, a Chinese immigrant chef, on Thanksgiving Eve.",
+          "sources": [
+            "New York Post",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "The subway death marked the 11th transit homicide in New York City this year.",
+          "sources": [
+            "Washington Examiner",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "Attorney General Todd Blanche stated his offer to send federal agents to NYC still stands.",
+          "sources": [
+            "Washington Examiner"
+          ]
+        }
+      ],
+      "left_framing": "",
+      "right_framing": "Right-leaning outlets emphasized the severity of the crime statistics and quoted Clayton's strong language regarding federal readiness, with Fox News highlighting Trump's prior comments on Truth Social about crime disappearing.",
+      "differences": "Right-leaning outlets provided specific details on the victim's identity and included quotes from President Trump, while center-leaning sources focused more broadly on Clayton's general statement without naming local officials.",
+      "spoken": "Director of National Intelligence Jay Clayton has warned that the federal government will step in to address crime in New York City if local authorities fail to ensure public safety. This threat of intervention comes after a fatal beating on the subway system sparked national outrage and marked the 11th transit homicide this year. During an interview with radio host John Catsimatidis, Clayton stated that the situation is not an eighty-twenty issue but rather a ninety-nine-to-one priority for the nation. He noted that federal tools were already being applied to parks before expanding efforts to the subway system. Attorney General Todd Blanche also reiterated an offer to send federal agents to assist city leaders, stating the proposal remains open after recent violence. Clayton emphasized that New York City must be a beacon of peace if the United States wants to project order abroad. While some reports named specific local officials or included quotes from President Trump, others focused on the broader warning without identifying names.",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 4,
+        "total": 5,
+        "blindspot": "left"
+      },
+      "first_seen": 1798245769.0,
+      "sources": [
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Trump\u2019s DNI warns feds will \u2018step in\u2019 if NYC \u2018can\u2019t deliver safety\u2019 on subways",
+          "url": "https://nypost.com/2026/12/26/us-news/trumps-intelligence-chief-jay-clayton-warns-feds-will-step-in-if-nyc-cant-keep-subways-safe/",
+          "published": 1798278729.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Trump's intel chief backs feds' plan to ensure New York City subway safety",
+          "url": "https://www.foxnews.com/politics/trumps-intel-chief-backs-feds-plan-ensure-new-york-city-subway-safety",
+          "published": 1798307050.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Clayton: Feds will \u2018step in\u2019 on crime if New York City \u2018can\u2019t deliver safety\u2019",
+          "url": "https://thehill.com/homenews/administration/6302454-clayton-threatens-new-york-intervention/",
+          "published": 1798245769.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Intelligence Chief: US to Act If NYC Can't Curb Crime",
+          "url": "https://www.newsmax.com/newsfront/jay-clayton-nyc-subway/2026/12/25/id/1280740",
+          "published": 1798249527.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Blanche re-ups offer to send federal agents to NYC after another subway homicide: \u2018Offer still stands\u2019",
+          "url": "https://www.washingtonexaminer.com/news/crime/4844977/blanche-offer-federal-agents-nyc-another-subway-homicide/",
+          "published": 1798346852.0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "headline": "J.K. Rowling Praises HBO Harry Potter Series While Defending Controversial Casting",
+      "summary": "J.K. Rowling publicly praised the new HBO adaptation of Harry Potter and the Philosopher's Stone on Christmas Day, stating she believes this version is more accurate than the previous films. The author, who serves as an executive producer, shared high scores for the show with her family after watching the premiere episodes. Her comments included specific praise for the new cast members while addressing criticism regarding the casting of Black actor Paapa Essiedu as Professor Snape.",
+      "background": "The series is an eight-episode adaptation produced by HBO and Skydance that premiered on Christmas Day, featuring a new cast including Arabella Stanton as Hermione Granger. Rowling responded to positive feedback from fans on social media platform X, where she also defended the casting choices against online skepticism. While some viewers expressed surprise at enjoying the reboot, others noted it was better than they expected, with the show aiming to retell the seven novels over multiple seasons.",
+      "common_ground": [
+        {
+          "point": "The new series features a completely different cast from the original films, with Arabella Stanton playing Hermione Granger.",
+          "sources": [
+            "NBC News",
+            "Newsweek",
+            "Fox News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "J.K. Rowling stated she gave her family scores of 10/10 and one 12/10 for the new series.",
+          "sources": [
+            "Fox News",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "Rowling defended the casting of Paapa Essiedu as Professor Snape against criticism regarding his race.",
+          "sources": [
+            "Fox News",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "The new adaptation is an eight-episode series produced by HBO and Skydance.",
+          "sources": [
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "Rowling implied the new show was more accurate than the original film adaptations released between 2001 and 2011.",
+          "sources": [
+            "Newsweek",
+            "New York Post"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets focused on the shift to a new cast of actors replacing the original stars and reported viewer reactions ranging from skepticism to being blown away by the quality.",
+      "right_framing": "Right-leaning outlets emphasized J.K. Rowling's specific comments defending the controversial casting of Paapa Essiedu as Professor Snape and her apparent criticism of the original films.",
+      "differences": "Left-leaning coverage highlighted audience reactions and the new cast, while right-leaning coverage focused heavily on Rowling's defense of the casting choices and her comparison to the movies.",
+      "spoken": "J.K. Rowling took to social media on Christmas Day to praise the new HBO Harry Potter series, telling her family she believed this adaptation was finally done right. The show, produced by HBO and Skydance, premiered with two episodes and features a new cast including Arabella Stanton as Hermione Granger. While some longtime fans were initially skeptical, many viewers have expressed surprise at how much they enjoyed the reboot. Rowling also used her posts to defend actor Paapa Essiedu against criticism regarding his casting as Professor Snape. She argued that an actor's ability to embody the character matters more than physical resemblance to the book descriptions. Reports from various outlets show a mix of cautious enthusiasm from fans and strong support from the author herself.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 2,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1798247363.0,
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "JK Rowling gushes over HBO's 'Harry Potter' reboot, shuts down casting backlash in Christmas X spree",
+          "url": "https://www.foxnews.com/media/jk-rowling-gushes-hbo-harry-potter-reboot-shuts-down-casting-backlash-christmas-x-spree",
+          "published": 1798318561.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "J.K. Rowling heaps praise on HBO\u2019s new Harry Potter show, fiercely defends its most controversial casting",
+          "url": "https://pagesix.com/2026/12/26/entertainment/j-k-rowling-praises-hbos-harry-potter-show-fiercely-defends-casting/",
+          "published": 1798265454.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "\u2018Harry Potter\u2019 returns to Hogwarts: Here\u2019s what fans are saying about the HBO show",
+          "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/harry-potter-tv-series-hbo-fan-reactions-early-reviews-rcna614626",
+          "published": 1798247363.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "J.K. Rowling Praises New Harry Potter Series With Apparent Dig at Films",
+          "url": "https://www.newsweek.com/entertainment/j-k-rowling-praises-new-harry-potter-series-with-apparent-dig-at-films-12874660",
+          "published": 1798252256.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Johnny Flynn, a Shy Actor, Plays Villains on \u2018MobLand\u2019 and \u2018Harry Potter\u2019",
+          "url": "https://www.nytimes.com/2026/12/26/style/johnny-flynn-mobland-harry-potter-actor-villain.html",
+          "published": 1798315668.0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "headline": "Serbia holds presidential election amid deadly factory blasts",
+      "summary": "Serbia held its presidential election on Sunday, an event overshadowed by deadly explosions at a munitions factory that killed 20 people. Three candidates are vying for the largely ceremonial five-year term in a race seen as crucial for the student-led movement that toppled the previous government. While US intelligence has reportedly linked the blasts to Russia, the presidential frontrunner has called such accusations premature and irresponsible before an official investigation concludes.",
+      "background": "The election follows October parliamentary results where the Students List secured 140 of 250 seats after protests began over a railway station collapse. Former President Aleksandar Vucic resigned to run for prime minister, but his party lost the vote and is not fielding a presidential candidate. The factory blast occurred on December 12 at the Prva Iskra facility in Baric, causing widespread destruction and injuring more than 1,700 people. If no candidate secures over 50 percent of the vote, a runoff will be held within 15 days between the top two contenders.",
+      "common_ground": [],
+      "key_facts": [
+        {
+          "fact": "More than 6.4 million people were eligible to vote in the Sunday election across approximately 8,300 polling stations.",
+          "sources": [
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "The Students List movement secured a landslide victory with 140 seats in the October 25 parliamentary elections.",
+          "sources": [
+            "Al Jazeera",
+            "NPR"
+          ]
+        },
+        {
+          "fact": "Moscow has denied any involvement in the factory blasts while US intelligence reportedly linked them to Russia.",
+          "sources": [
+            "Deutsche Welle",
+            "NPR"
+          ]
+        },
+        {
+          "fact": "The new government led by Dejan Soskic is not expected to take office until mid-January.",
+          "sources": [
+            "NPR"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the context of the student movement's victory over a long-standing government and described the election as part of a broader political transition away from Aleksandar Vucic's rule.",
+      "right_framing": "Right-leaning outlets focused on the frontrunner's specific criticism of blaming Russia, highlighting his statement that such speculation was irresponsible and immoral before causes were known.",
+      "differences": "Left-leaning sources provided details on the scale of the student movement's parliamentary victory and the timeline for the new government taking office, while right-leaning sources highlighted the frontrunner's direct rebuttal to US intelligence claims regarding Russian involvement.",
+      "spoken": "Serbia is heading to the polls for a presidential election that has been overshadowed by deadly explosions at a munitions factory. The blasts occurred on December 12 at the Prva Iskra facility in Baric, killing 20 people and injuring more than 1,700 others. While US intelligence reportedly linked the attack to Russia, Moscow has denied any involvement. Three candidates are running for the largely ceremonial five-year term, with Radomir Saicic widely seen as the frontrunner. Saicic, a chemistry professor from the student-led Students List movement, called it irresponsible to blame Russia before an investigation is complete. This election follows October results where the Students List toppled the government of Aleksandar Vucic after 14 years in power. If no candidate wins more than half the vote, a runoff will be held within 15 days between the top two contenders.",
+      "coverage": {
+        "left": 3,
+        "center": 0,
+        "right": 1,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798275709.0,
+      "sources": [
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Serbia votes for president in shadow of factory blasts",
+          "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-rdf",
+          "published": 1798364760.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts",
+          "published": 1798343734.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+          "published": 1798356689.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Serbia\u2019s presidential frontrunner says it\u2019s \u2018irresponsible\u2019 to blame Russia for factory blast that killed 20",
+          "url": "https://nypost.com/2026/12/26/world-news/serbias-presidential-frontrunner-says-its-irresponsible-to-blame-russia-for-factory-blast-that-killed-20/",
+          "published": 1798275709.0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "headline": "Nor'easter threatens East Coast travel as West faces heavy rain",
+      "summary": "A powerful nor'easter is expected to bring heavy rain, strong winds, and potential flooding to the Mid-Atlantic and Northeast regions starting Sunday night. This storm follows a series of severe weather events over the Christmas holiday that already caused widespread travel delays and power outages across the United States. Forecasters warn that saturated ground from recent rainfall could lead to renewed flooding concerns along the East Coast. Meanwhile, separate storm systems are bringing heavy rain and mountain snow to parts of the West.",
+      "background": "The upcoming nor'easter is forecast to rapidly intensify off the Atlantic coast, potentially affecting communities from Washington, D.C., through Boston. Meteorologists note that while coastal areas will face heavy rain and wind gusts over 40 mph, significant snowfall is likely only in northern New England and upstate New York due to the relatively warm system. This weather pattern adds to a difficult recovery period for millions of Americans who are still dealing with the aftermath of Christmas storms that disrupted flights and knocked out power to tens of thousands of customers.",
+      "common_ground": [
+        {
+          "point": "A new storm system is expected to bring heavy rain, strong winds, and potential flooding to the East Coast starting Sunday night.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "NBC News"
+          ]
+        },
+        {
+          "point": "The country is still recovering from severe weather during the Christmas holiday that caused travel disruptions and power outages.",
+          "sources": [
+            "NPR",
+            "NBC News",
+            "Newsweek"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Flood watches have been issued for parts of the Carolinas through Maine until Tuesday with some areas expected to see at least 3 inches of rain.",
+          "sources": [
+            "NPR"
+          ]
+        },
+        {
+          "fact": "More than 8,200 flights were delayed on Christmas Eve according to flight tracking data reported by NPR.",
+          "sources": [
+            "NPR"
+          ]
+        },
+        {
+          "fact": "About 62 million people from the Carolinas to Maine are under flood alerts ahead of the upcoming storm.",
+          "sources": [
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "Meteorologists forecast 1.5 to 2.5 inches of rain for downtown Los Angeles on New Year's Eve according to AccuWeather.",
+          "sources": [
+            "Newsweek"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the scale of human impact, citing specific numbers such as 62 million people under flood alerts and thousands of delayed flights to highlight the disruption to millions heading home after Christmas.",
+      "right_framing": "",
+      "differences": "No significant differences were noted in the reporting between the available outlets regarding the core weather forecast or impacts.",
+      "spoken": "Millions of Americans are bracing for another round of severe weather just days after the holidays. A powerful nor'easter is expected to bring heavy rain, strong winds, and potential flooding to the Mid-Atlantic and Northeast regions starting Sunday night. Forecasters warn that saturated ground from recent rainfall could lead to renewed flooding concerns along the East Coast. This storm follows a series of severe weather events over the Christmas holiday that already caused widespread travel delays and power outages across the United States. About 62 million people from the Carolinas to Maine are under flood alerts ahead of this system. Meanwhile, separate storm systems are bringing heavy rain and mountain snow to parts of the West, including California where record-breaking rainfall is expected.",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 0,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798303988.0,
+      "sources": [
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+          "published": 1798327851.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Potential nor'easter could cause another holiday travel headache",
+          "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
+          "published": 1798313554.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Nor\u2019easter threatens post-Christmas travel as 62 million face flood alerts",
+          "url": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486",
+          "published": 1798303988.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "New Year's Eve Weather Map: Where Rain, Snow Could Disrupt Celebrations",
+          "url": "https://www.newsweek.com/new-years-eve-weather-map-where-rain-snow-could-disrupt-celebrations-12876449",
+          "published": 1798347331.0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "headline": "Bengals defeat Colts 41-23 as Joe Burrow throws four touchdowns",
+      "summary": "The Cincinnati Bengals defeated the Indianapolis Colts 41-23 on Saturday, improving their record to 10-5 and taking control of the AFC North division. Quarterback Joe Burrow led a clinical offensive performance by throwing four touchdown passes, while running back Samaje Perine rushed for 137 yards. The Colts suffered five turnovers, including three interceptions from quarterback Anthony Richardson in the third quarter, which contributed to their 4-11 record.",
+      "background": "The victory leaves the Bengals with a commanding position in the AFC North, where they can still seal the division title with wins in their final two regular-season games against Baltimore and Cleveland. Colts head coach Shane Steichen faces increasing uncertainty regarding his job after the team dropped to 11th defeat of the season. Richardson struggled significantly, completing only 18 of 33 passes for 203 yards while committing five total turnovers.",
+      "common_ground": [
+        {
+          "point": "The Bengals defeated the Colts with a final score of 41-23.",
+          "sources": [
+            "The Guardian",
+            "Fox News",
+            "New York Post"
+          ]
+        },
+        {
+          "point": "Joe Burrow threw four touchdown passes in the game.",
+          "sources": [
+            "The Guardian",
+            "Fox News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The Bengals improved their season record to 10-5 following the victory.",
+          "sources": [
+            "The Guardian",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "Running back Samaje Perine rushed for 137 yards and scored a touchdown.",
+          "sources": [
+            "The Guardian",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "The Colts dropped to a 4-11 record after the loss.",
+          "sources": [
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "Anthony Richardson finished with one passing touchdown and four interceptions.",
+          "sources": [
+            "Newsweek",
+            "Fox News"
+          ]
+        }
+      ],
+      "left_framing": "The Guardian focused on the clinical nature of the Bengals' offensive performance and highlighted how errors by the Colts led to their defeat, noting that the game helped Cincinnati close in on the NFL playoffs.",
+      "right_framing": "Fox News emphasized that the victory guarantees the Bengals a playoff berth for the first time since 2022 and stressed the uncertainty surrounding Colts head coach Shane Steichen's future.",
+      "differences": "Right-leaning outlets highlighted the implications for the AFC North standings and the potential end of Shane Steichen's tenure, while left-leaning coverage focused more on the specific game flow and the impact of turnovers on the final result.",
+      "spoken": "The Cincinnati Bengals defeated the Indianapolis Colts with a score of 41 to 23 on Saturday night. Quarterback Joe Burrow was the standout player for Cincinnati, throwing four touchdown passes in what was described as a clinical offensive performance. The victory improved the Bengals record to 10 and 5, allowing them to take control of the AFC North division race. In contrast, the Colts suffered their eleventh loss of the season, dropping to a 4 and 11 record. Indianapolis quarterback Anthony Richardson struggled significantly, committing five turnovers including four interceptions and one fumble. The errors by the Colts led to twenty-four Cincinnati points and effectively ended any hopes for a comeback in the third quarter. While some outlets focused on the playoff implications for Cincinnati, others highlighted the growing uncertainty surrounding the future of Colts head coach Shane Steichen.",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 2,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798333074.0,
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Burrow throws four TDs in Bengals rout before Commanders rally past Vikings",
+          "url": "https://www.theguardian.com/sport/2026/dec/26/nfl-bengals-colts-commanders-vikings-week-16-roundup",
+          "published": 1798333074.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Bengals steamroll the Colts and take control of AFC North while Joe Burrow throws four touchdowns",
+          "url": "https://www.foxnews.com/outkick-sports/bengals-steamroll-colts-take-control-afc-north-joe-burrow-throws-four-touchdowns",
+          "published": 1798334710.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Is The Colts\u2019 Anthony Richardson Project Effaced After Week 16 Tire Fire?",
+          "url": "https://www.newsweek.com/sports/nfl/is-the-colts-anthony-richardson-project-effaced-after-week-16-tire-fire-12876239",
+          "published": 1798335030.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Bengals stay atop AFC North \u2014 and help Jets in process",
+          "url": "https://nypost.com/2026/12/26/sports/bengals-stay-atop-afc-north-and-help-jets-in-process/",
+          "published": 1798339698.0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "headline": "Fire at Brazilian retirement home kills at least 13 or 14 people",
+      "summary": "A fire broke out at a retirement home in Porto Belo, southern Brazil, on Christmas Day, killing at least 13 or 14 people and injuring seven others. Local authorities confirmed the blaze was under control but warned that parts of the building remained unsafe due to collapse risks. Officials have launched a forensic investigation to determine the cause of the fire while offering condolences to the victims' families.",
+      "background": "The incident occurred at the L\u00edrio do Campo facility in Porto Belo, where officials noted the presence of oxygen cylinders which may have accelerated the spread of flames. Governor Jorginho Mello declared official mourning for the state and pledged a forensic inquiry into liability. While some reports specify 14 deaths, others confirm only 13 fatalities so far, with seven survivors rescued and treated at local hospitals.",
+      "common_ground": [
+        {
+          "point": "A fire occurred at a retirement home in Porto Belo, Santa Catarina, on Christmas Day.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Fox News",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "point": "At least 13 people were confirmed dead, with some reports indicating up to 14 fatalities.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Fox News",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "point": "Seven people were rescued and taken to hospitals with injuries.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Fox News",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The fire started at 7:24 p.m. or 7:30 p.m. local time on Christmas Day.",
+          "sources": [
+            "Al Jazeera",
+            "Fox News",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "The facility is located in Porto Belo, a town of approximately 32,000 people in Santa Catarina state.",
+          "sources": [
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Officials stated that oxygen cylinders used for therapy likely accelerated the fire's spread.",
+          "sources": [
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "The building was constructed with masonry but featured wooden finishes and a PVC ceiling.",
+          "sources": [
+            "Fox News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the uncertainty regarding the exact number of deaths, noting that 13 or 14 people were killed while avoiding definitive claims about victim identities until confirmed. They focused on the ongoing forensic investigation and the risk of building collapse.",
+      "right_framing": "Right-leaning outlets highlighted specific construction details, such as wooden finishes and PVC ceilings, and explicitly mentioned how oxygen cylinders accelerated the blaze. The tone emphasized the rapid spread of the fire and included a direct quote from the governor regarding official mourning.",
+      "differences": "Left-leaning sources reported a lower confirmed death toll of 13 compared to the 14 cited by other outlets, whereas right-leaning sources provided more specific details on building materials and the role of oxygen in the fire's intensity.",
+      "spoken": "A deadly fire swept through a retirement home in southern Brazil on Christmas Day, leaving at least thirteen people dead and seven others injured. The incident took place in Porto Belo, Santa Catarina state, where local authorities responded to the blaze shortly after 7:30 p.m. local time. While firefighters managed to bring the fire under control, they warned that parts of the structure remained unsafe due to collapse risks. Officials have launched a forensic investigation to determine the cause, with some reports suggesting oxygen cylinders may have accelerated the flames. The exact number of fatalities remains slightly disputed between sources, with some confirming thirteen deaths and others reporting fourteen. Governor Jorginho Mello has declared official mourning for the state and expressed deep condolences to the families.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 1,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798262619.0,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+          "published": 1798262619.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "At least 14 people killed in retirement home fire in southern Brazil",
+          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil",
+          "published": 1798270235.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Fire at retirement home in Brazil leaves several dead",
+          "url": "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-rdf",
+          "published": 1798272000.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Fire rips through retirement home, killing 14 on Christmas Day: report",
+          "url": "https://www.foxnews.com/world/fire-rips-through-retirement-home-killing-14-christmas-day",
+          "published": 1798319852.0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "headline": "Stampede at Nigerian Christmas food distribution kills at least 20 women",
+      "summary": "At least 20 women were killed in a stampede during a Christmas food distribution event at the state government house in Bauchi, Nigeria. Police and state officials stated that a large crowd forced its way through an entrance gate, causing people to fall and be trampled. This incident marks the second deadly stampede involving Christmas charity events in the country within two days. Authorities have ordered an investigation into the cause of the crush.",
+      "background": "The event involved thousands of people, believed to be mainly from Christian communities in the predominantly Muslim state, gathering for annual food and gift distributions. While some reports cite 20 deaths specifically among women, others note a total of 21 fatalities including children. President Bola Tinubu's economic reforms, which included removing fuel subsidies and devaluing the currency, have been linked to rising poverty affecting over 139 million Nigerians. Opposition figures and religious leaders have condemned the tragedy as a national disgrace and called for an end to preventable deaths caused by hunger.",
+      "common_ground": [
+        {
+          "point": "At least 20 people were killed in a stampede during a Christmas food distribution in Bauchi State, Nigeria.",
+          "sources": [
+            "Deutsche Welle",
+            "CBS News",
+            "Washington Times"
+          ]
+        },
+        {
+          "point": "This incident occurred on Saturday and is the second deadly stampede involving Christmas charity events in two days.",
+          "sources": [
+            "Deutsche Welle",
+            "CBS News",
+            "Washington Times"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "At least 20 women were killed in the Bauchi stampede.",
+          "sources": [
+            "Deutsche Welle",
+            "CBS News",
+            "Washington Times"
+          ]
+        },
+        {
+          "fact": "The incident happened at the state government house where locals gathered to receive food.",
+          "sources": [
+            "Deutsche Welle",
+            "CBS News",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "A World Bank report stated that 139 million Nigerians are now poor or vulnerable to poverty.",
+          "sources": [
+            "Deutsche Welle",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "Bauchi State Police Commissioner Sani-Omolori Aliyu ordered an investigation to confirm the number of casualties.",
+          "sources": [
+            "BBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the link between President Tinubu's economic reforms, such as removing fuel subsidies and currency devaluation, and the rising poverty that fueled the desperation leading to the stampede.",
+      "right_framing": "",
+      "differences": "Center and right-leaning outlets focused primarily on the death toll and the mechanics of the crowd surge without explicitly linking the event to broader economic policy debates, whereas left-leaning sources highlighted the context of inflation and poverty driven by government reforms.",
+      "spoken": "At least twenty women have been killed in a stampede during a Christmas food distribution in Nigeria's northeastern Bauchi State. Police and state officials say a large crowd forced its way through an entrance gate at the government house, causing people to fall and be trampled. This tragedy marks the second deadly stampede involving Christmas charity events in the country within just two days. While some reports cite twenty deaths specifically among women, others note a total of twenty-one fatalities including children. The incident comes as President Bola Tinubu's economic reforms have contributed to high inflation and rising poverty affecting hundreds of millions of Nigerians. Religious leaders and opposition politicians have condemned the event as a national disgrace and called for an end to preventable deaths caused by hunger. Authorities have ordered an investigation to establish what happened and confirm the final number of casualties.",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 1,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798300289.0,
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "20 women killed in Nigeria stampede during Christmas food distribution",
+          "url": "https://www.cbsnews.com/news/women-killed-second-nigeria-stampede-christmas-food-distribution/",
+          "published": 1798302044.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Nigeria: At least 20 women killed in second Christmas stampede",
+          "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
+          "published": 1798311600.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
+          "url": "https://www.washingtontimes.com/news/2026/dec/26/20-women-killed-second-nigeria-stampede-christmas-food-distribution/",
+          "published": 1798300289.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+          "published": 1798317916.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "headline": "Speculation grows over Marco Rubio's potential 2028 presidential run",
+      "summary": "Marco Rubio faces increasing scrutiny as speculation mounts regarding his potential candidacy for the 2028 Republican presidential nomination. While some Cuban exiles in Miami express hope that he can end communist rule in Cuba, others criticize his administration's immigration policies. Democratic strategist James Carville noted Rubio possesses more political skill than previously anticipated, describing his approach as flexible like Jell-O. Meanwhile, a recent poll indicates that Vice President J.D. Vance currently holds an edge over Rubio among likely Republican voters.",
+      "background": "The debate centers on Rubio's dual identity as a son of Cuban immigrants and a foreign policy hawk who advocates for regime change in Havana. This tension creates a difficult political question for him, as he must balance the expectations of Miami's exile community with broader American voter concerns. Recent polling data from Reuters/Ipsos shows 38 percent of registered Republican voters view Rubio as a potential great president, compared to 35 percent for Vance. As neither candidate has officially announced a bid, the race remains fluid with other prominent names also entering the spotlight.",
+      "common_ground": [
+        {
+          "point": "Marco Rubio is being considered as a possible candidate for the 2028 Republican presidential nomination.",
+          "sources": [
+            "The Guardian",
+            "The Hill",
+            "Washington Times",
+            "New York Times"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "A protest in Versailles, Miami, directed grievances against Washington's immigration restrictions rather than Havana's government.",
+          "sources": [
+            "The Guardian"
+          ]
+        },
+        {
+          "fact": "Democratic strategist James Carville described Rubio as having 'more skill' than predicted and compared his political style to Jell-O.",
+          "sources": [
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "A Reuters/Ipsos poll showed 38 percent of registered Republican voters view Rubio as a potential great president versus 35 percent for Vance.",
+          "sources": [
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "The Washington Times reported that Vice President J.D. Vance was favored over Rubio in a new poll among likely voters.",
+          "sources": [
+            "Washington Times"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the tension between Rubio's desire to overthrow the Cuban government and his administration's restrictive immigration policies toward Cuban nationals. The New York Times framed his historical views as a blueprint for new imperialism, while The Guardian highlighted the frustration of exiles who feel caught between opposing US actions.",
+      "right_framing": "Right-leaning outlets focused on polling data showing Vance currently leads Rubio in voter support among likely Republican voters.",
+      "differences": "Left-leaning sources detailed specific policy conflicts and ideological critiques regarding Cuba and imperialism, whereas right-leaning sources concentrated primarily on the comparative polling numbers between Vance and Rubio.",
+      "spoken": "Speculation is growing about whether Marco Rubio will run for president in 2028 as he faces a difficult political balancing act. In Miami, Cuban exiles are protesting Washington's immigration restrictions while still hoping Rubio can help end communist rule in Cuba. Democratic strategist James Carville recently praised Rubio's political skill on a podcast, though he also noted that some Republican rivals view him as too flexible. Meanwhile, new polling data suggests Vice President J.D. Vance currently holds an advantage over Rubio among likely Republican voters. While neither candidate has officially announced a bid, the race is heating up with other names entering the conversation. Left-leaning media outlets have focused heavily on the contradictions in Rubio's stance toward Cuba and his views on imperialism. In contrast, right-leaning coverage has largely centered on the current polling numbers favoring Vance.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 1,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798282821.0,
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Carville says Rubio has \u2018more skill\u2019 than he thought",
+          "url": "https://thehill.com/homenews/campaign/6302754-carville-praises-rubio-skill/",
+          "published": 1798315217.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Vance favored over Rubio for 2028 GOP presidential nomination: Poll",
+          "url": "https://www.washingtontimes.com/news/2026/dec/26/vance-favored-rubio-2028-gop-presidential-nomination-poll/",
+          "published": 1798311142.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Miami\u2019s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+          "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
+          "published": 1798282821.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
+          "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+          "published": 1798316286.0
+        }
+      ]
+    }
+  ]
+}
