@@ -1,0 +1,1863 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T05:45:46",
+  "model": "qwen3.5",
+  "embed_model": "tfidf",
+  "articles_considered": 523,
+  "outlets": 27,
+  "stories": [
+    {
+      "id": 1,
+      "headline": "US launches precision strike on Cuba targeting drone program",
+      "summary": "President Trump announced that the United States launched a precision airstrike against Cuba early Monday to eliminate its offensive drone and missile program. The operation targeted a military facility and naval shipyard in the Port of Havana, which officials described as sites where attack drones were being assembled and tested. Defense Secretary Pete Hegseth stated the strikes were delivered by F-35 fighter jets from outside Cuban airspace and that all identified targets were hit. Trump warned that any future offensive moves by Cuba would result in a much more powerful and severe attack.",
+      "background": "The strike marks the first time the United States has attacked Cuba since the failed Bay of Pigs invasion in 1961, representing a significant escalation in hostilities between the two nations. While Trump claimed all offensive weapons were destroyed, Cuban state media condemned the action as a violation of international law and a breach of sovereignty. The operation was limited in scope with no further strikes planned, though officials noted that the U.S. remains on high alert.",
+      "common_ground": [
+        {
+          "point": "The United States launched an airstrike against Cuba early Monday targeting military facilities in Havana.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "Breitbart",
+            "Deutsche Welle",
+            "Newsweek",
+            "New York Post",
+            "The Guardian",
+            "CBS News"
+          ]
+        },
+        {
+          "point": "President Trump stated the strike was successful and aimed to eliminate Cuba's offensive drone and missile program.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "Breitbart",
+            "Deutsche Welle",
+            "Newsweek",
+            "New York Post",
+            "The Guardian",
+            "CBS News"
+          ]
+        },
+        {
+          "point": "Defense Secretary Pete Hegseth confirmed the operation was led by U.S. Southern Command using F-35 fighter jets.",
+          "sources": [
+            "BBC News",
+            "Breitbart",
+            "Newsweek",
+            "New York Post",
+            "The Guardian",
+            "CBS News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The strike began at 2 a.m. Eastern Time on Monday.",
+          "sources": [
+            "NPR",
+            "New York Post",
+            "Deutsche Welle",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "U.S. officials stated the operation targeted four warehouse units in the Port of Havana.",
+          "sources": [
+            "Breitbart",
+            "New York Post",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "Defense Secretary Pete Hegseth reported that 32 precision-guided bombs were dropped on Cuban targets.",
+          "sources": [
+            "BBC News",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "This is the first direct U.S. attack on Cuba since the failed Bay of Pigs invasion in 1961.",
+          "sources": [
+            "NPR",
+            "Breitbart",
+            "Newsweek",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the historical significance of the attack as a major escalation since 1961 and highlighted Cuba's condemnation of the strike as a violation of international law.",
+      "right_framing": "Right-leaning outlets focused on Trump's assertion that the operation was completely successful in destroying dangerous weapons and framed the action as necessary to eliminate a national security threat.",
+      "differences": "Left-leaning sources noted Iran's condemnation of the strikes as military aggression, while right-leaning sources stressed the administration's claim that every bomb hit its target without Cuban resistance.",
+      "spoken": "President Donald Trump announced on Monday that the United States had launched a precision airstrike against Cuba to eliminate what he called an offensive drone and missile program. The operation began early in the morning at 2 a.m. Eastern Time and targeted a military facility and naval shipyard located in the Port of Havana. According to Defense Secretary Pete Hegseth, U.S. F-35 fighter jets delivered the strikes from outside Cuban airspace, hitting four warehouse units that housed underwater and aerial drones. Trump stated that the mission was completely successful and claimed all offensive weapons were destroyed, though he warned that any future attacks by Cuba would be met with a much more severe response. This event marks the first direct military confrontation between the United States and Cuba since the failed Bay of Pigs invasion in 1961. While Trump administration officials described the operation as limited in scope with no further strikes planned, Cuban state media condemned the action as a violation of international law. Reports also noted that Iran's Foreign Ministry described the U.S. moves as military aggression against Cuba.",
+      "coverage": {
+        "left": 6,
+        "center": 5,
+        "right": 5,
+        "total": 16,
+        "blindspot": null
+      },
+      "first_seen": 1798429416.0,
+      "sources": [
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Trump says U.S. launched 'precision strike' against Cuba",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+          "published": 1798446042.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Trump Announces Precision U.S. Missile Strike on Cuba",
+          "url": "https://www.breitbart.com/politics/2026/12/28/trump-announces-precision-u-s-missile-strike-on-cuba/",
+          "published": 1798446563.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "US launches military strike against Cuba to eliminate \u2018significant\u2019 drone and missile program, Trump says",
+          "url": "https://nypost.com/2026/12/28/world-news/us-forces-launch-military-strike-against-cuba/",
+          "published": 1798442916.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Trump announces \u2018precision strike\u2019 against Cuban military targets",
+          "url": "https://www.washingtonexaminer.com/news/world/4845203/trump-announces-precision-strike-against-cuban-military-targets/",
+          "published": 1798444960.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Trump says US military launched strike on Cuba",
+          "url": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf",
+          "published": 1798443360.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Trump says US launched \u2018precision strike\u2019 against Cuba and claims \u2018all offensive weapons\u2019 destroyed \u2013 live updates",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
+          "published": 1798453475.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Trump Orders Strike On Cuba\u2019s Military Arsenal Over Threats To U.S.",
+          "url": "https://www.dailywire.com/news/trump-orders-strike-on-cubas-military-arsenal-over-threats-to-u-s",
+          "published": 1798429416.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "published": 1798453706.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Trump Announces US Strike on Cuba, Third Nation Attacked This Year",
+          "url": "https://www.newsweek.com/trump-announces-us-strike-on-cuba-12879084",
+          "published": 1798442879.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "US launches 'precision strike against Cuba,' Trump says",
+          "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+          "published": 1798453512.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "US launches military operation in Cuba after months of Trump pressure on communist regime",
+          "url": "https://www.foxnews.com/world/us-launches-military-operation-cuba-after-months-trump-pressure-communist-regime",
+          "published": 1798442258.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "US launches strike against Cuba, Trump says",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+          "published": 1798442066.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "U.S. launches strikes against Cuba, Trump announces",
+          "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+          "published": 1798442220.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump says US destroyed Cuban military facility, shipyard in strike",
+          "url": "https://thehill.com/policy/defense/6303450-us-military-strikes-cuba-facility/",
+          "published": 1798452038.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "Trump orders \"precision strikes\" on attack drone sites in Cuba",
+          "url": "https://www.axios.com/2026/12/28/trump-cuba-attack-strikes-drones",
+          "published": 1798448600.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "U.S. launches military strike on Cuba",
+          "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
+          "published": 1798442665.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "headline": "Trump reverses course on chip export bill but lets it become law",
+      "summary": "President Donald Trump announced a reversal on Sunday stating he would not sign the Export Controls Modernization Act of 2026, claiming the legislation is unnecessary and harmful to U.S. relations with China. Despite his refusal to sign the document, he explicitly stated he would allow it to become law automatically without his signature. This decision follows a unanimous passage by both chambers of Congress earlier in the month.",
+      "background": "The legislation was transmitted to the president on December 21 after passing both houses unanimously, requiring a signature or veto by January 1 to avoid automatic enactment. Trump's announcement marked a significant shift from comments made just three days prior when he told NBC News he intended to sign the bill despite expressing misgivings about its economic impact. The measure aims to restrict advanced chip exports to China and includes provisions for location tracking, while also addressing Nvidia compliance following revelations regarding its CEO.",
+      "common_ground": [],
+      "key_facts": [
+        {
+          "fact": "Trump stated he would not sign the Export Controls Modernization Act of 2026 on Sunday.",
+          "sources": [
+            "NBC News",
+            "CBS News",
+            "The Guardian",
+            "BBC News",
+            "Deutsche Welle",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "The bill passed unanimously in both the House and Senate before reaching the president's desk.",
+          "sources": [
+            "CBS News",
+            "The Guardian",
+            "BBC News",
+            "Deutsche Welle",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "Trump argued the legislation would cause serious damage to the U.S. relationship with China.",
+          "sources": [
+            "NBC News",
+            "CBS News",
+            "The Guardian",
+            "BBC News",
+            "Deutsche Welle",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "The legislation includes measures to restrict advanced chip exports and requires location verification technology on exported chips.",
+          "sources": [
+            "CBS News",
+            "The Guardian",
+            "BBC News",
+            "Deutsche Welle",
+            "The Hill"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the bill's unanimous passage and its role in protecting national security, while also noting Trump's previous commitment to signing it before reversing his stance.",
+      "right_framing": "Right-leaning outlets focused on Trump's claim that the bill is unnecessary and harmful to U.S. farmers, highlighting his argument that existing laws already address chip smuggling.",
+      "differences": "Left-leaning sources reported the context of Nvidia's compliance issues and China's reaction to the bill, whereas right-leaning sources stressed Trump's specific complaints about agricultural trade and the alleged redundancy of the new measures.",
+      "spoken": "President Donald Trump announced on Sunday that he would not sign a new export control bill aimed at restricting advanced chips to China. In a reversal from comments made just three days earlier, Trump stated on social media that the legislation is unnecessary and could damage U.S. relations with Beijing. Despite his refusal to sign the document, he explicitly said he would allow it to become law automatically without his signature. The Export Controls Modernization Act of 2026 had passed unanimously in both the House and Senate earlier this month. Trump argued that existing laws already provide the necessary powers to prevent chip smuggling and claimed the bill hurts American farmers more than any other legislation. While left-leaning outlets highlighted the bill's unanimous passage and national security goals, right-leaning sources focused on Trump's claims about agricultural trade and the redundancy of the new measures.",
+      "coverage": {
+        "left": 4,
+        "center": 4,
+        "right": 3,
+        "total": 11,
+        "blindspot": null
+      },
+      "first_seen": 1798408157.0,
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "In reversal, Trump says he won\u2019t sign export control bill but will allow it to become law",
+          "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+          "published": 1798409014.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+          "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+          "published": 1798418386.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Trump says he won't sign chip export bill, but will allow it to move forward",
+          "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/",
+          "published": 1798411381.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "US: Trump rejects export controls bill on AI chips, but allows passage",
+          "url": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf",
+          "published": 1798433520.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "published": 1798446563.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump says he will not sign chip export bill because it\u2019s \u2018not necessary\u2019",
+          "url": "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/",
+          "published": 1798412146.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Trump Flips On \u2018Hostile And Insulting Legislation\u2019 Congress Unanimously Passed To Combat Chip Smuggling By China",
+          "url": "https://dailycaller.com/2026/12/27/donald-trump-flips-signing-congress-export-controls-modernization-act-2026-china-smuggling-chips",
+          "published": 1798414617.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Trump frames chips export restrictions bill as \u2018misguided legislation\u2019 but says he will allow it to become law",
+          "url": "https://www.washingtonexaminer.com/policy/technology/4845164/trump-chips-export-restrictions-bill-allow-to-become-law/",
+          "published": 1798419093.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "Trump says he'll let chip export bill \"move forward\" but won't sign it",
+          "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+          "published": 1798408157.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Trump says he won't sign chips export control bill but it can become law without him",
+          "url": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/",
+          "published": 1798408605.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Trump Says He Will Not Sign A.I. Chip Bill",
+          "url": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
+          "published": 1798418986.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "headline": "Israel strikes and kills Hezbollah chief of staff south of Beirut",
+      "summary": "Israeli forces conducted an airstrike south of Beirut that killed Bilal Abu Issa, the chief of staff for Hezbollah. The Israel Defense Forces stated the operation targeted a hideout to remove an immediate threat posed by the Iran-backed group. Hezbollah confirmed the death of its senior commander and announced plans for a funeral procession in the Lebanese capital.",
+      "background": "Abu Issa assumed his position approximately one year ago, becoming the third top military leader of Hezbollah to be killed by Israel since October 2023. The strike occurred under the leadership of Israeli Prime Minister Gadi Eisenkot, marking the first attack on a senior Hezbollah figure since he took office in December. An Israeli military official noted that Abu Issa was considered the engine behind repeated attempts by the group to rebuild its military capabilities.",
+      "common_ground": [
+        {
+          "point": "Israeli forces conducted an airstrike south of Beirut targeting Bilal Abu Issa, Hezbollah's chief of staff.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "Al Jazeera",
+            "CBS News",
+            "Fox News",
+            "Axios",
+            "New York Post"
+          ]
+        },
+        {
+          "point": "Hezbollah confirmed the death of Abu Issa and announced a funeral procession.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "Al Jazeera",
+            "CBS News",
+            "Fox News",
+            "Axios",
+            "New York Post"
+          ]
+        },
+        {
+          "point": "The strike marks the first attack on a senior Hezbollah figure since Israeli Prime Minister Gadi Eisenkot took office.",
+          "sources": [
+            "BBC News",
+            "Breitbart",
+            "Al Jazeera",
+            "CBS News",
+            "Fox News",
+            "Axios"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The target was identified as Bilal Abu Issa, also known as Mohammad Ali Sharaf or Hajj Abu Issa.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "Al Jazeera",
+            "CBS News",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "The strike hit an apartment in the Doha al-Hoss residential area south of Beirut.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "Al Jazeera",
+            "CBS News",
+            "Fox News",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "Abu Issa had held the position for about one year before being targeted.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "Al Jazeera",
+            "CBS News",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "Israeli officials stated Abu Issa was responsible for directing combat operations and restoring Hezbollah's military capabilities.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "Al Jazeera",
+            "CBS News",
+            "Fox News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the description of the strike as a 'treacherous attack' by Hezbollah and highlighted the proximity of the site to Beirut's capital. They also noted the context of domestic protests in Lebanon against the government.",
+      "right_framing": "Right-leaning outlets focused on the characterization of Hezbollah as an Iranian-backed terrorist organization and stressed that the operation was necessary to remove an immediate threat to regional security.",
+      "differences": "Left-leaning sources included details about Hezbollah's confirmation of the death occurring hours after the strike, while right-leaning sources highlighted joint statements from Israeli leadership commending the successful targeting.",
+      "spoken": "Israeli forces carried out a major airstrike south of Beirut on Saturday that killed Bilal Abu Issa, the chief of staff for Hezbollah. The Israel Defense Forces stated they targeted a hideout in the Mount Lebanon area to remove an immediate threat posed by the Iran-backed group. Hezbollah confirmed the death of its senior commander early Sunday and announced plans for a funeral procession in the Lebanese capital. The strike hit an apartment building in the Doha al-Hoss residential area, just south of Beirut. Abu Issa had assumed his position approximately one year ago, making him the third top military leader of Hezbollah to be killed by Israel since October 2023. An Israeli military official noted that Abu Issa was considered the engine behind repeated attempts by the group to rebuild its military capabilities. This operation marks the first attack on a senior Hezbollah figure since Israeli Prime Minister Gadi Eisenkot took office in December. While some outlets described the event as a treacherous attack, others emphasized the necessity of removing an immediate threat to regional security.",
+      "coverage": {
+        "left": 2,
+        "center": 3,
+        "right": 4,
+        "total": 9,
+        "blindspot": null
+      },
+      "first_seen": 1798333074.0,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Hezbollah's top military commander killed in Israeli air strike",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "published": 1798354097.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Israel kills Hezbollah chief of staff in strike south of Beirut",
+          "url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf",
+          "published": 1798352220.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Israel Strikes Hezbollah Military Chief Near Beirut \u2014 Third Successive Commander Believed Killed",
+          "url": "https://www.breitbart.com/politics/2026/12/26/srael-strikes-hezbollah-military-chief-near-beirut-third-successive-commander-believed-killed/",
+          "published": 1798333074.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+          "url": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
+          "published": 1798339353.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Israeli strike kills Hezbollah\u2019s chief of staff near Beirut",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+          "published": 1798341119.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Israel says it targeted Hezbollah's chief of staff in strike",
+          "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
+          "published": 1798347012.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "IDF confirms killing of Hezbollah military chief Bilal Abu Issa",
+          "url": "https://nypost.com/2026/12/27/world-news/idf-confirms-killing-of-hezbollah-military-chief-bilal-abu-issa/",
+          "published": 1798359187.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "Hezbollah confirms its top military commander was assassinated by Israel",
+          "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander",
+          "published": 1798345372.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Israeli airstrike kills top Hezbollah military commander as Eisenkot government takes over",
+          "url": "https://www.washingtontimes.com/news/2026/dec/27/israeli-airstrike-kills-top-hezbollah-military-commander-eisenkot/",
+          "published": 1798390886.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "headline": "Singapore charges Megaspeed with illegal transfer of Nvidia AI chips",
+      "summary": "Singapore authorities charged Megaspeed International on Monday with conspiring to illegally transfer 576 servers containing Nvidia artificial intelligence chips valued at approximately $162 million. The company faces two counts under local anti-corruption legislation for allegedly moving these high-value assets through a chain involving Aperia International and Superphi. This legal action marks the first criminal charges brought against Megaspeed in Singapore, adding to ongoing scrutiny from U.S. officials regarding export control violations.",
+      "background": "The case involves allegations that Megaspeed conspired with Aperia International to transfer servers intended for Superphi, a firm previously charged in November for illegal acquisition. While U.S. prosecutors have accused Chinese businessperson Shuwei Shao of financing purchases for Megaspeed and its customers, the Singapore charges focus on domestic laws regarding criminal proceeds rather than U.S. export controls. The hearing was adjourned to February 22, with Megaspeed's owner Tan Yong Pong absent from the proceedings.",
+      "common_ground": [
+        {
+          "point": "Megaspeed International was charged in Singapore on Monday with two counts related to the transfer of Nvidia servers.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "NBC News",
+            "Newsweek",
+            "Al Jazeera",
+            "BBC News"
+          ]
+        },
+        {
+          "point": "The alleged transfer involved 576 servers containing Nvidia chips valued at approximately $162 million.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "NBC News",
+            "Newsweek",
+            "Al Jazeera",
+            "BBC News"
+          ]
+        },
+        {
+          "point": "Megaspeed is accused of conspiring with Aperia International to transfer the servers to a firm called Superphi.",
+          "sources": [
+            "NBC News",
+            "Newsweek",
+            "Al Jazeera",
+            "BBC News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Singapore police charged Megaspeed International with two offenses under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "The servers were allegedly transferred to Superphi Pte Ltd, a firm that had been charged in November for illegal acquisition.",
+          "sources": [
+            "Newsweek",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Megaspeed's lawyers requested an eight-week adjournment, and the judge agreed to postpone the case until February 22, 2027.",
+          "sources": [
+            "Newsweek"
+          ]
+        },
+        {
+          "fact": "U.S. prosecutors have separately accused Chinese businessperson Shuwei Shao of conspiring to divert Nvidia-powered servers to China.",
+          "sources": [
+            "NPR",
+            "CBS News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the broader context of U.S. export control violations and the involvement of Chinese intelligence assets, noting that Megaspeed was previously an official Nvidia customer before being placed on a no-sell list.",
+      "right_framing": "",
+      "differences": "Right-leaning or centrist outlets focused more on the specific legal mechanics of the Singapore charges under anti-corruption laws, while left-leaning outlets highlighted the connection to U.S. export restrictions and the geopolitical implications regarding China.",
+      "spoken": "Singapore authorities have charged Megaspeed International with conspiring to illegally transfer a large batch of Nvidia artificial intelligence chips. On Monday, prosecutors brought two counts against the cloud-computing firm under local anti-corruption legislation for allegedly moving 576 servers valued at roughly $162 million. The charges allege that Megaspeed worked with Aperia International to send these servers to another company called Superphi. This marks the first time Singapore has criminally charged Megaspeed in connection with the ongoing Nvidia scandal. While U.S. officials are investigating whether the chips were diverted to China in violation of export controls, the Singapore case focuses on domestic laws regarding criminal proceeds. The hearing was adjourned until February 22, with the company's owner not present in court. Different news outlets have framed the story differently, with some focusing on the legal details while others highlight the wider geopolitical tensions.",
+      "coverage": {
+        "left": 4,
+        "center": 3,
+        "right": 0,
+        "total": 7,
+        "blindspot": "right"
+      },
+      "first_seen": 1798428990.0,
+      "sources": [
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+          "published": 1798439516.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
+          "url": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693",
+          "published": 1798431981.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips",
+          "published": 1798428990.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Megaspeed charged with alleged illegal transfers of Nvidia AI chips",
+          "url": "https://www.cbsnews.com/news/singapore-megapseed-nvidia-charged-ai-chips/",
+          "published": 1798440466.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Megaspeed Faces Criminal Charges in Nvidia Chip Scandal",
+          "url": "https://www.newsweek.com/megaspeed-faces-criminal-charges-in-nvidia-chip-scandal-12878794",
+          "published": 1798431493.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "published": 1798429078.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+          "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+          "published": 1798452718.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "headline": "Six injured after shooting at Sikh temple in California",
+      "summary": "Authorities reported that six people were hospitalized following a shooting at a Sikh temple in Lathrop, California, on Sunday evening. The incident occurred shortly after 5:00 p.m. and was described by officials as a targeted attack with no immediate threat to the public. One suspect has been detained, though investigators are still determining their role and whether additional suspects remain at large.",
+      "background": "The shooting took place at Gurdwara Sri Guru Hargobind Sahib ji on Manthey Road in French Camp, an unincorporated community near Lathrop. Sheriff Heather Brent of the San Joaquin County Sheriff's Office confirmed that hundreds of people were inside the temple when gunfire erupted. Governor Gavin Newsom and Governor-elect Xavier Becerra both issued statements offering condolences to the victims and the Sikh community.",
+      "common_ground": [
+        {
+          "point": "Six people were hospitalized after a shooting at a Sikh temple in San Joaquin County, California.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "Fox News",
+            "The Guardian",
+            "Newsweek",
+            "NBC News",
+            "New York Times"
+          ]
+        },
+        {
+          "point": "One suspect was detained or arrested following the incident.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "Fox News",
+            "The Guardian",
+            "Newsweek",
+            "NBC News",
+            "New York Times"
+          ]
+        },
+        {
+          "point": "Officials described the event as a targeted incident with no current threat to the public.",
+          "sources": [
+            "ABC News",
+            "Fox News",
+            "NBC News",
+            "New York Times"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Six people were transported to the hospital after the shooting.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "Fox News",
+            "The Guardian",
+            "Newsweek",
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "The shooting was reported just after 5:00 p.m. on Sunday.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "Fox News",
+            "The Guardian",
+            "Newsweek",
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "One suspect was arrested, but investigators are still determining their involvement in the attack.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "Fox News",
+            "The Guardian",
+            "Newsweek",
+            "NBC News",
+            "New York Times"
+          ]
+        },
+        {
+          "fact": "Governor Gavin Newsom and Governor-elect Xavier Becerra both issued statements of condolence.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "Fox News",
+            "Newsweek",
+            "NBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the targeted nature of the attack against a specific religious community and highlighted the lack of immediate public threat while noting the high number of mass shootings in the US this year.",
+      "right_framing": "Right-leaning outlets focused on the initial confusion regarding the victim count, noting that officials had to correct an earlier report of seven victims down to six.",
+      "differences": "Left-leaning sources included context about the broader issue of gun violence and federal legislation, while right-leaning sources highlighted the evolving nature of the official reports regarding the number of injured individuals.",
+      "spoken": "Six people were hospitalized after a shooting broke out at a Sikh temple in northern California on Sunday evening. The attack occurred shortly after 5 p.m. at Gurdwara Sri Guru Hargobind Sahib ji in French Camp, where hundreds of people were gathered. Authorities have detained one suspect, but they are still working to determine if that person is connected to the violence or if other suspects remain at large. Officials described the incident as a targeted attack with no current threat to the public. Governor Gavin Newsom and Governor-elect Xavier Becerra both released statements expressing their condolences to the victims and the Sikh community. While most outlets agreed on the core facts, some differences emerged in how they presented the developing details of the investigation.",
+      "coverage": {
+        "left": 4,
+        "center": 2,
+        "right": 1,
+        "total": 7,
+        "blindspot": "right"
+      },
+      "first_seen": 1798428208.0,
+      "sources": [
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "6 hospitalized after shooting at Sikh temple in California: Sheriff",
+          "url": "https://abcnews.com/US/6-hospitalized-after-shooting-sikh-temple-california-sheriff/story?id=139203332",
+          "published": 1798449510.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Six injured in shooting at California Sikh temple, suspect arrested",
+          "url": "https://www.foxnews.com/us/3-injured-shooting-california-skih-temple",
+          "published": 1798428208.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "6 people injured in shooting at San Joaquin County Sikh temple, officials say",
+          "url": "https://www.cbsnews.com/news/san-joaquin-county-sikh-temple-shooting/",
+          "published": 1798439794.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Sikh temple shooting in northern California injures at least six",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+          "published": 1798446289.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "6 Hospitalized After Shooting at California Sikh Temple, One Detained",
+          "url": "https://www.newsweek.com/6-hospitalized-after-shooting-at-california-sikh-temple-one-arrested-12878965",
+          "published": 1798430434.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "6 shot in targeted attack at California Sikh temple, authorities say",
+          "url": "https://www.nbcnews.com/news/us-news/6-hospitalized-shooting-california-sikh-temple-rcna616700",
+          "published": 1798431395.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "6 Injured in Suspected Targeted Attack at California Sikh Temple",
+          "url": "https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html",
+          "published": 1798437721.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "headline": "Violent clashes erupt during anti-government protests in Tel Aviv",
+      "summary": "Thousands of protesters gathered in Tel Aviv to oppose the new government led by Prime Minister Gadi Eisenkot, resulting in violent confrontations with police. Authorities deployed water cannons and stun grenades after demonstrators broke through security barriers and blocked a major highway. At least 100 people were arrested, and dozens of officers and civilians were injured during the unrest.",
+      "background": "The demonstrations are part of a series of weekly protests organized by supporters of former Prime Minister Benjamin Netanyahu, who was ousted in recent elections. Eisenkot's new coalition includes Arab-led parties, a composition Netanyahu has criticized as illegitimate and linked to terrorism. In response to the violence, Eisenkot announced a special National Security Council meeting to address incitement and vowed a firm hand against those resorting to riots.",
+      "common_ground": [],
+      "key_facts": [
+        {
+          "fact": "Prime Minister Gadi Eisenkot convened a special National Security Council meeting to discuss violence and incitement.",
+          "sources": [
+            "NPR",
+            "Deutsche Welle",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "Former Prime Minister Benjamin Netanyahu accused the new government of being controlled by Arab parties and seeking to install a Soviet-style regime.",
+          "sources": [
+            "Deutsche Welle",
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "Israeli police reported that 31 officers were injured during the clashes on Saturday night.",
+          "sources": [
+            "NPR",
+            "Deutsche Welle",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "The protests occurred on the Ayalon Highway in Tel Aviv, which was blocked for approximately seven hours.",
+          "sources": [
+            "BBC News",
+            "CBS News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that the new government includes Arab-led parties and highlighted Eisenkot's warnings against dangerous incitement and threats against elected officials. They also noted the broader context of recent military escalations in Lebanon and Gaza alongside the domestic unrest.",
+      "right_framing": "Right-leaning outlets focused on Netanyahu's characterization of the new coalition as illegitimate and controlled by enemies, framing the protests as a defense of national interests against a perceived Soviet-style regime.",
+      "differences": "Left-leaning sources reported details about threats made against Arab citizens and specific warnings from Eisenkot regarding incitement, while right-leaning sources stressed Netanyahu's rhetoric accusing ministers of betraying the country and installing an authoritarian system.",
+      "spoken": "Thousands of people gathered in Tel Aviv on Saturday night to protest the new government led by Prime Minister Gadi Eisenkot. The demonstration quickly turned violent as demonstrators broke through police lines and blocked a major highway known as the Ayalon Highway. Police responded with water cannons and stun grenades after clashes erupted between officers and protesters who threw stones and set fires. At least 100 people were arrested, and dozens of officers and civilians were treated for injuries at local hospitals. Former Prime Minister Benjamin Netanyahu had called for these protests, accusing the new coalition of being controlled by Arab parties and seeking to install a Soviet-style regime. In response to the violence, Eisenkot announced a special National Security Council meeting to address the incitement and vowed to take firm action against those resorting to riots. While some outlets focused on the immediate clashes in Tel Aviv, others highlighted that this domestic turmoil coincides with recent military escalations in Lebanon and Gaza.",
+      "coverage": {
+        "left": 4,
+        "center": 2,
+        "right": 1,
+        "total": 7,
+        "blindspot": "right"
+      },
+      "first_seen": 1798335424.0,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
+          "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
+          "published": 1798358337.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Israel\u2019s Eisenkot pledges \u2018firm hand\u2019 after third weekend of anti-government protests",
+          "url": "https://www.washingtonexaminer.com/news/world/4845129/eisenkot-pledges-firm-hand-third-weekend-protests/",
+          "published": 1798409249.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
+          "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
+          "published": 1798366813.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+          "published": 1798345520.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+          "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf",
+          "published": 1798361040.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Clashes erupt at anti-government protests in Israel",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel",
+          "published": 1798335424.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Israel\u2019s new leader carries out first major escalation abroad amid turmoil at home",
+          "url": "https://www.nbcnews.com/world/israel/israel-kills-hezbollah-commander-lebanon-eisenkot-protests-netanyahu-rcna616570",
+          "published": 1798382788.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "headline": "Trump announces plan to ban US cash transfers to Somalia",
+      "summary": "President Donald Trump announced plans to issue an executive order banning money transfers from the United States to Somalia. He stated that these remittances routinely reach criminals, terrorists, and radical jihadists. The Somali embassy in Washington warned that such a move could severely impact millions of households dependent on this income.",
+      "background": "Overseas remittances account for approximately 25% of Somalia's gross domestic product and serve as a key source of household income for food, education, and small business investment. Trump cited allegations that former President Joe Biden and Democrats imported Somali immigrants who allegedly stole welfare dollars to send abroad. While the White House has not yet confirmed an exact implementation date, Treasury Secretary Scott Bessent noted that investigations into whether fraud proceeds reached terrorist groups are ongoing.",
+      "common_ground": [
+        {
+          "point": "Trump announced a plan to ban money transfers from the US to Somalia via an upcoming executive order.",
+          "sources": [
+            "Breitbart",
+            "The Hill",
+            "Fox News",
+            "Axios",
+            "The Daily Wire",
+            "Newsmax",
+            "BBC News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Trump directed his administration to institute a ban on remittances from the US to Somalia.",
+          "sources": [
+            "Breitbart",
+            "The Hill",
+            "Fox News",
+            "Axios",
+            "The Daily Wire",
+            "Newsmax",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Overseas remittances account for about 25% of Somalia's gross domestic product.",
+          "sources": [
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Trump claimed that stolen welfare dollars sent to Somalia routinely wind up in the hands of criminals and terrorists.",
+          "sources": [
+            "Breitbart",
+            "The Hill",
+            "Fox News",
+            "Axios",
+            "The Daily Wire",
+            "Newsmax"
+          ]
+        },
+        {
+          "fact": "A federal prosecutor investigating fraud in Minnesota found no evidence that defendants sought to finance terrorism.",
+          "sources": [
+            "Axios"
+          ]
+        }
+      ],
+      "left_framing": "",
+      "right_framing": "Right-leaning outlets emphasized Trump's accusations that Democrats imported Somali scammers who looted welfare dollars, framing the ban as a necessary national security measure against fraud and terrorism.",
+      "differences": "Left-leaning and center outlets highlighted the humanitarian impact on millions of households and noted the lack of evidence linking fraud to terrorism financing, while right-leaning outlets focused heavily on the alleged welfare fraud and the threat of radical jihadists.",
+      "spoken": "President Donald Trump has announced plans to ban money transfers from the United States to Somalia through an upcoming executive order. He stated on social media that he believes these remittances routinely reach criminals, terrorists, and radical jihadists. The Somali embassy in Washington DC warned that stopping these funds would have immediate and significant consequences for millions of households dependent on them. Reports indicate that overseas remittances make up about a quarter of Somalia's gross domestic product and are vital for food and education. While Trump cited allegations of welfare fraud by the Somali community, a federal prosecutor investigating similar schemes in Minnesota found no evidence that defendants sought to finance terrorism. Right-leaning outlets focused heavily on Trump's claims regarding scammers and national security, whereas other news organizations highlighted the potential humanitarian crisis and the lack of concrete proof linking the funds to terrorist groups.",
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 4,
+        "total": 7,
+        "blindspot": "left"
+      },
+      "first_seen": 1798375111.0,
+      "sources": [
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Trump to Ban Remittances from U.S. to Somalia",
+          "url": "https://www.breitbart.com/politics/2026/12/27/trump-to-ban-remittances-from-u-s-to-somalia/",
+          "published": 1798403692.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Trump announces plans to ban money transfers from \u2018scammers\u2019 in US to Somalia",
+          "url": "https://www.foxnews.com/politics/trump-announces-plans-ban-money-transfers-from-scammers-us-somalia",
+          "published": 1798394019.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Trump Drops Hammer On \u2018Somali Scammers\u2019 As Court Battle Rages Over Deportations",
+          "url": "https://www.dailywire.com/news/trump-drops-hammer-on-somali-scammers-as-court-battle-rages-over-deportations",
+          "published": 1798375111.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Trump says he plans to ban US cash transfers to Somalia",
+          "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
+          "published": 1798407855.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Trump Seeks to Ban Somalis from Sending Money from US to Somalia",
+          "url": "https://www.newsmax.com/newsfront/trump-somalia/2026/12/27/id/1280812",
+          "published": 1798389072.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump announces plan to ban money transfers from US to Somalia, citing alleged welfare fraud",
+          "url": "https://thehill.com/homenews/administration/6303156-trump-ban-money-transfers-somalia/",
+          "published": 1798405881.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "Trump wants to stop Americans from sending money to Somalia",
+          "url": "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism",
+          "published": 1798403709.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "headline": "Serbian student movement declares victory in presidential election",
+      "summary": "Serbia's Student List candidate Radomir Saicic was declared the winner of the Sunday presidential election by both his own party and independent pollster Crta. Preliminary results showed Saicic securing between 83.7% and 86.6% of the vote, though voter turnout dropped to a record low of 33.2%. The election took place in the shadow of deadly explosions at a munitions factory that killed 20 people earlier in the month.",
+      "background": "The victory marks a significant consolidation of power for the student movement following their October parliamentary win that ousted long-time leader Aleksandar Vucic. While Saicic is widely considered the frontrunner, he faces competition from outgoing Interior Minister Ivica Dacic and businessman Bogoljub Karic. The election results are expected to solidify the movement's control over Serbia's administration, although a new government is not expected to take office until mid-January.",
+      "common_ground": [
+        {
+          "point": "The Student List candidate Radomir Saicic won the presidential election with a majority of votes.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Newsmax",
+            "NPR",
+            "Washington Times",
+            "Al Jazeera"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Radomir Saicic won between 83.7% and 86.6% of the vote according to different data sources.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Voter turnout fell to a record low of 33.2% compared to 69% in the October parliamentary elections.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Twenty people were killed and over 1,700 injured in explosions at the Prva Iskra explosives factory on December 12.",
+          "sources": [
+            "NPR",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "Former President Aleksandar Vucic did not run for president due to constitutional term limits.",
+          "sources": [
+            "Al Jazeera"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the democratic significance of the vote, noting that Saicic's win confirms a mandate for free choice and institutional reform following the student movement's ouster of Vucic.",
+      "right_framing": "Right-leaning outlets focused on the political shift where students removed parts of Vucic's power structure after 14 years of his party's rule, without detailing specific vote percentages or turnout figures.",
+      "differences": "Left-leaning and centrist outlets provided specific statistics on voter turnout and detailed quotes from Saicic regarding democratic values, whereas right-leaning coverage offered a broader narrative about the removal of Vucic's influence without granular data.",
+      "spoken": "Serbia's student-led movement has declared a victory in its presidential election, with candidate Radomir Saicic winning a decisive majority of the vote. Independent pollster Crta reported that Saicic secured 83.7% of the ballots, while the Student List itself claimed an even higher figure of 86.6%. Despite this landslide win, voter participation dropped to a record low of 33.2%, a stark contrast to the high turnout seen in October's parliamentary elections. The election took place just weeks after devastating explosions at a munitions factory killed 20 people and injured nearly 1,800 others. While US intelligence has reportedly linked the blasts to Russia, Moscow has denied any involvement. Left-leaning outlets like Deutsche Welle and NPR highlighted Saicic's promises for democratic reform and free choice, whereas right-leaning sources such as Newsmax and the Washington Times focused on the broader political shift away from long-time leader Aleksandar Vucic.",
+      "coverage": {
+        "left": 3,
+        "center": 1,
+        "right": 2,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1798343734.0,
+      "sources": [
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Serbia's student movement declares victory in presidential election",
+          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf",
+          "published": 1798403460.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+          "published": 1798356689.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts",
+          "published": 1798343734.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "published": 1798427433.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Serbia's Student Movement Claims Its Candidate Radomir Saicic Won Presidential Election",
+          "url": "https://www.newsmax.com/newsfront/serbia-presidential-election-blast-students/2026/12/27/id/1280825",
+          "published": 1798401173.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Serbia votes in presidential election as students remove parts of Vucic's power structure",
+          "url": "https://www.washingtontimes.com/news/2026/dec/27/serbia-votes-presidential-election-students-remove-parts-vucics-power/",
+          "published": 1798384824.0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "headline": "Powerful nor'easter threatens East Coast travel amid holiday rush",
+      "summary": "A powerful nor'easter is forecast to strike the US East Coast starting Sunday night, bringing heavy rain, strong winds, and snow to a region spanning 14 states. The storm poses significant risks to travelers returning from the Christmas holiday, with major airlines waiving fees for flight changes or cancellations. Officials warn that saturated ground from recent storms could lead to worse flooding damage despite potentially lower wind speeds than the previous week.",
+      "background": "The National Weather Service issued flood and high wind watches for all 21 New Jersey counties and alerts covering over 60 million people across the region. New York Governor Kathy Hochul urged residents to prepare emergency supplies and avoid driving during peak storm hours. Meteorologists noted that while winds might be less severe than the prior week's event, the risk of flooding is heightened due to already saturated soil.",
+      "common_ground": [
+        {
+          "point": "The storm is expected to impact a 14-state region from North Carolina to Maine affecting approximately 60 million people.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Newsmax",
+            "NPR",
+            "NBC News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The storm is projected to blanket a region composed of about 60 million people in at least 14 states and Washington DC.",
+          "sources": [
+            "The Guardian",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "As of Sunday evening, more than 7,000 flights were delayed and over 360 were canceled according to FlightAware.",
+          "sources": [
+            "NPR",
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "New York Governor Kathy Hochul warned travelers to pack emergency supplies and stay off roads during the storm's peak.",
+          "sources": [
+            "The Guardian"
+          ]
+        },
+        {
+          "fact": "The National Weather Service expects conditions to deteriorate rapidly near the mid-Atlantic coast by Sunday evening.",
+          "sources": [
+            "BBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the specific risks of back-to-back storms on saturated ground and highlighted official warnings from Democratic officials like Governor Hochul regarding travel safety.",
+      "right_framing": "Right-leaning outlets focused on the storm's ferocity and its timing as a disruption to the final week of the year without detailing the specific mitigation steps taken by airlines.",
+      "differences": "Left-leaning sources provided more detail on the meteorological reasoning behind increased flood risks due to saturated soil, while right-leaning coverage briefly mentioned the storm's impact without elaborating on the underlying weather dynamics or official safety advisories.",
+      "spoken": "A powerful nor'easter is set to hit the US East Coast starting Sunday night, threatening millions of travelers just as they head home for the holidays. The storm is expected to bring heavy rain, strong winds, and snow across a 14-state region from North Carolina to Maine, affecting roughly 60 million people. Officials warn that because the ground is already saturated from recent storms, flooding damage could be worse even if wind speeds are not as high as last week. Major airlines like JetBlue and Delta have announced they will waive fees for passengers who need to change or cancel flights due to the weather. New York Governor Kathy Hochul has urged residents to pack emergency supplies and avoid driving during the storm's peak hours. Flight tracking data shows thousands of delays and hundreds of cancellations as the system moves through the region.",
+      "coverage": {
+        "left": 3,
+        "center": 1,
+        "right": 1,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1798327851.0,
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Powerful storm poised to hit US east coast amid busy holiday travel season",
+          "url": "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season",
+          "published": 1798404945.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+          "published": 1798327851.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Powerful nor\u2019easter threatens millions with flooding, heavy snow and damaging winds Monday",
+          "url": "https://www.nbcnews.com/weather/storms/noreaster-christmas-new-years-holiday-travel-rcna616595",
+          "published": 1798394570.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "US northeast braces for another powerful winter storm",
+          "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+          "published": 1798409080.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Powerful Nor'easter Poised to Strike 14-State Region to Start Year's Final Week",
+          "url": "https://www.newsmax.com/newsfront/noreaster-storms-weather-flooding/2026/12/27/id/1280815",
+          "published": 1798391045.0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "headline": "US Vice President and Treasury Secretary Propose Direct Talks With Iran",
+      "summary": "Vice President J.D. Vance and Treasury Secretary Scott Bessent sent a letter to Iranian leaders in early December urging direct negotiations within days to prevent further military escalation. The proposal explicitly stated that the United States would no longer communicate through intermediaries and ruled out immediate relief on sanctions or blockades. While the message was delivered around December 10, Iranian officials have not yet responded to the American overture.",
+      "background": "The letter was drafted following meetings held at the White House in late November involving Emirati, Qatari, and Indian business officials. Although some mediators expressed concern about an unofficial Indian businessman's involvement, the administration proceeded with the direct approach. The correspondence requested that Iran identify a single representative to convey its unified position before any talks could begin.",
+      "common_ground": [],
+      "key_facts": [
+        {
+          "fact": "The letter was dated December 5 and reportedly delivered to Tehran around December 10.",
+          "sources": [
+            "Axios",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Vance and Bessent stated they were authorized by President Donald Trump to represent the administration in negotiations.",
+          "sources": [
+            "Breitbart",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "The proposal requested that Iran identify a single government representative to convey its unified position.",
+          "sources": [
+            "CBS News",
+            "Breitbart",
+            "Axios"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets described the move as an effort to cut out intermediaries and move beyond a status quo of neither peace nor war.",
+      "right_framing": "Right-leaning outlets emphasized that the letter was confidential and highlighted the administration's frustration with Iran's lack of a lead interlocutor.",
+      "differences": "Centrist and right-leaning reports detailed specific meeting participants, including an Indian businessman, while left-leaning coverage focused more broadly on the strategic shift away from mediators.",
+      "spoken": "Vice President J.D. Vance and Treasury Secretary Scott Bessent sent a letter to Iranian leaders in early December urging direct negotiations within days to prevent further military escalation. The proposal explicitly stated that the United States would no longer communicate through intermediaries and ruled out immediate relief on sanctions or blockades. While the message was delivered around December 10, Iranian officials have not yet responded to the American overture. The letter was drafted following meetings held at the White House in late November involving Emirati, Qatari, and Indian business officials. Although some mediators expressed concern about an unofficial Indian businessman's involvement, the administration proceeded with the direct approach. The correspondence requested that Iran identify a single representative to convey its unified position before any talks could begin. Reports from various outlets noted that President Trump authorized Vance and Bessent to represent the administration in these negotiations.",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 1,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798400231.0,
+      "sources": [
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Vance, Bessent Sent Iran Secret Letter Urging Direct Talks \u2018Within Days\u2019 to Avoid Escalation",
+          "url": "https://www.breitbart.com/politics/2026/12/27/vance-bessent-sent-iran-secret-letter-urging-direct-talks-avoid-escalation/",
+          "published": 1798432902.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "J.D. Vance sent Iran fresh talks proposal, reports say",
+          "url": "https://www.cbsnews.com/news/iran-war-us-jd-vance-scott-bessent-talks-proposal-within-days/",
+          "published": 1798449414.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
+          "url": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks",
+          "published": 1798400231.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Vance and Bessent Sent Letter to Iran\u2019s Leaders Seeking Direct Talks",
+          "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
+          "published": 1798428895.0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "headline": "Sen. Joni Ernst Says Republicans Deserved Midterm Losses Over Unfulfilled Promises",
+      "summary": "Outgoing Republican Senator Joni Ernst stated during a Sunday interview that her party deserved its midterm election losses for failing to deliver on economic promises regarding affordability. She specifically highlighted the negative impact of high diesel costs and tariffs on farmers as key factors influencing voters in Iowa and beyond. Ernst expressed surprise at losing her seat but acknowledged that constituents felt their needs were not being met by Congress.",
+      "background": "Ernst discussed these points during an interview with CNN's Dana Bash, where she also voiced concerns about Defense Secretary Pete Hegseth's tenure and his treatment of women in the military. While the Daily Caller reported on her comments regarding economic failures, other outlets focused primarily on her assessment of the election outcome. Her office did not immediately respond to requests for comment from reporting organizations.",
+      "common_ground": [
+        {
+          "point": "Sen. Joni Ernst stated that Republicans deserved their midterm election losses due to a failure to address affordability and economic promises.",
+          "sources": [
+            "The Hill",
+            "Daily Caller",
+            "Washington Times",
+            "Newsmax"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Outgoing Sen. Joni Ernst (R-Iowa) appeared on CNN's 'State of the Union' with host Dana Bash on Sunday.",
+          "sources": [
+            "The Hill",
+            "Daily Caller"
+          ]
+        },
+        {
+          "fact": "Ernst attributed her party's midterm losses to a lack of focus on Middle America and unfulfilled economic promises.",
+          "sources": [
+            "The Hill",
+            "Daily Caller",
+            "Washington Times",
+            "Newsmax"
+          ]
+        },
+        {
+          "fact": "Ernst specifically mentioned that high diesel prices during harvest negatively impacted farmers' voting decisions.",
+          "sources": [
+            "Daily Caller",
+            "Newsmax"
+          ]
+        },
+        {
+          "fact": "Democratic nominee Josh Turek defeated Republican nominee Ashley Hinson in the Iowa Senate race.",
+          "sources": [
+            "Daily Caller"
+          ]
+        }
+      ],
+      "left_framing": "",
+      "right_framing": "Right-leaning outlets emphasized Ernst's admission that Republicans 'got what we deserved' and highlighted her specific complaints about tariffs, diesel costs, and the Iran war hurting farmers as primary drivers of the election loss.",
+      "differences": "Left-leaning outlets are not represented in the provided articles to note differences in framing or omitted details.",
+      "spoken": "Outgoing Republican Senator Joni Ernst appeared on CNN's State of the Union Sunday to discuss her departure from the Senate and broader political issues. During the interview, she expressed surprise that Iowa voted Democratic but concluded that Republicans deserved their midterm losses for failing to deliver on economic promises. She pointed specifically to high diesel costs and tariffs as factors that hurt farmers and influenced voters in her state. Ernst also raised concerns about Defense Secretary Pete Hegseth regarding his treatment of women in the military. While she voiced these criticisms, her office did not immediately respond to requests for comment from reporting organizations. Right-leaning outlets focused heavily on her admission of responsibility for the election outcome and the economic factors she cited.",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 3,
+        "total": 4,
+        "blindspot": "left"
+      },
+      "first_seen": 1798383428.0,
+      "sources": [
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "\u2018We Probably Got What We Deserved\u2019: Sen Joni Ernst Credits Republicans\u2019 Failure To Fulfill Economic Promises For Flipping Iowa Blue",
+          "url": "https://dailycaller.com/2026/12/27/joni-ernst-credits-republican-2026-midterm-elections-losses-flip-iowa-broken-economic-promises-cnn-state-union-dana-bash",
+          "published": 1798394615.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Ernst: Republicans 'got what we deserved' in midterm elections",
+          "url": "https://www.washingtontimes.com/news/2026/dec/27/sen-joni-ernst-republicans-got-deserved-midterm-elections/",
+          "published": 1798384015.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Ernst on GOP Losses: 'We Probably Got What We Deserved'",
+          "url": "https://www.newsmax.com/newsfront/joni-ernst-republicans-midterms/2026/12/27/id/1280808",
+          "published": 1798383428.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Ernst voices concerns about Hegseth\u2019s tenure, treatment of women in military",
+          "url": "https://thehill.com/homenews/senate/6302973-ernst-criticizes-hegseth-military-women/",
+          "published": 1798386467.0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "headline": "Illinois defeats North Carolina in Duke's Mayo Bowl",
+      "summary": "The Illinois Fighting Illini defeated the North Carolina Tar Heels 35-14 in the Duke's Mayo Bowl on Saturday. Coach Bret Bielema and his family received the traditional post-game reward of a five-gallon bucket of mayonnaise dumped over their heads. Quarterback Dane Eisenmenger was named the game's MVP after throwing for three touchdowns.",
+      "background": "Illinois coach Bret Bielema had prepared for the mayo bath but expressed surprise at the strong smell afterward. The victory gave Illinois its first bowl win since 2019 and a winning season, while North Carolina suffered a loss despite having no confirmed player opt-outs for the draft. Eisenmenger re-signed with Illinois and aims to be the starting quarterback in 2027.",
+      "common_ground": [],
+      "key_facts": [
+        {
+          "fact": "Illinois defeated North Carolina 35-14 in the Duke's Mayo Bowl.",
+          "sources": [
+            "The Guardian",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "Coach Bret Bielema and his wife and two daughters received a five-gallon bucket of mayonnaise dumped on them after the game.",
+          "sources": [
+            "The Guardian"
+          ]
+        },
+        {
+          "fact": "Illinois quarterback Dane Eisenmenger threw for 226 yards and three touchdowns to earn MVP honors.",
+          "sources": [
+            "The Guardian"
+          ]
+        },
+        {
+          "fact": "Illinois accumulated 483 total yards on offense while holding North Carolina to 14 points.",
+          "sources": [
+            "The Guardian"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets focused on the outcome of the game and the specific details of the post-game tradition, noting Bielema's surprise at the smell of the mayonnaise.",
+      "right_framing": "Right-leaning outlets emphasized the irony that Bill Belichick was expected to receive the bath but instead lost, framing the event as a missed opportunity for him to experience the tradition.",
+      "differences": "Right-leaning sources highlighted the narrative that the nation was robbed of seeing Bill Belichick take the mayo bath, whereas left-leaning sources reported straightforwardly on Bielema receiving the honor.",
+      "spoken": "The Illinois Fighting Illini defeated the North Carolina Tar Heels with a final score of 35-14 in the Duke's Mayo Bowl. Coach Bret Bielema and his family were awarded the traditional post-game prize, which involved a five-gallon bucket of mayonnaise being dumped over their heads. Although Bielema had prepared for the event, he noted that the smell was more intense than he expected. Quarterback Dane Eisenmenger led the Illini to victory with 226 passing yards and three touchdowns, earning him MVP honors. This win secured Illinois its first bowl victory since 2019 and a winning season overall. While some outlets focused on the irony that Bill Belichick did not receive the bath because his team lost, others simply reported the details of the game and the celebration.",
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 3,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798331845.0,
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Illinois defeats UNC in Duke's Mayo Bowl, robbing nation of seeing Bill Belichick take a mayo bath",
+          "url": "https://www.foxnews.com/outkick-sports/illinois-defeats-unc-dukes-mayo-bowl-robbing-nation-seeing-bill-belichick-take-mayo-bath",
+          "published": 1798331845.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Where to watch UNC-Illinois in Duke\u2019s Mayo Bowl 2026 for free: Time, streaming",
+          "url": "https://nypost.com/2026/12/26/sports/how-to-watch-unc-vs-illinois-in-dukes-mayo-bowl-2026-for-free/",
+          "published": 1798345800.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Bill Belichick spared five-gallon mayonnaise bath as Illinois rout UNC in Mayo Bowl",
+          "url": "https://www.theguardian.com/sport/2026/dec/27/bill-belichick-north-carolina-illinois-dukes-mayo-bowl-college-football",
+          "published": 1798348931.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "The fun part of Bowl Week: Duke's Mayo, Pop-Tarts, Snoop Dogg, The Onion and more steal the show",
+          "url": "https://www.washingtontimes.com/news/2026/dec/27/dukes-mayo-pop-tarts-snoop-dogg-onion-steal-show/",
+          "published": 1798385717.0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "headline": "US Ambassador Calls Cuban Regime Shaky Amid Military Ship Sighting",
+      "summary": "US Ambassador to the UN Mike Waltz stated that Cuba's communist regime is shaky and diplomatically more isolated than ever. These comments followed reports of a US Navy warship spotted off the Cuban coast during ongoing military training exercises in the Caribbean. Speculation has emerged within the Trump administration regarding potential military action to topple the government, though officials have not confirmed such plans. Cuban President Miguel D\u00edaz-Canel responded by stating his country would not surrender to latent dangers of aggression.",
+      "background": "The diplomatic tension arises as Waltz, who is set to become White House press secretary in January, contrasts current events with a 2016 visit where former President Obama met Ra\u00fal Castro. While the Pentagon describes the naval activity as routine training including maritime interdiction and personnel recovery, critics argue these maneuvers signal preparation for conflict. Cuban officials have rejected the notion of surrender, while US Representative Robert Garcia has warned that launching a war would be illegal and unconstitutional.",
+      "common_ground": [
+        {
+          "point": "US Ambassador Mike Waltz described Cuba's regime as shaky and diplomatically isolated.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Daily Caller",
+            "Fox News"
+          ]
+        },
+        {
+          "point": "A US Navy warship was spotted off the coast of Cuba near Guantanamo Bay.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Daily Caller",
+            "Fox News"
+          ]
+        },
+        {
+          "point": "The Trump administration is considering military action against Cuba.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Daily Caller",
+            "Fox News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "US Ambassador Mike Waltz stated the Cuban regime is losing its footing and crumbling before the world's eyes.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Daily Caller",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "Footage verified by Reuters showed the USS Hershel Woody Williams approximately 7.5 miles off the eastern tip of Cuba.",
+          "sources": [
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Cuban President Miguel D\u00edaz-Canel warned his country would not surrender in the face of aggression.",
+          "sources": [
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Representative Robert Garcia argued that a war against Cuba would be illegal and unconstitutional.",
+          "sources": [
+            "Fox News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the diplomatic isolation of Cuba without confirming military intent, while right-leaning sources focused heavily on Waltz's specific rhetoric about the regime crumbling and the potential for immediate conflict.",
+      "right_framing": "Right-leaning outlets highlighted Waltz's strong language describing the regime as fake propaganda that is falling apart and noted his upcoming role as press secretary to lend weight to these claims.",
+      "differences": "Left-leaning coverage focused on the lack of confirmed military plans and legal warnings from Democrats, whereas right-leaning coverage stressed the Ambassador's aggressive rhetoric and the crumbling nature of the Cuban government.",
+      "spoken": "US Ambassador to the United Nations Mike Waltz has declared that Cuba is the most diplomatically isolated it has ever been. He described the communist regime as shaky and losing its footing following a recent sighting of a US Navy warship off the island's coast. This development comes as speculation grows within the Trump administration about potential military action to topple the government in Havana. Waltz contrasted the current situation with a visit from former President Barack Obama ten years ago, noting that while Cuba once hosted American leaders, it now faces declining international support. Meanwhile, Cuban President Miguel D\u00edaz-Canel has vowed that his country will not surrender to what he calls latent dangers of aggression. On the US side, Representative Robert Garcia has warned that launching a war would be illegal and unconstitutional, urging Congress to focus on ending the embargo instead. While the Pentagon describes the naval activity near Guantanamo Bay as routine training, the rhetoric from Washington suggests a significant escalation in tensions.",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 2,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798327664.0,
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "US ambassador says Cuba is the \u2018most isolated\u2019 it has ever been",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been",
+          "published": 1798347972.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+          "published": 1798360391.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "UN Ambassador Mike Waltz Highlights \u2018Shaky\u2019 Cuban Regime As US Ratchets Up Military Exercises Near Communist Island",
+          "url": "https://dailycaller.com/2026/12/26/mike-waltz-video-highlights-shaky-cuban-regime-united-states-ratchets-up-military-exercises-near-cuba",
+          "published": 1798331776.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts",
+          "url": "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts",
+          "published": 1798327664.0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "headline": "Bengals defeat Colts 41-23 as Joe Burrow throws four touchdowns",
+      "summary": "The Cincinnati Bengals defeated the Indianapolis Colts 41-23 in a game where quarterback Joe Burrow threw four touchdown passes. The victory improved Cincinnati's record to 10-5 and solidified their position atop the AFC North division. In contrast, the Colts suffered their eleventh loss of the season after committing five turnovers led by quarterback Anthony Richardson. Richardson finished with five total turnovers, including four interceptions and one fumble, as his team was unable to overcome Cincinnati's offensive performance.",
+      "background": "The game took place on Saturday, with the Bengals utilizing a clinical offensive display while their defense pressured the Colts throughout the match. Running back Samaje Perine contributed significantly with 137 rushing yards, while Burrow completed 17 of 23 passes for four touchdowns despite throwing only 117 yards in total. The loss has cast significant doubt on the future of Colts head coach Shane Steichen and the development project surrounding Richardson. While the Bengals have not yet officially clinched a playoff berth, they have secured control of their division with two games remaining.",
+      "common_ground": [
+        {
+          "point": "The Cincinnati Bengals defeated the Indianapolis Colts with a final score of 41-23.",
+          "sources": [
+            "The Guardian",
+            "Newsweek",
+            "Fox News",
+            "New York Post"
+          ]
+        },
+        {
+          "point": "Quarterback Joe Burrow threw four touchdown passes in the game.",
+          "sources": [
+            "The Guardian",
+            "Fox News",
+            "New York Post"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The Bengals improved their season record to 10-5 following the victory.",
+          "sources": [
+            "The Guardian",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "The Colts dropped to a 4-11 record after the loss.",
+          "sources": [
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "Running back Samaje Perine rushed for 137 yards and scored a touchdown.",
+          "sources": [
+            "The Guardian",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "The Bengals completed their first divisional sweep of the season by taking control of the AFC North.",
+          "sources": [
+            "Fox News",
+            "New York Post"
+          ]
+        }
+      ],
+      "left_framing": "The Guardian focused on the clinical nature of the Bengals' offensive performance and highlighted how errors by the Colts led to their defeat, noting that the loss leaves Indianapolis rueing five turnovers.",
+      "right_framing": "Fox News emphasized that the victory guarantees the Bengals a playoff berth for the first time since 2022 and stressed the uncertainty surrounding Colts head coach Shane Steichen's future.",
+      "differences": "Right-leaning outlets highlighted the implications for the playoffs and the potential firing of the Colts' coach, while left-leaning coverage focused more on the specific statistical errors and the clinical execution by the Bengals' offense.",
+      "spoken": "The Cincinnati Bengals defeated the Indianapolis Colts with a final score of forty-one to twenty-three in a game that saw quarterback Joe Burrow throw four touchdown passes. The victory improved Cincinnati's record to ten wins and five losses, effectively taking control of the AFC North division standings. In contrast, the Colts suffered their eleventh loss of the season after committing five turnovers led by quarterback Anthony Richardson. Richardson finished with five total turnovers, including four interceptions and one fumble, as his team was unable to overcome Cincinnati's offensive performance. Running back Samaje Perine contributed significantly with 137 rushing yards, while Burrow completed seventeen of twenty-three passes for four touchdowns despite throwing only 117 yards in total. The loss has cast significant doubt on the future of Colts head coach Shane Steichen and the development project surrounding Richardson. While the Bengals have not yet officially clinched a playoff berth, they have secured control of their division with two games remaining.",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 2,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798333074.0,
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Burrow throws four TDs in Bengals rout before Commanders rally past Vikings",
+          "url": "https://www.theguardian.com/sport/2026/dec/26/nfl-bengals-colts-commanders-vikings-week-16-roundup",
+          "published": 1798333074.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Bengals steamroll the Colts and take control of AFC North while Joe Burrow throws four touchdowns",
+          "url": "https://www.foxnews.com/outkick-sports/bengals-steamroll-colts-take-control-afc-north-joe-burrow-throws-four-touchdowns",
+          "published": 1798334710.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Is The Colts\u2019 Anthony Richardson Project Effaced After Week 16 Tire Fire?",
+          "url": "https://www.newsweek.com/sports/nfl/is-the-colts-anthony-richardson-project-effaced-after-week-16-tire-fire-12876239",
+          "published": 1798335030.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Bengals stay atop AFC North \u2014 and help Jets in process",
+          "url": "https://nypost.com/2026/12/26/sports/bengals-stay-atop-afc-north-and-help-jets-in-process/",
+          "published": 1798339698.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "headline": "49ers suffer second loss as Chiefs defeat league-leading San Francisco",
+      "summary": "The Kansas City Chiefs defeated the San Francisco 49ers 20-9 on Sunday, handing the league's best team their second loss of the season. The victory ended a streak where the 49ers had held the lead in every game and halted their record of outgaining opponents in all fourteen matches played this year. Quarterback Brock Purdy struggled with two interceptions and three sacks, while Patrick Mahomes led the Chiefs to a win that restored confidence in their playoff chances.",
+      "background": "The 49ers entered the game as Super Bowl favorites with a 13-1 record, having previously lost only once to the Chiefs under head coach Kyle Shanahan. This matchup marked a significant shift for the Chiefs, who had appeared limited against winning teams earlier in the season but demonstrated their championship pedigree by overcoming San Francisco's dominant offense. The loss dropped the 49ers to 13-2 with two games remaining, while the Chiefs secured the AFC's fifth playoff spot.",
+      "common_ground": [
+        {
+          "point": "The Kansas City Chiefs defeated the San Francisco 49ers with a final score of 20-9.",
+          "sources": [
+            "The Guardian",
+            "Newsweek",
+            "NBC News"
+          ]
+        },
+        {
+          "point": "Brock Purdy threw two interceptions and was sacked three times during the game.",
+          "sources": [
+            "The Guardian",
+            "Newsweek",
+            "NBC News"
+          ]
+        },
+        {
+          "point": "The loss dropped the 49ers to a 13-2 record with two games remaining in the season.",
+          "sources": [
+            "Newsweek",
+            "NBC News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The final score of the game was 20-9 in favor of the Kansas City Chiefs.",
+          "sources": [
+            "The Guardian",
+            "Newsweek",
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "Brock Purdy recorded 209 passing yards in the loss.",
+          "sources": [
+            "Newsweek"
+          ]
+        },
+        {
+          "fact": "Patrick Mahomes threw for 196 yards and two touchdowns.",
+          "sources": [
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "The 49ers had previously outgained their opponents in all fourteen games of the season before this loss.",
+          "sources": [
+            "The Guardian",
+            "Newsweek"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that the 49ers were statistically the best team in the league prior to the game, noting their record of holding leads and outgaining opponents. They framed the loss as a reminder that even the top-ranked team is mortal against a resilient opponent.",
+      "right_framing": "",
+      "differences": "Left-leaning sources highlighted the statistical anomalies of the 49ers' season, such as their perfect record in holding leads, while center outlets concentrated more on the specific game performance and the impact on MVP odds for Brock Purdy versus Josh Allen.",
+      "spoken": "The Kansas City Chiefs defeated the San Francisco 49ers twenty to nine on Sunday, ending a remarkable run where the league leaders had never lost. The victory snapped a streak in which the 49ers had held the lead in every game and outgained their opponents in all fourteen matches played this year. Quarterback Brock Purdy struggled significantly, throwing two interceptions and being sacked three times, including a fumble that gave Kansas City the winning points. Patrick Mahomes led the Chiefs to victory with nineteen-sixteen yards and two touchdowns, signaling that they remain dangerous heading into the playoffs. While left-leaning outlets noted how this result disproved the statistical dominance of San Francisco, center sources focused on the drop in MVP odds for Purdy and the resurgence of the Chiefs.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 0,
+        "total": 3,
+        "blindspot": null
+      },
+      "first_seen": 1798422365.0,
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "The Chiefs remain Kyle Shanahan and the 49ers\u2019 dreaded white whale",
+          "url": "https://www.theguardian.com/sport/2026/dec/28/kyle-shanahan-san-francisco-49ers-kansas-city-chiefs",
+          "published": 1798449213.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Chiefs show that they\u2019re still dangerous \u2014 and that the Super Bowl favorites are mortal",
+          "url": "https://www.nbcnews.com/sports/nfl/kansas-city-chiefs-san-francisco-49ers-nfl-results-patrick-mahomes-rcna616698",
+          "published": 1798431111.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Brock Purdy's NFL MVP Odds Plummet After 49ers' Loss to Chiefs",
+          "url": "https://www.newsweek.com/sports/nfl/brock-purdy-nfl-mvp-odds-plummet-after-49ers-loss-to-chiefs-12878832",
+          "published": 1798422365.0
+        }
+      ]
+    }
+  ]
+}
