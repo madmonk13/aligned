@@ -279,6 +279,19 @@ def cluster(arts, X, threshold, merge=None, min_outlets=3):
     return stories
 
 
+# Outlets file sports under paths like /sports/, /nfl/ or Fox's /outkick-sports/.
+SPORTS_PATH = re.compile(
+    r"/(?:outkick-)?(?:sports?|nfl|nba|mlb|nhl|wnba|mls|ncaa[a-z]*|college-?football|cfp|soccer|football|basketball|"
+    r"baseball|hockey|golf|tennis|olympics|boxing|mma|ufc|f1|formula-?1|cricket|rugby)/", re.I)   # a whole folder, not a word in a slug
+
+
+def is_sports(story):
+    """At least half its articles come from sports sections. A bill about college sports, covered mostly
+    on politics pages, stays."""
+    hits = sum(bool(SPORTS_PATH.search(urlsplit(a["url"]).path)) for a in story)
+    return hits * 2 >= len(story)
+
+
 def coverage(articles, blind_share):
     c = {"left": 0, "center": 0, "right": 0}
     for a in articles:
@@ -419,6 +432,7 @@ def main():
     ap.add_argument("--no-text", action="store_true", help="Don't download full articles (faster, thinner summaries)")
     ap.add_argument("--merge", type=float,
                     help="Join story groups whose centres are at least this similar (default: 0.35 TF-IDF, off with embeddings)")
+    ap.add_argument("--keep-sports", action="store_true", help="Don't leave out sports stories")
     ap.add_argument("--clusters-only", action="store_true", help="Print clusters and stop (for tuning --threshold)")
     ap.add_argument("--date", default=dt.date.today().isoformat(), help="Report date label (YYYY-MM-DD)")
     ap.add_argument("--rebuild-site", action="store_true", help="Only re-render the site from saved reports/*.json")
@@ -448,6 +462,11 @@ def main():
     X = vectors(db, arts, embed_model)
     merge = args.merge if args.merge is not None else (None if embed_model else 0.35)
     stories = [s for s in cluster(arts, X, threshold, merge, args.min_outlets) if len(s) >= args.min_outlets]
+    if not args.keep_sports:
+        sports = [s for s in stories if is_sports(s)]
+        for s in sports:
+            log(f"  leaving out sports story: {s[0]['title'][:70]!r}")
+        stories = [s for s in stories if not is_sports(s)]
     stories.sort(key=lambda s: (-len(s), -max(a["published"] for a in s)))
     log(f"  {len(stories)} stories covered by {args.min_outlets}+ outlets")
 
