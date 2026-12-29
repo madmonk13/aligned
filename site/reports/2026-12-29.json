@@ -1,0 +1,1804 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T05:46:04",
+  "model": "qwen3.5",
+  "embed_model": "tfidf",
+  "articles_considered": 700,
+  "outlets": 29,
+  "stories": [
+    {
+      "id": 1,
+      "headline": "Trump announces US precision strike on Cuba military targets",
+      "summary": "President Donald Trump announced that the United States launched a precision strike against Cuba early Monday to eliminate an alleged offensive drone and missile program. The attack targeted a military facility and naval shipyard in the Port of Havana, which officials claim were being used to build and test attack drones. Defense Secretary Pete Hegseth stated that F-35 fighter jets destroyed four facilities while Cuban state media later confirmed the strike occurred.",
+      "background": "The strikes represent the first direct U.S. military attack on Cuba since the failed Bay of Pigs invasion in 1961, marking a significant escalation in hostilities between the two nations. Trump warned that any offensive moves by Cuba would be met with a much more powerful and severe attack, stating the U.S. is locked and loaded. The operation was led by the U.S. Southern Command, following intelligence reports from sources in Venezuela regarding the alleged drone program.",
+      "common_ground": [
+        {
+          "point": "The U.S. launched a precision strike against military targets in Cuba early Monday morning.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "Daily Caller",
+            "The Guardian",
+            "Newsweek",
+            "Washington Examiner",
+            "Deutsche Welle",
+            "Axios"
+          ]
+        },
+        {
+          "point": "President Trump claimed the strike destroyed a military facility and naval shipyard in the Port of Havana.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "Daily Caller",
+            "The Guardian",
+            "Newsweek",
+            "Washington Examiner",
+            "Deutsche Welle",
+            "Axios"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "President Trump announced the strike on Truth Social shortly after 2 a.m. ET on Monday.",
+          "sources": [
+            "NPR",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "The U.S. Southern Command led the operation using F-35 fighter jets to destroy four facilities.",
+          "sources": [
+            "BBC News",
+            "Newsweek",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "Cuba's communications ministry and state media condemned the strike as a violation of international law and confirmed the attack occurred.",
+          "sources": [
+            "BBC News",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "Trump warned that any offensive moves by Cuba would be met with a much more powerful and severe attack.",
+          "sources": [
+            "NPR",
+            "The Guardian",
+            "Newsweek",
+            "Washington Examiner",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the historic nature of the event as the first direct U.S. attack on Cuba since 1961 and highlighted international condemnation, including from Iran's Foreign Ministry.",
+      "right_framing": "Right-leaning outlets focused heavily on Trump's assertion that the strike was completely successful in eliminating offensive weapons and framed the action as a necessary response to a significant threat.",
+      "differences": "Left-leaning sources noted the lack of immediate confirmation from the Cuban government initially and reported Iran's condemnation, while right-leaning sources stressed the success of the mission and the elimination of all offensive capabilities without mentioning external reactions.",
+      "spoken": "President Donald Trump announced early Monday that the United States had launched a precision strike against Cuba to eliminate an alleged offensive drone and missile program. Speaking on Truth Social shortly after 2 a.m., he claimed the attack destroyed a military facility and naval shipyard in the Port of Havana where he said the Cuban regime was building attack drones. Defense Secretary Pete Hegseth later confirmed that F-35 fighter jets from the U.S. Southern Command struck four facilities, though specific details on damage varied between reports. This event marks the first direct U.S. military action against Cuba since the failed Bay of Pigs invasion in 1961, representing a major escalation in tensions. Trump warned Havana that any offensive moves would be met with a much more powerful and severe attack, stating the U.S. is locked and loaded. While Cuban state media later confirmed the strike occurred, left-leaning outlets highlighted international condemnation from Iran and the violation of sovereignty, whereas right-leaning coverage focused on the success of the mission.",
+      "coverage": {
+        "left": 4,
+        "center": 3,
+        "right": 6,
+        "total": 13,
+        "blindspot": null
+      },
+      "first_seen": 1798429416.0,
+      "sources": [
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Editor Daily Rundown: Trump Announces Successful Military Strike Against Cuba",
+          "url": "https://dailycaller.com/2026/12/28/trump-military-strike-cuba-drone-plants-naval-shipyard",
+          "published": 1798470029.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Trump says U.S. launched 'precision strike' against Cuba",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+          "published": 1798446042.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Trump says US launched \u2018precision strike\u2019 against Cuba and claims \u2018all offensive weapons\u2019 destroyed \u2013 live updates",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
+          "published": 1798453475.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Trump announces \u2018precision strike\u2019 against Cuban military targets",
+          "url": "https://www.washingtonexaminer.com/news/world/4845203/trump-announces-precision-strike-against-cuban-military-targets/",
+          "published": 1798444960.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "US launches military strike against Cuba to eliminate \u2018significant\u2019 drone and missile program, Trump says",
+          "url": "https://nypost.com/2026/12/28/world-news/us-forces-launch-military-strike-against-cuba/",
+          "published": 1798442916.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Trump Announces Precision U.S. Missile Strike on Cuba",
+          "url": "https://www.breitbart.com/politics/2026/12/28/trump-announces-precision-u-s-missile-strike-on-cuba/",
+          "published": 1798446563.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Trump Orders Strike On Cuba\u2019s Military Arsenal Over Threats To U.S.",
+          "url": "https://www.dailywire.com/news/trump-orders-strike-on-cubas-military-arsenal-over-threats-to-u-s",
+          "published": 1798429416.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Trump says US military launched strike on Cuba",
+          "url": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf",
+          "published": 1798443360.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "published": 1798453706.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Trump Announces US Strike on Cuba, Third Nation Attacked This Year",
+          "url": "https://www.newsweek.com/trump-announces-us-strike-on-cuba-12879084",
+          "published": 1798442879.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "US launches military operation in Cuba after months of Trump pressure on communist regime",
+          "url": "https://www.foxnews.com/world/us-launches-military-operation-cuba-after-months-trump-pressure-communist-regime",
+          "published": 1798442258.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "US launches 'precision strike against Cuba,' Trump says",
+          "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+          "published": 1798453512.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "Trump orders \"precision strikes\" on attack drone sites in Cuba",
+          "url": "https://www.axios.com/2026/12/28/trump-cuba-attack-strikes-drones",
+          "published": 1798448600.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "headline": "Shooting at California Sikh temple leaves six hospitalized and one suspect detained",
+      "summary": "A shooting occurred at a Sikh temple in Lathrop, California, shortly after 5:00 p.m. on Sunday, resulting in six people being transported to hospitals with unknown injuries. Authorities confirmed that one suspect was arrested while investigating whether additional suspects remain at large. Officials described the event as a targeted incident and stated there is no current threat to the public.",
+      "background": "The San Joaquin County Sheriff's Office reported that hundreds of people were inside the temple when gunfire erupted. While some outlets initially reported seven victims before correcting the number to six, all accounts agree on the final count of hospitalized individuals. Governor Gavin Newsom and Governor-elect Xavier Becerra both issued statements offering condolences to the victims and the Sikh community.",
+      "common_ground": [
+        {
+          "point": "Six people were hospitalized after the shooting at the Sikh temple.",
+          "sources": [
+            "ABC News",
+            "Newsweek",
+            "Fox News",
+            "The Guardian",
+            "CBS News",
+            "NBC News",
+            "The Hill"
+          ]
+        },
+        {
+          "point": "One suspect was arrested following the incident.",
+          "sources": [
+            "ABC News",
+            "Newsweek",
+            "Fox News",
+            "CBS News",
+            "NBC News",
+            "The Hill"
+          ]
+        },
+        {
+          "point": "Officials described the shooting as a targeted incident with no current threat to the public.",
+          "sources": [
+            "ABC News",
+            "Fox News",
+            "NBC News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Six people were hospitalized after the shooting at the Sikh temple in Lathrop, California.",
+          "sources": [
+            "ABC News",
+            "Newsweek",
+            "Fox News",
+            "The Guardian",
+            "CBS News",
+            "NBC News",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "The shooting was reported shortly after 5:00 p.m. on Sunday.",
+          "sources": [
+            "ABC News",
+            "Newsweek",
+            "Fox News",
+            "CBS News",
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "One suspect was arrested, though investigators are determining if additional suspects remain at large.",
+          "sources": [
+            "ABC News",
+            "Newsweek",
+            "Fox News",
+            "CBS News",
+            "NBC News",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "Hundreds of people were inside the temple when the shooting occurred.",
+          "sources": [
+            "ABC News",
+            "NBC News",
+            "The Hill"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that the attack was a targeted incident and highlighted Governor-elect Xavier Becerra's statement regarding safety in places of worship.",
+      "right_framing": "Right-leaning outlets noted the initial discrepancy in victim counts before the correction to six and questioned whether the arrested suspect was directly involved in the shooting.",
+      "differences": "One outlet reported one death while others consistently reported six hospitalized individuals with no deaths mentioned. Some sources initially reported seven victims before correcting the number to six.",
+      "spoken": "A shooting broke out at a Sikh temple in Lathrop, California, just after 5:00 p.m. on Sunday, leaving six people hospitalized with unknown injuries. Authorities confirmed that one suspect was arrested while investigators continue to determine if additional suspects are involved. Officials described the event as a targeted incident and stated there is no current threat to the public. Hundreds of people were inside the temple when gunfire erupted. Governor Gavin Newsom and Governor-elect Xavier Becerra both issued statements offering condolences to the victims and the Sikh community. While most outlets agreed on the final count of six hospitalized individuals, one source initially reported a death before later reports focused solely on the injured.",
+      "coverage": {
+        "left": 5,
+        "center": 3,
+        "right": 1,
+        "total": 9,
+        "blindspot": "right"
+      },
+      "first_seen": 1798428208.0,
+      "sources": [
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "6 hospitalized after shooting at Sikh temple in California: Sheriff",
+          "url": "https://abcnews.com/US/6-hospitalized-after-shooting-sikh-temple-california-sheriff/story?id=139203332",
+          "published": 1798449510.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Six injured in shooting at California Sikh temple, suspect arrested",
+          "url": "https://www.foxnews.com/us/3-injured-shooting-california-skih-temple",
+          "published": 1798428208.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Sikh temple shooting in northern California injures at least six",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+          "published": 1798446289.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "6 Hospitalized After Shooting at California Sikh Temple, One Detained",
+          "url": "https://www.newsweek.com/6-hospitalized-after-shooting-at-california-sikh-temple-one-arrested-12878965",
+          "published": 1798430434.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "6 people injured in shooting at San Joaquin County Sikh temple, officials say",
+          "url": "https://www.cbsnews.com/news/san-joaquin-county-sikh-temple-shooting/",
+          "published": 1798439794.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "6 shot in targeted attack at California Sikh temple, authorities say",
+          "url": "https://www.nbcnews.com/news/us-news/6-hospitalized-shooting-california-sikh-temple-rcna616700",
+          "published": 1798431395.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "6 hospitalized, 1 arrested after shooting at Sikh temple in California, sheriff\u2019s office says",
+          "url": "https://thehill.com/homenews/6303501-6-hospitalized-1-arrested-after-shooting-at-sikh-temple-in-california-sheriffs-office-says/",
+          "published": 1798473908.0
+        },
+        {
+          "outlet": "Washington Post",
+          "bias": -0.74,
+          "side": "left",
+          "title": "Shooting at a Sikh temple in California leaves 1 victim dead, 5 injured",
+          "url": "https://www.washingtonpost.com/nation/2026/12/28/shooting-sikh-temple-california-leaves-six-people-hospitalized/",
+          "published": 1798497727.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "6 Injured in Suspected Targeted Attack at California Sikh Temple",
+          "url": "https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html",
+          "published": 1798437721.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "headline": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
+      "summary": "Singapore authorities charged Megaspeed International on Monday with conspiring to illegally transfer 576 servers containing Nvidia chips valued at approximately $162 million. The company faces two counts under local anti-corruption laws for allegedly transferring these servers through Aperia International to another firm called Superphi. This marks the first time criminal charges have been brought against Megaspeed in Singapore, though it remains under investigation by U.S. officials regarding export control violations.",
+      "background": "The case stems from an investigation into whether advanced American technology was diverted to China, a concern heightened after Nvidia CEO Jensen Huang's affair with former Megaspeed executive Alice Huang came to light. While the Singapore charges focus on the movement of criminal proceeds rather than direct U.S. export control breaches, the company is also named in a separate U.S. criminal investigation involving financier Shuwei Shao. The hearing has been adjourned until February 22, with Megaspeed's owner absent from the proceedings.",
+      "common_ground": [
+        {
+          "point": "Singapore charged Megaspeed International on Monday with two counts related to the illegal transfer of servers containing Nvidia chips.",
+          "sources": [
+            "NBC News",
+            "CBS News",
+            "Breitbart",
+            "NPR",
+            "Newsweek",
+            "Al Jazeera",
+            "BBC News",
+            "New York Times"
+          ]
+        },
+        {
+          "point": "The charges involve 576 servers valued at approximately $162 million that were allegedly transferred through Aperia International to Superphi.",
+          "sources": [
+            "NBC News",
+            "CBS News",
+            "Breitbart",
+            "NPR",
+            "Newsweek",
+            "Al Jazeera",
+            "BBC News",
+            "New York Times"
+          ]
+        },
+        {
+          "point": "Megaspeed is currently under investigation by both Singaporean authorities and U.S. officials regarding the diversion of Nvidia chips to China.",
+          "sources": [
+            "CBS News",
+            "NPR",
+            "Breitbart",
+            "BBC News",
+            "New York Times"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Singapore police charged Megaspeed International with conspiring to illegally transfer 576 servers containing Nvidia chips.",
+          "sources": [
+            "NBC News",
+            "CBS News",
+            "Breitbart",
+            "NPR",
+            "Newsweek",
+            "Al Jazeera",
+            "BBC News",
+            "New York Times"
+          ]
+        },
+        {
+          "fact": "The alleged transfer involved servers worth approximately $162 million, consisting of 512 Dell H800 servers and 64 Asus H800 servers.",
+          "sources": [
+            "CBS News",
+            "Breitbart",
+            "NPR",
+            "Newsweek",
+            "Al Jazeera",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "The charges were filed under Singapore's Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992.",
+          "sources": [
+            "Breitbart",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "Megaspeed is the seventh company to be charged in the Singapore investigation related to the Nvidia chip scandal.",
+          "sources": [
+            "CBS News",
+            "NPR",
+            "BBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that Megaspeed is at the center of a broader U.S. investigation into export control violations and highlighted the context of Jensen Huang's affair with Alice Huang.",
+      "right_framing": "Right-leaning outlets focused on the specific legal statutes used in Singapore, noting the potential for fines up to twice the value of the servers and framing the charges as part of a 'spy scandal'.",
+      "differences": "Left-leaning sources explicitly mentioned the U.S. investigation into export controls and Alice Huang's alleged role as a Chinese intelligence asset, while right-leaning sources detailed the specific breakdown of server types and the potential financial penalties under Singapore law.",
+      "spoken": "Singapore authorities have charged Megaspeed International with conspiring to illegally transfer 576 servers containing Nvidia chips valued at approximately $162 million. The company faces two counts under local anti-corruption laws for allegedly transferring these servers through Aperia International to another firm called Superphi. This marks the first time criminal charges have been brought against Megaspeed in Singapore, though it remains under investigation by U.S. officials regarding export control violations. The hearing has been adjourned until February 22, with Megaspeed's owner absent from the proceedings. While the Singapore charges focus on the movement of criminal proceeds rather than direct U.S. export control breaches, the company is also named in a separate U.S. criminal investigation involving financier Shuwei Shao. The case stems from an investigation into whether advanced American technology was diverted to China, a concern heightened after Nvidia CEO Jensen Huang's affair with former Megaspeed executive Alice Huang came to light.",
+      "coverage": {
+        "left": 4,
+        "center": 3,
+        "right": 1,
+        "total": 8,
+        "blindspot": "right"
+      },
+      "first_seen": 1798428990.0,
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
+          "url": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693",
+          "published": 1798431981.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+          "published": 1798439516.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Megaspeed charged with alleged illegal transfers of Nvidia AI chips",
+          "url": "https://www.cbsnews.com/news/singapore-megapseed-nvidia-charged-ai-chips/",
+          "published": 1798440466.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips",
+          "published": 1798428990.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Megaspeed Faces Criminal Charges in Nvidia Chip Scandal",
+          "url": "https://www.newsweek.com/megaspeed-faces-criminal-charges-in-nvidia-chip-scandal-12878794",
+          "published": 1798431493.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "published": 1798429078.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Singapore Files Charges Against Megaspeed, the Company at the Heart of Jensen Huang's China Spy Scandal",
+          "url": "https://www.breitbart.com/tech/2026/12/28/singapore-files-charges-against-megaspeed-the-company-at-the-heart-of-jensen-huangs-china-spy-scandal/",
+          "published": 1798474813.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+          "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+          "published": 1798452718.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "headline": "Trump says he will not sign AI chip export bill but allows it to become law",
+      "summary": "President Donald Trump announced on Sunday that he would not sign the Export Controls Modernization Act of 2026, reversing his previous statement that he would reluctantly sign the measure. Despite refusing to affix his signature, Trump stated he would allow the legislation to move forward without a veto, letting it become law automatically. The bill, which passed unanimously in both chambers of Congress, aims to tighten restrictions on advanced AI chip exports to China and other nations.",
+      "background": "Trump's decision follows reports that Nvidia CEO Jensen Huang had an affair with a woman alleged to have ties to Chinese intelligence, adding urgency to the export control measures. While Trump argued the bill was unnecessary and harmful to US-China relations and American farmers, he did not veto it despite his criticism of its national security implications. The legislation includes provisions for location tracking on chips and requires allies to synchronize export controls.",
+      "common_ground": [
+        {
+          "point": "Trump announced he would not sign the Export Controls Modernization Act of 2026 but would allow it to become law without a veto.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "Daily Caller",
+            "Deutsche Welle",
+            "BBC News",
+            "Washington Examiner",
+            "The Hill"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Trump reversed his position from telling NBC News he would sign the bill to stating on Sunday he would not sign it.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "Deutsche Welle",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "The legislation includes measures to install location-tracking in AI chips and synchronize US export laws with allies.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "Washington Examiner"
+          ]
+        },
+        {
+          "fact": "Trump claimed the bill would harm US farmers by preventing a large agricultural purchase from China.",
+          "sources": [
+            "Daily Caller",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "China's foreign ministry warned the legislation would disrupt the global semiconductor supply chain.",
+          "sources": [
+            "BBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized Trump's reversal and described the bill as necessary for national security, noting his previous comments about it causing problems while highlighting the unanimous congressional support.",
+      "right_framing": "Right-leaning outlets focused on Trump's criticism of the bill as hostile to China and damaging to American farmers, framing his refusal to sign it as a victory against what they called misguided legislation.",
+      "differences": "Left-leaning sources highlighted the bipartisan nature of the vote and national security concerns, while right-leaning sources stressed Trump's claims about agricultural harm and existing laws already preventing smuggling.",
+      "spoken": "President Donald Trump announced on Sunday that he would not sign the Export Controls Modernization Act of 2026, a bill designed to tighten restrictions on advanced AI chip exports to China. In a lengthy statement posted on Truth Social, Trump called the legislation misguided and dangerous for US national security, arguing it would seriously damage relations with China. Despite his refusal to affix his signature, he explicitly stated he would allow the measure to move forward without a veto, letting it become law automatically under the Constitution. This decision marks a reversal from just three days earlier when Trump told NBC News he would reluctantly sign the bill. The legislation had passed unanimously in both the House and Senate earlier this month amid growing concerns over chip diversion to China.",
+      "coverage": {
+        "left": 3,
+        "center": 3,
+        "right": 2,
+        "total": 8,
+        "blindspot": null
+      },
+      "first_seen": 1798411381.0,
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+          "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+          "published": 1798418386.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Trump says he won't sign chip export bill, but will allow it to move forward",
+          "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/",
+          "published": 1798411381.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "published": 1798446563.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "US: Trump rejects export controls bill on AI chips, but allows passage",
+          "url": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf",
+          "published": 1798433520.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump says he will not sign chip export bill because it\u2019s \u2018not necessary\u2019",
+          "url": "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/",
+          "published": 1798412146.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Trump Flips On \u2018Hostile And Insulting Legislation\u2019 Congress Unanimously Passed To Combat Chip Smuggling By China",
+          "url": "https://dailycaller.com/2026/12/27/donald-trump-flips-signing-congress-export-controls-modernization-act-2026-china-smuggling-chips",
+          "published": 1798414617.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Trump frames chips export restrictions bill as \u2018misguided legislation\u2019 but says he will allow it to become law",
+          "url": "https://www.washingtonexaminer.com/policy/technology/4845164/trump-chips-export-restrictions-bill-allow-to-become-law/",
+          "published": 1798419093.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Trump Says He Will Not Sign A.I. Chip Bill",
+          "url": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
+          "published": 1798418986.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "headline": "Powerful storm kills at least three and disrupts travel across US East Coast",
+      "summary": "A powerful nor'easter struck the US East Coast on Monday, killing at least three people after falling trees caused fatalities in Virginia and New York. Heavy snow and rain stranded thousands of drivers on highways and triggered flood alerts for approximately 60 million people from North Carolina to Maine. The storm also knocked down power lines, leaving hundreds of thousands of customers without electricity as authorities declared states of emergency.",
+      "background": "The event was identified by meteorologists as a nor'easter or 'bomb cyclone' that intensified rapidly just days after a major cross-country system hit the nation. While some outlets noted the storm struck areas still recovering from previous flooding, others highlighted specific details such as 27 inches of snow in Hightown, Virginia, and flight cancellations exceeding 1,750. West Virginia Governor Patrick Morrisey and Virginia Governor Abigail Spanberger both declared states of emergency to manage the response.",
+      "common_ground": [
+        {
+          "point": "At least three people were killed by falling trees in Virginia and New York.",
+          "sources": [
+            "NPR",
+            "New York Post",
+            "The Guardian",
+            "Washington Times",
+            "Al Jazeera",
+            "Deutsche Welle",
+            "NBC News"
+          ]
+        },
+        {
+          "point": "The storm caused widespread travel disruptions, including stranded drivers and flight cancellations.",
+          "sources": [
+            "NPR",
+            "New York Post",
+            "The Guardian",
+            "Washington Times",
+            "Al Jazeera",
+            "Deutsche Welle",
+            "NBC News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "At least three fatalities occurred due to falling trees in Virginia and New York.",
+          "sources": [
+            "NPR",
+            "New York Post",
+            "The Guardian",
+            "Al Jazeera",
+            "Deutsche Welle",
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "Flood alerts were issued for approximately 60 million people from North Carolina to Maine.",
+          "sources": [
+            "The Guardian",
+            "Deutsche Welle",
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "More than 1,750 flights were canceled as of Monday night.",
+          "sources": [
+            "The Guardian",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "27 inches of snow fell in Hightown, Virginia, within a 24-hour period.",
+          "sources": [
+            "Deutsche Welle",
+            "NBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the scale of the impact, citing specific figures such as 60 million people under flood alerts and over 700,000 customers losing power. They also provided detailed context on the storm's classification as a 'bomb cyclone' and noted the connection to El Ni\u00f1o.",
+      "right_framing": "Right-leaning outlets focused primarily on the death toll and travel chaos, using phrases like 'barreled through' and 'mayhem' to describe the disruption without detailing the broader statistical impact on power or flight cancellations.",
+      "differences": "Left-leaning sources provided more granular data regarding power outages, flight cancellations, and snowfall measurements, whereas right-leaning sources largely omitted these statistics in favor of focusing on the fatalities and general travel gridlock.",
+      "spoken": "A powerful nor'easter swept up the United States East Coast on Monday, killing at least three people after falling trees caused crashes in Virginia and New York. The storm brought heavy rain, snow, and strong winds that knocked down power lines and disrupted travel just days after a major cross-country system hit the nation. Heavy snow in the southern Appalachian Mountains stranded drivers for hours, while flood alerts were triggered for about 60 million people stretching from North Carolina to Maine. Meteorologists described the event as a rapidly intensifying storm or bomb cyclone that struck areas still recovering from previous flooding. At least 1,750 flights were canceled and hundreds of thousands of homes lost power as governors in Virginia and West Virginia declared states of emergency.",
+      "coverage": {
+        "left": 5,
+        "center": 0,
+        "right": 2,
+        "total": 7,
+        "blindspot": null
+      },
+      "first_seen": 1798470681.0,
+      "sources": [
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Several dead as powerful storm hits East Coast with rain and snow",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast",
+          "published": 1798524979.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Several dead as powerful storm hits East Coast with rain and snow",
+          "url": "https://nypost.com/2026/12/29/us-news/east-coast-storm-leaves-several-dead/",
+          "published": 1798533298.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "At least three killed as powerful storm batters US east coast",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
+          "published": 1798515533.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+          "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow",
+          "published": 1798519097.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "US: Powerful storm kills several people on East Coast",
+          "url": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-all-1573-rdf",
+          "published": 1798516380.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Several dead as powerful storm hits East Coast with rain and snow",
+          "url": "https://www.washingtontimes.com/news/2026/dec/28/several-dead-powerful-storm-hits-east-coast-rain-snow/",
+          "published": 1798508055.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "At least 3 dead as powerful nor\u2019easter brings floods, high winds to the East Coast",
+          "url": "https://www.nbcnews.com/weather/storms/powerful-easter-threatens-60-million-floods-high-winds-east-coast-rcna616737",
+          "published": 1798470681.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "headline": "Putin admits Russian missile crossed into Finland unintentionally",
+      "summary": "Russian President Vladimir Putin acknowledged on Monday that a cruise missile entered Finnish airspace due to a technical malfunction, describing the event as an unintentional incident. The Finnish air force shot down the weapon on December 23 after it violated their territory. Following a phone call with Finnish President Alexander Stubb, Putin confirmed Moscow would investigate and take steps to prevent future occurrences.",
+      "background": "The incident occurred last week when Finnish fighter jets intercepted the missile over a forested area near Pihtipudas. Stubb identified the weapon as a Kh-101 cruise missile, noting it was launched from a strategic bomber and carries a significant warhead. During their conversation, Putin expressed regret for the event, though he stopped short of offering a formal apology in some reports, while Stubb stated that Russia had apologized at his behest.",
+      "common_ground": [
+        {
+          "point": "Putin acknowledged the incident was unintentional and caused by a technical malfunction.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Washington Times",
+            "Deutsche Welle",
+            "BBC News",
+            "Newsmax"
+          ]
+        },
+        {
+          "point": "Putin confirmed he spoke with Finnish President Alexander Stubb regarding the event.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Washington Times",
+            "Deutsche Welle",
+            "BBC News",
+            "Newsmax"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Putin stated the missile incursion was unintentional and resulted from a technical malfunction.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Washington Times",
+            "Deutsche Welle",
+            "BBC News",
+            "Newsmax"
+          ]
+        },
+        {
+          "fact": "The Finnish air force shot down the object on December 23 over a forested area near Pihtipudas.",
+          "sources": [
+            "NPR",
+            "Deutsche Welle",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Stubb identified the weapon as a Kh-101 cruise missile capable of carrying a 450-kilogram warhead.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Deutsche Welle",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Putin promised a thorough investigation and stated Russia would do everything to prevent recurrence.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Washington Times",
+            "Deutsche Welle",
+            "BBC News",
+            "Newsmax"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that this was a rare admission of responsibility by Putin and highlighted Stubb's statement that Russia apologized for the incident.",
+      "right_framing": "Right-leaning outlets focused on Putin taking responsibility and blaming a technical malfunction, with Newsmax specifically noting the alarm caused among NATO partners.",
+      "differences": "Some reports noted that while Putin expressed regret, he stopped short of a formal apology in his own words, whereas Finnish officials stated an apology was given at his behest.",
+      "spoken": "Russian President Vladimir Putin has acknowledged that a cruise missile entered Finnish airspace last week due to what he called a technical malfunction. The incident occurred on December 23 when Finnish fighter jets shot down the weapon over a forested area near Pihtipudas. During a phone call with Finnish President Alexander Stubb, Putin confirmed the event was unintentional and promised a thorough investigation. He stated that Russia would do everything in its power to ensure such incidents do not happen again. While some reports suggest Putin expressed regret, others note he stopped short of a formal apology in his own remarks. Finnish officials, however, stated that an apology was given at the Russian leader's behest. This event marks the first time a NATO member state has shot down a Russian cruise missile over its territory since the full-scale invasion of Ukraine began.",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 2,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1798485960.0,
+      "sources": [
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+          "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+          "published": 1798525790.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Putin 'apologizes' to Finland for Russian missile incursion",
+          "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
+          "published": 1798485960.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Putin says Russian missile crossed into Finland unintentionally",
+          "url": "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/",
+          "published": 1798532375.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Putin admits Russian cruise missile entered Finnish airspace",
+          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+          "published": 1798488197.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Putin admits Russian missile crossed into Finland last week in an 'unintentional' incident",
+          "url": "https://www.washingtontimes.com/news/2026/dec/28/putin-admits-russian-missile-crossed-finland-last-week-unintentional/",
+          "published": 1798502879.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Putin Apologizes to Finland for Missile Incursion",
+          "url": "https://www.newsmax.com/newsfront/russia-vladimir-putin-finland/2026/12/28/id/1280939",
+          "published": 1798488676.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "headline": "US Officials Offer Direct Talks to Iran While Ruling Out Immediate Sanctions Relief",
+      "summary": "Vice President J.D. Vance and Treasury Secretary Scott Bessent sent a letter to Iranian leaders in early December proposing direct negotiations within days to avoid military escalation. The proposal explicitly stated that the United States would no longer use mediators and ruled out immediate relief on sanctions or blockades in exchange for talks. Iran has not responded to the offer as of Sunday, with officials stating they will not negotiate until demands regarding sanctions and the blockade are met first.",
+      "background": "The letter was dated December 5 and reportedly delivered around December 10 through multiple channels after mediators like Qatar were sidelined. The U.S. message included a WhatsApp number for direct contact and requested that Iran identify a single representative to speak for its unified government position. Iranian Foreign Ministry spokesman Esmaeil Baghaei dismissed the offer, stating that negotiations cannot proceed without lifting sanctions and ending the war on all fronts.",
+      "common_ground": [
+        {
+          "point": "Vice President J.D. Vance and Treasury Secretary Scott Bessent sent a joint letter to Iran in early December proposing direct talks.",
+          "sources": [
+            "New York Times",
+            "CBS News",
+            "Daily Caller",
+            "Breitbart",
+            "Newsmax"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The letter was dated December 5 and delivered around December 10.",
+          "sources": [
+            "CBS News",
+            "Daily Caller",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "The U.S. message included a WhatsApp number for direct contact between the two sides.",
+          "sources": [
+            "CBS News",
+            "Daily Caller"
+          ]
+        },
+        {
+          "fact": "Iranian Foreign Ministry spokesman Esmaeil Baghaei stated that negotiations will not happen until sanctions and the blockade are lifted.",
+          "sources": [
+            "Daily Caller",
+            "Newsmax"
+          ]
+        },
+        {
+          "fact": "The letter requested that Iran identify a single representative to speak for its unified government position.",
+          "sources": [
+            "CBS News",
+            "Breitbart"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets described the proposal as an attempt to move beyond a status quo of neither peace nor war by cutting out intermediaries, while noting that mediators were reportedly unhappy with sidelining their role in the correspondence.",
+      "right_framing": "Right-leaning outlets emphasized Iran's rejection of the offer and characterized the U.S. stance as refusing to discuss the blockade or sanctions, with one outlet quoting President Trump calling the situation a broken promise by Iran.",
+      "differences": "Right-leaning outlets focused heavily on Iran's refusal to negotiate without preconditions and included quotes from President Trump criticizing Iran, whereas left-leaning and centrist outlets highlighted the diplomatic effort to bypass mediators and the specific content of the letter regarding sanctions relief.",
+      "spoken": "Vice President J.D. Vance and Treasury Secretary Scott Bessent sent a letter to Iranian leaders in early December proposing direct negotiations within days to avoid military escalation. The proposal explicitly stated that the United States would no longer use mediators and ruled out immediate relief on sanctions or blockades in exchange for talks. Iran has not responded to the offer as of Sunday, with officials stating they will not negotiate until demands regarding sanctions and the blockade are met first. The letter was dated December 5 and reportedly delivered around December 10 through multiple channels after mediators like Qatar were sidelined. The U.S. message included a WhatsApp number for direct contact and requested that Iran identify a single representative to speak for its unified government position. Iranian Foreign Ministry spokesman Esmaeil Baghaei dismissed the offer, stating that negotiations cannot proceed without lifting sanctions and ending the war on all fronts. Right-leaning outlets focused heavily on Iran's refusal to negotiate without preconditions and included quotes from President Trump criticizing Iran, while other coverage highlighted the diplomatic effort to bypass mediators.",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 3,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1798428895.0,
+      "sources": [
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Iran Rejects Direct Talks With Vance, Bessent After They Sent Country A WhatsApp Number",
+          "url": "https://dailycaller.com/2026/12/28/iran-demands-vance-bessent-direct-talks-message-whatsapp-number",
+          "published": 1798478971.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Vance, Bessent Sent Iran Secret Letter Urging Direct Talks \u2018Within Days\u2019 to Avoid Escalation",
+          "url": "https://www.breitbart.com/politics/2026/12/27/vance-bessent-sent-iran-secret-letter-urging-direct-talks-avoid-escalation/",
+          "published": 1798432902.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "J.D. Vance sent Iran fresh talks proposal, reports say",
+          "url": "https://www.cbsnews.com/news/iran-war-us-jd-vance-scott-bessent-talks-proposal-within-days/",
+          "published": 1798449414.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Vance and Bessent Sent Letter to Iran\u2019s Leaders Seeking Direct Talks",
+          "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
+          "published": 1798428895.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Iran Rejects US Talks: 'This Is Not Diplomacy'",
+          "url": "https://www.newsmax.com/newsfront/iran-talks-diplomacy/2026/12/28/id/1280965",
+          "published": 1798501168.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "headline": "Taiwan rejects Trump remarks calling island part of China",
+      "summary": "President Donald Trump referred to Taiwan as part of China in a social media post opposing new export control legislation on advanced chips. In response, Taiwan's foreign ministry issued a statement asserting that the island is a separate entity and not subordinate to Beijing. The administration emphasized that manufacturing in Taiwan does not equate to being made in China.",
+      "background": "The remarks were made by Trump on his Truth Social platform while criticizing the Export Controls Modernization Act of 2026, which passed Congress unanimously but faces potential veto or non-signature before January 1. The bill aims to restrict China's access to advanced American semiconductor technology and AI capabilities. Taiwan's foreign ministry condemned the comments as erroneous, highlighting the symbiotic relationship between US-Taiwan technology cooperation and defense ties.",
+      "common_ground": [
+        {
+          "point": "Trump referred to Taiwan as part of China in a social media post regarding export controls.",
+          "sources": [
+            "Al Jazeera",
+            "The Hill",
+            "Breitbart",
+            "NBC News",
+            "New York Times"
+          ]
+        },
+        {
+          "point": "The disputed remarks occurred in the context of opposition to new export control legislation on advanced chips.",
+          "sources": [
+            "Al Jazeera",
+            "Breitbart",
+            "NBC News",
+            "New York Times"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "President Trump stated that almost all chips are made in China, including those manufactured in Taiwan.",
+          "sources": [
+            "Al Jazeera",
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "The Export Controls Modernization Act of 2026 passed both chambers of Congress unanimously.",
+          "sources": [
+            "Breitbart",
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "Taiwan's foreign ministry stated that Taiwan and China are separate entities and not subordinate to each other.",
+          "sources": [
+            "Al Jazeera",
+            "The Hill",
+            "NBC News",
+            "New York Times"
+          ]
+        },
+        {
+          "fact": "The bill would automatically become law even if Trump does not sign it by January 1.",
+          "sources": [
+            "NBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the contradiction between Trump's remarks and longstanding US policy, noting that Taiwan is a self-ruling democracy with no formal ties to the US but relies on American arms supplies. They highlighted the specific rebuttal from Taiwan's foreign ministry asserting sovereignty.",
+      "right_framing": "Right-leaning outlets focused heavily on the economic arguments against the export control bill, specifically detailing how the legislation would harm American farmers and kill significant agricultural trade with China.",
+      "differences": "Left-leaning coverage centered on the diplomatic friction and Taiwan's assertion of autonomy, while right-leaning reporting stressed the negative economic impact of the proposed chip restrictions on US agriculture.",
+      "spoken": "President Donald Trump recently sparked a diplomatic response after referring to Taiwan as part of China in a social media post. He made the comment while opposing new export control legislation designed to limit China's access to advanced semiconductor technology. In a lengthy statement, Trump argued that the bill would damage US-China relations and harm American farmers who rely on Chinese agricultural purchases. Taiwan's foreign ministry quickly pushed back, issuing a statement that firmly rejected the claim and asserted that Taiwan is a separate entity from China. The ministry emphasized that manufacturing in Taiwan does not mean the products are made in China, describing the relationship between the two nations as symbiotic regarding technology and defense. This exchange occurred even though the bill passed Congress unanimously and would become law if Trump does not sign it by January 1. While left-leaning outlets focused on the contradiction with US policy and Taiwan's sovereignty claims, right-leaning coverage highlighted the economic consequences for American agriculture.",
+      "coverage": {
+        "left": 3,
+        "center": 1,
+        "right": 1,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1798446673.0,
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Taiwan rejects \u2018erroneous remarks\u2019 after Trump calls it part of China",
+          "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china",
+          "published": 1798448786.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Trump met with pushback after calling Taiwan part of China",
+          "url": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707",
+          "published": 1798461382.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Taiwan Challenges Trump After He Calls It Part of China in Post Opposing Export Controls on AI Chips",
+          "url": "https://www.breitbart.com/asia/2026/12/28/taiwan-argues-back-after-trump-calls-it-part-of-china-in-post-opposing-export-controls-on-ai-chips/",
+          "published": 1798499162.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Taiwan Rejects Trump\u2019s Claim that Island is Part of China",
+          "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+          "published": 1798446673.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Taiwan asserts autonomy after Trump refers to island as \u2018China\u2019",
+          "url": "https://thehill.com/policy/international/6304577-taiwan-mofa-criticizes-trump/",
+          "published": 1798480951.0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "headline": "China and Russia condemn U.S. strikes on Cuba as violation of international law",
+      "summary": "The Chinese and Russian governments strongly condemned Monday's U.S. military strikes on Cuban drone facilities, labeling the action a violation of international law and sovereignty. Both nations pledged support for Cuba and called for an end to the military operation against the island nation. President Trump characterized the attack as necessary because he alleged Cuba allowed foreign powers to use it for espionage.",
+      "background": "The strikes targeted offensive drone and missile programs on the island, which Washington has long viewed as a strategic foothold for its geopolitical rivals. While China and Russia issued formal statements denouncing the force used against a sovereign state, other nations displayed divided reactions; allies like Germany expressed sympathy but demanded proof of the threat, while leaders in France, Mexico, and Canada urged restraint and UN intervention.",
+      "common_ground": [
+        {
+          "point": "The U.S. launched military strikes on Monday targeting drone facilities in Cuba.",
+          "sources": [
+            "Axios",
+            "Fox News",
+            "The Hill",
+            "Breitbart",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "point": "China and Russia condemned the strikes as violations of international law and Cuban sovereignty.",
+          "sources": [
+            "Axios",
+            "Fox News",
+            "The Hill",
+            "Breitbart",
+            "The Daily Wire"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "President Trump stated that Cuba had allowed itself to be used as a base for espionage by foreign powers.",
+          "sources": [
+            "Axios"
+          ]
+        },
+        {
+          "fact": "Chinese Foreign Ministry spokespersons stated no Chinese citizens were killed or injured in the strikes.",
+          "sources": [
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "French President Emmanuel Macron described the military action as a violation of international law and called for restraint.",
+          "sources": [
+            "Fox News",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "fact": "Chinese state media dismissed the strike as a political show from the Trump administration.",
+          "sources": [
+            "Breitbart"
+          ]
+        }
+      ],
+      "left_framing": "",
+      "right_framing": "Right-leaning outlets such as Breitbart and The Daily Wire emphasized that the strikes targeted dangerous drone weapons and framed the action as confronting a communist regime, with one outlet noting China implicitly conceded the strike was a threat to Beijing's interests.",
+      "differences": "Right-leaning sources focused on the specific targeting of offensive drone programs and described the action as necessary confrontation, whereas center and left-leaning reports highlighted the broader international condemnation and the diplomatic pushback from allies like Germany who demanded more concrete evidence of the threat before supporting the move.",
+      "spoken": "Early Monday morning, the United States launched a precision military strike on Cuba to eliminate its offensive drone and missile program. The move received immediate condemnation from China and Russia, which called it an unlawful violation of international law and sovereignty. President Trump defended the action by alleging that Cuba had allowed foreign powers to use the island for espionage activities. While some allies like Germany expressed sympathy but demanded proof of the threat, leaders in France, Mexico, and Canada urged restraint and called on the United Nations to intervene. Chinese state media dismissed the strike as a political show and advised its citizens to avoid travel to the region.",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 3,
+        "total": 5,
+        "blindspot": "left"
+      },
+      "first_seen": 1798452658.0,
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "World governments react to Trump's Cuba strikes with skepticism, urge no further escalation",
+          "url": "https://www.foxnews.com/politics/world-governments-react-trumps-cuba-strikes-skepticism-urge-no-further-escalation",
+          "published": 1798461851.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "China, Russia condemn U.S. strikes on Cuba, pledge support for Havana",
+          "url": "https://www.axios.com/2026/12/28/china-russia-cuba-us-strikes",
+          "published": 1798479500.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "China Condemns Minimal Trump Action in Cuba",
+          "url": "https://www.breitbart.com/latin-america/2026/12/28/china-condemns-minimal-trump-action-in-cuba/",
+          "published": 1798473293.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "World Leaders Divided Over U.S. Military Action In Cuba",
+          "url": "https://www.dailywire.com/news/world-leaders-divided-over-u-s-strike-on-cuba",
+          "published": 1798452658.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "China, Russia condemn \u2018unlawful\u2019 Cuba strike, pledge support",
+          "url": "https://thehill.com/policy/international/6304148-trump-claims-havana-military-facility-destroyed/",
+          "published": 1798471917.0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "headline": "ICE Arrests Suspended NYPD Traffic Cop Accused of Rape",
+      "summary": "Federal immigration officers arrested a suspended New York Police Department traffic enforcement agent on Christmas Eve while he was allegedly heading to work. The detainee, Md Karibul Hasan Kabbo, faces rape and criminal contempt charges stemming from arrests in Nassau County earlier this year. Although he had entered the United States legally in 2023, federal officials state his lawful status ended in January 2024 before his detention.",
+      "background": "Kabbo told agents he was an NYPD employee but did not produce identification; ICE subsequently confirmed his employment with the department. An NYPD spokesperson stated that Kabbo had been suspended since his initial arrest over the summer and was not on active duty at the time of the federal arrest. The Department of Homeland Security announced the detention, noting that Kabbo remained in the country after his visa status expired.",
+      "common_ground": [
+        {
+          "point": "ICE detained a Bangladeshi national working as an NYPD traffic enforcement agent on December 24 in Brooklyn.",
+          "sources": [
+            "Newsweek",
+            "The Daily Wire",
+            "Fox News",
+            "Breitbart"
+          ]
+        },
+        {
+          "point": "The detainee faces charges of third-degree rape and second-degree criminal contempt from separate arrests in July and November.",
+          "sources": [
+            "Newsweek",
+            "The Daily Wire",
+            "Fox News",
+            "Breitbart"
+          ]
+        },
+        {
+          "point": "Federal officials state the individual entered the U.S. legally in July 2023 but his lawful status ended in January 2024.",
+          "sources": [
+            "Newsweek",
+            "The Daily Wire",
+            "Fox News",
+            "Breitbart"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "ICE arrested Md Karibul Hasan Kabbo, a Bangladeshi national, on December 24 in Brooklyn.",
+          "sources": [
+            "Newsweek",
+            "The Daily Wire",
+            "Fox News",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Kabbo was identified as an NYPD traffic enforcement agent who had been suspended since his arrest over the summer.",
+          "sources": [
+            "Newsweek",
+            "The Daily Wire",
+            "Fox News",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "He faces charges of third-degree rape and second-degree criminal contempt stemming from arrests in July and November.",
+          "sources": [
+            "Newsweek",
+            "The Daily Wire",
+            "Fox News",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Federal officials stated Kabbo entered the U.S. legally in July 2023 but his lawful status ended in January 2024.",
+          "sources": [
+            "Newsweek",
+            "The Daily Wire",
+            "Fox News",
+            "Breitbart"
+          ]
+        }
+      ],
+      "left_framing": "",
+      "right_framing": "Right-leaning outlets emphasized that New York's sanctuary policies allowed the individual to remain in the country and secure employment with the NYPD. They cited Homeland Security Secretary Markwayne Mullin, who argued that every crime committed by an illegal alien is preventable and blamed Mayor Zohran Mamdani's executive order for shielding criminals.",
+      "differences": "Right-leaning outlets focused heavily on blaming New York sanctuary policies and Mayor Mamdani's executive order for allowing the arrestee to work and remain in the country, while center-leaning Newsweek reported the facts without attributing blame to specific local policies or officials.",
+      "spoken": "Federal immigration officers arrested a suspended New York Police Department traffic enforcement agent on Christmas Eve while he was allegedly heading to work. The detainee, Md Karibul Hasan Kabbo, faces rape and criminal contempt charges stemming from arrests in Nassau County earlier this year. Although he had entered the United States legally in 2023, federal officials state his lawful status ended in January 2024 before his detention. Kabbo told agents he was an NYPD employee but did not produce identification; ICE subsequently confirmed his employment with the department. An NYPD spokesperson stated that Kabbo had been suspended since his initial arrest over the summer and was not on active duty at the time of the federal arrest. The Department of Homeland Security announced the detention, noting that Kabbo remained in the country after his visa status expired. Right-leaning outlets focused heavily on blaming New York sanctuary policies and Mayor Mamdani's executive order for allowing the arrestee to work and remain in the country.",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 3,
+        "total": 4,
+        "blindspot": "left"
+      },
+      "first_seen": 1798466505.0,
+      "sources": [
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "NYPD Employed An Illegal Immigrant Accused Of Rape As A Traffic Cop, DHS Says",
+          "url": "https://www.dailywire.com/news/nypd-employed-an-illegal-immigrant-accused-of-rape-as-a-traffic-cop-dhs-says",
+          "published": 1798466505.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "NYPD employee accused of rape identified as illegal immigrant following ICE arrest",
+          "url": "https://www.foxnews.com/us/nypd-employee-accused-rape-identified-illegal-immigrant-following-ice-arrest",
+          "published": 1798510487.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "ICE Arrests Illegal Migrant Traffic Cop in New York City",
+          "url": "https://www.breitbart.com/immigration/2026/12/28/ice-arrests-illegal-migrant-traffic-cop-in-new-york-city/",
+          "published": 1798493833.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "ICE Arrest NYPD Traffic Cop Months After Rape Allegations",
+          "url": "https://www.newsweek.com/ice-arrest-nypd-traffic-cop-rape-allegations-12886388",
+          "published": 1798534215.0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "headline": "Cuban-Americans celebrate after U.S. strikes Cuba military targets",
+      "summary": "Crowds gathered in Miami's Little Havana to celebrate following U.S. military strikes on a Cuban military base and naval shipyard. People were seen singing, dancing, and waving flags while some wore hats associated with President Donald Trump. Despite the optimism, observers noted that many remained cautious about potential government changes in Cuba.",
+      "background": "The strikes targeted facilities described by President Trump as part of an offensive drone and missile program threatening American security. Havana has denied posing a threat to the United States and condemned the attacks as a violation of its sovereignty. This event follows decades of hostility between Washington and Cuba's communist government, dating back to Fidel Castro's 1959 revolution.",
+      "common_ground": [
+        {
+          "point": "Cuban-Americans gathered in Miami's Little Havana to celebrate the strikes.",
+          "sources": [
+            "ABC News",
+            "BBC News",
+            "Newsweek",
+            "The Hill"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The U.S. military struck a facility and naval shipyard at Havana's port on Monday.",
+          "sources": [
+            "Newsweek",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "Crowds in Little Havana banged pots and pans and chanted for freedom for political prisoners.",
+          "sources": [
+            "Newsweek"
+          ]
+        },
+        {
+          "fact": "Havana condemned the strikes as a violation of its sovereignty and denied posing a threat to the U.S.",
+          "sources": [
+            "Newsweek"
+          ]
+        },
+        {
+          "fact": "Some celebrants wore Make America Great Again hats and flags featuring President Donald Trump's face.",
+          "sources": [
+            "BBC News"
+          ]
+        }
+      ],
+      "left_framing": "The provided articles from lean left, center, and center-right outlets do not show distinct differences in framing or word choice regarding the event itself.",
+      "right_framing": "",
+      "differences": "",
+      "spoken": "Crowds gathered in Miami's Little Havana early Monday morning to celebrate after President Donald Trump announced that U.S. forces had struck a military facility and naval shipyard in Cuba. People were seen singing, dancing, and banging pots and pans while waving Cuban flags and some wore hats associated with the president. The strikes targeted what Washington described as an offensive drone and missile program threatening American security. While many expressed optimism about potential political change on the island, observers noted that people remained cautious about government shifts in Cuba. Havana has denied posing a threat to the United States and condemned the attacks as a violation of its sovereignty. This event follows decades of hostility between Washington and Cuba's communist government dating back to Fidel Castro's 1959 revolution.",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798452483.0,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Watch: People elated and dancing in Miami's Little Havana",
+          "url": "https://www.bbc.co.uk/news/videos/ck5yy00gl0r1o?at_medium=RSS&at_campaign=rss",
+          "published": 1798531599.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "People Celebrate in Miami's Little Havana After Trump's Cuba Strikes",
+          "url": "https://www.newsweek.com/cuba-americans-celebrate-miami-little-havana-trump-strikes-12879441",
+          "published": 1798452483.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "WATCH: Celebrations in Little Havana, Florida after U.S. strikes in Cuba",
+          "url": "https://abcnews.com/video/139217117/",
+          "published": 1798483598.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Celebrations erupt in Miami after US launches Cuba strikes",
+          "url": "https://thehill.com/homenews/state-watch/6303664-miami-celebrates-cuba-attacks/",
+          "published": 1798465937.0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "headline": "Suspect Charged in 1970 Cold Case Killing of Colorado Teen Cheerleader",
+      "summary": "A 75-year-old man has been charged with murder and kidnapping in connection with the 1970 killing of Marilee Burt, a 15-year-old cheerleader in Littleton, Colorado. Prosecutors announced the charges after authorities matched DNA collected from the crime scene to a suspect using new genetic technology. The victim was last seen walking home from a basketball game on February 26, 1970, and her body was discovered the following day.",
+      "background": "Marilee Burt was found nude in Deer Creek Canyon after being raped and strangled, according to law enforcement officials. Sheriff Tyler Brown stated that while an arrest made 56 years later cannot bring the victim back, it may provide closure to her family. The Colorado Bureau of Investigation assisted in matching the DNA profile to William Paul Lewis shortly before the holidays.",
+      "common_ground": [
+        {
+          "point": "A 75-year-old suspect has been charged with murder and kidnapping regarding the 1970 death of Marilee Burt.",
+          "sources": [
+            "NBC News",
+            "Fox News",
+            "New York Times",
+            "Washington Times"
+          ]
+        },
+        {
+          "point": "The case remained unsolved for approximately 56 years until new DNA technology allowed investigators to identify a suspect.",
+          "sources": [
+            "NBC News",
+            "Fox News",
+            "New York Times",
+            "Washington Times"
+          ]
+        },
+        {
+          "point": "Marilee Burt was a 15-year-old cheerleader who was last seen walking home from a basketball game on February 26, 1970.",
+          "sources": [
+            "NBC News",
+            "Fox News",
+            "New York Times",
+            "Washington Times"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "William Paul Lewis, 75, was arrested at his Denver home and charged with two counts of first-degree murder, one count of second-degree murder, and one count of kidnapping.",
+          "sources": [
+            "NBC News",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "The victim's body was discovered in Deer Creek Canyon the day after she went missing on February 26, 1970.",
+          "sources": [
+            "NBC News",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "Investigators credited the Colorado Bureau of Investigation with helping match DNA to a suspect shortly before the holidays.",
+          "sources": [
+            "NBC News",
+            "Washington Times"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the emotional impact on the victim's family and the specific details of the crime, including the rape and strangulation. They highlighted the sheriff's statement acknowledging that justice does not bring the victim back but may offer closure.",
+      "right_framing": "Right-leaning outlets focused heavily on the timeline of the case remaining unsolved for decades before DNA evidence finally led to an arrest. They reported the charges without emphasizing the emotional statements from law enforcement officials.",
+      "differences": "Left-leaning sources included direct quotes from Sheriff Tyler Brown regarding the family's closure, while right-leaning sources omitted these personal reactions and focused strictly on the procedural aspects of the investigation and charges.",
+      "spoken": "Authorities have charged a 75-year-old man with murder and kidnapping in connection with the 1970 killing of Marilee Burt, a fifteen-year-old cheerleader in Littleton, Colorado. The victim was last seen walking home from a basketball game on February twenty-sixth, one thousand nine hundred seventy, after her scheduled ride failed to appear. Her body was discovered the following day in Deer Creek Canyon following a search by a road crew. Investigators used new DNA technology to match genetic material collected at the time of discovery to a suspect. This breakthrough allowed the Colorado Bureau of Investigation to identify William Paul Lewis shortly before the holidays. Prosecutors announced charges including two counts of first-degree murder, one count of second-degree murder, and one count of kidnapping. Sheriff Tyler Brown stated that while an arrest made fifty-six years later cannot bring Marilee back, it may provide some closure to her family.",
+      "coverage": {
+        "left": 2,
+        "center": 0,
+        "right": 2,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798416145.0,
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Man, 75, charged in 1970 cold case killing of Colorado cheerleader",
+          "url": "https://www.nbcnews.com/news/us-news/man-charged-1970-cold-case-killing-colorado-cheerleader-rcna616851",
+          "published": 1798517963.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Male suspect, 75, charged in 1970 killing of teen cheerleader found near creek canyon",
+          "url": "https://www.foxnews.com/us/male-suspect-75-charged-1970-killing-teen-cheerleader-found-near-creek-canyon",
+          "published": 1798416145.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "DNA evidence leads to murder charges 56 years after Colorado teen's killing",
+          "url": "https://www.washingtontimes.com/news/2026/dec/28/dna-leads-murder-charges-william-lewis-56-years-colorado-teens/",
+          "published": 1798498342.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "How DNA From 1970 Helped Crack a Long-Cold Murder Case",
+          "url": "https://www.nytimes.com/2026/12/28/us/marilee-burt-murder-arrest-littleton-colorado.html",
+          "published": 1798499406.0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "headline": "Ousted Bangladesh Prime Minister Sheikh Hasina Returns Unsuccessful",
+      "summary": "Former Bangladesh Prime Minister Sheikh Hasina attempted to cross from India into her homeland but was turned back at the border on Monday. Speaking to reporters, she stated that illegal authorities prevented her entry and expressed a desire to return once a new government is established in Bangladesh. Her son later indicated that further attempts would likely wait until the political situation changes.",
+      "background": "Hasina fled to India in August 2024 following a student-led uprising that ended her 15-year rule. A Bangladeshi tribunal sentenced her to death in absentia in November 2025 for crimes against humanity, charges she denies as politically motivated. During this first public appearance in over two years at the Petrapole crossing, she urged the Dhaka government to lift bans on her Awami League party and release political prisoners.",
+      "common_ground": [],
+      "key_facts": [
+        {
+          "fact": "Sheikh Hasina was turned back at the Petrapole border crossing on Monday after arriving from India.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Hasina has not appeared in public since August 2024, when she fled to India following a student-led uprising.",
+          "sources": [
+            "Deutsche Welle",
+            "Al Jazeera",
+            "New York Times"
+          ]
+        },
+        {
+          "fact": "A Bangladeshi tribunal sentenced Hasina to death in absentia in November 2025 for crimes against humanity.",
+          "sources": [
+            "Deutsche Welle",
+            "Al Jazeera"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized Hasina's personal statements regarding her determination to return and the specific demands she made of the Dhaka government, such as lifting bans on her party.",
+      "right_framing": "",
+      "differences": "Center and left-leaning outlets highlighted the political implications for India's relationship with Bangladesh and the potential derailment of diplomatic resets, while left-leaning sources focused more on Hasina's specific demands and personal narrative.",
+      "spoken": "Former Bangladesh Prime Minister Sheikh Hasina made a dramatic attempt to return home on Monday but was turned back at the border between India and Bangladesh. After fleeing to India in August 2024 following a student-led uprising, she arrived at the Petrapole crossing where she faced immediate arrest upon entry. Speaking to reporters, she claimed that illegal authorities prevented her from entering her own country and stated she would not return until a new government is formed. A Bangladeshi tribunal has already sentenced her to death in absentia for crimes against humanity, charges she denies as politically motivated. This failed crossing marks her first public appearance in over two years and tests India's diplomatic gamble on resetting relations with Dhaka.",
+      "coverage": {
+        "left": 3,
+        "center": 1,
+        "right": 0,
+        "total": 4,
+        "blindspot": "right"
+      },
+      "first_seen": 1798426380.0,
+      "sources": [
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Ousted PM Sheikh Hasina fails to cross into Bangladesh",
+          "url": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-rdf",
+          "published": 1798426380.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border",
+          "published": 1798441889.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+          "published": 1798502550.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Bangladesh\u2019s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+          "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
+          "published": 1798439995.0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "headline": "Incoming Senator El-Sayed Condemns Trump Administration Strikes Against Cuba",
+      "summary": "Michigan Democratic Sen.-elect Abdul El-Sayed condemned recent U.S. military strikes against a Cuban naval target as illegal and immoral. He argued that the executive branch lacks the authority to declare war without Congressional approval. El-Sayed stated that such actions would not solve domestic economic issues like high costs for gas or groceries.",
+      "background": "El-Sayed, who is set to be sworn in as a U.S. Senator from Michigan on January 3, criticized the Trump administration's escalation of military threats against Cuba. He accused the White House of using foreign conflicts to distract from domestic problems and vowed to hold the administration accountable once Congress convenes. His comments followed reports of multiple Air Force refueling tankers flying to Florida, which some interpreted as preparations for a strike.",
+      "common_ground": [],
+      "key_facts": [
+        {
+          "fact": "Abdul El-Sayed is set to be sworn in as the first Muslim American U.S. Senator from Michigan on January 3.",
+          "sources": [
+            "NPR"
+          ]
+        },
+        {
+          "fact": "El-Sayed described recent strikes against a Cuban naval target as illegal and immoral under current law.",
+          "sources": [
+            "The Hill",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "Reports indicated more than a dozen U.S. Air Force refueling tankers flew to Florida in the week prior to El-Sayed's comments.",
+          "sources": [
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "El-Sayed accused the Trump administration of launching military actions in Cuba, Venezuela, and Iran to distract from domestic issues.",
+          "sources": [
+            "Fox News"
+          ]
+        }
+      ],
+      "left_framing": "NPR focused on El-Sayed's historic status as the first Muslim American senator and highlighted personal stories of community pride alongside concerns about rising suspicion against Muslims following his election victory.",
+      "right_framing": "Fox News emphasized El-Sayed's accusations that the Trump administration is engaging in illegal wars to distract from domestic failures, framing his comments as a direct challenge to the President's authority.",
+      "differences": "NPR provided context on the personal impact of anti-Muslim sentiment within El-Sayed's community, while Fox News focused almost exclusively on the political and legal implications of the military strikes against Cuba.",
+      "spoken": "Incoming Senator-elect Abdul El-Sayed has strongly criticized recent U.S. military strikes against a Cuban naval target, calling them illegal and immoral. He argued that only Congress has the power to declare war, not the executive branch. El-Sayed stated that these actions would not help solve domestic problems like high costs for gas or groceries. Reports indicated that more than a dozen Air Force refueling tankers flew to Florida in the week prior to his comments. Some observers believe these movements were preparations for a potential strike against Cuba. El-Sayed accused the Trump administration of using foreign conflicts to distract from domestic issues and vowed to hold the White House accountable once he takes office in January. While NPR highlighted his historic role as the first Muslim American senator, Fox News focused on his legal challenges to the President's military actions.",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 1,
+        "total": 3,
+        "blindspot": null
+      },
+      "first_seen": 1798425711.0,
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Abdul El-Sayed warns against military action in Cuba, vows accountability for 'illegal, unjustifiable wars'",
+          "url": "https://www.foxnews.com/media/abdul-el-sayed-warns-against-military-action-cuba-vows-accountability-illegal-unjustifiable-wars",
+          "published": 1798425711.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "What the first Muslim U.S. senator will mean to these American Muslims",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6068146/what-the-first-muslim-u-s-senator-will-mean-to-these-american-muslims",
+          "published": 1798538400.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "El-Sayed calls Cuba strikes \u2018illegal and immoral\u2019",
+          "url": "https://thehill.com/homenews/senate/6304227-cuba-attack-el-sayed-trump-administation-havana/",
+          "published": 1798474591.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "headline": "Suspicious Polymarket Bets on Cuba Strikes Raise Insider Trading Concerns",
+      "summary": "Researchers identified dozens of newly created accounts that placed winning bets on U.S. military strikes against Cuba shortly before the attacks occurred. At least 61 accounts were flagged for wagering a combined $17,000, with some users netting significant profits after the strikes began. While these patterns suggest potential insider trading, officials state that suspicious activity alone does not prove illegal conduct without further evidence.",
+      "background": "The investigation was conducted by BetInt, which noted that several accounts were created just hours or minutes before the December 23rd strikes and immediately bet on the outcome. One specific account placed a $1,000 wager one hour before missiles hit Havana, resulting in approximately $10,000 in profits. A Polymarket spokesperson defended the platform by stating that restricting markets would reduce transparency for those trying to navigate geopolitical events. This incident follows a recent federal conviction of an American soldier for wire fraud related to wagers on military operations.",
+      "common_ground": [
+        {
+          "point": "Researchers identified 61 newly created accounts that placed bets totaling approximately $17,000 on U.S. strikes against Cuba.",
+          "sources": [
+            "NPR",
+            "The Hill",
+            "Daily Caller"
+          ]
+        },
+        {
+          "point": "The suspicious trading activity occurred in the days and hours leading up to the military action.",
+          "sources": [
+            "NPR",
+            "The Hill",
+            "Daily Caller"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "At least 61 new accounts were created on Polymarket in the days leading up to the strikes.",
+          "sources": [
+            "NPR",
+            "The Hill",
+            "Daily Caller"
+          ]
+        },
+        {
+          "fact": "The flagged accounts collectively wagered approximately $17,000 on the outcome of the military action.",
+          "sources": [
+            "The Hill",
+            "Daily Caller"
+          ]
+        },
+        {
+          "fact": "One user named wobblypuma6966 created an account and bet $1,000 just one hour before the strikes occurred.",
+          "sources": [
+            "NPR"
+          ]
+        },
+        {
+          "fact": "A Polymarket spokesperson stated that restricting markets would make accurate information less accessible to the public.",
+          "sources": [
+            "Daily Caller"
+          ]
+        }
+      ],
+      "left_framing": "NPR emphasized the suspicious nature of the timing and described the specific playbook used by traders, noting that such activity warrants further investigation into potential insider trading without confirming guilt.",
+      "right_framing": "The Daily Caller highlighted concerns over the exploitation of military secrets for financial gain and noted that the trades followed a New York Times report on an imminent operation.",
+      "differences": "NPR provided specific details on individual user accounts and profit margins, while The Hill offered a brief overview of the total wager amount without naming specific users or profit figures.",
+      "spoken": "Researchers have identified dozens of newly created accounts that placed winning bets on U.S. military strikes against Cuba just before the attacks occurred. At least 61 accounts were flagged for wagering a combined $17,000, with some users netting significant profits after the strikes began. The investigation was conducted by BetInt, which noted that several accounts were created just hours or minutes before the December 23rd strikes and immediately bet on the outcome. One specific account placed a $1,000 wager one hour before missiles hit Havana, resulting in approximately $10,000 in profits. A Polymarket spokesperson defended the platform by stating that restricting markets would reduce transparency for those trying to navigate geopolitical events. This incident follows a recent federal conviction of an American soldier for wire fraud related to wagers on military operations.",
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 1,
+        "total": 3,
+        "blindspot": null
+      },
+      "first_seen": 1798487463.0,
+      "sources": [
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Polymarket Users Cash In On Cuba Strikes As Concerns Over Military Secrets Mount",
+          "url": "https://dailycaller.com/2026/12/28/polymarket-users-cash-in-cuba-strikes",
+          "published": 1798487463.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+          "published": 1798538400.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Dozens of new Polymarket accounts win bets on Cuba strikes: Analysis",
+          "url": "https://thehill.com/policy/technology/6304939-cuba-attack-polymarket-bets-us-strikes-havana/",
+          "published": 1798493623.0
+        }
+      ]
+    }
+  ]
+}
