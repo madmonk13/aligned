@@ -1,0 +1,1766 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T05:45:06",
+  "model": "qwen3.5",
+  "embed_model": "tfidf",
+  "articles_considered": 759,
+  "outlets": 29,
+  "stories": [
+    {
+      "id": 1,
+      "headline": "US Ambassador Defends Trump Strike on Cuba at UN Emergency Meeting",
+      "summary": "The United Nations Security Council held an emergency meeting following US military strikes against Cuba. US Ambassador Mike Waltz defended President Donald Trump's order, stating he acted to protect the American homeland from a growing threat. Conversely, UN Secretary-General Ant\u00f3nio Guterres condemned the attack as a violation of international law and urged maximum restraint. The US stood alone among the permanent members in supporting the action.",
+      "background": "During the meeting, Waltz argued that Cuba was stockpiling dangerous technology and posed an imminent military threat to Florida. He specifically defended Trump's decision against criticism from allies including the UK, France, Russia, and China, who viewed the strikes as unlawful. Waltz also engaged in a sharp exchange with Columbia University professor Jeffrey Sachs regarding human rights and political dissent in Cuba. Intelligence officials are scheduled to brief the Senate Intelligence Committee on the situation next week.",
+      "common_ground": [
+        {
+          "point": "The UN Security Council held an emergency meeting to discuss the US strikes on Cuba.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "Fox News",
+            "Axios"
+          ]
+        },
+        {
+          "point": "US Ambassador Mike Waltz defended President Trump's decision to order the military strike.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "Fox News",
+            "The Hill",
+            "The Daily Wire",
+            "Newsmax",
+            "Axios"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The UN Security Council convened an emergency meeting on Tuesday to address the US military action against Cuba.",
+          "sources": [
+            "CBS News",
+            "The Hill",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "US Ambassador Mike Waltz stated that President Trump was 'damn right' to order the strike to protect the American homeland.",
+          "sources": [
+            "The Guardian",
+            "The Hill",
+            "Newsmax"
+          ]
+        },
+        {
+          "fact": "France, Russia, China, and the United Kingdom explicitly called the attack a violation of international law during the meeting.",
+          "sources": [
+            "Axios",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "UN Secretary-General Ant\u00f3nio Guterres warned that military action can unleash consequences that become difficult to contain.",
+          "sources": [
+            "CBS News",
+            "Fox News",
+            "Axios"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the isolation of the US at the UN, noting that allies like Britain and France joined Russia and China in rejecting Washington's justification. They highlighted Waltz's refusal to confirm an imminent threat was present despite expert analysis of provided drone images.",
+      "right_framing": "Right-leaning outlets focused on Waltz's defense of Trump's duty as commander in chief and his sharp rebuke of critics like Jeffrey Sachs regarding human rights abuses in Cuba.",
+      "differences": "Left-leaning sources stressed the lack of evidence for an imminent threat and the legal violations cited by allies, while right-leaning sources highlighted the existential danger to Florida and the hypocrisy of UN critics who would face imprisonment in Cuba.",
+      "spoken": "The United Nations Security Council held an emergency meeting on Tuesday following US military strikes against Cuba. US Ambassador Mike Waltz defended President Donald Trump's order, arguing he acted to protect the American homeland from a growing offensive threat just 90 miles off Florida. In contrast, UN Secretary-General Ant\u00f3nio Guterres condemned the attack as a violation of international law and urged all parties to exercise maximum restraint. While Waltz insisted Cuba was stockpiling dangerous technology, several permanent members including France, Russia, and China joined the UK in rejecting Washington's justification for the action. The US stood alone among the five permanent members in supporting the strike, with only Colombia defending the move. Intelligence officials are scheduled to brief the Senate Intelligence Committee on the situation next week.",
+      "coverage": {
+        "left": 2,
+        "center": 3,
+        "right": 4,
+        "total": 9,
+        "blindspot": null
+      },
+      "first_seen": 1798512984.0,
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "U.N. Security Council holds emergency meeting on U.S. strikes against Cuba",
+          "url": "https://www.cbsnews.com/video/united-nations-security-council-holds-emergency-meeting-on-us-strikes-on-cuba/",
+          "published": 1798584960.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "'Trump did his duty' by ordering strike on Cuba, says US ambassador to the UN \u2013 video",
+          "url": "https://www.theguardian.com/world/video/2026/dec/29/video-mike-waltz-un-cuba-attack-trump",
+          "published": 1798588999.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Waltz defends \u2018damn right\u2019 Cuba strikes to skeptical UN",
+          "url": "https://thehill.com/homenews/administration/6306290-waltz-defends-trump-cuba-strikes/",
+          "published": 1798569167.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "UN chief condemns US strikes against Cuba, Waltz responds with sharp defense",
+          "url": "https://www.foxnews.com/politics/un-chief-condemns-us-strikes-against-cuba-waltz-responds-sharp-defense",
+          "published": 1798565078.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "U.S. allies and foes unite at UN against Trump's Cuba strikes",
+          "url": "https://www.axios.com/2026/12/29/trump-cuba-strikes-un-security-council-mike-waltz",
+          "published": 1798572626.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "U.N. Ambassador Mike Waltz declines to say Cuba posed an imminent threat to the U.S.",
+          "url": "https://www.nbcnews.com/politics/trump-administration/mike-waltz-declines-say-cuba-posed-imminent-threat-us-rcna616970",
+          "published": 1798587225.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Mike Waltz Goes Scorched Earth On Cuba\u2019s Defenders At UN",
+          "url": "https://www.dailywire.com/news/mike-waltz-goes-scorched-earth-on-cubas-defenders-at-un",
+          "published": 1798551305.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Waltz Defends Trump's Cuba Strike at UN",
+          "url": "https://www.newsmax.com/newsfront/mike-waltz-cuba-u-n-security-council/2026/12/29/id/1281073",
+          "published": 1798577653.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Rubio tried to inform lawmakers of Cuba strikes with late-night calls, Waltz says",
+          "url": "https://www.washingtonexaminer.com/policy/defense/4846308/rubio-notify-congress-cuba-strikes-late-night-calls/",
+          "published": 1798512984.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "headline": "Judge finds Trump's paid early access to Truth Social posts likely unconstitutional",
+      "summary": "A federal judge ruled Tuesday that President Donald Trump is likely violating the Constitution by allowing Wall Street firms to pay for early access to market-moving posts on his Truth Social platform. Judge J. Paul Oetken cited a 40-year-old appeals court decision regarding government monopolies over public information and rejected arguments that the harm was negligible. The ruling came in a lawsuit brought by The Intercept and the Freedom of the Press Foundation against Trump and several White House officials.",
+      "background": "The lawsuit challenges the Truth API service launched in July by Trump Media & Technology Group, which charges subscribers up to $100,000 a month for priority access to posts from ten influential accounts, including the president's. While Judge Oetken denied the administration's motion to dismiss and found plaintiffs likely to succeed on their constitutional claims, he stopped short of issuing an immediate preliminary injunction. Instead, the court ordered additional briefing on the scope of any potential injunction by January 15, 2027.",
+      "common_ground": [
+        {
+          "point": "A federal judge ruled that charging for early access to Trump's posts likely violates constitutional rights.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "Fox News",
+            "The Hill",
+            "New York Post",
+            "Washington Examiner",
+            "Washington Times"
+          ]
+        },
+        {
+          "point": "The lawsuit was brought by The Intercept and the Freedom of the Press Foundation against Trump and White House officials.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "Fox News",
+            "The Hill",
+            "New York Post"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Judge J. Paul Oetken ruled that the practice likely violates First and Fifth Amendment rights.",
+          "sources": [
+            "Fox News",
+            "The Hill",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "The Truth API service charges subscribers up to $100,000 a month for early access.",
+          "sources": [
+            "Fox News",
+            "New York Post",
+            "Washington Examiner",
+            "Washington Times"
+          ]
+        },
+        {
+          "fact": "The court ordered additional briefing on the scope of any potential injunction by January 15, 2027.",
+          "sources": [
+            "Fox News",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "Trump Media & Technology Group is the parent company of Truth Social and Trump is its largest shareholder.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "Fox News",
+            "New York Post"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the judge's specific language comparing the service to a government monopoly and highlighted the rejection of arguments that the financial harm was negligible.",
+      "right_framing": "Right-leaning outlets focused on the $100,000 price tag and framed the ruling as a blockage of Trump's attempt to sell access to his pronouncements.",
+      "differences": "Centrist and left-leaning outlets frequently cited the specific legal reasoning regarding government monopolies, while right-leaning outlets emphasized the high cost and the lack of an immediate injunction stopping the service.",
+      "spoken": "A federal judge in New York has ruled that President Donald Trump is likely violating the Constitution by selling early access to his social media posts. Judge J. Paul Oetken found that charging Wall Street firms up to $100,000 a month for priority information on Truth Social creates an unconstitutional monopoly over public data. This decision comes from a lawsuit filed by The Intercept and the Freedom of the Press Foundation against Trump and several White House officials. While the judge denied the administration's request to dismiss the case, he did not issue an immediate order to stop the service. Instead, the court has set a deadline for further briefing on any potential restrictions by January 15, 2027. Legal experts note that this ruling hinges on whether government involvement in the platform violates equal access rights.",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 4,
+        "total": 7,
+        "blindspot": "left"
+      },
+      "first_seen": 1798581592.0,
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Paid early access to Trump posts likely unconstitutional, judge says",
+          "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
+          "published": 1798592502.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional",
+          "url": "https://www.foxnews.com/politics/judge-rules-charging-100k-month-early-access-trumps-truth-social-posts-likely-unconstitutional",
+          "published": 1798609329.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Judge rules charging $100K a month for early access to Trump\u2019s Truth Social posts is likely unconstitutional",
+          "url": "https://nypost.com/2026/12/30/us-news/new-york-judge-rules-charging-100k-a-month-for-early-access-to-trumps-truth-social-posts-is-likely-unconstitutional/",
+          "published": 1798617773.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+          "published": 1798581592.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Trump likely violating Constitution with early Truth Social access, judge says",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4847486/trump-likely-violating-constitution-early-truth-social-access/",
+          "published": 1798597843.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump\u2019s paid early access to Truth Social posts for Wall Street likely unconstitutional: Judge",
+          "url": "https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/",
+          "published": 1798585516.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Judge blocks Trump's sale of Truth Social access for $100,000",
+          "url": "https://www.washingtontimes.com/news/2026/dec/29/judge-blocks-trumps-sale-truth-social-access-100000/",
+          "published": 1798587835.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "headline": "Exiled Cuban Leader's Daughter Supports US Military Action in Cuba",
+      "summary": "Alina Fern\u00e1ndez, the exiled daughter of former Cuban leader Fidel Castro, expressed support for recent US military strikes on her homeland. She described feeling a mix of gut-wrenching emotion and hope, stating that the Cuban government must be pushed out as it refuses to relinquish power willingly. Fern\u00e1ndez told multiple news outlets that she believes external pressure is necessary because the regime does not allow free elections or negotiate.",
+      "background": "Fern\u00e1ndez, who lives in Florida and fled Cuba in 1993, has long criticized the government her father built. She noted that while she would have preferred negotiations, the deteriorated condition of the country and the lack of progress made military action seem inevitable. Her comments follow US strikes targeting Cuban weapons, which President Trump initially claimed presented a new threat before later stating intelligence did not indicate an imminent attack.",
+      "common_ground": [
+        {
+          "point": "Alina Fern\u00e1ndez is the exiled daughter of Fidel Castro living in Florida who has long criticized the Cuban government.",
+          "sources": [
+            "BBC News",
+            "Fox News",
+            "Newsweek",
+            "Newsmax",
+            "CBS News",
+            "The Hill"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Alina Fern\u00e1ndez told the BBC that her first reaction to the strikes was a 'gut-wrenching feeling of hope'.",
+          "sources": [
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Fern\u00e1ndez stated that dictatorships require a push from outside to fall and that the Cuban government is not giving up power willingly.",
+          "sources": [
+            "Fox News",
+            "Newsmax",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "The US strikes targeted Cuban weapons, though President Trump later said intelligence did not indicate an imminent attack.",
+          "sources": [
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "Fern\u00e1ndez fled Cuba in 1993 disguised as a Spanish tourist and now lives in Florida.",
+          "sources": [
+            "Newsweek",
+            "CBS News"
+          ]
+        }
+      ],
+      "left_framing": "",
+      "right_framing": "Right-leaning outlets emphasized Fern\u00e1ndez's blunt message to her family still in power, stating she told them 'Realize you have lost.' They also highlighted her assertion that the communist government will not relinquish power willingly and must be pushed out by external forces.",
+      "differences": "Left-leaning and center outlets reported Fern\u00e1ndez's mixed feelings and the specific emotional weight of the strikes, while right-leaning outlets focused more heavily on her direct message to the regime and her explicit call for them to realize they have lost.",
+      "spoken": "Alina Fern\u00e1ndez, the exiled daughter of Fidel Castro, has spoken out in support of recent US military strikes against Cuba. She told several news organizations that she feels a mix of gut-wrenching emotion and hope regarding the action. Fern\u00e1ndez stated that while she would have preferred negotiations, the deteriorated condition of the country made external pressure necessary. She argued that the Cuban government refuses to give up power willingly and cannot be ousted by its own people alone. Her comments come after President Trump initially claimed the strikes targeted weapons posing a new threat, though he later said intelligence did not show an imminent attack. Fern\u00e1ndez, who fled Cuba in 1993, noted she has family still on the island but feels they are blind to the situation. While center and left-leaning outlets focused on her emotional reaction and the complexity of the moment, right-leaning outlets highlighted her direct message to the regime that they have lost.",
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 2,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1798520662.0,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+          "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+          "published": 1798611002.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Fidel Castro's Daughter Has 'Very Mixed' Feelings on US Strikes in Cuba",
+          "url": "https://www.newsweek.com/fidel-castros-daughter-has-very-mixed-feelings-on-us-strikes-in-cuba-12886166",
+          "published": 1798520662.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Fidel Castro's daughter says Cuba's government needs to be \"pushed out\"",
+          "url": "https://www.cbsnews.com/news/fidel-castro-daughter-alina-fernandez-cuba-government/",
+          "published": 1798590030.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Fidel Castro's daughter, living in US, reacts to Cuba strike with message to family members in power",
+          "url": "https://www.foxnews.com/politics/fidel-castros-daughter-living-us-reacts-cuba-strike-message-family-members-power",
+          "published": 1798551904.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Fidel Castro\u2019s exiled daughter tells Cuba\u2019s leaders: \u2018Realize you have lost\u2019",
+          "url": "https://thehill.com/policy/international/6305852-castro-daughter-havana-strikes/",
+          "published": 1798559888.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Castro's Daughter: Cubans Can't Oust Regime Alone",
+          "url": "https://www.newsmax.com/newsfront/cuba-alina-fernandez-fidel-castro/2026/12/29/id/1281092",
+          "published": 1798592095.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "headline": "Putin admits Russian missile unintentionally crossed into Finnish airspace",
+      "summary": "Russian President Vladimir Putin confirmed on Monday that a cruise missile entered Finnish airspace due to a technical malfunction before being shot down by Finnish fighter jets. This admission marks the first time Moscow has acknowledged such an incident involving a NATO member since Russia's invasion of Ukraine began in 2022. Finnish officials identified the weapon as a Kh-101, which was intercepted over a forested area on December 23. Putin pledged a thorough investigation and promised to prevent future occurrences while stopping short of offering a formal apology.",
+      "background": "The incident occurred after air traffic control in St. Petersburg warned Finnish authorities of an unidentified object approaching at 11:18 a.m. local time on December 23. Two F/A-18 Hornets tracked the projectile before ordering a strike at 11:43 a.m., with one jet destroying it at 11:55 a.m. using a U.S.-made AIM-120 missile. The event deepened European concerns regarding Moscow's ambitions, particularly as Finland joined NATO in 2023 after decades of military nonalignment.",
+      "common_ground": [
+        {
+          "point": "Putin admitted the missile incursion was unintentional and caused by a technical malfunction.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Fox News",
+            "Washington Times",
+            "The Hill"
+          ]
+        },
+        {
+          "point": "Finnish fighter jets shot down the Russian Kh-101 cruise missile on December 23.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Fox News",
+            "BBC News",
+            "The Hill"
+          ]
+        },
+        {
+          "point": "Putin promised a thorough investigation to ensure such incidents do not happen again.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Fox News",
+            "Washington Times",
+            "The Hill"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Russian President Vladimir Putin confirmed the missile incursion was an unintentional technical malfunction on Monday.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Fox News",
+            "Washington Times",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "Finnish fighter jets intercepted and destroyed the Kh-101 cruise missile at 11:55 a.m. local time on December 23.",
+          "sources": [
+            "Fox News",
+            "NPR"
+          ]
+        },
+        {
+          "fact": "The missile entered eastern Finland shortly after air traffic control in St. Petersburg warned authorities of an approaching object.",
+          "sources": [
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "This incident represents the first time Finland has opened fire on a hostile target within its borders since World War II.",
+          "sources": [
+            "Fox News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the rarity of Putin's admission and described it as a significant concession following his usually defiant stance, while noting the deepening European fears about Moscow's ambitions.",
+      "right_framing": "Right-leaning outlets highlighted the severity of the event as Finland's first hostile intercept since World War II and stressed the use of U.S.-made weaponry to destroy the Russian missile.",
+      "differences": "Right-leaning sources focused on the historical significance of the intercept as a post-WWII first and detailed the specific timing and U.S. equipment used, whereas other outlets concentrated more on the diplomatic implications and Putin's lack of a formal apology.",
+      "spoken": "Russian President Vladimir Putin confirmed on Monday that a cruise missile unintentionally crossed into Finnish airspace due to a technical malfunction. This admission comes after Finnish fighter jets shot down the weapon on December 23, marking the first time Finland has opened fire on a hostile target within its borders since World War II. The incident occurred shortly after air traffic control in St. Petersburg warned authorities of an approaching object at 11:18 a.m. local time. Two F/A-18 Hornets tracked the projectile before ordering a strike, with one jet destroying it using a U.S.-made AIM-120 missile at 11:55 a.m. Putin described the event as regrettably unintentional and pledged a thorough investigation to prevent future occurrences. While some outlets noted this was the first time Moscow acknowledged such an incident involving a NATO member, others highlighted the diplomatic tension and the specific details of the interception.",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 2,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1798502879.0,
+      "sources": [
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+          "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+          "published": 1798525790.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Putin says Russian missile crossed into Finland unintentionally",
+          "url": "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/",
+          "published": 1798532375.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Finland shoots down nuclear-capable Russian missile in first since WWII amid Putin warning",
+          "url": "https://www.foxnews.com/world/finland-shoots-nuclear-capable-russian-missile-first-wwii-putin-warning",
+          "published": 1798593767.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+          "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+          "published": 1798562673.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Putin admits Russian missile crossed into Finland last week in an 'unintentional' incident",
+          "url": "https://www.washingtontimes.com/news/2026/dec/28/putin-admits-russian-missile-crossed-finland-last-week-unintentional/",
+          "published": 1798502879.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Putin admits Russian missile \u2018regrettably\u2019 violated Finnish airspace",
+          "url": "https://thehill.com/policy/international/6305440-vladimir-putin-russia-missile-finland/",
+          "published": 1798553108.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "headline": "Trump Announces Final Prisoner Exchange Between Russia and Ukraine",
+      "summary": "President Donald Trump announced that a final exchange of 1,400 prisoners of war between Russia and Ukraine will occur on December 30 and 31 in Belarus. This swap completes the largest prisoner exchange agreement negotiated by his administration under an accord reached in Abu Dhabi. The event is scheduled to take place just before a planned ceasefire set to begin at midnight on New Year's Eve.",
+      "background": "The announcement was made via Truth Social, where Trump credited his team for brokering the deal and thanked Belarusian President Lukashenko for hosting the exchange. This final phase follows earlier releases in mid-December that totaled over 2,000 prisoners. While right-leaning outlets emphasized the diplomatic success and the emotional reunions of families, other reports noted ongoing fighting and Ukrainian warnings of a major Russian missile strike despite the upcoming pause.",
+      "common_ground": [
+        {
+          "point": "The exchange involves 1,400 prisoners split evenly between Russia and Ukraine (700 from each side).",
+          "sources": [
+            "The Hill",
+            "Daily Caller",
+            "Breitbart",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "point": "The swap is scheduled to take place in Belarus on December 30 and 31.",
+          "sources": [
+            "The Hill",
+            "Daily Caller",
+            "Breitbart",
+            "The Daily Wire"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The final exchange involves 700 prisoners from Russia and 700 from Ukraine.",
+          "sources": [
+            "The Hill",
+            "Daily Caller",
+            "Breitbart",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "fact": "The swap is scheduled for December 30 and 31 in Belarus.",
+          "sources": [
+            "The Hill",
+            "Daily Caller",
+            "Breitbart",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "fact": "U.S. Special Envoys Steve Witkoff and Jared Kushner were present to oversee the process.",
+          "sources": [
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "A ceasefire is planned to begin at 12:01 a.m. Moscow time on December 31.",
+          "sources": [
+            "The Daily Wire"
+          ]
+        }
+      ],
+      "left_framing": "",
+      "right_framing": "Right-leaning outlets emphasized Trump's personal role in brokering the deal, describing it as the largest exchange of the war and a powerful reminder of diplomacy. They highlighted the emotional reunions of families and credited President Lukashenko for hosting the event.",
+      "differences": "While right-leaning sources focused on the diplomatic achievement and the completion of the Abu Dhabi agreement, other reports noted that fighting continues and Ukrainian officials warned of an impending major Russian missile strike despite the scheduled ceasefire.",
+      "spoken": "President Donald Trump announced on Tuesday that a final exchange of 1,400 prisoners of war between Russia and Ukraine will take place in Belarus over December 30 and 31. This swap completes the largest prisoner exchange agreement negotiated by his administration under an accord reached in Abu Dhabi earlier this year. The event is scheduled to occur just before a planned ceasefire set to begin at midnight on New Year's Eve. Right-leaning outlets highlighted Trump's personal role in brokering the deal, describing it as a major diplomatic victory that will reunite thousands of families. However, other reports noted that fighting continues and Ukrainian officials warned of an impending major Russian missile strike despite the scheduled pause in hostilities.",
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 5,
+        "total": 6,
+        "blindspot": "left"
+      },
+      "first_seen": 1798539515.0,
+      "sources": [
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Trump Announces Largest POW Exchange Of Russian-Ukraine War",
+          "url": "https://dailycaller.com/2026/12/29/donald-trump-pow-exchange-russian-ukraine-war",
+          "published": 1798560843.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Russia, Ukraine to Swap 1,400 Prisoners This Week with Ceasefire Set for New Year's Eve",
+          "url": "https://www.breitbart.com/politics/2026/12/29/russia-ukraine-to-swap-1400-prisoners-this-week-with-ceasefire-set-for-new-years-eve/",
+          "published": 1798569077.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Trump Announces 1,400 More Prisoners Of War Will Return Home By New Year",
+          "url": "https://www.dailywire.com/news/trump-announces-1400-more-prisoners-of-war-will-return-home-by-new-year",
+          "published": 1798550634.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump announces \u2018final\u2019 prisoner exchange between Ukraine, Russia",
+          "url": "https://thehill.com/policy/defense/6305897-trump-prisoner-exchange-ukraine-russia-new-years-ceasefire/",
+          "published": 1798560875.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+          "url": "https://nypost.com/2026/12/29/world-news/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-major-missile-strike/",
+          "published": 1798539515.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Trump announces Ukraine-Russia prisoner swap to end year",
+          "url": "https://www.washingtontimes.com/news/2026/dec/29/trump-announces-ukraine-russia-prisoner-swap-end-year/",
+          "published": 1798580782.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "headline": "Powerful storm kills at least three and disrupts travel across US East Coast",
+      "summary": "A powerful nor'easter struck the US East Coast on Monday, killing at least three people after falling trees caused fatalities in Virginia and New York. Heavy snow in the southern Appalachian Mountains stranded drivers for hours, while widespread power outages affected hundreds of thousands of homes. The storm also triggered flood alerts for millions and canceled more than 1,750 flights across the nation.",
+      "background": "The event was described as a 'bomb cyclone' that intensified rapidly just days after a major cross-country system hit the country on Christmas Eve. While Virginia and New York bore the brunt of the fatalities and snowfall, Central and Northern California also faced renewed rain and flooding later in the week. West Virginia Governor Patrick Morrisey declared a state of emergency as authorities responded to disabled vehicles and numerous accidents.",
+      "common_ground": [
+        {
+          "point": "At least three people were killed by falling trees in Virginia and New York.",
+          "sources": [
+            "NPR",
+            "New York Post",
+            "The Guardian",
+            "Washington Times",
+            "Al Jazeera",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "point": "Heavy snow stranded drivers on highways in western Virginia, causing traffic jams.",
+          "sources": [
+            "NPR",
+            "New York Post",
+            "The Guardian",
+            "Al Jazeera",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Two people died after being struck by a falling tree in Rockbridge County, Virginia, while clearing fallen trees from the road.",
+          "sources": [
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "A man was killed in a New York City suburb when a tree fell on his car, causing it to crash.",
+          "sources": [
+            "NPR",
+            "New York Post",
+            "The Guardian",
+            "Al Jazeera",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "The National Weather Service reported 27 inches of snow fell in Hightown, Virginia, over 24 hours.",
+          "sources": [
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "Hundreds of thousands of homes lost power, with CNN reporting more than 700,000 customers affected at the peak.",
+          "sources": [
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets such as NPR, The Guardian, Al Jazeera, and Deutsche Welle provided detailed context on the storm's classification as a 'bomb cyclone' or nor'easter. They emphasized the broader impact on air travel, citing specific flight cancellation numbers, and highlighted the connection to recent El Nino weather patterns.",
+      "right_framing": "Right-leaning outlets like the New York Post and Washington Times reported the core facts of the fatalities and travel disruptions but offered less detail on meteorological classifications or the specific number of flight cancellations compared to other sources.",
+      "differences": "Left-leaning sources included specific data points regarding flight cancellations, power outage figures from multiple agencies, and the scientific context of the storm system, whereas right-leaning sources focused almost exclusively on the immediate human cost and travel chaos without these additional statistics.",
+      "spoken": "A powerful nor'easter swept through the United States East Coast on Monday, killing at least three people after falling trees struck individuals in Virginia and New York. Heavy snow in the southern Appalachian Mountains caused significant delays, stranding drivers for hours on major highways like Interstate 81. The storm knocked down power lines and triggered flood alerts for approximately 60 million people stretching from North Carolina to Maine. Travel was severely disrupted with more than 1,750 flights canceled across the country by Monday night. While some outlets focused heavily on the specific number of flight cancellations and power outage statistics, others concentrated primarily on the immediate impact on travelers and the fatalities.",
+      "coverage": {
+        "left": 4,
+        "center": 0,
+        "right": 2,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1798508055.0,
+      "sources": [
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Several dead as powerful storm hits East Coast with rain and snow",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast",
+          "published": 1798524979.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Several dead as powerful storm hits East Coast with rain and snow",
+          "url": "https://nypost.com/2026/12/29/us-news/east-coast-storm-leaves-several-dead/",
+          "published": 1798533298.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "At least three killed as powerful storm batters US east coast",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
+          "published": 1798515533.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+          "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow",
+          "published": 1798519097.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Several dead as powerful storm hits East Coast with rain and snow",
+          "url": "https://www.washingtontimes.com/news/2026/dec/28/several-dead-powerful-storm-hits-east-coast-rain-snow/",
+          "published": 1798508055.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "US: Powerful storm kills several people on East Coast",
+          "url": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-all-1573-rdf",
+          "published": 1798516380.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "headline": "Two Taiwanese F-16 Jets Collide on Arizona Air Base Tarmac",
+      "summary": "Two F-16 fighter jets belonging to Taiwan collided while taxiing at Tucson International Airport during a training exercise on Tuesday. The incident occurred near the Morris Air National Guard Base, where officials reported that one aircraft struck the tail of the other. While some reports confirmed fires and black smoke, others stated that flames were unconfirmed or described only as appearing to catch fire. Both pilots escaped the aircraft and are currently undergoing medical evaluation.",
+      "background": "The jets involved were part of a delivery order for 66 F-16V aircraft assigned to Taiwan's Air Force, which is receiving training at the US base. The collision happened while an air traffic controller instructed the lead jet to stop, causing the trailing jet to strike it. Southwest Airlines warned that flights to and from Tucson could face delays or cancellations due to the incident.",
+      "common_ground": [
+        {
+          "point": "Two F-16 fighter jets collided on the tarmac at Tucson International Airport while taxiing during a training exercise.",
+          "sources": [
+            "Deutsche Welle",
+            "Breitbart",
+            "Al Jazeera",
+            "Washington Examiner",
+            "Washington Times"
+          ]
+        },
+        {
+          "point": "The aircraft involved were assigned to Taiwan's Air Force and were undergoing training at the US base.",
+          "sources": [
+            "Deutsche Welle",
+            "Breitbart",
+            "Washington Times"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The collision occurred on Tuesday while the aircraft were taxiing at Tucson International Airport.",
+          "sources": [
+            "Deutsche Welle",
+            "Breitbart",
+            "Al Jazeera",
+            "Washington Examiner",
+            "Washington Times"
+          ]
+        },
+        {
+          "fact": "The jets involved are part of a delivery order for 66 F-16V aircraft assigned to Taiwan's Air Force.",
+          "sources": [
+            "Deutsche Welle",
+            "Breitbart",
+            "Washington Times"
+          ]
+        },
+        {
+          "fact": "Both pilots exited the aircraft and are currently undergoing medical evaluation.",
+          "sources": [
+            "Breitbart",
+            "Washington Examiner",
+            "Washington Times"
+          ]
+        },
+        {
+          "fact": "The incident involved aircraft assigned to the 162nd Wing of the Arizona Air National Guard based at Morris Air National Guard Base.",
+          "sources": [
+            "Deutsche Welle",
+            "Breitbart",
+            "Washington Times"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets such as Deutsche Welle and Al Jazeera reported that fires broke out on both aircraft, presenting the event as a confirmed incident with visible flames.",
+      "right_framing": "Right-leaning outlets like Breitbart and the Washington Examiner emphasized uncertainty regarding the fire, noting that official statements did not confirm flames while local reports described them as appearing to catch fire or being unconfirmed.",
+      "differences": "Left-leaning sources consistently reported that fires broke out on both aircraft, whereas right-leaning sources highlighted a lack of official confirmation regarding the presence of flames, citing discrepancies between military statements and local video reports.",
+      "spoken": "Two Taiwanese F-16 fighter jets collided on the ground at Tucson International Airport in Arizona during a training exercise on Tuesday. The incident occurred while the aircraft were taxiing, with one jet striking the tail of the other after an air traffic controller instructed the lead plane to stop. Both pilots escaped the aircraft and are currently undergoing medical evaluation to ensure they are uninjured. Reports regarding the severity of the crash differ slightly, with some accounts confirming fires on both planes while others note that official statements did not explicitly confirm flames. The jets involved were part of a larger order for 66 F-16V aircraft assigned to Taiwan's Air Force, which is receiving training at this US base. Southwest Airlines warned that flights to and from Tucson could face delays or cancellations as a result of the incident.",
+      "coverage": {
+        "left": 2,
+        "center": 0,
+        "right": 3,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1798582547.0,
+      "sources": [
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Two F-16 Fighter Jets Collide on Tarmac at Air National Guard Base",
+          "url": "https://www.breitbart.com/politics/2026/12/29/two-f-16-fighter-jets-collide-on-tarmac-at-air-national-guard-base/",
+          "published": 1798587865.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "US: F-16 fighter jets collide on tarmac of Arizona airport",
+          "url": "https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-all-1573-rdf",
+          "published": 1798592400.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Pilots being medically evaluated after two F-16s collide at Arizona airport, military says",
+          "url": "https://www.washingtonexaminer.com/policy/defense/4847425/f16-crash-tucson-arizona-airport-runway/",
+          "published": 1798587320.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Two US fighter jets collide on airport runway",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway",
+          "published": 1798620190.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Two Arizona National Guard F-16s collide on ground, pilots being evaluated",
+          "url": "https://www.washingtontimes.com/news/2026/dec/29/two-arizona-national-guard-f-16s-collide-ground-pilots-evaluated/",
+          "published": 1798582547.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "headline": "Meta AI Chief Apologizes After Leaked Remarks on Human Obsolescence",
+      "summary": "Alexandr Wang, Meta's chief AI officer, issued an apology after leaked recordings from a private retreat revealed him using offensive language to describe humans. During the event, he warned that artificial intelligence would eventually replace human workers and render them obsolete in business and society. The comments were made at a gathering of startup founders over the summer and were obtained by the New York Times.",
+      "background": "Wang, who is 29 years old, addressed Silicon Valley entrepreneurs during a 45-minute talk where he claimed AI models would be superior to humans at making money. He described tech giants as a siphon that could hollow out human society and economy while warning of potential risks like societal collapse and conflict with China. Following the leak, Wang stated the remarks were taken out of context, though he acknowledged the offensive nature of the words used.",
+      "common_ground": [
+        {
+          "point": "Alexandr Wang is Meta's chief AI officer who apologized for leaked comments made at a private event.",
+          "sources": [
+            "New York Times",
+            "Newsweek",
+            "Washington Examiner",
+            "The Hill"
+          ]
+        },
+        {
+          "point": "Wang warned that artificial intelligence would replace humans in business and society.",
+          "sources": [
+            "New York Times",
+            "Newsweek",
+            "Washington Examiner",
+            "The Hill",
+            "Newsmax"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Alexandr Wang, 29, is the chief AI officer at Meta.",
+          "sources": [
+            "New York Times",
+            "Newsweek",
+            "Washington Examiner",
+            "The Hill",
+            "Newsmax"
+          ]
+        },
+        {
+          "fact": "The remarks were made during a private retreat for startup founders over the summer.",
+          "sources": [
+            "New York Times",
+            "Newsweek",
+            "Washington Examiner",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "Wang stated that AI would be better at building businesses than humans and could hollow out human society.",
+          "sources": [
+            "New York Times",
+            "Newsweek",
+            "Washington Examiner",
+            "The Hill"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets focused on the offensive nature of the language used, specifically highlighting the slur directed at humans and describing the remarks as unsparing and at times offensive.",
+      "right_framing": "Right-leaning outlets emphasized Wang's warnings about AI surpassing humans intellectually and economically, with Newsmax framing the story around the broader question of humanity's role in an AI-dominated world.",
+      "differences": "Left-leaning sources detailed the specific offensive language used, while right-leaning sources focused more on the substantive warning that AI would outperform humans without always mentioning the slur.",
+      "spoken": "Meta's chief AI officer has apologized after leaked recordings revealed comments made at a private retreat. The 29-year-old executive told a gathering of startup founders that artificial intelligence would replace them all. During a 45-minute talk over the summer, he warned that AI models would be better at making money than humans and could eventually render people obsolete. He described tech giants as a siphon that might hollow out human society and economy while also warning of risks like societal collapse. Following the leak obtained by the New York Times, Wang insisted the remarks were taken out of context. While left-leaning outlets focused on the offensive language used, right-leaning sources emphasized the broader warnings about AI surpassing humans.",
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 2,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1798583069.0,
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Meta AI chief apologizes for slur in leaked remarks warning tech will replace humans",
+          "url": "https://www.washingtonexaminer.com/policy/technology/4847532/meta-ai-chief-slur-leak-remarks-replace-humans/",
+          "published": 1798604012.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "What Alexandr Wang Said at Event as Meta AI Chief Issues Apology",
+          "url": "https://www.newsweek.com/what-alexandr-wang-said-at-event-as-meta-ai-chief-issues-apology-12893839",
+          "published": 1798619943.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Meta exec said AI tech will slowly hollow out \u2018the entirety of human society\u2019: Report",
+          "url": "https://thehill.com/policy/technology/6307099-meta-executive-alexandr-wang-ai-comments/",
+          "published": 1798593337.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Billionaire Dalio, Meta AI Chief See AI Surpassing Humans",
+          "url": "https://www.newsmax.com/newsfront/ray-dalio-alexandr-wang-ai/2026/12/29/id/1281084",
+          "published": 1798583779.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "At Private Retreat, Meta A.I. Chief Called Humans \u2018Retards\u2019 Whom A.I. Will Supplant",
+          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+          "published": 1798583069.0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "headline": "Vatican Confirms Anonymous Donor Gifted Chow Chow Puppy to Papal Household",
+      "summary": "The Vatican confirmed that an anonymous donor gifted a six-month-old white Chow Chow puppy named Max to the papal household. The Holy See stated that while the dog is not the Pope's personal pet, he will be cared for by members of the household to foster a sense of family. This arrangement does not alter existing rules banning pets in Vatican properties.",
+      "background": "The gift arrived before Pope Leo XIV's November trip to South America, dispelling rumors that the animal was intended as a travel companion. Italian media had previously reported seeing the puppy in the papal motorcade heading to Castel Gandolfo. The dog's name and birth date were chosen to align with the Pope's ordination anniversary and his title, Pontifex Maximus.",
+      "common_ground": [
+        {
+          "point": "The puppy was a gift from an anonymous donor.",
+          "sources": [
+            "New York Times",
+            "CBS News",
+            "Fox News",
+            "BBC News"
+          ]
+        },
+        {
+          "point": "The Vatican confirmed the dog is not the Pope's personal pet.",
+          "sources": [
+            "New York Times",
+            "CBS News",
+            "Fox News",
+            "BBC News"
+          ]
+        },
+        {
+          "point": "The puppy will be cared for by members of the papal household.",
+          "sources": [
+            "New York Times",
+            "CBS News",
+            "Fox News",
+            "BBC News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The puppy is a six-month-old white Chow Chow named Max.",
+          "sources": [
+            "CBS News",
+            "Fox News",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Max was born on June 19, the anniversary of Pope Leo XIV's ordination.",
+          "sources": [
+            "CBS News",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "The dog was spotted in the papal motorcade traveling to Castel Gandolfo.",
+          "sources": [
+            "CBS News",
+            "Fox News",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Existing rules from 1976 banning pets in Vatican properties remain unchanged.",
+          "sources": [
+            "CBS News",
+            "Fox News",
+            "BBC News"
+          ]
+        }
+      ],
+      "left_framing": "The New York Times focused on the surprise nature of the gift and the specific breed details without emphasizing regulatory constraints.",
+      "right_framing": "Fox News emphasized that the dog is not the Pope's personal pet and highlighted that existing restrictions on pets in Vatican properties remain intact.",
+      "differences": "There are no notable differences in the core reporting, though Fox News explicitly mentioned a previous gift of a white Arabian stallion while other outlets did not.",
+      "spoken": "The Vatican has confirmed that an anonymous donor gave a six-month-old Chow Chow puppy named Max to the papal household. The Holy See stated that the dog will be raised by members of the staff rather than being kept as the Pope's personal pet. This decision comes after Italian media reported seeing the animal in the papal motorcade traveling to Castel Gandolfo. Vatican News released photos showing the puppy playing in the gardens and inside the Vatican buildings. Officials explained that this arrangement is meant to create a sense of family among the household members without changing the long-standing rules against pets in Vatican properties.",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 1,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1798543192.0,
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
+          "url": "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
+          "published": 1798604803.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Pope Leo welcomes new puppy Max into his household",
+          "url": "https://www.cbsnews.com/news/pope-leo-new-chow-chow-puppy-max/",
+          "published": 1798552520.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+          "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+          "published": 1798543192.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Pope Leo XIV welcomes new puppy to papal household",
+          "url": "https://thehill.com/blogs/in-the-know/6305328-pope-leo-xiv-new-puppy-max/",
+          "published": 1798554322.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "The Pope Got a Surprise Present: A Puppy",
+          "url": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
+          "published": 1798584365.0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "headline": "Prosecutors Call Holmes Motion Repackaged as Judge Defers Ruling",
+      "summary": "A federal prosecutor argued that Elizabeth Holmes' latest attempt to vacate her fraud conviction is untimely and recycles arguments she has previously lost. Assistant U.S. Attorney Kelly Volkar told a judge in San Jose that the new filing revives claims about suppressed evidence regarding Theranos blood-testing data. Judge Edward J. Davila issued no ruling during the Tuesday hearing but scheduled another status conference for February 9. Holmes' new legal team contends that millions of files preserved by a third party prove her machines were accurate, contradicting earlier government assertions that records were lost.",
+      "background": "Holmes was sentenced to nearly 11 years in prison in 2022 after being convicted of defrauding investors. Her lawyers filed the new motion on December 17 under a federal statute allowing prisoners to challenge sentences, claiming due process violations because prosecutors allegedly withheld data showing accurate test results. The former Theranos president Ramesh Balwani is serving a separate sentence and his lawyer indicated he might join Holmes' motion. Holmes' partner Billy Evans attended the hearing wearing a shirt reading 'Free Elizabeth Holmes.'",
+      "common_ground": [
+        {
+          "point": "A federal judge deferred ruling on Holmes' motion to vacate her conviction.",
+          "sources": [
+            "CBS News",
+            "Breitbart",
+            "The Hill",
+            "Washington Times",
+            "Newsmax"
+          ]
+        },
+        {
+          "point": "Prosecutors described the new legal filing as untimely or a repackaging of prior arguments.",
+          "sources": [
+            "CBS News",
+            "Breitbart",
+            "Washington Times"
+          ]
+        },
+        {
+          "point": "The hearing was held in San Jose, California, with Holmes absent and her partner present.",
+          "sources": [
+            "CBS News",
+            "Breitbart",
+            "Newsmax"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Judge Edward J. Davila set a new hearing for February 9 without issuing a ruling on Tuesday.",
+          "sources": [
+            "CBS News",
+            "Breitbart",
+            "Newsmax"
+          ]
+        },
+        {
+          "fact": "Prosecutors stated the motion revives claims Holmes lost in her original trial regarding suppressed evidence.",
+          "sources": [
+            "CBS News",
+            "Breitbart",
+            "Washington Times"
+          ]
+        },
+        {
+          "fact": "Holmes' new legal team, led by Marc Kasowitz, filed the motion on December 17 claiming 28 million files show accurate test results.",
+          "sources": [
+            "CBS News",
+            "Breitbart",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "Ramesh Balwani's lawyer said he might seek to join Holmes' motion to vacate her conviction.",
+          "sources": [
+            "CBS News"
+          ]
+        }
+      ],
+      "left_framing": "",
+      "right_framing": "Right-leaning outlets emphasized that the prosecutor labeled the motion a 'repackaged' version of failed arguments and noted the certainty that both defendants were convicted in their original trials.",
+      "differences": "",
+      "spoken": "A federal judge in San Jose did not rule on Tuesday regarding Elizabeth Holmes' new bid to overturn her fraud convictions. Instead, Judge Edward J. Davila scheduled another status conference for February 9 after a brief hearing where no decision was made. Prosecutors argued that Holmes' latest legal filing is untimely and simply recycles arguments she has already lost in court. Assistant U.S. Attorney Kelly Volkar told the judge that the motion revives claims about suppressed evidence regarding Theranos blood-testing data, which Holmes had previously failed to prove. Holmes' new legal team contends that millions of files preserved by a third party contradict earlier government assertions that records were lost or destroyed. The disgraced entrepreneur was sentenced to nearly 11 years in prison in 2022 after being convicted of defrauding investors. Her partner Billy Evans attended the hearing wearing a shirt reading 'Free Elizabeth Holmes,' while Holmes herself did not appear in court. Right-leaning outlets highlighted the prosecutor's description of the motion as a repackaged attempt to revive lost claims.",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 3,
+        "total": 5,
+        "blindspot": "left"
+      },
+      "first_seen": 1798582208.0,
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Elizabeth Holmes pushes to vacate fraud conviction over data trove",
+          "url": "https://www.cbsnews.com/news/elizabeth-holmes-fraud-conviction-theranos-lab-data-billy-evans/",
+          "published": 1798587784.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Feds Say Theranos Fraudster Elizabeth Holmes' Bid Is 'Repackaged'",
+          "url": "https://www.breitbart.com/crime/2026/12/29/elizabeth-holmes-theranos-conviction-prosecutors-repackaged-motion/",
+          "published": 1798596858.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Elizabeth Holmes' new court fight rests on 'repackaged' failed arguments, prosecutor says",
+          "url": "https://www.washingtontimes.com/news/2026/dec/29/elizabeth-holmes-new-court-fight-rests-repackaged-failed-arguments/",
+          "published": 1798582208.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Judge Defers Action on Elizabeth Holmes' Fraud Case",
+          "url": "https://www.newsmax.com/newsfront/elizabeth-holmes-theranos-edward-davila/2026/12/29/id/1281082",
+          "published": 1798583109.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Elizabeth Holmes\u2019s new legal team has past ties to Trump",
+          "url": "https://thehill.com/policy/technology/6307233-elizabeth-holmes-trump-legal-ties/",
+          "published": 1798601992.0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "headline": "Google Discloses Theft of Code from Two AI Models Following Cyberattack",
+      "summary": "Google announced on Tuesday that hackers stole code from two of its artificial intelligence models, Gemini 4 Hydrogen and Gemini 4 Carbon, during a cyber intrusion over Christmas. The breach occurred when an attacker exploited a vulnerability involving an employee's credentials to access a digital testing environment. Google stated there is no evidence that the models were tampered with or that customer data was accessed, though it has not confirmed if the underlying model weights were also taken.",
+      "background": "The incident took place on December 24 and 25, targeting a testing platform for models released in November. Google reported the event as a material cybersecurity incident to the Securities and Exchange Commission and is cooperating with the FBI, which declined to comment immediately. Cybersecurity experts are now analyzing whether the stolen code included model weights, which could allow attackers to bypass safety guardrails or replicate the AI's capabilities.",
+      "common_ground": [
+        {
+          "point": "Hackers stole copies of code from Google's Gemini 4 Hydrogen and Gemini 4 Carbon models via a credential vulnerability.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Daily Caller",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "point": "Google stated there were no signs of model tampering, insider involvement, or unauthorized access to customer data.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Daily Caller",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "point": "The FBI is investigating the incident while Google has not identified the attacker.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Daily Caller",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The breach involved a cyber intrusion into a digital testing environment hosting Gemini models on December 24 and 25.",
+          "sources": [
+            "BBC News",
+            "Daily Caller"
+          ]
+        },
+        {
+          "fact": "Google confirmed the theft of code but did not clarify if model weights or training data were compromised.",
+          "sources": [
+            "Al Jazeera",
+            "Deutsche Welle",
+            "Daily Caller"
+          ]
+        },
+        {
+          "fact": "The affected models, Gemini 4 Hydrogen and Carbon, were released in November and kept secret by Google until recently.",
+          "sources": [
+            "BBC News",
+            "Daily Caller"
+          ]
+        },
+        {
+          "fact": "Google reported the incident as a material cybersecurity event to the Securities and Exchange Commission.",
+          "sources": [
+            "Daily Caller"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the potential security risks for frontier AI systems and the possibility that stolen model weights could allow hackers to remove safety guardrails or enable large-scale cyberattacks.",
+      "right_framing": "Right-leaning outlets focused on the FBI's investigation and the legal reporting of the incident as a material cybersecurity event without speculating on the technical implications of the stolen code.",
+      "differences": "Left-leaning sources highlighted expert warnings about the potential for the hack to bring China closer in the AI race or enable unprecedented cyberattacks, while right-leaning sources noted the lack of clarification on what specific code was taken and the absence of insider involvement.",
+      "spoken": "Google has disclosed that hackers stole code from two of its advanced artificial intelligence models following a cyberattack over Christmas. The company stated on Tuesday that an attacker exploited a vulnerability involving an employee's credentials to access copies of Gemini 4 Hydrogen and Gemini 4 Carbon within a testing environment. While Google confirmed the theft, it reported no signs that the models were tampered with or that customer data was accessed. Experts are now concerned about whether the underlying model weights were also stolen, which could allow attackers to bypass safety features. The FBI is investigating the breach, though the agency has not yet identified the attacker. This incident adds to a recent wave of cyberattacks linked to sophisticated new AI systems.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 1,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798584035.0,
+      "sources": [
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "REPORT: FBI Investigating Hacking Theft Of Proprietary Code From Google\u2019s Gemini AI",
+          "url": "https://dailycaller.com/2026/12/29/hacker-google-employee-credentials-steal-gemini-ai-code",
+          "published": 1798584035.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Google says hackers stole code from Gemini AI models",
+          "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models",
+          "published": 1798610632.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Google's Gemini AI code stolen by unknown hacker",
+          "url": "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-all-1573-rdf",
+          "published": 1798625160.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "published": 1798602225.0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "headline": "Trump avoids 2028 endorsement while Vance stays silent on Cuba",
+      "summary": "President Donald Trump declined to commit to endorsing Vice President JD Vance for the 2028 presidential election, stating it is too early to decide. Meanwhile, Vice President Vance has not publicly commented on recent military strikes against targets in Cuba. The Republican Party is expected to officially nominate its 2028 candidate at a convention in Houston later this year.",
+      "background": "Trump sidestepped direct questions about his support for Vance during an appearance with reporters near Air Force One, instead praising Secretary of State Marco Rubio's recent actions. While some polls and straw polls indicate Vance currently leads Rubio among likely Republican primary voters, Rubio has stated he has no plans to seek the nomination beyond his current duties. Political observers note that the Cuba strikes have added a foreign policy dimension to the upcoming race involving Vance, Rubio, and Governor Ron DeSantis.",
+      "common_ground": [
+        {
+          "point": "President Trump declined to endorse JD Vance for the 2028 presidential election when asked by reporters.",
+          "sources": [
+            "Newsweek",
+            "Washington Examiner"
+          ]
+        },
+        {
+          "point": "The Republican National Convention in Houston is expected to nominate the party's 2028 presidential candidate.",
+          "sources": [
+            "Newsweek",
+            "Washington Examiner"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Trump told reporters he likes Vance but said it is too early to think about a 2028 endorsement.",
+          "sources": [
+            "Newsweek"
+          ]
+        },
+        {
+          "fact": "Recent polling from J.L. Partners and John Zogby Strategies shows Vance leading Rubio among likely Republican primary voters.",
+          "sources": [
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Vice President JD Vance has not issued a public statement regarding the air strikes on Cuban military facilities.",
+          "sources": [
+            "Newsweek",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "Malik Obama, half-brother of former President Barack Obama, endorsed JD Vance for president on Tuesday.",
+          "sources": [
+            "Breitbart"
+          ]
+        }
+      ],
+      "left_framing": "",
+      "right_framing": "Right-leaning outlets emphasized that the Cuba strikes have raised the stakes for Vance and Rubio in the 2028 race, with one outlet highlighting a specific endorsement from Malik Obama.",
+      "differences": "Center and right-leaning outlets reported Trump's avoidance of the endorsement question, while center-left reporting focused on Nancy Mace's claim that Rubio secured the nomination through his handling of the Cuba strikes.",
+      "spoken": "President Donald Trump avoided directly answering questions about whether he would endorse Vice President JD Vance for the 2028 election. Speaking near Air Force One, Trump said it was too early to decide but expressed personal liking for Vance while praising Secretary of State Marco Rubio instead. Meanwhile, Vice President Vance has remained silent on recent military strikes against targets in Cuba that injured one person. Some political observers suggest these events are shaping the Republican primary race ahead of a convention expected in Houston later this year. While some polls show Vance leading Rubio among likely voters, Rubio has stated he has no plans to run for president beyond his current role. One right-leaning outlet noted that Malik Obama recently endorsed Vance, adding another layer to the developing campaign dynamics.",
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 2,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798566816.0,
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Trump\u2019s Cuba strikes raise the stakes for Vance, Rubio, and DeSantis in 2028",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4847006/trump-cuba-strikes-vance-rubio-desantis-2028/",
+          "published": 1798624800.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Trump Sidesteps 2028 Endorsement as Vance Stays Silent On Cuba",
+          "url": "https://www.newsweek.com/trump-sidesteps-2028-endorsement-as-jd-vance-stays-silent-on-cuba-marco-rubio-12893794",
+          "published": 1798617140.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Barack Obama\u2019s Half-Brother Malik Obama Backs JD Vance for President",
+          "url": "https://www.breitbart.com/politics/2026/12/29/barack-obamas-half-brother-malik-obama-backs-jd-vance-for-president/",
+          "published": 1798570506.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Mace: Rubio pushed Vance aside in 2028 presidential race with Cuba strikes",
+          "url": "https://thehill.com/homenews/campaign/6306188-nancy-mace-marco-rubio-cuba-2028/",
+          "published": 1798566816.0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "headline": "US strikes Cuba; Trump claims good talks continue despite international criticism",
+      "summary": "President Donald Trump stated that Secretary of State Marco Rubio is holding frequent discussions with Cuban leaders following American military strikes on the island. While Trump described these negotiations as extremely positive, Cuban officials have rejected US accusations regarding offensive weapons development. International reaction has been sharply divided, with UN officials condemning the attacks as illegal and some allies refusing to support the action.",
+      "background": "The strikes targeted a shipyard in Havana that Trump accused of developing covert weapons capable of threatening US interests. This military action follows months of economic pressure on Cuba, including an oil blockade that exacerbated the nation's crisis. At an emergency UN Security Council meeting, Secretary-General Guterres labeled the strike a dangerous escalation and a violation of international law. Meanwhile, Pope Leo XIV has called for sincere dialogue between the two nations.",
+      "common_ground": [
+        {
+          "point": "US President Trump ordered military strikes on Cuba following accusations of weapon development.",
+          "sources": [
+            "Al Jazeera",
+            "CBS News",
+            "The Hill",
+            "BBC News"
+          ]
+        },
+        {
+          "point": "Trump claims Secretary of State Marco Rubio is currently negotiating with Cuban officials.",
+          "sources": [
+            "Al Jazeera",
+            "CBS News",
+            "The Hill",
+            "BBC News"
+          ]
+        },
+        {
+          "point": "Cuban representatives deny possessing offensive weapons and reject US claims as false.",
+          "sources": [
+            "Al Jazeera",
+            "CBS News",
+            "BBC News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "President Trump stated that Secretary of State Marco Rubio is holding talks with Cuban leaders on an hourly or daily basis.",
+          "sources": [
+            "Al Jazeera",
+            "CBS News",
+            "The Hill",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "UN Secretary-General Guterres described the US strikes as a violation of international law and a dangerous escalation.",
+          "sources": [
+            "CBS News",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Cuba's envoy to the UN, Ernesto Soberon Guzman, denied claims that Havana was developing offensive weapons.",
+          "sources": [
+            "Al Jazeera",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "The US strikes targeted a shipyard in Havana that Trump accused of building attack drones.",
+          "sources": [
+            "CBS News",
+            "BBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the international condemnation of the strikes and the denial by Cuban officials regarding weapon development, framing the event as an escalation driven by false US claims.",
+      "right_framing": "",
+      "differences": "Centrist and left-leaning outlets highlighted the lack of evidence for offensive weapons and the legal violations cited by the UN, whereas reports focusing on Trump's narrative stressed his belief in an imminent threat and the legitimacy of the military response.",
+      "spoken": "President Donald Trump announced that he has dispatched Secretary of State Marco Rubio to deliver terms to Cuba following recent American strikes. He stated that Rubio is now holding extremely good talks with Cuban leaders on a daily and hourly basis. However, Cuba's envoy to the United Nations has firmly rejected these claims, calling US accusations about offensive weapons development false and slanderous. The situation has drawn sharp criticism from international bodies, including UN Secretary-General Guterres, who labeled the attack a dangerous escalation and a violation of international law. While some allies like the United Kingdom have refused to support the action due to a lack of evidence, others remain divided on the justification for the military intervention. Pope Leo XIV has also stepped in, calling for sincere and constructive dialogue between the two nations. Despite Trump's insistence that these negotiations are productive, Cuban officials maintain they have not been speaking with the US since the attacks began.",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 0,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798596677.0,
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
+          "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+          "published": 1798624756.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump says Rubio and Cuban government having \u201cextremely good talks\u201d",
+          "url": "https://thehill.com/homenews/administration/6307201-trump-rubio-cuba-talks/",
+          "published": 1798596677.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "published": 1798616068.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders",
+          "published": 1798608600.0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "headline": "Mongolia Enthrones 11-Year-Old Boy as Top Buddhist Leader Amid China Tensions",
+      "summary": "An 11-year-old boy born in the United States was officially enthroned as Mongolia's highest spiritual leader during a ceremony at the Gandantegchinlen Monastery in Ulaanbaatar. The event marks the appointment of the 10th Jebtsundamba Khutuktu, a position previously recognized by the Dalai Lama three years prior. Chinese officials have expressed strong objections to the ceremony, citing their claim to authority over Buddhist succession in the region. No Mongolian government officials attended the proceedings due to these diplomatic sensitivities.",
+      "background": "The boy, publicly known as A. Altannar, was born in May 2015 to a wealthy Mongolian family residing in the US and is one of twin boys who received joint religious education. His father works as a mathematics professor while his mother leads a mining and construction company. The Dalai Lama had identified him as the reincarnation during a visit to Mongolia in 2016, a move that Beijing views as interference given its stance on Tibetan Buddhism leadership.",
+      "common_ground": [
+        {
+          "point": "An 11-year-old boy was enthroned as the 10th Jebtsundamba Khutuktu at the Gandantegchinlen Monastery in Ulaanbaatar.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "point": "The boy was born in the United States in 2015 to a Mongolian family.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "point": "China criticized the ceremony and asserted its authority over Buddhist leadership selection.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "Al Jazeera"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The boy was born in May 2015 and is one of twin boys educated together.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "His father is a mathematics professor at the National University of Mongolia.",
+          "sources": [
+            "Deutsche Welle",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "The Dalai Lama recognized him as the successor in 2016.",
+          "sources": [
+            "BBC News",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "No Mongolian government officials attended the Tuesday ceremony.",
+          "sources": [
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets described the event as a centuries-old religious tradition carrying significant diplomatic sensitivities without using charged language regarding China's reaction.",
+      "right_framing": "Right-leaning outlets characterized the Chinese government as authoritarian and framed the ceremony as a direct challenge to Beijing's authority over Buddhist leadership.",
+      "differences": "Right-leaning sources emphasized China's anger and described the Chinese government as authoritarian, while left-leaning and centrist sources focused on the diplomatic sensitivities and the absence of government officials without labeling China's response as aggressive.",
+      "spoken": "An eleven-year-old boy born in the United States was officially enthroned as Mongolia's highest spiritual leader during a ceremony held at the Gandantegchinlen Monastery in the capital city of Ulaanbaatar. The event took place on Tuesday and marked the appointment of the tenth Jebtsundamba Khutuktu, a position that carries deep historical significance within Tibetan Buddhism. This boy, publicly known as A. Altannar, was born in 2015 to a wealthy Mongolian family living in America and is one of twin boys who received joint religious education. His father works as a mathematics professor while his mother leads a mining and construction company. The Dalai Lama had identified him as the reincarnation during a visit to Mongolia in 2016, a move that Beijing views as interference given its stance on Tibetan Buddhism leadership. Chinese officials have expressed strong objections to the ceremony, citing their claim to authority over Buddhist succession in the region. No Mongolian government officials attended the proceedings due to these diplomatic sensitivities. While left-leaning outlets described the event as a religious tradition carrying diplomatic weight, right-leaning sources characterized the Chinese government's reaction as an authoritarian challenge to its authority.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 1,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798553640.0,
+      "sources": [
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "An 11-year-old takes Mongolia's highest Buddhist throne",
+          "url": "https://www.dw.com/en/an-11-year-old-takes-mongolia-s-highest-buddhist-throne/a-80314543?maca=en-rss-en-all-1573-rdf",
+          "published": 1798553640.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "China Furious After Mongolia Anoints 11-Year-Old American Boy Buddhist Leader",
+          "url": "https://www.breitbart.com/national-security/2026/12/29/china-furious-after-mongolia-anoints-11-year-old-american-boy-buddhist-leader/",
+          "published": 1798577698.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+          "published": 1798596427.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Mongolia names 11-year-old boy as its highest Buddhist leader",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader",
+          "published": 1798621249.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "headline": "HBO Harry Potter series draws record viewers despite boycott over author",
+      "summary": "HBO's new 'Harry Potter and the Philosopher's Stone' series achieved a record-breaking debut with 46.8 million global viewers across its first three days. This audience size significantly exceeded the previous HBO record set by 'House of the Dragon.' The success occurred despite ongoing protests against author J.K. Rowling regarding her views on transgender rights.",
+      "background": "The series, based on the first book published in 1997, features a new generation of actors portraying Harry Potter and his friends. It was released on Christmas Day via both HBO cable and HBO Max streaming services. While initial reviews have been mostly positive, a small group of protesters gathered in London to demonstrate against Rowling, who serves as an executive producer on the project.",
+      "common_ground": [
+        {
+          "point": "The series premiere drew 46.8 million viewers worldwide over its first three days.",
+          "sources": [
+            "New York Times",
+            "New York Post",
+            "The Daily Wire",
+            "Breitbart"
+          ]
+        },
+        {
+          "point": "The show's debut broke the previous HBO record of 28.8 million viewers held by 'House of the Dragon'.",
+          "sources": [
+            "New York Times",
+            "New York Post",
+            "The Daily Wire",
+            "Breitbart"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The first episode attracted 43.1 million viewers in the same three-day window.",
+          "sources": [
+            "New York Post",
+            "The Daily Wire"
+          ]
+        },
+        {
+          "fact": "The series is based on the book originally published in 1997.",
+          "sources": [
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "A red-carpet premiere drew a small group of protesters in London against Rowling.",
+          "sources": [
+            "New York Post"
+          ]
+        }
+      ],
+      "left_framing": "The New York Times framed the story by highlighting that the massive viewership underscores the enduring appeal of the boy wizard specifically amid the debate over Rowling's views on transgender rights.",
+      "right_framing": "Right-leaning outlets emphasized that trans activists are 'spinning' and described fans as a 'bigoted hate machine,' framing the high ratings as proof that attempts to boycott the show failed.",
+      "differences": "Left-leaning outlets focused on the tension between the show's success and the controversy over the author, while right-leaning outlets stressed the failure of activists to stop viewership and celebrated the commercial victory as a rebuttal to critics.",
+      "spoken": "HBO's new Harry Potter series has drawn record-breaking numbers, with the first three days pulling in 46.8 million global viewers. This figure shatters the previous network record held by House of the Dragon, which had attracted 28.8 million viewers. The show, based on J.K. Rowling's first book from 1997, features a new cast of young actors playing Harry Potter and his friends. Despite protests against Rowling in London regarding her views on transgender rights, the series has received mostly positive reviews. Right-leaning outlets have pointed to these numbers as evidence that activist boycotts are failing, while left-leaning coverage notes the show's success exists alongside the ongoing cultural debate.",
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 3,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798500247.0,
+      "sources": [
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "\u2018Harry Potter\u2019 TV series brings record audience to HBO",
+          "url": "https://nypost.com/2026/12/29/entertainment/harry-potter-tv-series-brings-record-audience-to-hbo/",
+          "published": 1798536175.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Harry Potter\u2019s Record-Breaking Premiere Sends Trans Activists Spinning",
+          "url": "https://www.dailywire.com/news/harry-potters-record-breaking-premiere-sends-trans-activists-spinning",
+          "published": 1798537222.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "HBO's 'Harry Potter' Reboot Earns a Record 46.8 Million Global Viewers",
+          "url": "https://www.breitbart.com/entertainment/2026/12/28/hbos-harry-potter-reboot-earns-a-record-46-8-million-global-viewers/",
+          "published": 1798500247.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "HBO\u2019s \u2018Harry Potter\u2019 Is a Huge Hit. The J.K. Rowling Boycott Is Not.",
+          "url": "https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html",
+          "published": 1798590086.0
+        }
+      ]
+    }
+  ]
+}
