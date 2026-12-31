@@ -1,0 +1,1287 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T06:35:20",
+  "model": "qwen3.5",
+  "embed_model": "tfidf",
+  "articles_considered": 773,
+  "outlets": 29,
+  "stories": [
+    {
+      "id": 6,
+      "headline": "Judge allows NCPC vote on Trump DC projects despite legal challenges",
+      "summary": "A federal judge denied a last-minute request from D.C. officials to stop a special National Capital Planning Commission meeting scheduled for New Year's Eve. The commission is expected to vote on several construction proposals supported by President Trump, including plans to renovate the East Potomac Park golf course and repaint the Eisenhower Executive Office Building. Although the judge ruled that the city lacks legal standing to block the vote, she noted the process was rushed and left open the possibility for future challenges.",
+      "background": "The meeting is set to begin at 10 a.m. ET on Thursday and could extend into Sunday morning if officials allow up to five hours of public comment per project. This unusual schedule coincides with the transition of power in Congress, where two Republican members of the planning commission will be replaced by Democrats, creating an even 6-6 partisan split that could stall future approvals. While the judge described her ruling as narrow and did not address the lawfulness of the projects themselves, she acknowledged that the haste might constitute waste without granting immediate relief to the plaintiffs.",
+      "common_ground": [
+        {
+          "point": "The National Capital Planning Commission is scheduled to hold a special meeting on New Year's Eve to consider the proposals.",
+          "sources": [
+            "NBC News",
+            "NPR",
+            "CBS News",
+            "The Hill",
+            "Washington Examiner",
+            "Washington Times",
+            "Newsmax"
+          ]
+        },
+        {
+          "point": "The judge ruled that the D.C. government lacks legal standing to stop the vote but noted the process was rushed.",
+          "sources": [
+            "CBS News",
+            "NPR",
+            "Washington Examiner"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "U.S. District Judge Ana Reyes denied a request from D.C. officials to halt the NCPC meeting.",
+          "sources": [
+            "CBS News",
+            "The Hill",
+            "Washington Examiner",
+            "Washington Times",
+            "Newsmax"
+          ]
+        },
+        {
+          "fact": "The agenda includes a plan to renovate the East Potomac Park golf course into a championship-style layout.",
+          "sources": [
+            "NBC News",
+            "NPR",
+            "CBS News",
+            "Washington Examiner"
+          ]
+        },
+        {
+          "fact": "The meeting is scheduled to start at 10 a.m. ET on Thursday and could continue until Sunday morning.",
+          "sources": [
+            "NBC News",
+            "NPR"
+          ]
+        },
+        {
+          "fact": "Two Republican members of the planning commission will be replaced by Democrats as Congress transitions control.",
+          "sources": [
+            "NBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the controversy surrounding the projects, describing them as an effort to physically reshape the capital and noting that they are decried by Democrats or part of a campaign to remake D.C. without congressional approval.",
+      "right_framing": "Right-leaning outlets focused on the procedural aspect, highlighting that a judge allowed the panel vote to move forward to approve Trump-supported projects.",
+      "differences": "Left-leaning sources detailed specific proposals like painting the Eisenhower Executive Office Building white and building a sculpture garden, while right-leaning sources largely omitted these details in favor of confirming the meeting would proceed.",
+      "spoken": "A federal judge has denied a last-minute request from Washington D.C. officials to stop a special meeting of the National Capital Planning Commission scheduled for New Year's Eve. The commission is expected to vote on several construction proposals supported by President Trump, including plans to renovate the East Potomac Park golf course and repaint the Eisenhower Executive Office Building. Although the judge ruled that the city lacks legal standing to block the vote, she noted the process was rushed and left open the possibility for future challenges. The meeting is set to begin at 10 a.m. ET on Thursday and could extend into Sunday morning if officials allow up to five hours of public comment per project. This unusual schedule coincides with the transition of power in Congress, where two Republican members of the planning commission will be replaced by Democrats, creating an even six-six partisan split that could stall future approvals. While some outlets described the projects as controversial efforts to reshape the capital, others focused on the procedural decision allowing the vote to proceed.",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 3,
+        "total": 7,
+        "blindspot": null
+      },
+      "first_seen": 1798624800.0,
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Judge denies DC bid to block New Year\u2019s Eve vote on Trump golf course overhaul",
+          "url": "https://www.washingtonexaminer.com/news/justice/4848465/judge-denies-dc-vote-trump-golf-course-overhaul/",
+          "published": 1798676198.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Four of Trump\u2019s D.C. construction projects up for vote at unusual New Year\u2019s Eve planning meeting",
+          "url": "https://www.nbcnews.com/politics/trump-administration/national-capital-planning-commission-east-potomac-park-golf-course-rcna617050",
+          "published": 1798711200.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
+          "published": 1798624800.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Judge lets Trump admin. move forward with vote on golf course",
+          "url": "https://www.cbsnews.com/news/trump-golf-course-new-years-eve-ruling-dc-lawsuit/",
+          "published": 1798684600.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Judge allows planning commission meeting to move forward to approve Trump-supported projects",
+          "url": "https://www.washingtontimes.com/news/2026/dec/30/planning-commission-meeting-allowed-judge-move-forward-approve-trump/",
+          "published": 1798672865.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Federal judge declines to block meeting with votes on Trump\u2019s DC projects",
+          "url": "https://thehill.com/regulation/court-battles/6308917-trump-construction-projects-ncpc-federal-judge-ruling/",
+          "published": 1798669369.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Judge Allows Panel Vote on Trump's D.C. Projects",
+          "url": "https://www.newsmax.com/newsfront/trump-dc-projects/2026/12/30/id/1281199",
+          "published": 1798668869.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "headline": "White House notifies Congress of military strikes on Cuba",
+      "summary": "The White House formally notified Congress of U.S. military strikes conducted against facilities in Cuba used to develop and store unmanned weapons systems. President Donald Trump stated the action was taken under his constitutional authority as commander in chief to protect national interests without seeking prior authorization. The notification, sent within the 48-hour window required by the War Powers Resolution of 1973, described the operation as limited and measured with no U.S. ground forces involved.",
+      "background": "The letter was addressed to Senate President Pro Tempore Chuck Grassley and detailed that the strikes targeted the La Habana Naval Shipyard on December 28, 2026. While the administration argues the threat from Cuba's unmanned systems justified the unilateral action, some Democratic lawmakers and a few Republicans have criticized the move for bypassing congressional authorization. Secretary of State Marco Rubio has been dispatched to deliver terms to the Cuban government following the attack.",
+      "common_ground": [
+        {
+          "point": "The White House sent a formal written notification to Congress regarding military strikes in Cuba.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "The Hill",
+            "Breitbart",
+            "Washington Times",
+            "New York Post",
+            "NBC News"
+          ]
+        },
+        {
+          "point": "The notification cited the War Powers Resolution of 1973 as the legal basis for the report.",
+          "sources": [
+            "CBS News",
+            "Breitbart",
+            "ABC News",
+            "NBC News"
+          ]
+        },
+        {
+          "point": "President Trump stated that no U.S. ground forces were involved in the operation.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "NBC News",
+            "Breitbart"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The notification was sent to Senate President Pro Tempore Chuck Grassley on Tuesday following strikes on Monday.",
+          "sources": [
+            "CBS News",
+            "NBC News",
+            "The Hill",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "President Trump ordered precision strikes targeting the La Habana Naval Shipyard on December 28, 2026.",
+          "sources": [
+            "ABC News",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "The White House stated the strikes were designed to minimize civilian casualties and involved no ground troops.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "The Hill",
+            "New York Post",
+            "Washington Times",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Democratic lawmakers and some Republicans have criticized the administration for not seeking prior authorization.",
+          "sources": [
+            "CBS News",
+            "NBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that Democratic lawmakers and some Republicans are criticizing the administration for bypassing congressional authorization and argued that the drones did not pose an imminent threat to the U.S.",
+      "right_framing": "Right-leaning outlets focused on President Trump's assertion of constitutional authority as commander in chief and described the strikes as necessary to protect Americans from a hostile regime developing weapons near American soil.",
+      "differences": "Left-leaning sources highlighted the political conflict over limits on presidential war powers, while right-leaning sources stressed the justification based on national security threats and the president's constitutional role without mentioning the lack of authorization.",
+      "spoken": "The White House has formally notified Congress about military strikes carried out against facilities in Cuba. President Donald Trump sent a letter to Senate leaders explaining that the action was taken under his constitutional authority as commander in chief. The notification details precision strikes launched on December 28, 2026, targeting the La Habana Naval Shipyard which is used for developing unmanned weapons systems. In the letter, the president described the operation as limited and measured with no U.S. ground forces involved. He stated the goal was to protect American homeland security and national interests. While the administration argues the threat justified the move without prior approval, some lawmakers are criticizing the decision to bypass Congress. Secretary of State Marco Rubio has been sent to Cuba to deliver terms to the government following the attack.",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 3,
+        "total": 7,
+        "blindspot": null
+      },
+      "first_seen": 1798659249.0,
+      "sources": [
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Trump formally notifies Congress of Cuba strikes, calls attack \u2018limited, measured, planned\u2019",
+          "url": "https://nypost.com/2026/12/31/us-news/trump-formally-notifies-congress-of-cuba-strikes-calls-attack-limited-measured-planned/",
+          "published": 1798701429.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "White House sends war powers notification on Cuba to Congress",
+          "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663",
+          "published": 1798707700.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "White House Sends War Powers Notification on Cuba to Congress",
+          "url": "https://www.breitbart.com/politics/2026/12/30/white-house-sends-war-powers-notification-on-cuba-to-congress/",
+          "published": 1798676898.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Trump sends formal war powers notification on Cuba to Congress",
+          "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175",
+          "published": 1798683369.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Trump says Cuba strikes hit main drone \"development and storage\"",
+          "url": "https://www.cbsnews.com/news/trump-cuba-strikes-drone-development-and-storage-congress-notification/",
+          "published": 1798675030.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
+          "url": "https://www.washingtontimes.com/news/2026/dec/30/donald-trump-formally-notified-congress-cuba-strikes-calls-attack/",
+          "published": 1798670490.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump formally informs Congress of Cuba strikes",
+          "url": "https://thehill.com/homenews/administration/6308505-donald-trump-war-power-formal-notification-cuba-strikes-congress/",
+          "published": 1798659249.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "headline": "Taiwan F-16 jets collide on tarmac at Arizona airport during training",
+      "summary": "Two Taiwanese F-16 fighter jets collided while taxiing on the ground at Tucson International Airport in Arizona during a training exercise. The incident resulted in fires on both aircraft and thick smoke, though all personnel escaped uninjured. Federal Aviation Administration officials stated that an air traffic controller instructed the lead jet to stop before the trailing jet struck its tail.",
+      "background": "The aircraft were assigned to the 162nd Wing of the Arizona Air National Guard based at Morris Air National Guard Base, which is adjacent to the airport. Taiwan's Air Force confirmed the ownership and stated that both pilots survived without injuries while undergoing medical evaluation. Southwest Airlines warned that flights to and from Tucson could face delays or cancellations due to the incident.",
+      "common_ground": [
+        {
+          "point": "Two F-16 fighter jets collided on the tarmac at Tucson International Airport in Arizona.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "Al Jazeera",
+            "The Hill",
+            "Washington Examiner",
+            "Fox News"
+          ]
+        },
+        {
+          "point": "The aircraft belonged to Taiwan's Air Force and were undergoing training in the US.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "Al Jazeera",
+            "The Hill",
+            "Washington Examiner",
+            "Fox News"
+          ]
+        },
+        {
+          "point": "All pilots escaped uninjured and are undergoing medical evaluation.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "Al Jazeera",
+            "The Hill",
+            "Washington Examiner",
+            "Fox News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The collision occurred while the aircraft were taxiing on the ground.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "The Hill",
+            "Washington Examiner",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "Federal Aviation Administration officials stated an air traffic controller instructed the lead jet to stop before the collision.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "The Hill",
+            "Washington Examiner",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "The aircraft were assigned to the 162nd Wing of the Arizona Air National Guard.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "The Hill",
+            "Washington Examiner",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "Southwest Airlines warned that flights to and from Tucson could face delays or cancellations.",
+          "sources": [
+            "Deutsche Welle",
+            "Fox News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets such as Deutsche Welle and Al Jazeera focused on the confirmation of Taiwan's ownership and the specific details of the training exercise without questioning the narrative.",
+      "right_framing": "Right-leaning outlets like Fox News and Breitbart emphasized the foreign dimension of the crash, noting that initial coverage had framed the incident around the Air National Guard before Taiwan confirmed ownership.",
+      "differences": "Right-leaning sources highlighted conflicting early reports regarding whether the pilots ejected or exited normally, whereas left-leaning and center sources did not mention this discrepancy. Right-leaning outlets also noted that Davis-Monthan Air Force Base denied involvement, a detail less prominent in other reports.",
+      "spoken": "Two Taiwanese F-16 fighter jets collided on the ground at Tucson International Airport in Arizona during a training exercise on Tuesday. The incident sparked fires on both aircraft and produced thick plumes of smoke, but all pilots escaped uninjured. Federal Aviation Administration officials stated that an air traffic controller had instructed the lead jet to stop before the trailing jet struck its tail. The aircraft were assigned to the 162nd Wing of the Arizona Air National Guard based at Morris Air National Guard Base. Taiwan's Air Force confirmed the ownership and stated that both pilots survived without injuries while undergoing medical evaluation. Southwest Airlines warned that flights to and from Tucson could face delays or cancellations due to the incident.",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 3,
+        "total": 7,
+        "blindspot": null
+      },
+      "first_seen": 1798587320.0,
+      "sources": [
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "US: F-16 fighter jets collide on tarmac of Arizona airport",
+          "url": "https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-all-1573-rdf",
+          "published": 1798592400.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Two F-16 Fighter Jets Collide on Tarmac at Air National Guard Base",
+          "url": "https://www.breitbart.com/politics/2026/12/29/two-f-16-fighter-jets-collide-on-tarmac-at-air-national-guard-base/",
+          "published": 1798587865.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Watch: Two fighter jets catch fire after collision at Arizona airport tarmac",
+          "url": "https://www.bbc.co.uk/news/videos/cmq880kd3g8go?at_medium=RSS&at_campaign=rss",
+          "published": 1798665952.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "2 National Guard fighter jets collide on Arizona tarmac",
+          "url": "https://thehill.com/policy/defense/6307719-arizona-national-guard-fighter-jet-collision-tucson/",
+          "published": 1798642105.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Pilots being medically evaluated after two F-16s collide at Arizona airport, military says",
+          "url": "https://www.washingtonexaminer.com/policy/defense/4847425/f16-crash-tucson-arizona-airport-runway/",
+          "published": 1798587320.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Two US fighter jets collide on airport runway",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway",
+          "published": 1798620190.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Taiwan confirms F-16s that caught fire in Arizona ground crash belong to its air force",
+          "url": "https://www.foxnews.com/us/taiwan-confirms-f16s-caught-fire-arizona-ground-crash-belong-air-force",
+          "published": 1798676240.0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "headline": "Google Confirms Hacker Stole Code From Gemini AI Models Over Christmas",
+      "summary": "Google disclosed that an unknown hacker stole code from two of its advanced artificial intelligence models, Gemini 4 Hydrogen and Carbon, during a cyber intrusion over the Christmas holiday. The breach occurred between December 24 and 25 after the attacker exploited a vulnerability involving an employee credential to access a private testing platform. Company officials stated there is no evidence of model tampering or unauthorized access to customer data, training data, or unreleased models. Google has reported the incident as a material cybersecurity event and is cooperating with law enforcement to identify the perpetrator.",
+      "background": "The attack targeted a digital testing environment hosting the newly released Gemini 4 models, which were made public in November. While Google confirmed the theft of code, it did not clarify if the stolen material included model weights or the actual AI models themselves. Security experts warn that if the model weights were compromised, it could allow an unrestricted version of the AI to be used for malicious purposes. The FBI has declined to comment on its investigation into the incident.",
+      "common_ground": [
+        {
+          "point": "Google confirmed a hacker stole code from Gemini 4 Hydrogen and Carbon models during a breach over Christmas.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "Daily Caller",
+            "Al Jazeera",
+            "The Hill",
+            "Breitbart",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "point": "The intrusion exploited a vulnerability involving an employee credential to access a testing platform.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "Daily Caller",
+            "Al Jazeera",
+            "The Hill",
+            "Breitbart",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "point": "Google stated there were no signs of model tampering or unauthorized access to customer, user, or training data.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "Daily Caller",
+            "Al Jazeera",
+            "The Hill",
+            "Breitbart",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The breach occurred on December 24 and 25.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "Daily Caller",
+            "Al Jazeera",
+            "The Hill",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Google Vice President of Security Engineering Heather Adkins and security chief Chris Betz issued a blog post regarding the incident.",
+          "sources": [
+            "NPR",
+            "BBC News",
+            "Daily Caller",
+            "Al Jazeera",
+            "The Hill",
+            "Breitbart",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "Google reported the attack under 'Material Cybersecurity Incidents' in an SEC filing.",
+          "sources": [
+            "Daily Caller"
+          ]
+        },
+        {
+          "fact": "The FBI declined to comment when reached by reporters regarding the investigation.",
+          "sources": [
+            "NPR",
+            "Daily Caller",
+            "Al Jazeera",
+            "Breitbart",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the broader context of AI security risks, noting that this incident adds to a wave of cyberattacks linked to sophisticated new systems and highlighting concerns about whether model weights were stolen.",
+      "right_framing": "Right-leaning outlets focused on the specific details of the breach mechanics and noted that Google has not clarified exactly what code was taken or if the models themselves were compromised.",
+      "differences": "Left-leaning sources highlighted expert warnings about the potential for large-scale cyberattacks if model weights were stolen, while right-leaning sources stressed the lack of clarity from Google regarding the specific nature of the stolen material.",
+      "spoken": "Google has confirmed that a hacker stole code from two of its advanced artificial intelligence models during a cyber intrusion over the Christmas holiday. The breach took place between December 24 and 25 after an attacker exploited a vulnerability involving an employee credential to access a private testing platform. Company officials stated there is no evidence of model tampering or unauthorized access to customer data, training data, or unreleased models. Google has reported the incident as a material cybersecurity event and is cooperating with law enforcement to identify the perpetrator. While Google confirmed the theft of code, it did not clarify if the stolen material included model weights or the actual AI models themselves. Security experts warn that if the model weights were compromised, it could allow an unrestricted version of the AI to be used for malicious purposes. The FBI has declined to comment on its investigation into the incident.",
+      "coverage": {
+        "left": 3,
+        "center": 2,
+        "right": 2,
+        "total": 7,
+        "blindspot": null
+      },
+      "first_seen": 1798584035.0,
+      "sources": [
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "REPORT: FBI Investigating Hacking Theft Of Proprietary Code From Google\u2019s Gemini AI",
+          "url": "https://dailycaller.com/2026/12/29/hacker-google-employee-credentials-steal-gemini-ai-code",
+          "published": 1798584035.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Google Says Hacker Stole Gemini AI Code in Cloud Breach",
+          "url": "https://www.breitbart.com/tech/2026/12/30/google-says-hacker-stole-gemini-ai-code-in-cloud-breach/",
+          "published": 1798655231.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+          "published": 1798651014.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "published": 1798602225.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Google says hackers stole code from Gemini AI models",
+          "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models",
+          "published": 1798610632.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Google's Gemini AI code stolen by unknown hacker",
+          "url": "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-all-1573-rdf",
+          "published": 1798625160.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Google: Gemini 4 AI code stolen in Christmas intrusion",
+          "url": "https://thehill.com/policy/technology/6307914-google-gemini-ai-code-stolen/",
+          "published": 1798646243.0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "headline": "Meta AI Chief Apologizes After Leaked Remarks Calling Humans Stupid",
+      "summary": "Alexandr Wang, Meta's chief AI officer, issued an apology after leaked audio from a private summer event revealed him calling humans stupid and using an offensive slur. During the talk for Silicon Valley founders, he stated that artificial intelligence would eventually surpass humans in building businesses and making money. Wang claimed his remarks were part of a deliberate exercise to explore provocative scenarios about AI's future.",
+      "background": "The comments were made at a retreat organized by investment firm Greenoaks, where attendees reportedly reacted with nervous laughter. Meta confirmed the recording was obtained by The New York Times and released on Tuesday. In response, Wang told X that his language was wrong while maintaining he was discussing hypothetical risks to humanity.",
+      "common_ground": [
+        {
+          "point": "Alexandr Wang issued an apology for offensive language used during a private event.",
+          "sources": [
+            "Mother Jones",
+            "Newsweek",
+            "Washington Examiner",
+            "BBC News",
+            "Breitbart",
+            "The Hill"
+          ]
+        },
+        {
+          "point": "Wang stated that AI would be better at building businesses and making money than humans.",
+          "sources": [
+            "Mother Jones",
+            "Newsweek",
+            "Washington Examiner",
+            "BBC News",
+            "Breitbart",
+            "The Hill"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Meta's chief AI officer Alexandr Wang apologized for using an offensive slur and calling humans stupid.",
+          "sources": [
+            "Mother Jones",
+            "Newsweek",
+            "Washington Examiner",
+            "BBC News",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "The New York Times obtained a 45-minute recording of the speech given at a private retreat last summer.",
+          "sources": [
+            "Mother Jones",
+            "Newsweek",
+            "Washington Examiner",
+            "BBC News",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Wang claimed he was asked to explore provocative scenarios about AI's future and that excerpts were taken out of context.",
+          "sources": [
+            "Mother Jones",
+            "Newsweek",
+            "Washington Examiner",
+            "BBC News",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "The event was organized by Neil Mehta, the founder of the investment firm Greenoaks.",
+          "sources": [
+            "BBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the toxic nature of Wang's language and contrasted his private disdain for humans with the public claims that AI is safe and beneficial for society.",
+      "right_framing": "Right-leaning outlets highlighted Wang's prediction that capitalism would become a false aim and noted his suggestion of a future where government redistributes wealth generated by AI.",
+      "differences": "Left-leaning sources focused on the moral failing of calling humans stupid, while right-leaning sources stressed the economic predictions regarding the end of capitalism and wealth redistribution.",
+      "spoken": "Meta's chief AI officer has apologized after leaked audio captured him making offensive remarks at a private event last summer. Alexandr Wang told a room of Silicon Valley founders that artificial intelligence would eventually surpass humans in building businesses and making money. During the speech, he referred to people as stupid and used an offensive slur regarding human intelligence. Wang later stated on social media that his comments were wrong and described them as part of a deliberate exercise to explore provocative scenarios about AI risks. The recording was obtained by The New York Times and released on Tuesday. While Meta defended the remarks as hypothetical, attendees reportedly reacted with nervous laughter at points during the talk. Different news outlets have framed the story differently, with some focusing on the offensive language and others highlighting the economic predictions made by Wang.",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 3,
+        "total": 7,
+        "blindspot": null
+      },
+      "first_seen": 1798583779.0,
+      "sources": [
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "What Alexandr Wang Said at Event as Meta AI Chief Issues Apology",
+          "url": "https://www.newsweek.com/what-alexandr-wang-said-at-event-as-meta-ai-chief-issues-apology-12893839",
+          "published": 1798619943.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Meta AI chief apologizes for slur in leaked remarks warning tech will replace humans",
+          "url": "https://www.washingtonexaminer.com/policy/technology/4847532/meta-ai-chief-slur-leak-remarks-replace-humans/",
+          "published": 1798604012.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Meta AI Chief Alexandr Wang Caught on Tape Calling Humans 'Retards,' Predicting End Of Capitalism",
+          "url": "https://www.breitbart.com/tech/2026/12/30/meta-ai-chief-alexandr-wang-caught-on-tape-calling-humans-retards-predicting-end-of-capitalism/",
+          "published": 1798650835.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+          "published": 1798644739.0
+        },
+        {
+          "outlet": "Mother Jones",
+          "bias": -1.18,
+          "side": "left",
+          "title": "Only Losers Talk Like This",
+          "url": "https://www.motherjones.com/politics/2026/12/alexandr-wang-ai-meta-private-loser/",
+          "published": 1798654938.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Meta exec said AI tech will slowly hollow out \u2018the entirety of human society\u2019: Report",
+          "url": "https://thehill.com/policy/technology/6307099-meta-executive-alexandr-wang-ai-comments/",
+          "published": 1798593337.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Billionaire Dalio, Meta AI Chief See AI Surpassing Humans",
+          "url": "https://www.newsmax.com/newsfront/ray-dalio-alexandr-wang-ai/2026/12/29/id/1281084",
+          "published": 1798583779.0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "headline": "Snap Inc. Reaches Settlement With States Over Teen Addiction Claims",
+      "summary": "Snap Inc. has agreed to a settlement with 39 attorneys general from US states, territories, and Washington, DC, to resolve allegations that its platform was designed to addict children. The company will pay approximately $350 million over eight years while implementing significant safety changes for teenage users. These measures include a daily usage limit of 90 minutes, restrictions on nighttime access, and enhanced parental controls. Snap stated it did not admit wrongdoing as part of the agreement.",
+      "background": "The settlement covers 33 states, four territories, and Washington, DC, with an initial payment of roughly $337 million to the coalition of attorneys general. The total amount could rise to $500 million if additional jurisdictions join the lawsuit before the February 1, 2027 effective date. Specific provisions include a default seven-day chat retention period for teens and the automatic blurring of images containing nudity within 18 months. Snap general counsel Zachary Briers described the deal as introducing stronger protections, though litigation from states not joining the agreement will continue.",
+      "common_ground": [
+        {
+          "point": "Snap Inc. agreed to pay approximately $350 million over eight years to settle claims regarding its platform's impact on young users.",
+          "sources": [
+            "Deutsche Welle",
+            "The Hill",
+            "The Daily Wire",
+            "BBC News",
+            "Daily Caller",
+            "Axios"
+          ]
+        },
+        {
+          "point": "The settlement requires Snap to implement a 90-minute daily usage limit for users under 18.",
+          "sources": [
+            "Deutsche Welle",
+            "The Daily Wire",
+            "BBC News"
+          ]
+        },
+        {
+          "point": "Snap Inc. did not admit wrongdoing as part of the settlement agreement.",
+          "sources": [
+            "Deutsche Welle",
+            "The Hill",
+            "The Daily Wire",
+            "BBC News",
+            "Daily Caller"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The settlement involves 39 attorneys general representing 33 US states, four territories, and Washington, DC.",
+          "sources": [
+            "Deutsche Welle",
+            "The Hill",
+            "The Daily Wire",
+            "BBC News",
+            "Daily Caller"
+          ]
+        },
+        {
+          "fact": "Snap Inc. will pay an initial $350 million, with the total potentially reaching $500 million if more states join.",
+          "sources": [
+            "Deutsche Welle",
+            "The Daily Wire",
+            "BBC News",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "New safety measures include a default seven-day chat retention period for teenage accounts and automatic blurring of images with nudity.",
+          "sources": [
+            "Deutsche Welle",
+            "The Daily Wire",
+            "Daily Caller"
+          ]
+        },
+        {
+          "fact": "The agreement is scheduled to take effect on February 1, 2027, subject to court approval in each participating state.",
+          "sources": [
+            "The Daily Wire",
+            "BBC News"
+          ]
+        }
+      ],
+      "left_framing": "Deutsche Welle and Axios emphasized the settlement as a historic agreement that forces fundamental changes to product features to address youth mental health issues and tech addiction, noting it joins Meta in facing similar legal pressure.",
+      "right_framing": "The Daily Wire and Daily Caller focused on the potential for the payout to reach $500 million and highlighted specific restrictions like disabling Snapstreaks and banning cosmetic filters for minors as responses to claims of endangering children.",
+      "differences": "Right-leaning outlets noted that the daily limit could be reduced to one hour if competitors like TikTok agree to similar terms, a detail not mentioned by other sources. Left-leaning and centrist outlets did not mention this conditional reduction in the time limit.",
+      "spoken": "Snap Inc. has reached a major settlement with dozens of US states over claims that its social media platform was designed to addict children. The company agreed to pay approximately 350 million dollars over eight years while implementing new safety features for teenage users. This agreement covers 39 attorneys general from 33 states, four territories, and Washington DC, though the total payout could rise to 500 million if more jurisdictions join. Under the deal, Snap will introduce a daily usage limit of 90 minutes for users under 18 along with restrictions on nighttime access and stronger parental controls. The company stated it did not admit wrongdoing but promised to overhaul its platform over the next decade with independent oversight. While most outlets agree on the core terms, some right-leaning sources noted that the daily time limit could be reduced to an hour if competitors like TikTok agree to similar restrictions.",
+      "coverage": {
+        "left": 1,
+        "center": 3,
+        "right": 2,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1798640260.0,
+      "sources": [
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Snap faces multimillion-dollar payout over youth addiction claims",
+          "url": "https://www.dw.com/en/snap-faces-multimillion-dollar-payout-over-youth-addiction-claims/a-80323137?maca=en-rss-en-all-1573-rdf",
+          "published": 1798660200.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Social Media Giant Agrees To Pay Up To $500M To Settle Teen Addiction Lawsuits",
+          "url": "https://www.dailywire.com/news/social-media-giant-agrees-to-pay-up-to-500m-to-settle-teen-addiction-lawsuits",
+          "published": 1798643690.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Snap reaches $350M settlement with dozens of states over social media addiction claims",
+          "url": "https://thehill.com/policy/technology/6307808-snap-snapchat-social-media-addiction-young-users/",
+          "published": 1798646286.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+          "published": 1798653726.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Snapchat To Pay Up To $500 Million Over Claims It Endangered Kids, States Announce",
+          "url": "https://dailycaller.com/2026/12/30/snapchat-500-million-settlement-child-safety-states",
+          "published": 1798664008.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "Snap joins Meta in striking historic social media settlement over child safety",
+          "url": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement",
+          "published": 1798640260.0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "headline": "Avalanche hits Kashmir village, leaving dozens feared dead amid heavy snowfall",
+      "summary": "An avalanche struck GG Sheikh village in India-administered Kashmir's Gurez valley, burying homes and trapping residents after weeks of severe weather. Regional officials estimate the death toll could reach around 60, though exact figures remain unconfirmed as rescue teams struggle to access the isolated area. At least 25 people have already died from snow-related incidents in the region, including avalanches and a boulder strike. Rescue operations involving the army, police, and disaster response forces are underway despite difficult terrain and blocked roads.",
+      "background": "The incident occurred during the heaviest snowfall in decades across the Himalayan region, which has disrupted power, communications, and transport links. Chief Minister Omar Abdullah confirmed that rescue teams from the National Disaster Response Force and local army units were being mobilized to reach the affected village. Local lawmaker Nazir Ahmad Khan stated that the entire village was covered by the avalanche with no information on survivors. Rescue efforts have been hampered by heavy snow preventing helicopter landings, forcing police teams to attempt reaching the site on foot.",
+      "common_ground": [
+        {
+          "point": "An avalanche struck GG Sheikh village in India-administered Kashmir's Gurez valley.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "New York Post",
+            "Deutsche Welle",
+            "ABC News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "At least 25 people have been confirmed dead from snow-related incidents in the region.",
+          "sources": [
+            "Al Jazeera",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "Chief Minister Omar Abdullah stated that all indications suggest the death toll will be around 60.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Deutsche Welle",
+            "ABC News"
+          ]
+        },
+        {
+          "fact": "The region experienced its heaviest snowfall in more than a decade, with some areas receiving between 10 and 15 feet of snow.",
+          "sources": [
+            "Al Jazeera",
+            "ABC News"
+          ]
+        },
+        {
+          "fact": "Rescue operations involve the Indian Air Force, National Disaster Response Force, army, and police teams.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "Deutsche Welle",
+            "ABC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the scale of the disaster and the specific challenges faced by rescue teams, using terms like 'massive avalanche' and highlighting the isolation of the village due to blocked roads and communication failures.",
+      "right_framing": "Right-leaning outlets focused on the number of people trapped and the uncertainty surrounding the death toll, noting that officials had not yet confirmed any deaths from this specific incident while reporting the potential rise to 60.",
+      "differences": "Left-leaning sources provided more detail on the confirmed death toll from other snow-related incidents and the involvement of military personnel, whereas the right-leaning source focused primarily on the number of trapped individuals and the lack of immediate confirmation of fatalities from the avalanche itself.",
+      "spoken": "An avalanche has struck a remote village in India-administered Kashmir, burying homes and trapping residents after weeks of severe weather. Regional officials estimate the death toll could reach around 60, though exact figures remain unconfirmed as rescue teams struggle to access the isolated area. At least 25 people have already died from snow-related incidents in the region, including avalanches and a boulder strike. Chief Minister Omar Abdullah confirmed that rescue teams from the National Disaster Response Force and local army units were being mobilized to reach the affected village. Local lawmaker Nazir Ahmad Khan stated that the entire village was covered by the avalanche with no information on survivors. Rescue efforts have been hampered by heavy snow preventing helicopter landings, forcing police teams to attempt reaching the site on foot. Left-leaning outlets emphasized the scale of the disaster and the specific challenges faced by rescue teams, while right-leaning sources focused primarily on the number of trapped individuals.",
+      "coverage": {
+        "left": 3,
+        "center": 1,
+        "right": 1,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1798703208.0,
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Dozens feared dead as avalanche hits India-administered Kashmir\u2019s village",
+          "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir",
+          "published": 1798703208.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Dozens feared dead after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+          "published": 1798709648.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "India news: Scores feared dead after avalanche buries Kashmir village",
+          "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf",
+          "published": 1798709880.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Dozens feared dead in 'massive avalanche' in Indian Kashmir after heavy snowfall",
+          "url": "https://abcnews.com/International/dozens-feared-dead-massive-avalanche-indian-kashmir-after/story?id=139277869",
+          "published": 1798712609.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "At least 60 trapped after avalanche sweeps through Himalayan village in Kashmir",
+          "url": "https://nypost.com/2026/12/31/world-news/himalayan-avalanche-traps-at-least-60-people-in-kashmir-village/",
+          "published": 1798712706.0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "headline": "Massive winter storm brings flooding and blizzard conditions to California",
+      "summary": "A powerful atmospheric river storm has struck California, causing widespread flash flooding in coastal areas and triggering blizzard conditions in the Sierra Nevada mountains. Authorities issued evacuation orders for several communities as heavy rains led to flooded streets and downed power lines across the state. The severe weather also forced the postponement of the New Year's Day Rose Parade in Pasadena due to dangerous road conditions.",
+      "background": "Forecasters had warned of this event for months, anticipating it as part of a strong El Ni\u00f1o pattern that could be the most significant on record for the region. While northern areas like Marin County faced immediate flooding threats with wind gusts reaching 90 mph, southern regions including Los Angeles braced for up to 16 inches of rain over several days. Governor Gavin Newsom declared a state of emergency, and Yosemite National Park closed its gates to visitors until Friday morning as snow accumulation threatened mountain passes.",
+      "common_ground": [
+        {
+          "point": "Blizzard conditions and heavy snowfall were predicted for the Sierra Nevada mountain ranges.",
+          "sources": [
+            "NPR",
+            "Daily Caller"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Evacuation orders were issued for residents near San Anselmo Creek in Marin County due to immediate flooding threats.",
+          "sources": [
+            "NPR",
+            "The Guardian"
+          ]
+        },
+        {
+          "fact": "Wind gusts reaching 80 to 90 mph were possible across the San Francisco Bay Area and higher ground.",
+          "sources": [
+            "NPR",
+            "Daily Caller"
+          ]
+        },
+        {
+          "fact": "Yosemite National Park announced it would remain closed from Wednesday until Friday morning due to the storm.",
+          "sources": [
+            "The Guardian"
+          ]
+        },
+        {
+          "fact": "The Rose Parade in Pasadena was postponed until conditions allowed, potentially Saturday.",
+          "sources": [
+            "NBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the human impact of the disaster, highlighting specific rescue operations, the closure of national parks, and the disruption to New Year's celebrations for residents.",
+      "right_framing": "Right-leaning outlets focused heavily on the meteorological context, repeatedly noting that forecasters had warned of this storm for months and framing it as part of a record-breaking El Ni\u00f1o event.",
+      "differences": "Left-leaning sources detailed specific rescue efforts and community impacts like empty supermarket shelves, while right-leaning sources stressed the long-term forecasting history and the scale of the atmospheric river phenomenon.",
+      "spoken": "A massive winter storm has moved into California, bringing soaking rains to coastal areas and blizzard conditions to the mountains. Residents in Marin County faced immediate threats as floodwaters rose near San Anselmo Creek, forcing temporary evacuation orders. Meanwhile, mountain communities braced for up to twelve feet of snow that could cut off travel along the Sierra Nevada passes. The storm also disrupted New Year's plans, leading to flight cancellations at the airport and the postponement of the famous Rose Parade in Pasadena. Forecasters had been warning about this atmospheric river event for months as part of a strong El Ni\u00f1o cycle. While some areas faced flooding, others dealt with powerful winds gusting up to ninety miles per hour. Emergency officials declared a state of emergency as thousands of homes lost power and first responders worked to rescue stranded individuals.",
+      "coverage": {
+        "left": 3,
+        "center": 0,
+        "right": 2,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1798590939.0,
+      "sources": [
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Massive storm lands in California as state braces for flooding and blizzard conditions",
+          "url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
+          "published": 1798610765.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Huge storm slams California, flooding towns and prompting Yosemite to close",
+          "url": "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite",
+          "published": 1798656718.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Forecasters Warned Of Superstorm For Months. Now State Officials Bracing For Strongest El Nino On Record, Feet Of Snow",
+          "url": "https://dailycaller.com/2026/12/29/superstorm-atmospheric-river-strongest-el-nino-predicted-rainfall-flooding-blizzards-sierra-nevada-california",
+          "published": 1798590939.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Rains hit California as a major atmospheric river storm is set to soak New Year\u2019s Eve",
+          "url": "https://www.nbcnews.com/weather/storms/rains-hit-california-major-atmospheric-river-storm-new-years-rcna617158",
+          "published": 1798693911.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Blizzard conditions and flooding hit California while southern areas prepare for heavy rain",
+          "url": "https://www.washingtontimes.com/news/2026/dec/30/blizzard-conditions-flooding-hit-california-southern-areas-prepare/",
+          "published": 1798664216.0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "headline": "Tour bus crashes off Turkish highway killing at least 23 people",
+      "summary": "A tour bus carrying passengers from southeastern Turkey to Georgia plunged off a highway into a ravine early Thursday morning, killing at least 23 people and injuring others. The accident occurred on the Erzurum-Tortum highway in icy conditions around 2:24 a.m., with authorities estimating the vehicle fell approximately 50 meters. Interior Minister Mustafa Ciftci confirmed the death toll while provincial Governor Aydin Barus attributed the crash to driving inappropriate for the weather and road conditions.",
+      "background": "The bus was part of a seven-vehicle convoy organized by Ahura Tours that departed from Diyarbakir for New Year's celebrations in Tbilisi. Approximately 250 rescuers, including police and medical teams, were dispatched to the snowy crash site where footage showed the wreckage on its side with the roof torn off. While 20 victims died at the scene, three additional fatalities occurred after being transported to hospitals, leaving one injured person in critical condition.",
+      "common_ground": [
+        {
+          "point": "At least 23 people were killed and approximately 25 to 26 were injured in the crash.",
+          "sources": [
+            "Al Jazeera",
+            "New York Post",
+            "NBC News",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "point": "The bus was traveling from Diyarbakir to Tbilisi as part of a convoy of seven vehicles.",
+          "sources": [
+            "Al Jazeera",
+            "New York Post",
+            "NBC News",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "point": "Provincial Governor Aydin Barus stated the accident was due to driving inappropriate for the icy road conditions.",
+          "sources": [
+            "Al Jazeera",
+            "New York Post",
+            "NBC News",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The Interior Minister confirmed at least 23 deaths and 25 injuries.",
+          "sources": [
+            "Al Jazeera",
+            "NBC News",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "The New York Post reported 26 injured based on state media figures.",
+          "sources": [
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "Twenty people died at the scene while three others died after being taken to hospitals.",
+          "sources": [
+            "Deutsche Welle",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "The bus carried 48 people, including 45 passengers and three crew members.",
+          "sources": [
+            "Al Jazeera",
+            "NBC News",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets such as Al Jazeera, NBC News, and Deutsche Welle consistently reported the death toll of at least 23 and injury count of 25, emphasizing the dispatch of approximately 250 rescuers and the specific involvement of Ahura Tours.",
+      "right_framing": "The New York Post reported a slightly higher injury count of 26 and noted that authorities did not disclose whether any foreign nationals were on the bus, while also highlighting the visual details of the wreckage in a snowy ravine.",
+      "differences": "Left-leaning outlets provided more detail regarding the specific tour operator and the number of rescue teams deployed, whereas the right-leaning outlet focused on the discrepancy in injury numbers and the lack of information regarding foreign passengers.",
+      "spoken": "A deadly bus crash has struck eastern Turkey early Thursday morning, killing at least 23 people and injuring dozens more. The vehicle was part of a seven-vehicle convoy traveling from Diyarbakir to Georgia for New Year's celebrations when it lost control on an icy highway in the Erzurum province. Officials say the bus plunged about 50 meters into a ravine around 2:24 a.m., with twenty people dying at the scene and three more succumbing after reaching hospitals. Provincial Governor Aydin Barus stated that the accident resulted from driving conditions that were not appropriate for the black ice covering the road. Approximately 250 rescuers, including police and medical teams, rushed to the snowy crash site to recover victims and treat the injured. While most reports agree on the death toll of 23, some outlets noted a slight variation in the number of injuries reported. One passenger remains in critical condition as emergency teams continue their work.",
+      "coverage": {
+        "left": 3,
+        "center": 0,
+        "right": 1,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798701451.0,
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
+          "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25",
+          "published": 1798701451.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Tour bus crash on Turkish highway kills 23 people, injures 26",
+          "url": "https://nypost.com/2026/12/31/world-news/turkey-tour-bus-crash-leaves-23-dead-26-injured/",
+          "published": 1798705352.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "At least 23 killed after tourist bus plunges off cliff in Turkey",
+          "url": "https://www.nbcnews.com/world/middle-east/turkey-bus-plunges-cliff-dead-injured-georgia-tbilisi-rcna617200",
+          "published": 1798708206.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Turkey bus crash kills more than 20 on New Year's tour to Georgia",
+          "url": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-all-1573-rdf",
+          "published": 1798705860.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "headline": "Kering CEO Luca de Meo Apologizes for 'Milked Like Cows' Comments",
+      "summary": "Luca de Meo, the CEO of Kering, issued an apology after footage from an internal meeting revealed him describing high-spending clients as being milked like cows. De Meo stated that his remarks went too far and were intended as a criticism of the company rather than the customers. The comments sparked a backlash, causing Kering shares to fall before recovering slightly. A spokesperson for the Pinault family, which holds the main shareholding, expressed continued confidence in de Meo despite the incident.",
+      "background": "The remarks originated during an internal Gucci meeting on December 4, where De Meo discussed Very Important Clients who spend tens of thousands of euros annually. He characterized these wealthy individuals as having a 'pathology' or needing to be milked until they are exhausted while noting that the company had taken loyal clients for granted. Following the apology, Gucci CEO Francesca Belletini supported the admission of fault, framing the language as poorly expressed but stemming from good intentions aimed at improving service.",
+      "common_ground": [
+        {
+          "point": "Kering CEO Luca de Meo apologized for comments made during an internal meeting regarding high-spending clients.",
+          "sources": [
+            "New York Times",
+            "BBC News",
+            "Washington Times",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "point": "De Meo described wealthy customers as being milked like cows and called them crazy.",
+          "sources": [
+            "New York Times",
+            "BBC News",
+            "Washington Times",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Luca de Meo is the head of Kering, the parent company of Gucci, Balenciaga, and YSL.",
+          "sources": [
+            "New York Times",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "The controversial comments were made during an internal meeting on December 4.",
+          "sources": [
+            "BBC News",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "De Meo stated that some clients spend between 20,000 and 100,000 euros per year at Gucci.",
+          "sources": [
+            "BBC News",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "Kering shares fell by 4% earlier in the day before recovering slightly.",
+          "sources": [
+            "BBC News",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that De Meo acknowledged his words went too far and admitted the company had taken loyal clients for granted. They highlighted his specific apology regarding the language used toward both clients and teams.",
+      "right_framing": "Right-leaning outlets focused on the apology itself and the admission that the CEO told employees big spenders were milked like cows, noting the acknowledgment of past neglect.",
+      "differences": "Left-leaning sources included reactions from Gucci CEO Francesca Belletini regarding the intent behind the comments, while right-leaning coverage did not mention her statement. All outlets reported the share drop, but only center and left-leaning sources provided specific figures on the percentage decline.",
+      "spoken": "Kering CEO Luca de Meo has apologized after leaked footage showed him telling employees that wealthy customers are milked like cows. The comments were made during an internal meeting on December 4, where De Meo described high-spending clients as crazy people who spend tens of thousands of euros annually. He stated that his remarks went too far and were intended as a criticism of the company for taking loyal clients for granted. Following the apology, Kering shares dropped by four percent before recovering slightly. A spokesperson for the Pinault family, which owns the majority of Kering shares, said they still have confidence in De Meo. Gucci CEO Francesca Belletini also supported the admission of fault, suggesting the language was poorly expressed despite good intentions.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 1,
+        "total": 4,
+        "blindspot": null
+      },
+      "first_seen": 1798647720.0,
+      "sources": [
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Luca de Meo, Kering CEO, Apologizes for Saying Clients Were Milked \u2018Like Cows\u2019",
+          "url": "https://www.nytimes.com/2026/12/30/style/luca-de-meo-kering-gucci-customers.html",
+          "published": 1798692813.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Kering CEO apologizes for saying Gucci's biggest spenders were milked 'like cows'",
+          "url": "https://www.washingtontimes.com/news/2026/dec/30/luca-de-meo-apologizes-saying-guccis-biggest-spenders-milked-like/",
+          "published": 1798665422.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+          "published": 1798648051.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Gucci apologizes for leaked 'cow' comments about customers",
+          "url": "https://www.dw.com/en/gucci-apologizes-for-leaked-cow-comments-about-customers/a-80320430?maca=en-rss-en-all-1573-rdf",
+          "published": 1798647720.0
+        }
+      ]
+    }
+  ]
+}

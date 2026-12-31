@@ -1,0 +1,103 @@
+Good morning. This is aligned for Thursday, December thirty-first, twenty twenty-six. Today there are ten stories, drawn from twenty-nine news outlets across the political spectrum.
+
+Story One. Judge allows NCPC vote on Trump DC projects despite legal challenges.
+
+A federal judge has denied a last-minute request from Washington D.C. officials to stop a special meeting of the National Capital Planning Commission scheduled for New Year's Eve. The commission is expected to vote on several construction proposals supported by President Trump, including plans to renovate the East Potomac Park golf course and repaint the Eisenhower Executive Office Building. Although the judge ruled that the city lacks legal standing to block the vote, she noted the process was rushed and left open the possibility for future challenges. The meeting is set to begin at ten a.m. ET on Thursday and could extend into Sunday morning if officials allow up to five hours of public comment per project. This unusual schedule coincides with the transition of power in Congress, where two Republican members of the planning commission will be replaced by Democrats, creating an even six-six partisan split that could stall future approvals. While some outlets described the projects as controversial efforts to reshape the capital, others focused on the procedural decision allowing the vote to proceed.
+
+Outlets across the spectrum agree on two points. First, the National Capital Planning Commission is scheduled to hold a special meeting on New Year's Eve to consider the proposals. And second, the judge ruled that the D.C. government lacks legal standing to stop the vote but noted the process was rushed.
+
+Seven outlets covered this: two left-leaning, two centrist and three right-leaning.
+
+Left-leaning outlets emphasized the controversy surrounding the projects, describing them as an effort to physically reshape the capital and noting that they are decried by Democrats or part of a campaign to remake D.C. without congressional approval. Right-leaning outlets focused on the procedural aspect, highlighting that a judge allowed the panel vote to move forward to approve Trump-supported projects.
+
+Story Two. White House notifies Congress of military strikes on Cuba.
+
+The White House has formally notified Congress about military strikes carried out against facilities in Cuba. President Donald Trump sent a letter to Senate leaders explaining that the action was taken under his constitutional authority as commander in chief. The notification details precision strikes launched on December twenty-eighth, twenty twenty-six, targeting the La Habana Naval Shipyard which is used for developing unmanned weapons systems. In the letter, the president described the operation as limited and measured with no US ground forces involved. He stated the goal was to protect American homeland security and national interests. While the administration argues the threat justified the move without prior approval, some lawmakers are criticizing the decision to bypass Congress. Secretary of State Marco Rubio has been sent to Cuba to deliver terms to the government following the attack.
+
+Outlets across the spectrum agree on three points. First, the White House sent a formal written notification to Congress regarding military strikes in Cuba. Second, the notification cited the War Powers Resolution of nineteen seventy-three as the legal basis for the report. And third, President Trump stated that no US ground forces were involved in the operation.
+
+Seven outlets covered this: two left-leaning, two centrist and three right-leaning.
+
+Left-leaning outlets emphasized that Democratic lawmakers and some Republicans are criticizing the administration for bypassing congressional authorization and argued that the drones did not pose an imminent threat to the US Right-leaning outlets focused on President Trump's assertion of constitutional authority as commander in chief and described the strikes as necessary to protect Americans from a hostile regime developing weapons near American soil.
+
+Story Three. Taiwan F sixteen jets collide on tarmac at Arizona airport during training.
+
+Two Taiwanese F sixteen fighter jets collided on the ground at Tucson International Airport in Arizona during a training exercise on Tuesday. The incident sparked fires on both aircraft and produced thick plumes of smoke, but all pilots escaped uninjured. Federal Aviation Administration officials stated that an air traffic controller had instructed the lead jet to stop before the trailing jet struck its tail. The aircraft were assigned to the one hundred sixty-second Wing of the Arizona Air National Guard based at Morris Air National Guard Base. Taiwan's Air Force confirmed the ownership and stated that both pilots survived without injuries while undergoing medical evaluation. Southwest Airlines warned that flights to and from Tucson could face delays or cancellations due to the incident.
+
+Outlets across the spectrum agree on three points. First, two F sixteen fighter jets collided on the tarmac at Tucson International Airport in Arizona. Second, the aircraft belonged to Taiwan's Air Force and were undergoing training in the US. And third, all pilots escaped uninjured and are undergoing medical evaluation.
+
+Seven outlets covered this: two left-leaning, two centrist and three right-leaning.
+
+Left-leaning outlets such as Deutsche Welle and Al Jazeera focused on the confirmation of Taiwan's ownership and the specific details of the training exercise without questioning the narrative. Right-leaning outlets like Fox News and Breitbart emphasized the foreign dimension of the crash, noting that initial coverage had framed the incident around the Air National Guard before Taiwan confirmed ownership.
+
+Story Four. Google Confirms Hacker Stole Code From Gemini AI Models Over Christmas.
+
+Google has confirmed that a hacker stole code from two of its advanced artificial intelligence models during a cyber intrusion over the Christmas holiday. The breach took place between December twenty-fourth and twenty-five after an attacker exploited a vulnerability involving an employee credential to access a private testing platform. Company officials stated there is no evidence of model tampering or unauthorized access to customer data, training data, or unreleased models. Google has reported the incident as a material cybersecurity event and is cooperating with law enforcement to identify the perpetrator. While Google confirmed the theft of code, it did not clarify if the stolen material included model weights or the actual AI models themselves. Security experts warn that if the model weights were compromised, it could allow an unrestricted version of the AI to be used for malicious purposes. The FBI has declined to comment on its investigation into the incident.
+
+Outlets across the spectrum agree on three points. First, Google confirmed a hacker stole code from Gemini four Hydrogen and Carbon models during a breach over Christmas. Second, the intrusion exploited a vulnerability involving an employee credential to access a testing platform. And third, Google stated there were no signs of model tampering or unauthorized access to customer, user, or training data.
+
+Seven outlets covered this: three left-leaning, two centrist and two right-leaning.
+
+Left-leaning outlets emphasized the broader context of AI security risks, noting that this incident adds to a wave of cyberattacks linked to sophisticated new systems and highlighting concerns about whether model weights were stolen. Right-leaning outlets focused on the specific details of the breach mechanics and noted that Google has not clarified exactly what code was taken or if the models themselves were compromised.
+
+Story Five. Meta AI Chief Apologizes After Leaked Remarks Calling Humans Stupid.
+
+Meta's chief AI officer has apologized after leaked audio captured him making offensive remarks at a private event last summer. Alexandr Wang told a room of Silicon Valley founders that artificial intelligence would eventually surpass humans in building businesses and making money. During the speech, he referred to people as stupid and used an offensive slur regarding human intelligence. Wang later stated on social media that his comments were wrong and described them as part of a deliberate exercise to explore provocative scenarios about AI risks. The recording was obtained by The New York Times and released on Tuesday. While Meta defended the remarks as hypothetical, attendees reportedly reacted with nervous laughter at points during the talk. Different news outlets have framed the story differently, with some focusing on the offensive language and others highlighting the economic predictions made by Wang.
+
+Outlets across the spectrum agree on two points. First, Alexandr Wang issued an apology for offensive language used during a private event. And second, Wang stated that AI would be better at building businesses and making money than humans.
+
+Seven outlets covered this: one left-leaning, three centrist and three right-leaning.
+
+Left-leaning outlets emphasized the toxic nature of Wang's language and contrasted his private disdain for humans with the public claims that AI is safe and beneficial for society. Right-leaning outlets highlighted Wang's prediction that capitalism would become a false aim and noted his suggestion of a future where government redistributes wealth generated by AI.
+
+Story Six. Snap Inc. Reaches Settlement With States Over Teen Addiction Claims.
+
+Snap Inc. has reached a major settlement with dozens of US states over claims that its social media platform was designed to addict children. The company agreed to pay approximately three hundred fifty million dollars over eight years while implementing new safety features for teenage users. This agreement covers thirty-nine attorneys general from thirty-three states, four territories, and Washington DC, though the total payout could rise to five hundred million if more jurisdictions join. Under the deal, Snap will introduce a daily usage limit of ninety minutes for users under eighteen along with restrictions on nighttime access and stronger parental controls. The company stated it did not admit wrongdoing but promised to overhaul its platform over the next decade with independent oversight. While most outlets agree on the core terms, some right-leaning sources noted that the daily time limit could be reduced to an hour if competitors like TikTok agree to similar restrictions.
+
+Outlets across the spectrum agree on three points. First, Snap Inc. agreed to pay approximately three hundred fifty million dollars over eight years to settle claims regarding its platform's impact on young users. Second, the settlement requires Snap to implement a ninety-minute daily usage limit for users under eighteen. And third, Snap Inc. did not admit wrongdoing as part of the settlement agreement.
+
+Six outlets covered this: one left-leaning, three centrist and two right-leaning.
+
+Deutsche Welle and Axios emphasized the settlement as a historic agreement that forces fundamental changes to product features to address youth mental health issues and tech addiction, noting it joins Meta in facing similar legal pressure. The Daily Wire and Daily Caller focused on the potential for the payout to reach five hundred million dollars and highlighted specific restrictions like disabling Snapstreaks and banning cosmetic filters for minors as responses to claims of endangering children.
+
+Story Seven. Avalanche hits Kashmir village, leaving dozens feared dead amid heavy snowfall.
+
+An avalanche has struck a remote village in India-administered Kashmir, burying homes and trapping residents after weeks of severe weather. Regional officials estimate the death toll could reach around sixty, though exact figures remain unconfirmed as rescue teams struggle to access the isolated area. At least twenty-five people have already died from snow-related incidents in the region, including avalanches and a boulder strike. Chief Minister Omar Abdullah confirmed that rescue teams from the National Disaster Response Force and local army units were being mobilized to reach the affected village. Local lawmaker Nazir Ahmad Khan stated that the entire village was covered by the avalanche with no information on survivors. Rescue efforts have been hampered by heavy snow preventing helicopter landings, forcing police teams to attempt reaching the site on foot. Left-leaning outlets emphasized the scale of the disaster and the specific challenges faced by rescue teams, while right-leaning sources focused primarily on the number of trapped individuals.
+
+Outlets across the spectrum agree on this: An avalanche struck GG Sheikh village in India-administered Kashmir's Gurez valley.
+
+Five outlets covered this: three left-leaning, one centrist and one right-leaning.
+
+Left-leaning outlets emphasized the scale of the disaster and the specific challenges faced by rescue teams, using terms like 'massive avalanche' and highlighting the isolation of the village due to blocked roads and communication failures. Right-leaning outlets focused on the number of people trapped and the uncertainty surrounding the death toll, noting that officials had not yet confirmed any deaths from this specific incident while reporting the potential rise to sixty.
+
+Story Eight. Massive winter storm brings flooding and blizzard conditions to California.
+
+A massive winter storm has moved into California, bringing soaking rains to coastal areas and blizzard conditions to the mountains. Residents in Marin County faced immediate threats as floodwaters rose near San Anselmo Creek, forcing temporary evacuation orders. Meanwhile, mountain communities braced for up to twelve feet of snow that could cut off travel along the Sierra Nevada passes. The storm also disrupted New Year's plans, leading to flight cancellations at the airport and the postponement of the famous Rose Parade in Pasadena. Forecasters had been warning about this atmospheric river event for months as part of a strong El Niño cycle. While some areas faced flooding, others dealt with powerful winds gusting up to ninety miles per hour. Emergency officials declared a state of emergency as thousands of homes lost power and first responders worked to rescue stranded individuals.
+
+Outlets across the spectrum agree on this: Blizzard conditions and heavy snowfall were predicted for the Sierra Nevada mountain ranges.
+
+Five outlets covered this: three left-leaning and two right-leaning.
+
+Left-leaning outlets emphasized the human impact of the disaster, highlighting specific rescue operations, the closure of national parks, and the disruption to New Year's celebrations for residents. Right-leaning outlets focused heavily on the meteorological context, repeatedly noting that forecasters had warned of this storm for months and framing it as part of a record-breaking El Niño event.
+
+Story Nine. Tour bus crashes off Turkish highway killing at least twenty-three people.
+
+A deadly bus crash has struck eastern Turkey early Thursday morning, killing at least twenty-three people and injuring dozens more. The vehicle was part of a seven-vehicle convoy traveling from Diyarbakir to Georgia for New Year's celebrations when it lost control on an icy highway in the Erzurum province. Officials say the bus plunged about fifty meters into a ravine around two twenty-four a.m., with twenty people dying at the scene and three more succumbing after reaching hospitals. Provincial Governor Aydin Barus stated that the accident resulted from driving conditions that were not appropriate for the black ice covering the road. Approximately two hundred fifty rescuers, including police and medical teams, rushed to the snowy crash site to recover victims and treat the injured. While most reports agree on the death toll of twenty-three, some outlets noted a slight variation in the number of injuries reported. One passenger remains in critical condition as emergency teams continue their work.
+
+Outlets across the spectrum agree on three points. First, At least twenty-three people were killed and approximately twenty-five to twenty-six were injured in the crash. Second, the bus was traveling from Diyarbakir to Tbilisi as part of a convoy of seven vehicles. And third, Provincial Governor Aydin Barus stated the accident was due to driving inappropriate for the icy road conditions.
+
+Four outlets covered this: three left-leaning and one right-leaning.
+
+Left-leaning outlets such as Al Jazeera, NBC News, and Deutsche Welle consistently reported the death toll of at least twenty-three and injury count of twenty-five, emphasizing the dispatch of approximately two hundred fifty rescuers and the specific involvement of Ahura Tours. The New York Post reported a slightly higher injury count of twenty-six and noted that authorities did not disclose whether any foreign nationals were on the bus, while also highlighting the visual details of the wreckage in a snowy ravine.
+
+Story Ten. Kering CEO Luca de Meo Apologizes for 'Milked Like Cows' Comments.
+
+Kering CEO Luca de Meo has apologized after leaked footage showed him telling employees that wealthy customers are milked like cows. The comments were made during an internal meeting on December fourth, where De Meo described high-spending clients as crazy people who spend tens of thousands of euros annually. He stated that his remarks went too far and were intended as a criticism of the company for taking loyal clients for granted. Following the apology, Kering shares dropped by four percent before recovering slightly. A spokesperson for the Pinault family, which owns the majority of Kering shares, said they still have confidence in De Meo. Gucci CEO Francesca Belletini also supported the admission of fault, suggesting the language was poorly expressed despite good intentions.
+
+Outlets across the spectrum agree on two points. First, Kering CEO Luca de Meo apologized for comments made during an internal meeting regarding high-spending clients. And second, De Meo described wealthy customers as being milked like cows and called them crazy.
+
+Four outlets covered this: two left-leaning, one centrist and one right-leaning.
+
+Left-leaning outlets emphasized that De Meo acknowledged his words went too far and admitted the company had taken loyal clients for granted. They highlighted his specific apology regarding the language used toward both clients and teams. Right-leaning outlets focused on the apology itself and the admission that the CEO told employees big spenders were milked like cows, noting the acknowledgment of past neglect.
+
+That's aligned. Links to every source are in today's written report. See you tomorrow.
