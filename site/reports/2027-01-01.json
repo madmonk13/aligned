@@ -1,0 +1,2152 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T05:47:38",
+  "model": "qwen3.5",
+  "embed_model": "tfidf",
+  "articles_considered": 743,
+  "outlets": 29,
+  "stories": [
+    {
+      "id": 1,
+      "headline": "Trump Names EPA Chief Lee Zeldin Acting UN Ambassador",
+      "summary": "President Donald Trump announced that Lee Zeldin, the current administrator of the Environmental Protection Agency, will serve as the acting U.S. ambassador to the United Nations effective immediately. This appointment coincides with Mike Waltz's transition from the outgoing UN ambassador role to White House press secretary. Zeldin stated he would defend American sovereignty and hold the UN accountable for its spending while retaining his EPA duties.",
+      "background": "Zeldin, a former New York congressman who left office in 2023, was appointed to lead the EPA in November 2024. During his tenure at the agency, he has overseen significant rollbacks of environmental protections aimed at addressing the climate crisis. While Zeldin expressed honor at the new role and pledged to strengthen alliances, some Senate officials have noted that the UN ambassadorship is not a part-time job and require formal confirmation for permanent replacement.",
+      "common_ground": [
+        {
+          "point": "Trump announced Lee Zeldin will serve as acting U.S. ambassador to the United Nations while retaining his EPA administrator role.",
+          "sources": [
+            "The Guardian",
+            "The Hill",
+            "Fox News",
+            "NBC News",
+            "CBS News",
+            "Breitbart",
+            "New York Times",
+            "Newsweek"
+          ]
+        },
+        {
+          "point": "Mike Waltz is transitioning from the outgoing UN ambassador role to become White House press secretary.",
+          "sources": [
+            "The Guardian",
+            "Fox News",
+            "NBC News",
+            "Breitbart"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Lee Zeldin will assume the role of acting U.S. ambassador to the United Nations effective immediately.",
+          "sources": [
+            "The Guardian",
+            "The Hill",
+            "Fox News",
+            "NBC News",
+            "CBS News",
+            "Breitbart",
+            "New York Times",
+            "Newsweek"
+          ]
+        },
+        {
+          "fact": "Zeldin continues to serve as the administrator of the Environmental Protection Agency.",
+          "sources": [
+            "The Guardian",
+            "The Hill",
+            "Fox News",
+            "NBC News",
+            "CBS News",
+            "Breitbart",
+            "New York Times",
+            "Newsweek"
+          ]
+        },
+        {
+          "fact": "Mike Waltz is set to become the White House press secretary starting January 1.",
+          "sources": [
+            "The Guardian",
+            "Fox News",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Trump did not specify if Zeldin would be nominated for a permanent replacement of the UN ambassador role.",
+          "sources": [
+            "NBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that Zeldin has rolled back environmental protections and noted criticism from over 160 organizations calling for his resignation, while also highlighting concerns from Senate officials about the part-time nature of the ambassador role.",
+      "right_framing": "Right-leaning outlets focused on Zeldin's commitment to defending American sovereignty, strengthening alliances, and holding the UN accountable for taxpayer resources, framing the appointment as a victory for America-first leadership.",
+      "differences": "Left-leaning sources highlighted the conflict between Zeldin's EPA role and his past advocacy against UN funding, whereas right-leaning sources stressed his loyalty to Trump and his pledge to confront adversaries without mentioning the funding controversy.",
+      "spoken": "President Donald Trump has announced that Lee Zeldin, who currently leads the Environmental Protection Agency, will also serve as the acting U.S. ambassador to the United Nations starting immediately. This move comes as Mike Waltz transitions from the outgoing UN ambassador role to become the White House press secretary on January 1. In a post on Truth Social, Trump praised Zeldin for his work and stated that he would advocate for peace through strength while ensuring America receives credit for its contributions. Zeldin responded by saying he is deeply humbled and honored, promising to defend American sovereignty and hold the UN accountable for every cent of taxpayer resources. While most outlets reported the appointment as a straightforward personnel shift, some left-leaning voices pointed out that Zeldin has overseen significant rollbacks of environmental protections and faced criticism from public health organizations. Additionally, Senate officials noted that the ambassadorship is not a part-time job and would require formal confirmation for any permanent replacement.",
+      "coverage": {
+        "left": 3,
+        "center": 4,
+        "right": 6,
+        "total": 13,
+        "blindspot": null
+      },
+      "first_seen": 1798736000.0,
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+          "published": 1798757290.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Trump names Lee Zeldin acting UN ambassador as Mike Waltz moves to White House press secretary",
+          "url": "https://www.foxnews.com/politics/trump-names-lee-zeldin-acting-un-ambassador-mike-waltz-moves-white-house-press-secretary",
+          "published": 1798752490.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Trump names EPA chief Lee Zeldin as acting U.N. ambassador",
+          "url": "https://www.nbcnews.com/politics/trump-administration/trump-appoints-epa-chief-lee-zeldin-acting-un-ambassador-rcna617285",
+          "published": 1798753544.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "President Trump Taps EPA's Lee Zeldin as Acting UN Ambassador",
+          "url": "https://www.breitbart.com/politics/2026/12/31/president-trump-taps-epa-lee-zeldin-acting-un-ambassador/",
+          "published": 1798767658.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Trump Announces EPA Administrator Lee Zeldin Will Serve As Acting UN Ambassador",
+          "url": "https://dailycaller.com/2026/12/31/trump-announces-epa-administrator-as-acting-un-ambassador-lee-zeldin",
+          "published": 1798754013.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Trump Gives Cabinet Official A Second Job In Latest Staffing Shuffle",
+          "url": "https://www.dailywire.com/news/trump-gives-cabinet-official-a-second-job-in-latest-staffing-shuffle",
+          "published": 1798736000.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Lee Zeldin to become acting U.S. ambassador to the U.N. on top of leading the EPA",
+          "url": "https://www.washingtontimes.com/news/2026/dec/31/lee-zeldin-become-acting-us-ambassador-un-top-leading-epa/",
+          "published": 1798752466.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump names Zeldin acting UN ambassador in addition to EPA role",
+          "url": "https://thehill.com/homenews/administration/6310829-lee-zeldin-acting-un-ambassador-epa/",
+          "published": 1798752093.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Trump Names EPA Chief Zeldin Acting UN Ambassador",
+          "url": "https://www.newsmax.com/newsfront/donald-trump-epa-lee-zeldin/2026/12/31/id/1281298",
+          "published": 1798752482.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "EPA chief Lee Zeldin named acting U.S. ambassador to U.N.",
+          "url": "https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/",
+          "published": 1798760205.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
+          "url": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
+          "published": 1798775480.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Trump's New UN Ambassador Once Tried to Cut Off US Funding to the UN",
+          "url": "https://www.newsweek.com/trumps-new-un-ambassador-once-tried-to-cut-off-us-funding-to-the-un-12907956",
+          "published": 1798775461.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "Trump names Lee Zeldin as new UN ambassador",
+          "url": "https://www.axios.com/2026/12/31/trump-zeldin-un-ambassador",
+          "published": 1798755950.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "headline": "Rose Parade Postponed for First Time in History Due to Severe Storm",
+      "summary": "Organizers of the annual Rose Parade have postponed the event from its traditional New Year's Day date due to a potentially life-threatening storm forecast to hit Southern California. This marks the first time in the parade's history that weather has forced a delay, with officials citing dangerous wind gusts and flood risks as the primary concerns. While the new date remains unconfirmed pending further updates, the accompanying Rose Bowl college football game is scheduled to proceed as planned.",
+      "background": "The Pasadena Tournament of Roses made the decision after consulting with local officials and reviewing National Weather Service forecasts that predicted up to 9 inches of rain and winds reaching 45 mph. This severe weather pattern, described as an atmospheric river fueled by El Ni\u00f1o conditions, has already caused evacuations and damage across the state. Organizers stated they aim to hold the parade on Saturday, January 2, but safety remains the guiding factor for the final confirmation.",
+      "common_ground": [
+        {
+          "point": "The Rose Parade is being postponed for the first time in its history due to severe weather conditions.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "BBC News",
+            "Washington Examiner",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "point": "The accompanying Rose Bowl college football game is scheduled to proceed as planned despite the storm.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Washington Examiner"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The parade has been postponed from its traditional January 1 date to a later time, with Saturday, January 2 being the target date.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "BBC News",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "This is the first time the event has been delayed due to weather, having previously been canceled only during World War II and the pandemic.",
+          "sources": [
+            "The Guardian",
+            "CBS News",
+            "BBC News",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "Forecasters predicted wind gusts of up to 45 mph and rainfall totals between 5 and 9 inches in the region.",
+          "sources": [
+            "The Guardian",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "The Pasadena Tournament of Roses consulted with local fire and police departments before making the decision.",
+          "sources": [
+            "CBS News",
+            "BBC News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the severity of the storm, describing it as a 'life-threatening' event or a 'monster storm' that has already caused evacuations and infrastructure damage across California.",
+      "right_framing": "Right-leaning outlets focused on the historic nature of the postponement and described the weather pattern as an 'atmospheric river-fueled storm' linked to El Ni\u00f1o conditions, noting the record rainfall threat.",
+      "differences": "There are no significant differences in the core reporting between outlets regarding the facts of the postponement or the weather warnings issued.",
+      "spoken": "The annual Rose Parade in Pasadena has been postponed for the first time in its history due to a severe storm threatening Southern California. Organizers announced the delay on Wednesday after receiving forecasts predicting dangerous wind gusts and heavy rainfall that could cause flooding. The National Weather Service warned of winds reaching up to 45 miles per hour, which is strong enough to blow down tree limbs near the parade route. While officials hope to reschedule the event for Saturday, January 2, they have not yet confirmed a new date pending further updates on the storm's intensity. This decision marks a significant shift from tradition, as the parade has never before been delayed due to weather conditions.",
+      "coverage": {
+        "left": 4,
+        "center": 3,
+        "right": 4,
+        "total": 11,
+        "blindspot": null
+      },
+      "first_seen": 1798674441.0,
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Rose Parade postponed as potentially \u2018life-threatening\u2019 storm to hit southern California",
+          "url": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm",
+          "published": 1798675888.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Rose Parade postponed amid storm, new date to be confirmed",
+          "url": "https://www.cbsnews.com/news/rose-parade-postponed-2027-new-years-day-southern-california-storm/",
+          "published": 1798699357.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Rose Parade Postponed as Powerful Storm Descends on California",
+          "url": "https://www.breitbart.com/politics/2026/12/30/rose-parade-postponed-as-powerful-storm-descends-on-california/",
+          "published": 1798680912.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Powerful storm forces first weather postponement of Rose Parade in event\u2019s history",
+          "url": "https://www.washingtonexaminer.com/news/entertainment/4848551/storm-weather-postponement-rose-parade/",
+          "published": 1798687811.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Rose Parade is postponed as giant storm drenches California",
+          "url": "https://www.nbcnews.com/news/us-news/rose-parade-postponed-giant-storm-drenches-california-rcna617128",
+          "published": 1798674441.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "California's Rose Parade postponed for first time ever over relentless storm",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+          "published": 1798683596.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "California storm forces historic Rose Parade postponement",
+          "url": "https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf",
+          "published": 1798698000.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Powerful storm forces unprecedented postponement of California's Rose Parade",
+          "url": "https://www.washingtontimes.com/news/2026/dec/30/powerful-storm-forces-unprecedented-postponement-californias-rose/",
+          "published": 1798675639.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Rose Parade delayed for first time in 137 years over storm, while Texas-Wake Forest game stays on tap",
+          "url": "https://www.foxnews.com/outkick-sports/rose-parade-delayed-first-time-137-years-storm-texas-wake-forest-game-stays-tap",
+          "published": 1798679689.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California",
+          "url": "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html",
+          "published": 1798693263.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Rose Parade postponed as powerful storm slams Southern California",
+          "url": "https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/",
+          "published": 1798714754.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "headline": "Trump raises tariffs on Canadian cars and auto parts to 35%",
+      "summary": "President Donald Trump signed a proclamation raising U.S. tariffs on Canadian passenger vehicles and auto parts from 25% to 35%. The new duties are set to take effect within one week of a Federal Register notice, though no specific start date was announced. This move marks an escalation in trade tensions between the two nations following the collapse of negotiations earlier in the year.",
+      "background": "The decision follows Trump's initial threat in August to impose a 50% tariff after trade talks failed. While the new rate is lower than that initial threat, it still represents a significant increase over the current 25% levy on Canadian imports. Canadian Prime Minister Mark Carney criticized the tariffs as based on erroneous facts and warned of potential retaliation. Trump later suggested he might still reach a deal with Canada despite the heightened measures.",
+      "common_ground": [
+        {
+          "point": "Trump raised U.S. tariffs on Canadian passenger vehicles and auto parts from 25% to 35%.",
+          "sources": [
+            "NBC News",
+            "CBS News",
+            "Newsmax",
+            "NPR",
+            "BBC News",
+            "Washington Times",
+            "Deutsche Welle",
+            "Newsweek"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The tariff rate on Canadian passenger vehicles and auto parts increases from 25% to 35%.",
+          "sources": [
+            "NBC News",
+            "CBS News",
+            "Newsmax",
+            "NPR",
+            "BBC News",
+            "Washington Times",
+            "Deutsche Welle",
+            "Newsweek"
+          ]
+        },
+        {
+          "fact": "The new duties apply to non-U.S. content in vehicles or parts covered by the USMCA agreement.",
+          "sources": [
+            "CBS News",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "Canadian Prime Minister Mark Carney stated the tariffs were based on erroneous facts and warned of retaliation.",
+          "sources": [
+            "NBC News",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "Trump signed the proclamation on New Year's Eve while in Palm Beach, Florida.",
+          "sources": [
+            "CBS News",
+            "NPR"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the potential catastrophic impact on both Canadian and U.S. industries and highlighted Trump's unsubstantiated claims that Canada has been ripping off the United States.",
+      "right_framing": "Right-leaning outlets focused on the administration's justification that the move protects national security and defends American workers against unfair trade practices.",
+      "differences": "Left-leaning sources noted the lack of a specific implementation date and the contradiction between Trump's threats and his suggestion of a future deal, while right-leaning sources stressed the necessity of the action to counter Canadian retaliation.",
+      "spoken": "President Donald Trump has signed a proclamation raising U.S. tariffs on Canadian passenger vehicles and auto parts from 25 percent to 35 percent. This decision marks a significant escalation in trade tensions between the two North American neighbors following the collapse of negotiations earlier this year. The new duties are scheduled to take effect within one week of a Federal Register notice, although no specific start date was announced by the White House. Trump initially threatened a 50 percent tariff in August after trade talks failed, but the final rate is lower than that initial threat and does not explicitly include large trucks. Canadian Prime Minister Mark Carney criticized the move as unjustified and warned that Canada would not hesitate to hit back if the duties are implemented. While some experts warn of disruptions to the deeply integrated automotive sector, Trump later suggested he might still reach a deal with Canada despite the heightened measures.",
+      "coverage": {
+        "left": 4,
+        "center": 4,
+        "right": 2,
+        "total": 10,
+        "blindspot": null
+      },
+      "first_seen": 1798753693.0,
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+          "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+          "published": 1798770931.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
+          "url": "https://www.nbcnews.com/business/economy/trump-hit-canadian-cars-auto-parts-35-tariff-rcna617286",
+          "published": 1798753693.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+          "published": 1798757449.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "US raises tariffs on Canadian vehicles, auto parts",
+          "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf",
+          "published": 1798792620.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Trump Raises Tariffs on Canadian Autos to 35&#37;",
+          "url": "https://www.newsmax.com/newsfront/donald-trump-canada-tariffs/2026/12/31/id/1281306",
+          "published": 1798757600.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "published": 1798776627.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Doug Ford Calls for 35% Tariffs on US Cars to 'Fight Back' Against Trump",
+          "url": "https://www.newsweek.com/doug-ford-35-tariffs-us-cars-fight-back-trump-12908326",
+          "published": 1798799041.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "White House lowers Canadian auto tariffs, backing off 50 percent threat",
+          "url": "https://thehill.com/homenews/administration/6311000-us-reduces-canada-auto-tariffs/",
+          "published": 1798756152.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+          "url": "https://www.washingtontimes.com/news/2026/dec/31/trump-boosts-tariff-autos-canada-35-25-latest-protectionist-move/",
+          "published": 1798761181.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+          "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+          "published": 1798771193.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "headline": "DC Planning Commission Approves Trump Golf Course Despite Public Opposition",
+      "summary": "The National Capital Planning Commission voted 7-4 on New Year's Eve to approve President Donald Trump's plan to convert a historic public park into a championship golf course. The vote occurred during a special meeting convened by the commission's chair just before Democrats were set to take control of Congress and alter the board's composition. Despite overwhelming public opposition and active lawsuits, the commission moved forward with the proposal.",
+      "background": "The National Capital Planning Commission is a federal body that has shaped Washington DC for over a century but has become a flashpoint for opposition to Trump's capital renovation plans. The meeting was called by Mark Paoletta, the pro-Trump chair of the commission, who stated he wanted to advance key projects before partisan gridlock or Democratic gains on the board halted them. While the vote allows the project to move forward legally, multiple lawsuits remain active in court, and a federal judge had previously blocked construction work pending further review.",
+      "common_ground": [],
+      "key_facts": [
+        {
+          "fact": "The National Capital Planning Commission voted 7-4 to approve the East Potomac Park golf course overhaul.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "NPR",
+            "The Guardian",
+            "The Hill",
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "The meeting was held on New Year's Eve and could stretch into the weekend or New Year's Day.",
+          "sources": [
+            "CBS News",
+            "NPR",
+            "The Guardian",
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "Mark Paoletta, the pro-Trump chair of the commission, called the special meeting to advance projects before Democrats take over Congress.",
+          "sources": [
+            "ABC News",
+            "The Guardian",
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "A federal judge denied a bid by the district government to block the vote but noted plaintiffs may challenge the projects later.",
+          "sources": [
+            "CBS News",
+            "Washington Examiner",
+            "NPR",
+            "The Guardian"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the overwhelming public opposition, describing the vote as occurring despite 'fervent public dissent' or a 'midnight theft of land.' They highlighted the procedural irregularities of the special meeting and the potential loss of public access to the park.",
+      "right_framing": "Right-leaning outlets focused on the legal technicality that the judge denied the bid to block the vote, noting the plaintiffs lacked standing to challenge the meeting itself rather than the projects.",
+      "differences": "Left-leaning sources stressed the political timing and public outcry surrounding the rushed vote, while right-leaning sources highlighted the judicial ruling that allowed the vote to proceed despite the lawsuit.",
+      "spoken": "The National Capital Planning Commission has voted to approve President Donald Trump's plan to turn a historic public park in Washington DC into a championship golf course. The decision came during a special meeting held on New Year's Eve, just days before Democrats were scheduled to take control of Congress and replace two Republican members of the board. Despite a 7-4 vote in favor, the approval faces significant legal challenges as multiple lawsuits remain active in court. A federal judge had previously blocked construction work but denied a request to stop the vote itself, noting that the plaintiffs lacked standing to challenge the meeting. The commission's chair, Mark Paoletta, stated he called the special session to advance these projects before partisan gridlock or Democratic gains could halt them. While the vote moves the project forward, critics argue it bypasses normal procedures and ignores widespread local opposition.",
+      "coverage": {
+        "left": 5,
+        "center": 3,
+        "right": 1,
+        "total": 9,
+        "blindspot": "right"
+      },
+      "first_seen": 1798676198.0,
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Planning commission approves Trump's D.C. golf course overhaul",
+          "url": "https://www.cbsnews.com/news/trump-ncpc-lincoln-memorial-dc-golf-course-hearing-new-years-eve/",
+          "published": 1798762980.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Board approves Trump's plan to remake DC park into pro-level golf course",
+          "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
+          "published": 1798767976.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Planning commission approves Trump's DC golf course project despite public opposition",
+          "url": "https://abcnews.com/Politics/wireStory/planning-commission-approves-trumps-dc-golf-project-despite-139291120",
+          "published": 1798786716.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+          "published": 1798758996.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Panel approves Trump\u2019s Washington DC park renovation despite widespread local opposition",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-golf-course-washington-dc-park-hearing",
+          "published": 1798750384.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Four of Trump\u2019s D.C. construction projects up for vote at unusual New Year\u2019s Eve planning meeting",
+          "url": "https://www.nbcnews.com/politics/trump-administration/national-capital-planning-commission-east-potomac-park-golf-course-rcna617050",
+          "published": 1798711200.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "DC planning commission advances Trump\u2019s plans for East Potomac Park golf course, Lincoln Memorial",
+          "url": "https://thehill.com/homenews/administration/6311193-ncpc-approves-trump-golf-course-plans/",
+          "published": 1798763476.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Judge denies DC bid to block New Year\u2019s Eve vote on Trump golf course overhaul",
+          "url": "https://www.washingtonexaminer.com/news/justice/4848465/judge-denies-dc-vote-trump-golf-course-overhaul/",
+          "published": 1798676198.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Planning Board Approves Trump Golf Course and Advances Other Prized Projects",
+          "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
+          "published": 1798798058.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "headline": "California joins federal school choice tax credit as other states opt out",
+      "summary": "Governor Gavin Newsom announced that California will participate in the Trump administration's Federal Scholarship Tax Credit program effective January 1, 2027. This decision contrasts with several Democratic governors who rejected the initiative due to concerns about public education funding. The Internal Revenue Service released an initial list of eligible scholarship organizations shortly before the program launch.",
+      "background": "The Federal Scholarship Tax Credit allows taxpayers to claim a nonrefundable credit of up to $1,700 for contributions to approved scholarship-granting organizations. While Newsom stated his participation was necessary to ensure California students could benefit from local donations, other Democratic governors like Wes Moore and JB Pritzker declined the program. The initiative is estimated to cost around $26 billion annually by 2030 and aims to fund scholarships for private schools, homeschooling, and educational supplies.",
+      "common_ground": [
+        {
+          "point": "Governor Gavin Newsom opted California into the Federal Scholarship Tax Credit program effective January 1, 2027.",
+          "sources": [
+            "ABC News",
+            "Newsweek",
+            "Washington Examiner",
+            "New York Times",
+            "Fox News",
+            "Newsmax",
+            "Washington Times"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The Federal Scholarship Tax Credit allows taxpayers to claim up to $1,700 annually for contributions to approved scholarship-granting organizations.",
+          "sources": [
+            "Newsweek",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "Several Democratic governors, including those in Maryland and Illinois, declined to participate in the program.",
+          "sources": [
+            "ABC News"
+          ]
+        },
+        {
+          "fact": "The government estimates the program will cost around $26 billion annually by 2030.",
+          "sources": [
+            "ABC News"
+          ]
+        },
+        {
+          "fact": "The IRS published its first list of eligible organizations on Thursday, just hours before the credit took effect.",
+          "sources": [
+            "Newsweek",
+            "Fox News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that several Democratic governors rejected the plan due to fears it would siphon money from public education and lack clear guidance for protecting public schools. They highlighted the controversy surrounding the use of taxpayer funding for private school tuition.",
+      "right_framing": "Right-leaning outlets focused on Newsom's late decision to join the program, noting his insistence that it was not an endorsement of school vouchers but a necessity to prevent dollars from going to other states. They reported praise from Republican figures and scholarship advocates regarding the expansion of educational options.",
+      "differences": "Left-leaning sources stressed the potential erosion of public education funding and the concerns of skeptical governors, while right-leaning sources highlighted Newsom's strategic move to ensure California students could access local contributions and the program's benefits for families.",
+      "spoken": "Governor Gavin Newsom announced that California will participate in the Trump administration's Federal Scholarship Tax Credit program starting January 1, 2027. This decision comes after several other Democratic governors chose to opt out of the initiative due to concerns about public education funding. The Internal Revenue Service released an initial list of eligible scholarship organizations just hours before the program officially launched. Under the plan, taxpayers can claim a nonrefundable credit of up to $1,700 for contributions to approved scholarship-granting organizations. While Newsom stated his participation was necessary to ensure California students could benefit from local donations, other Democratic governors like Wes Moore and JB Pritzker declined the program citing risks to public schools. The government estimates the program will cost around $26 billion annually by 2030 and aims to fund scholarships for private schools, homeschooling, and educational supplies. Left-leaning outlets emphasized the controversy surrounding the use of taxpayer funding for private school tuition, while right-leaning sources focused on Newsom's late decision and the expansion of educational options.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 6,
+        "total": 9,
+        "blindspot": null
+      },
+      "first_seen": 1798743709.0,
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Newsom opts California into Trump\u2019s education tax program",
+          "url": "https://www.washingtonexaminer.com/policy/education/4849531/newsom-california-trump-education-tax-program/",
+          "published": 1798775245.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "California Gov Gavin Newsom opts state into Trump's federal scholarship tax credit program",
+          "url": "https://www.foxnews.com/politics/california-gov-gavin-newsom-opts-state-trump-federal-scholarship-tax-credit-program",
+          "published": 1798768240.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Newsom Opts California Into Federal School Choice Program",
+          "url": "https://www.newsmax.com/newsfront/gavin-newsom-california-education/2026/12/31/id/1281309",
+          "published": 1798759885.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Newsom opts California into federal school choice program dividing Democrats",
+          "url": "https://www.washingtontimes.com/news/2026/dec/31/newsom-opts-california-federal-school-choice-program-dividing/",
+          "published": 1798762972.0
+        },
+        {
+          "outlet": "Reason",
+          "bias": 0.65,
+          "side": "right",
+          "title": "Is Virginia Required to Participate in Federal School-Choice Tax Credit Program?",
+          "url": "https://reason.com/volokh/2026/12/31/is-virginia-required-to-participate-in-federal-school-choice-tax-credit-program/",
+          "published": 1798751228.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "IRS Tells Gov. Abigail Spanberger Virginia Must Participate in Education Tax Credit Program",
+          "url": "https://www.breitbart.com/education/2026/12/31/irs-tells-gov-abigail-spanberger-virginia-must-participate-in-education-tax-credit-program/",
+          "published": 1798743709.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Millions of kids in these states won't receive Trump's school choice tax credit",
+          "url": "https://abcnews.com/Politics/millions-kids-left-trumps-school-choice-tax-credit/story?id=139269979",
+          "published": 1798798006.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Newsom Opts California Into Trump\u2019s Federal School Choice Program",
+          "url": "https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html",
+          "published": 1798766195.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "IRS Posts First $1,700 School Credit List as Newsom Brings California In",
+          "url": "https://www.newsweek.com/california-opts-into-1700-school-tax-credit-map-shows-holdout-states-12907808",
+          "published": 1798767219.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "headline": "Trump directs federal agencies to enforce 1954 anti-communist law against Cuba ties",
+      "summary": "President Donald Trump issued a memorandum directing federal officials to investigate whether individuals and organizations linked to Cuba's communist government can be prosecuted under the Communist Control Act of 1954. The directive instructs the attorney general to prioritize enforcement of the legislation while consulting with national security advisors and other senior officials. This action follows recent US military strikes on a naval shipyard in Havana that Trump described as targeting an offensive drone and missile program. Free speech advocates have criticized the move, questioning its constitutionality and potential impact on First Amendment rights.",
+      "background": "The memorandum was signed by President Trump and addressed to the attorney general, secretary of state, director of national intelligence, CIA director, and national security adviser. While the order does not name specific individuals or organizations, it explicitly targets persons and organizations involved with the Communist Cuban regime. The law, originally enacted during the Cold War under President Dwight D. Eisenhower, had previously outlawed the Communist Party of the United States and exposed members to prison terms of up to five years. Cuban officials condemned the recent US airstrikes as unjustified and announced they were severing diplomatic ties with Washington.",
+      "common_ground": [
+        {
+          "point": "President Trump issued a memorandum directing federal agencies to investigate potential enforcement of the 1954 Communist Control Act against individuals or organizations linked to Cuba's government.",
+          "sources": [
+            "Deutsche Welle",
+            "Newsweek",
+            "Breitbart",
+            "Al Jazeera",
+            "The Hill",
+            "Fox News",
+            "The Guardian",
+            "Newsmax"
+          ]
+        },
+        {
+          "point": "The memorandum was addressed to the attorney general, secretary of state, director of national intelligence, CIA director, and national security adviser.",
+          "sources": [
+            "Deutsche Welle",
+            "Al Jazeera",
+            "Breitbart",
+            "Fox News",
+            "The Guardian"
+          ]
+        },
+        {
+          "point": "The directive follows US military strikes on a naval shipyard in Havana that Trump claimed targeted an offensive drone and missile program.",
+          "sources": [
+            "Newsweek",
+            "Breitbart",
+            "Al Jazeera",
+            "The Hill",
+            "Fox News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "President Trump signed a memorandum on Thursday directing the attorney general to determine if the Communist Control Act of 1954 applies to persons and organizations involved with the Cuban regime.",
+          "sources": [
+            "Deutsche Welle",
+            "Newsweek",
+            "Breitbart",
+            "Al Jazeera",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "The law was originally signed by President Dwight D. Eisenhower in 1954 during the early years of the Cold War.",
+          "sources": [
+            "Deutsche Welle",
+            "Newsweek",
+            "Breitbart",
+            "Al Jazeera",
+            "The Guardian"
+          ]
+        },
+        {
+          "fact": "The memorandum instructs the attorney general to prioritize enforcement consistent with applicable law and constitutional guarantees.",
+          "sources": [
+            "Deutsche Welle",
+            "Al Jazeera",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "Trump stated the order aims to prevent extremist or seditious organizations from conspiring with the Communist Regime in Cuba or seeking to overthrow the US government.",
+          "sources": [
+            "Deutsche Welle",
+            "Breitbart",
+            "Al Jazeera",
+            "Fox News"
+          ]
+        },
+        {
+          "fact": "The directive does not specify which individuals or organizations could be targeted under the law.",
+          "sources": [
+            "Al Jazeera",
+            "Breitbart"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that free speech experts view the move as a blatant violation of the First Amendment and unlikely to withstand legal scrutiny. They highlighted the law's history during the red scare and suggested the directive was aimed at scoring political points or chilling dissent.",
+      "right_framing": "Right-leaning outlets emphasized that conspiring with a foreign adversary is not protected speech and described the legislation as bipartisan. They framed the action as necessary to prevent seditious organizations from illegally seeking to overthrow the US system of government.",
+      "differences": "Left-leaning sources focused on constitutional concerns and the potential for chilling dissent, while right-leaning sources stressed the distinction between free speech and illegal cooperation with a foreign adversary.",
+      "spoken": "President Donald Trump has directed federal agencies to investigate whether individuals and organizations linked to Cuba's communist government can be prosecuted under a rarely used Cold War-era law. In a memorandum released on Thursday, the president instructed the attorney general to determine if the Communist Control Act of 1954 applies to persons and organizations involved with the Cuban regime. The directive was sent to the attorney general, secretary of state, director of national intelligence, CIA director, and national security adviser. Trump stated the order aims to prevent extremist or seditious organizations from conspiring with the Communist Regime in Cuba or seeking to overthrow the US government. This action comes days after the United States launched military strikes on a naval shipyard in Havana that Trump described as targeting an offensive drone and missile program. Cuban officials condemned the attack as unjustified and announced they were severing diplomatic ties with Washington. While some outlets frame this as a necessary measure against illegal conspiracy, others warn it could violate First Amendment rights.",
+      "coverage": {
+        "left": 3,
+        "center": 2,
+        "right": 4,
+        "total": 9,
+        "blindspot": null
+      },
+      "first_seen": 1798751949.0,
+      "sources": [
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Trump revives anti-communist Cold War law",
+          "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-rdf",
+          "published": 1798783800.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+          "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba",
+          "published": 1798769905.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Trump Invokes Eisenhower's Communist Control Act Against Cuba Regime Ties",
+          "url": "https://www.breitbart.com/politics/2026/12/31/trump-invokes-eisenhowers-communist-control-act-against-cuba-regime-ties/",
+          "published": 1798768619.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Trump turns sights on Cuba's communist allies in America, invoking decades-old Cold War law",
+          "url": "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law",
+          "published": 1798763330.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+          "published": 1798765347.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Trump Invokes Cold War-Era Law Targeting Cuba as Free-Speech Debate Emerges",
+          "url": "https://www.newsweek.com/trump-invokes-cold-war-era-law-targeting-cuba-as-free-speech-debate-emerges-12907909",
+          "published": 1798776975.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Trump Targets Cuban Regime Ties Under Cold War Law",
+          "url": "https://www.newsmax.com/newsfront/donald-trump-cuba-doj/2026/12/31/id/1281297",
+          "published": 1798751949.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump directs officials to use anti-communist law against those \u2018involved\u2019 with Cuban regime",
+          "url": "https://thehill.com/homenews/administration/6311182-trump-invokes-communist-control-act-cuba/",
+          "published": 1798763612.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Trump administration probes supporters of Cuban government, citing controversial anti-communist law",
+          "url": "https://www.washingtontimes.com/news/2026/dec/31/trump-administration-probes-supporters-cuban-government-citing/",
+          "published": 1798763156.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "headline": "California Supreme Court Rejects Governor Newsom's Death Row Clemency Request",
+      "summary": "The California Supreme Court rejected Governor Gavin Newsom's request to commute hundreds of death row sentences to life in prison without the possibility of parole. The court voted 3-2, failing to secure the four recommendations required by state law for inmates convicted of multiple felonies. In response, Newsom announced he would proceed with commuting the remaining 167 sentences that do not require judicial approval.",
+      "background": "Newsom, a Democrat leaving office in January after eight years, had sought to clear California's largest death row before his term ends. The legal hurdle stems from the state constitution, which mandates at least four justices must recommend commutation for anyone twice convicted of a felony. This requirement applies to approximately 382 prisoners, while the other 166 inmates with single felony convictions can be commuted by the governor alone.",
+      "common_ground": [
+        {
+          "point": "The California Supreme Court rejected Governor Newsom's request to commute hundreds of death row sentences.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Fox News",
+            "NBC News",
+            "Newsweek",
+            "Washington Examiner",
+            "Al Jazeera",
+            "Washington Times"
+          ]
+        },
+        {
+          "point": "The court voted 3-2, falling short of the four recommendations required by state law for multiple-felony cases.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Fox News",
+            "NBC News",
+            "Newsweek",
+            "Washington Examiner"
+          ]
+        },
+        {
+          "point": "Governor Newsom announced he will commute the remaining 167 death sentences that do not require court approval.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Fox News",
+            "NBC News",
+            "Newsweek",
+            "Al Jazeera"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The California Supreme Court issued a decision rejecting the governor's request on Thursday evening.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Fox News",
+            "NBC News",
+            "Newsweek",
+            "Washington Examiner",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "There are 548 people on California's death row, with 382 requiring judicial recommendation for commutation.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Fox News",
+            "NBC News",
+            "Newsweek",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "The state constitution requires at least four justices to recommend a commutation for anyone twice convicted of a felony.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Fox News",
+            "NBC News",
+            "Newsweek",
+            "Washington Examiner",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "fact": "Governor Newsom stated he will commute 167 death sentences to life without parole following the court's decision.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Fox News",
+            "NBC News",
+            "Newsweek",
+            "Al Jazeera"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that the court's rejection deals a political blow to Governor Newsom, who is considering a presidential run. They highlighted his argument that the power to take human life should not be possessed by any government.",
+      "right_framing": "Right-leaning outlets focused on the legal blockage of the governor's attempt to clear the largest death row in the Western Hemisphere. One outlet described Newsom's push as a desperate obsession with granting clemency to convicted killers and rapists.",
+      "differences": "Left-leaning sources noted the court's split vote and the specific number of justices who supported the request, while right-leaning sources stressed the constitutional requirement and labeled the governor's effort an attempt to clear out the death row before leaving office.",
+      "spoken": "The California Supreme Court has rejected Governor Gavin Newsom's request to commute hundreds of death row sentences. This decision comes after a three-to-two vote that fell short of the four recommendations required by state law for inmates convicted of multiple felonies. Governor Newsom, who is leaving office in January after eight years, had sought to replace all existing death sentences with life imprisonment without the possibility of parole. In response to the court's ruling, he announced he would move forward with commuting the remaining 167 sentences that do not require judicial approval. Newsom stated these actions are not pardons but reflect his conviction that no government should possess the power to deliberately take human life. While left-leaning outlets framed the story as a political setback for the governor, right-leaning sources emphasized the legal blockage of his effort to clear the state's largest death row.",
+      "coverage": {
+        "left": 4,
+        "center": 2,
+        "right": 3,
+        "total": 9,
+        "blindspot": null
+      },
+      "first_seen": 1798772775.0,
+      "sources": [
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+          "published": 1798780930.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "California high court rejects Newsom's request on death row commutations",
+          "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/",
+          "published": 1798775441.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "California Supreme Court blocks Newsom's death row clemency push",
+          "url": "https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push",
+          "published": 1798775678.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "California Supreme Court rejects Newsom\u2019s request to commute all death sentences",
+          "url": "https://www.nbcnews.com/news/us-news/newsoms-bid-commute-death-sentences-fails-california-supreme-court-rcna617317",
+          "published": 1798772775.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "California Supreme Court blocks Newsom\u2019s bid to commute all death sentences",
+          "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences",
+          "published": 1798778877.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "California Supreme Court rejects Newsom bid to commute hundreds of death sentences",
+          "url": "https://www.washingtonexaminer.com/news/justice/4849548/california-supreme-court-rejects-newsom-commute-death-row/",
+          "published": 1798777623.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Gavin Newsom Commutes 167 Death Sentences After Supreme Court Blow",
+          "url": "https://www.newsweek.com/newsoms-death-row-plan-dealt-last-minute-blow-before-governors-exit-12908065",
+          "published": 1798778025.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "California high court rejects Gov. Newsom's request to commute hundreds of death row sentences",
+          "url": "https://www.washingtontimes.com/news/2026/dec/31/california-high-court-rejects-gov-newsoms-request-commute-hundreds/",
+          "published": 1798775940.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "California Supreme Court Rejects Newsom\u2019s Request to Clear Death Row",
+          "url": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
+          "published": 1798775900.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "headline": "Chief Justice Roberts calls for mutual respect as Democrats take Congress",
+      "summary": "Chief Justice John Roberts issued an annual report urging mutual respect among the three branches of government as Democrats prepare to take control of Congress. He emphasized that constructive dialogue is essential and warned against intimidation or threats directed at the judiciary. Roberts stated that each branch must perform its constitutional duties while respecting the roles of the others.",
+      "background": "The remarks were delivered in his year-end report on the federal judiciary, released Thursday evening. Democrats in Congress are set to hold hearings on Supreme Court operations and consider proposals to reform the court's conservative majority. Meanwhile, Roberts also noted that while the risk profile for judges has increased, security needs have been met through funding from Congress and assistance from the executive branch.",
+      "common_ground": [
+        {
+          "point": "Chief Justice John Roberts called for mutual respect among the branches of government in his annual report.",
+          "sources": [
+            "NBC News",
+            "The Hill",
+            "Newsmax",
+            "ABC News",
+            "New York Times",
+            "Washington Times"
+          ]
+        },
+        {
+          "point": "Democrats are set to take control of Congress and may propose changes to the Supreme Court.",
+          "sources": [
+            "NBC News",
+            "The Hill",
+            "Newsmax",
+            "ABC News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Chief Justice John Roberts released his annual report on the federal judiciary on Thursday evening.",
+          "sources": [
+            "The Hill",
+            "ABC News",
+            "New York Times"
+          ]
+        },
+        {
+          "fact": "Roberts warned that intimidation and verbal threats would be dangerous to communication between branches.",
+          "sources": [
+            "ABC News",
+            "NBC News"
+          ]
+        },
+        {
+          "fact": "Democrats plan to hold hearings on Supreme Court operations and consider reforms to the court's composition.",
+          "sources": [
+            "NBC News",
+            "ABC News",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "Roberts noted that the risk profile for judges has increased but security needs have been met.",
+          "sources": [
+            "Washington Times"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized Roberts' warning against intimidation and highlighted Democratic plans to challenge the conservative majority on the Supreme Court. They framed his call for respect as a necessary response to potential threats against the judiciary from political actors.",
+      "right_framing": "Right-leaning outlets focused on the context of Democrats taking control of Congress and the likelihood of renewed scrutiny for the court. One outlet criticized Roberts' report as regurgitating old ideas and failing to address the current political moment effectively.",
+      "differences": "Left-leaning sources stressed the specific threat of intimidation and the Democratic agenda to reform the court, while right-leaning sources highlighted the historical context of Roberts' arguments or questioned their relevance to the current political climate.",
+      "spoken": "Chief Justice John Roberts has called for mutual respect among the branches of government as Democrats prepare to take control of Congress. In his annual year-end report released Thursday evening, he urged constructive dialogue and warned against intimidation or verbal threats directed at the judiciary. Roberts stated that each branch must perform its constitutional duties while respecting the roles of the others, noting that reasoned debate produces stronger results than threats. He also defended the judiciary from outside criticism, emphasizing that the courts deserve respect for performing their constitutionally assigned duties. Meanwhile, Democrats in Congress are set to hold hearings on Supreme Court operations and consider proposals to reform the court's conservative majority. Some outlets noted that while the risk profile for judges has increased, security needs have been met through funding and assistance from other branches.",
+      "coverage": {
+        "left": 3,
+        "center": 1,
+        "right": 3,
+        "total": 7,
+        "blindspot": null
+      },
+      "first_seen": 1798755025.0,
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Chief Justice John Roberts calls for \u2018mutual respect\u2019 in divided Washington",
+          "url": "https://www.nbcnews.com/politics/supreme-court/chief-justice-john-roberts-calls-mutual-respect-divided-washington-rcna617257",
+          "published": 1798758039.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Chief justice urges 'mutual respect' as Democrats prepare to take control of Congress",
+          "url": "https://abcnews.com/Politics/chief-justice-urges-mutual-respect-close-collaboration-democrats/story?id=139289414",
+          "published": 1798766439.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Chief Justice Calls for Respect as Dems Take Over",
+          "url": "https://www.newsmax.com/newsfront/supreme-court-john-roberts-respect/2026/12/31/id/1281303",
+          "published": 1798755025.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Chief Justice Warns of \u2018Inappropriate Political Influence\u2019 Over Supreme Court",
+          "url": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html",
+          "published": 1798758549.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Chief justice urges mutual respect among branches heading into 2027",
+          "url": "https://thehill.com/regulation/court-battles/6310444-john-roberts-supreme-court-2026-report/",
+          "published": 1798758000.0
+        },
+        {
+          "outlet": "Reason",
+          "bias": 0.65,
+          "side": "right",
+          "title": "The 2026 Year End Report",
+          "url": "https://reason.com/volokh/2026/12/31/the-2026-year-end-report/",
+          "published": 1798772055.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Chief Justice Roberts says risks for judges have spiked but security needs have been met",
+          "url": "https://www.washingtontimes.com/news/2026/dec/31/chief-justice-roberts-says-risks-judges-spiked-security-needs-met/",
+          "published": 1798758432.0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "headline": "New Mexico report finds state failed to investigate Epstein abuse at ranch",
+      "summary": "A final report by the New Mexico Survivors' Truth Commission concluded that Jeffrey Epstein sexually abused and trafficked women and girls at his Zorro Ranch in Stanley over several decades. The investigation revealed that workers saw young women arriving but did not recognize them as victims, while law enforcement failed to follow up on reports of trafficking. The commission criticized societal failures and gaps in the investigative record that allowed these crimes to go unexamined for years.",
+      "background": "The 332-page document was released by a special committee of the New Mexico House of Representatives, chaired by state representative Andrea Romero. It utilized depositions, flight logs, and survivor accounts to detail how Epstein used his wealth and connections to shield himself from scrutiny. The report noted that despite evidence of abuse dating back to 1996, local authorities deferred investigations to federal prosecutors in New York and never searched the property during Epstein's lifetime.",
+      "common_ground": [
+        {
+          "point": "The New Mexico Survivors' Truth Commission released a final report on Wednesday detailing failures to investigate abuse at Epstein's Zorro Ranch.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Washington Examiner",
+            "NPR",
+            "CBS News",
+            "The Hill"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The New Mexico Survivors' Truth Commission released a 332-page final report on Wednesday.",
+          "sources": [
+            "BBC News",
+            "Washington Examiner",
+            "The Hill"
+          ]
+        },
+        {
+          "fact": "The commission found that the earliest documented instance of alleged abuse at the ranch dates back to 1996.",
+          "sources": [
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "New Mexico authorities deferred their investigation to federal prosecutors in New York and never searched the ranch during Epstein's lifetime.",
+          "sources": [
+            "BBC News",
+            "CBS News"
+          ]
+        },
+        {
+          "fact": "The commission chair, state representative Andrea Romero, stated that the report accomplished what the federal government had not done.",
+          "sources": [
+            "The Guardian",
+            "NPR"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the concept of 'institutional failure' and highlighted how societal failures allowed crimes to survive in plain sight, with one noting that workers saw warning signs but chose not to recognize the conduct as trafficking.",
+      "right_framing": "Right-leaning outlets focused on the specific claim that people 'chose to look the other way' and highlighted missed warnings from detectives, framing the issue as a result of societal choices rather than just systemic failure.",
+      "differences": "Left-leaning sources detailed the parallel investigation by the state attorney general which stopped collecting evidence in 2019, while right-leaning sources emphasized the specific role of two detectives who provided warnings that were ignored.",
+      "spoken": "A new report from New Mexico lawmakers has concluded that Jeffrey Epstein sexually abused and trafficked women and girls at his Zorro Ranch over several decades. The investigation found that workers saw young women coming and going but did not believe they were underage or in trouble. Despite evidence of abuse dating back to 1996, local authorities failed to follow up on reports and deferred the investigation to federal prosecutors in New York. The commission criticized societal failures and gaps in the investigative record that allowed these crimes to go unexamined for years. Commission chair Andrea Romero stated they accomplished what the federal government had not done by telling the full truth about the ranch. While some outlets focused on institutional failure, others highlighted how people chose to look the other way despite clear warning signs.",
+      "coverage": {
+        "left": 2,
+        "center": 3,
+        "right": 2,
+        "total": 7,
+        "blindspot": null
+      },
+      "first_seen": 1798670649.0,
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "\u2018A day of reckoning\u2019: landmark report condemns failures to investigate abuse at Epstein\u2019s New Mexico ranch",
+          "url": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch",
+          "published": 1798679370.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "People \u2018chose to look the other way\u2019 at Epstein\u2019s Zorro Ranch: New Mexico report",
+          "url": "https://www.washingtonexaminer.com/news/justice/4848564/epstein-zorro-ranch-new-mexico-report/",
+          "published": 1798690359.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+          "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+          "published": 1798711904.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+          "published": 1798670649.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "New Mexico report finds state authorities failed to investigate Epstein",
+          "url": "https://www.cbsnews.com/news/jeffrey-epstein-new-mexico-ranch-state-report/",
+          "published": 1798677886.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "New Mexico report reveals missed warning signs at Epstein\u2019s Zorro Ranch",
+          "url": "https://thehill.com/homenews/state-watch/6309181-epstein-zorro-ranch-report/",
+          "published": 1798679236.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Epstein N.M. Ranch Report: Decades of Missed Warnings",
+          "url": "https://www.newsmax.com/newsfront/new-mexico-jeffrey-epstein-zorro-ranch/2026/12/30/id/1281212",
+          "published": 1798676518.0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "headline": "White House notifies Congress of military strikes on Cuba",
+      "summary": "The White House formally notified Congress of U.S. military strikes conducted against facilities in Cuba on December 28, 2026. President Donald Trump stated the action was taken under his constitutional authority as commander in chief to address threats from Cuban unmanned weapons systems. The notification described the operation as limited and measured, targeting the La Habana Naval Shipyard without involving ground forces. Democratic lawmakers and some Republicans have criticized the move for bypassing prior congressional authorization.",
+      "background": "The letter was addressed to Senate President Pro Tempore Chuck Grassley and cited the War Powers Resolution of 1973, which requires notification within 48 hours of introducing forces into hostilities. While the administration emphasized that no ground troops were used, it noted that U.S. forces remain postured to defend Guantanamo Bay and the embassy in Havana if Cuba escalates the situation. Cuban President Miguel D\u00edaz-Canel responded by stating his nation would not kneel before the empire.",
+      "common_ground": [
+        {
+          "point": "The White House sent a formal written notification to congressional leaders regarding military strikes in Cuba.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "The Daily Wire",
+            "NBC News",
+            "New York Post",
+            "Breitbart",
+            "Washington Times"
+          ]
+        },
+        {
+          "point": "President Trump stated the strikes targeted the La Habana Naval Shipyard as a primary facility for developing and storing unmanned weapons systems.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "The Daily Wire",
+            "NBC News",
+            "Breitbart"
+          ]
+        },
+        {
+          "point": "The notification described the military operation as limited, measured, and designed to minimize civilian casualties.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "The Daily Wire",
+            "NBC News",
+            "New York Post",
+            "Breitbart",
+            "Washington Times"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The strikes occurred on December 28, 2026.",
+          "sources": [
+            "ABC News",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "The notification was sent to Senate President Pro Tempore Chuck Grassley.",
+          "sources": [
+            "CBS News",
+            "NBC News",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "President Trump stated no U.S. ground forces participated in the operation.",
+          "sources": [
+            "ABC News",
+            "CBS News",
+            "The Daily Wire",
+            "NBC News",
+            "Breitbart"
+          ]
+        },
+        {
+          "fact": "The White House stated it remains prepared to defend Guantanamo Bay and the embassy in Havana if Cuba escalates.",
+          "sources": [
+            "ABC News",
+            "The Daily Wire",
+            "New York Post",
+            "Breitbart"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that Democratic lawmakers and some Republicans criticized the administration for not seeking prior congressional authorization, highlighting the political conflict over war powers limits.",
+      "right_framing": "Right-leaning outlets focused on President Trump's assertion of constitutional authority as commander in chief and framed the action as a necessary responsibility to protect Americans from threats posed by Cuban unmanned weapons systems.",
+      "differences": "Left-leaning sources highlighted the lack of specific congressional authorization and the resulting political dispute, while right-leaning sources stressed the president's legal justification and the necessity of the strikes for national security without mentioning the criticism.",
+      "spoken": "The White House has formally notified Congress about military strikes carried out in Cuba on December 28, 2026. President Donald Trump sent a letter to Senate leaders explaining that the action was taken under his constitutional authority as commander in chief. He stated the strikes targeted the La Habana Naval Shipyard because it served as a primary facility for developing and storing unmanned weapons systems. The administration described the operation as limited and measured, noting that no ground forces were involved and that steps were taken to minimize civilian casualties. While the White House said it remains ready to defend U.S. interests if Cuba escalates, some lawmakers have criticized the move for bypassing prior authorization. Right-leaning outlets focused on the president's legal justification and duty to protect Americans, whereas left-leaning sources highlighted the political debate over war powers.",
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 4,
+        "total": 7,
+        "blindspot": null
+      },
+      "first_seen": 1798670490.0,
+      "sources": [
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "\u2018My Responsibility To Protect Americans\u2019: Trump Formally Notifies Congress After Cuba Strikes",
+          "url": "https://www.dailywire.com/news/my-responsibility-to-protect-americans-trump-formally-notifies-congress-after-cuba-strikes",
+          "published": 1798707902.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Trump formally notifies Congress of Cuba strikes, calls attack \u2018limited, measured, planned\u2019",
+          "url": "https://nypost.com/2026/12/31/us-news/trump-formally-notifies-congress-of-cuba-strikes-calls-attack-limited-measured-planned/",
+          "published": 1798701429.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "White House sends war powers notification on Cuba to Congress",
+          "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663",
+          "published": 1798707700.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "White House Sends War Powers Notification on Cuba to Congress",
+          "url": "https://www.breitbart.com/politics/2026/12/30/white-house-sends-war-powers-notification-on-cuba-to-congress/",
+          "published": 1798676898.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Trump sends formal war powers notification on Cuba to Congress",
+          "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175",
+          "published": 1798683369.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Trump says Cuba strikes hit main drone \"development and storage\"",
+          "url": "https://www.cbsnews.com/news/trump-cuba-strikes-drone-development-and-storage-congress-notification/",
+          "published": 1798675030.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
+          "url": "https://www.washingtontimes.com/news/2026/dec/30/donald-trump-formally-notified-congress-cuba-strikes-calls-attack/",
+          "published": 1798670490.0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "headline": "Trump signs executive order banning US money transfers to Somalia",
+      "summary": "President Donald Trump signed an executive order on Wednesday prohibiting money transfers from or through the United States to Somalia. The administration states the ban is necessary to protect national security and prevent funds from reaching al-Shabaab terrorists. While official government business and certain humanitarian activities remain exempt, the order significantly restricts personal remittances sent by U.S. citizens and residents. Critics argue the measure threatens a vital financial lifeline for families in Somalia facing a humanitarian crisis.",
+      "background": "The order builds on a national emergency previously declared by former President Obama in 2010 and invokes the International Emergency Economic Powers Act. Trump had previewed the action on Truth Social, alleging that Somali immigrants in the U.S. have used welfare fraud proceeds to send cash via commercial flights to Somalia. The White House claims previous administrations admitted thousands of Somali aliens who utilize financial networks exposed to terrorist leakage. Conversely, advocates and officials warn that restricting legitimate channels could push transactions into unmonitored informal networks.",
+      "common_ground": [
+        {
+          "point": "The executive order bans money transfers from or through the United States to Somalia.",
+          "sources": [
+            "NBC News",
+            "CBS News",
+            "Breitbart",
+            "Al Jazeera",
+            "The Hill",
+            "Axios"
+          ]
+        },
+        {
+          "point": "The ban cites national security concerns and the threat posed by al-Shabaab.",
+          "sources": [
+            "NBC News",
+            "CBS News",
+            "Breitbart",
+            "Al Jazeera",
+            "Axios"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The order prohibits transfers by U.S. persons wherever located, including citizens and permanent residents.",
+          "sources": [
+            "Al Jazeera",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "A Treasury Department license allows specific commercial transactions until March 3, 2027.",
+          "sources": [
+            "Al Jazeera",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "The White House claims Somali immigrants have used welfare fraud proceeds to send money via commercial flights.",
+          "sources": [
+            "NBC News",
+            "Breitbart",
+            "Axios"
+          ]
+        },
+        {
+          "fact": "Prosecutors previously stated there was no evidence linking recent major fraud schemes in Minnesota to terror groups.",
+          "sources": [
+            "CBS News"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized that the ban threatens a vital financial lifeline for families and could push transactions into unmonitored informal networks. They highlighted warnings from Somali officials and advocates describing the move as collective punishment or a threat to national security partnerships.",
+      "right_framing": "Right-leaning outlets focused on the administration's claim of protecting American taxpayer dollars from funding terrorism over decades. They stressed the White House assertion that previous administrations admitted thousands of Somali aliens involved in fraud schemes.",
+      "differences": "Left-leaning and centrist sources reported warnings about the humanitarian impact and lack of specific evidence linking fraud to terror, while right-leaning sources emphasized the long-standing national security threat and the administration's defense of the policy.",
+      "spoken": "President Donald Trump signed an executive order on Wednesday banning money transfers from or through the United States to Somalia. The White House says this move is needed to protect national security by stopping funds from reaching al-Shabaab terrorists. Trump had previously warned that Somali immigrants in the U.S. have used welfare fraud proceeds to send cash via commercial flights to the country. While official government business and some humanitarian aid remain exempt, the order blocks personal remittances sent by citizens and residents. Critics argue this cuts off a primary source of income for families supporting relatives in a nation facing drought and food insecurity. Some officials warn that restricting formal channels could drive transactions into harder-to-monitor informal networks. The ban goes further than existing restrictions on North Korea and Cuba, despite Somalia being a U.S. counterterrorism partner.",
+      "coverage": {
+        "left": 2,
+        "center": 3,
+        "right": 1,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1798691363.0,
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Trump signs order banning money transfers to Somalia from the U.S.",
+          "url": "https://www.nbcnews.com/politics/white-house/trump-signs-order-banning-money-transfers-somalia-us-rcna617189",
+          "published": 1798691363.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Trump bans U.S. money transfers to Somalia with executive order",
+          "url": "https://www.cbsnews.com/news/trump-executive-order-bans-us-money-transfers-to-somalia/",
+          "published": 1798741772.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "President Trump Signs Executive Order Banning Money Transfers to Somalia, Fighting 'Decades-Long National Security Threat'",
+          "url": "https://www.breitbart.com/africa/2026/12/31/president-trump-signs-executive-order-banning-money-transfers-somalia-fighting-decades-long-national-security-threat/",
+          "published": 1798735056.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Trump signs order banning money transfers to Somalia from or through US",
+          "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us",
+          "published": 1798699983.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump bans money transfers to Somalia in latest crackdown",
+          "url": "https://thehill.com/policy/international/6309840-trump-signs-somalia-remittance-ban/",
+          "published": 1798733560.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "Trump's money ban on Somalia, a U.S. partner, goes further than limits on North Korea",
+          "url": "https://www.axios.com/2026/12/31/trump-somalia-money-bans-executive-order",
+          "published": 1798740576.0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "headline": "Iran warns US against strikes as Trump weighs military action",
+      "summary": "Iranian Foreign Minister Abbas Araghchi warned the United States that its armed forces are ready to confront any new aggression after reports surfaced that President Donald Trump was considering renewed military strikes. The warning came following news from major US media outlets that Trump met with his national security team to discuss resuming combat operations against Iran. Iranian officials stated that further attacks would endanger the entire Middle East region and undermine ongoing diplomatic efforts. Meanwhile, global oil prices surged more than 4% in response to the reports of potential renewed hostilities.",
+      "background": "The reports originated from The New York Times and Axios, which cited unnamed US and Israeli officials regarding a meeting held at Mar-a-Lago on Wednesday. While Trump has previously stated there was no immediate plan for action, he reportedly continues to weigh options despite recent meetings with Israeli leadership suggesting otherwise. Iranian state media also amplified tensions by airing an apparent artificial intelligence-generated video depicting the assassination of President Trump. The situation remains fluid as both sides assess whether diplomatic channels can prevent a return to major combat operations.",
+      "common_ground": [
+        {
+          "point": "Iranian Foreign Minister Abbas Araghchi warned the US against renewed military strikes after reports surfaced that President Trump was considering new attacks.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Breitbart",
+            "Al Jazeera",
+            "The Hill",
+            "New York Post"
+          ]
+        },
+        {
+          "point": "Major US media outlets reported that President Trump met with his national security team to discuss the possibility of resuming military operations against Iran.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Al Jazeera",
+            "The Hill",
+            "New York Post"
+          ]
+        },
+        {
+          "point": "Global oil prices increased significantly following the reports of potential renewed US strikes on Iran.",
+          "sources": [
+            "BBC News",
+            "Al Jazeera",
+            "The Hill",
+            "New York Post"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "Iranian Foreign Minister Abbas Araghchi stated that the country's armed forces are 'loaded and locked' to confront new aggression.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "The Hill",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "Reports from The New York Times and Axios indicated President Trump met with his national security team on Wednesday to discuss renewed strikes.",
+          "sources": [
+            "Deutsche Welle",
+            "BBC News",
+            "Al Jazeera",
+            "The Hill",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "Oil prices rose more than 4% or 5% on Thursday following the reports of potential US military action.",
+          "sources": [
+            "BBC News",
+            "Al Jazeera",
+            "The Hill",
+            "New York Post"
+          ]
+        },
+        {
+          "fact": "Iranian officials warned that new attacks would threaten the wider Middle East region and undermine diplomatic efforts.",
+          "sources": [
+            "Deutsche Welle",
+            "Breitbart",
+            "New York Post"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the regional risks and the potential for escalation, with Deutsche Welle highlighting Araghchi's specific warning about the whole region being at risk. They focused on the context of stalled negotiations and the volatility in oil markets caused by the threat of renewed conflict.",
+      "right_framing": "Right-leaning outlets stressed Iranian belligerence and the threat to American interests, with Breitbart noting that Iranian leaders declared their country was 'more prepared than ever before' for war. The New York Post highlighted how new attacks would undermine efforts to end the war and endanger the region.",
+      "differences": "Left-leaning sources focused heavily on the diplomatic context and the risk of regional escalation, while right-leaning outlets emphasized Iranian hostility and the failure of previous agreements. There is little substantive disagreement on the core events, though the tone regarding Iranian intent differs slightly between the two sides.",
+      "spoken": "Iranian Foreign Minister Abbas Araghchi has issued a stark warning to the United States, stating that his country's armed forces are fully prepared to confront any new aggression. This statement comes after major American news outlets reported that President Donald Trump met with his national security team on Wednesday to discuss the possibility of launching renewed military strikes against Iran. While Trump has not made a final decision, he reportedly continues to weigh options despite recent meetings with Israeli leadership that suggested there was no immediate plan for action. Iranian officials responded by stating that further attacks would endanger the entire Middle East region and undermine any remaining diplomatic efforts. In reaction to these reports, global oil prices surged more than four percent on Thursday, reflecting the high stakes involved in the situation. Some Iranian state media also amplified tensions by airing an apparent artificial intelligence-generated video depicting the assassination of President Trump. Both sides remain engaged as they assess whether diplomatic channels can prevent a return to major combat operations.",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 2,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1798706361.0,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+          "published": 1798720397.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
+          "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf",
+          "published": 1798712580.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+          "published": 1798706361.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Iran warns US against renewed strikes as oil prices jump",
+          "url": "https://thehill.com/policy/international/6309563-iran-warning-renewed-strikes-retaliation-oil-prices/",
+          "published": 1798731715.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "More Threats from Iran: Top Diplomat Says 'Prepared for War' with U.S.",
+          "url": "https://www.breitbart.com/middle-east/2026/12/31/more-threats-iran-top-diplomat-says-prepared-war-with-u-s/",
+          "published": 1798737205.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Iran says new US attack would threaten whole region",
+          "url": "https://nypost.com/2026/12/31/world-news/iran-says-new-us-attack-would-threaten-whole-region/",
+          "published": 1798707979.0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "headline": "Trump signs law banning Chinese car sales in US until 2042",
+      "summary": "President Donald Trump signed legislation on Wednesday that prohibits the import, manufacture, and sale of Chinese vehicles in the United States until at least 2042. The measure, known as the Connected Vehicle Security Act, also extends bans on heavy-duty trucks and buses from China until 2032 and includes restrictions on vehicles linked to Russia, Iran, and North Korea. Lawmakers cited national security concerns regarding data collection and threats to American automotive jobs as primary justifications for the ban. The Commerce Department is authorized to extend the prohibition indefinitely.",
+      "background": "The legislation was passed by Congress in December with support from both Republicans and Democrats, building on a rule previously established by the Biden administration. Major American automakers, including Ford, General Motors, and Toyota, along with labor unions, backed the move as a way to protect domestic industry competitiveness against cheap Chinese electric vehicles. While the law targets multiple nations, its primary focus is on China's automotive sector, prompting strong diplomatic pushback from Beijing which accused the US of violating free market principles.",
+      "common_ground": [
+        {
+          "point": "The legislation bans the import, manufacture, and sale of Chinese vehicles in the US until at least 2042.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Breitbart",
+            "Deutsche Welle",
+            "The Hill",
+            "ABC News"
+          ]
+        },
+        {
+          "point": "The law includes provisions to ban heavy-duty trucks and buses from China until 2032.",
+          "sources": [
+            "BBC News",
+            "Breitbart",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "point": "The legislation received bipartisan support in Congress before being signed by the President.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Breitbart",
+            "Deutsche Welle",
+            "The Hill",
+            "ABC News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The ban on Chinese vehicles is set to last until at least 2042.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Breitbart",
+            "Deutsche Welle",
+            "ABC News"
+          ]
+        },
+        {
+          "fact": "The legislation is officially titled the Connected Vehicle Security Act of 2026.",
+          "sources": [
+            "The Hill",
+            "ABC News"
+          ]
+        },
+        {
+          "fact": "The ban covers vehicles linked to China, Russia, Iran, and North Korea, with a specific focus on Chinese manufacturers.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Breitbart",
+            "Deutsche Welle",
+            "ABC News"
+          ]
+        },
+        {
+          "fact": "The US Commerce Department is granted the authority to extend the ban indefinitely.",
+          "sources": [
+            "The Guardian",
+            "BBC News",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the potential for escalating trade wars and highlighted Beijing's furious response, framing the move as a significant escalation in tensions between Washington and Beijing despite recent expressions of cooperation.",
+      "right_framing": "Right-leaning outlets framed the legislation as a necessary victory to end the sale of cheap Chinese goods, explicitly linking the ban to protecting American industry from a Communist dictatorship and praising the protection of national security.",
+      "differences": "Left-leaning sources noted the context of existing high tariffs that already effectively blocked many Chinese cars, while right-leaning sources focused on the moral imperative of stopping the 'selling out' of American industry and the threat of data collection by foreign entities.",
+      "spoken": "President Donald Trump signed a new law on Wednesday that bans the sale of Chinese cars in the United States until at least 2042. This legislation, known as the Connected Vehicle Security Act, also prohibits heavy-duty trucks and buses from China until 2032 and extends similar restrictions to vehicles linked with Russia, Iran, and North Korea. Lawmakers from both parties supported the bill, citing concerns over national security data collection and the need to protect American automotive jobs. Major US car manufacturers and labor unions backed the move as a way to compete against inexpensive Chinese electric vehicles. However, the decision has drawn sharp criticism from China, which accuses the United States of violating free market principles. While some outlets highlight the bipartisan nature of the support, others focus on the diplomatic fallout and the potential for increased trade tensions between the two nations.",
+      "coverage": {
+        "left": 3,
+        "center": 2,
+        "right": 1,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1798694151.0,
+      "sources": [
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Trump Signs Bill Banning Chinese Car Sales from U.S. Until at Least 2042",
+          "url": "https://www.breitbart.com/politics/2026/12/31/trump-signs-bill-banning-chinese-car-sales-from-u-s-until-at-least-2042/",
+          "published": 1798716514.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "published": 1798701623.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+          "published": 1798694151.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "US: Trump signs bill banning Chinese cars until 2042",
+          "url": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf",
+          "published": 1798705320.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Trump signs bill banning Chinese autos from US for at least 15 years",
+          "url": "https://abcnews.com/Business/wireStory/trump-signs-bill-banning-chinese-autos-us-15-139280257",
+          "published": 1798729387.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump signs legislation banning Chinese cars through 2042",
+          "url": "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/",
+          "published": 1798736318.0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "headline": "Russia and Ukraine begin New Year ceasefire amid prisoner swaps",
+      "summary": "Russia and Ukraine have entered a two-day New Year ceasefire that took effect Wednesday evening, with fighting paused to allow for humanitarian exchanges. The truce follows a series of deadly strikes from both sides, including Russian attacks on Ukrainian energy infrastructure and a Ukrainian drone attack in Russia's Kursk region. During the pause in hostilities, the nations exchanged 700 prisoners of war over two days as part of a larger agreement facilitated by the United States.",
+      "background": "The ceasefire is one of three temporary truces agreed upon during the holiday season, with another scheduled for Orthodox Christmas from January 6 to 8. US President Donald Trump reportedly discussed the arrangement with Russian President Vladimir Putin earlier in the week. While the truce appears to be holding in Kyiv and other areas, heavy fighting has continued elsewhere despite the agreement.",
+      "common_ground": [
+        {
+          "point": "Russia and Ukraine have entered a two-day New Year ceasefire effective Wednesday evening until January 1.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "Newsmax",
+            "Deutsche Welle",
+            "BBC News"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The ceasefire took effect at 23:00 on Wednesday and is due to last until the evening of January 1.",
+          "sources": [
+            "BBC News",
+            "NPR"
+          ]
+        },
+        {
+          "fact": "Russian missile and drone barrages knocked out water and power supplies in parts of Kyiv and four other regions before the truce began.",
+          "sources": [
+            "NPR",
+            "CBS News",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "A Ukrainian air attack killed 10 people and wounded 27 in the city of Lgov in Russia's Kursk border region.",
+          "sources": [
+            "CBS News",
+            "BBC News"
+          ]
+        },
+        {
+          "fact": "Ukrainian President Volodymyr Zelenskyy thanked Washington for its role in securing the prisoner exchange deal.",
+          "sources": [
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets emphasized the context of Russian attacks on energy infrastructure and civilian casualties in Kyiv prior to the truce taking effect. They also highlighted the US role in brokering the agreement and noted that heavy fighting has continued despite the compromises.",
+      "right_framing": "Right-leaning outlets focused on the fact that the ceasefire was US-brokered and noted the mutual accusations of deadly strikes between Moscow and Kyiv before the truce began.",
+      "differences": "Left-leaning sources detailed specific Russian attacks on water and power supplies in Ukraine, while right-leaning sources emphasized the US diplomatic involvement without detailing the infrastructure damage. There is no significant difference regarding the core facts of the prisoner exchange numbers or the ceasefire dates.",
+      "spoken": "Russia and Ukraine have entered a two-day New Year ceasefire that took effect Wednesday evening, with fighting paused to allow for humanitarian exchanges. The truce follows a series of deadly strikes from both sides, including Russian attacks on Ukrainian energy infrastructure and a Ukrainian drone attack in Russia's Kursk region. During the pause in hostilities, the nations exchanged 700 prisoners of war over two days as part of a larger agreement facilitated by the United States. This is one of three temporary truces agreed upon during the holiday season, with another scheduled for Orthodox Christmas from January 6 to 8. US President Donald Trump reportedly discussed the arrangement with Russian President Vladimir Putin earlier in the week. While the truce appears to be holding in Kyiv and other areas, heavy fighting has continued elsewhere despite the agreement.",
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 1,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1798671182.0,
+      "sources": [
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+          "published": 1798711012.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Ukraine, Russia begin New Year ceasefire after deadly strikes",
+          "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+          "published": 1798678580.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "New year ceasefire between Russia and Ukraine appears to be holding",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "published": 1798699782.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Russia, Ukraine exchange 350 POWs each in latest swap",
+          "url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf",
+          "published": 1798720020.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Russia, Ukraine Begin US-Brokered New Year's Ceasefire",
+          "url": "https://www.newsmax.com/newsfront/russia-ukraine-war/2026/12/30/id/1281204",
+          "published": 1798671182.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "headline": "Tour bus crashes off icy highway in eastern Turkey killing at least 23",
+      "summary": "A tour bus carrying tourists from southeastern Turkey plunged off an icy highway in Erzurum province, killing at least 23 people and injuring 25 others. The accident occurred early Thursday morning on the Erzurum-Tortum highway as part of a convoy traveling to Georgia. Authorities confirmed that twenty deaths happened at the scene while three more died after being transported to hospitals. Emergency teams including police, medical staff, and disaster services were dispatched to the site.",
+      "background": "The bus was one of seven vehicles in a convoy departing from Diyarbakir for New Year's celebrations in Tbilisi. Erzurum Governor Aydin Barus stated that the crash resulted from driving conditions inappropriate for the black ice covering the road. Officials have launched an administrative investigation into the incident, with President Recep Tayyip Erdo\u011fan expressing condolences and promising a meticulous inquiry.",
+      "common_ground": [
+        {
+          "point": "At least 23 people were killed in the crash.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "New York Post",
+            "NBC News",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "point": "The bus was traveling from Diyarbakir to Tbilisi as part of a multi-vehicle convoy.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "New York Post",
+            "NBC News",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "point": "The accident occurred on an icy road in Erzurum province.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "New York Post",
+            "NBC News",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "fact": "The bus plunged approximately 50 meters or 164 feet into a ravine.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "New York Post",
+            "NBC News",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "The crash occurred around 2:30am local time on Thursday.",
+          "sources": [
+            "Al Jazeera",
+            "New York Post",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "Twenty people died at the scene while three more died in hospitals.",
+          "sources": [
+            "BBC News",
+            "New York Post",
+            "Deutsche Welle"
+          ]
+        },
+        {
+          "fact": "The bus had 48 people on board including 45 passengers and three crew members.",
+          "sources": [
+            "Al Jazeera",
+            "BBC News",
+            "NBC News",
+            "Deutsche Welle"
+          ]
+        }
+      ],
+      "left_framing": "Left-leaning outlets such as Al Jazeera, NBC News, and Deutsche Welle emphasized the context of the New Year tourist trip and the specific role of the tour operator Ahura Tours in organizing the journey.",
+      "right_framing": "Right-leaning outlet New York Post reported a slightly higher injury count of 26 compared to the other sources which consistently cited 25 injured.",
+      "differences": "There is no significant difference in the core reporting of the event, though the New York Post cites 26 injured while all others cite 25. The left-leaning outlets provide more detail on the tour operator involved.",
+      "spoken": "A deadly bus crash has struck eastern Turkey, killing at least 23 people and injuring dozens more. The incident occurred early Thursday morning when a tour bus carrying New Year travelers lost control on an icy highway in Erzurum province. The vehicle plunged roughly 164 feet down a snowy slope near the city of Tortum as part of a convoy heading to Georgia. Authorities say at least 20 people died at the scene while three more succumbed to their injuries in hospitals. Emergency responders including police and medical teams rushed to the site to assist the victims. Officials have launched an investigation into the cause, with local leaders blaming driving conditions that were inappropriate for the black ice on the road.",
+      "coverage": {
+        "left": 3,
+        "center": 1,
+        "right": 1,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1798701451.0,
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
+          "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25",
+          "published": 1798701451.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Tour bus crash on Turkish highway kills 23 people, injures 26",
+          "url": "https://nypost.com/2026/12/31/world-news/turkey-tour-bus-crash-leaves-23-dead-26-injured/",
+          "published": 1798705352.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "At least 23 killed after tourist bus plunges off cliff in Turkey",
+          "url": "https://www.nbcnews.com/world/middle-east/turkey-bus-plunges-cliff-dead-injured-georgia-tbilisi-rcna617200",
+          "published": 1798708206.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Turkey bus crash kills more than 20 on New Year's tour to Georgia",
+          "url": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-all-1573-rdf",
+          "published": 1798705860.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+          "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+          "published": 1798715315.0
+        }
+      ]
+    }
+  ]
+}
