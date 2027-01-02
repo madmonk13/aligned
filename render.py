@@ -87,6 +87,11 @@ header p{margin:0;color:var(--muted)}
 .ground::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;border-radius:8px 0 0 8px;background:linear-gradient(var(--left),var(--center),var(--right))}
 .ground h4{margin:0 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
 .ground ul{margin:0;padding-left:18px}.ground li{font-size:15px;margin:2px 0}
+.agreed{margin:14px 0;padding:2px 0 2px 16px;position:relative}
+.agreed::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;border-radius:4px;background:var(--line)}
+.agreed.span::before{background:linear-gradient(var(--left),var(--center),var(--right))}
+.agreed h4{margin:0 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.agreed p{margin:0 0 10px}.agreed p.cite{font-size:13px;margin:0}
 .muted{color:var(--muted)}
 h3.label{margin:18px 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
 .srcgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px 14px;font-size:14px}
@@ -218,13 +223,43 @@ def _a(url, text, cls=""):
 
 # ---------------------------------------------------------------- report page
 
+def _lede(s):
+    """First paragraph of the story, for the front page."""
+    return s["story"][0] if s.get("story") else s["summary"]
+
+
+def _story_text(s):
+    if s.get("story"):
+        return " ".join(s["story"])
+    return " ".join(x for x in (s["summary"], s.get("background"), *(f["fact"] for f in s["key_facts"])) if x)
+
+
+def _agreed(s, url_of):
+    """The story told from what outlets agree on (reports from 2027 on)."""
+    paras = "".join(f"<p>{escape(p)}</p>" for p in s["story"])
+    srcs = [o for o in s.get("reported_by", []) if o in url_of]
+    side = {src["outlet"]: src["side"] for src in s["sources"]}
+    cite = ""
+    if srcs:
+        cite = '<p class="cite muted">Reported by ' + ", ".join(
+            f'<span class="dot {side[o]}"></span>{_a(url_of[o], escape(o))}' for o in srcs) + "</p>"
+    if s.get("agreed"):
+        return f'<section class="agreed span"><h4>What outlets agree on</h4>{paras}{cite}</section>'
+    have = {src["side"] for src in s["sources"]}
+    missing = [x for x in ("left", "right") if x not in have]
+    why = (f"No {missing[0]}-leaning outlet covered this" if len(missing) == 1 else
+           "Only centrist outlets covered this" if missing else
+           "The outlets cited don't include both sides") + ", so it isn't labelled as agreed."
+    return f'<section class="agreed"><h4>What\'s reported</h4>{paras}{cite}<p class="cite muted">{why}</p></section>'
+
+
 def _story(s):
     cov = s["coverage"]
     url_of = {src["outlet"]: src["url"] for src in s["sources"]}
     facts = "".join(
         f'<li>{escape(f["fact"])} <span class="cite">— '
         + ", ".join(_a(url_of[o], escape(o)) if o in url_of else escape(o) for o in f["sources"])
-        + "</span></li>" for f in s["key_facts"])
+        + "</span></li>" for f in s.get("key_facts", []))
     framing = ""
     for side, key in (("left", "left_framing"), ("right", "right_framing")):
         txt = s.get(key) or ""
@@ -251,7 +286,7 @@ def _story(s):
   <div class="meta">{cov['total']} outlets · L {cov['left']} · C {cov['center']} · R {cov['right']} {_blind_tag(cov)}</div>
   <h2>{escape(s['headline'])}</h2>
   {_bar(cov)}
-  <p class="summary">{escape(s['summary'])}</p>
+  {_agreed(s, url_of) if s.get("story") else f'<p class="summary">{escape(s["summary"])}</p>'}
   {background}
   {ground}
   {'<ul class="facts">' + facts + '</ul>' if facts else ''}
@@ -342,7 +377,7 @@ def search_files(briefings):
     months = {}
     for b in briefings:
         for s in b["stories"]:
-            text = " ".join(x for x in (s["summary"], s.get("background"), *(f["fact"] for f in s["key_facts"])) if x)
+            text = _story_text(s)
             months.setdefault(b["date"][:7], []).append(
                 {"d": b["date"], "i": s["id"], "n": s["coverage"]["total"], "h": s["headline"], "t": text})
     return {m: f"alignedSearch({json.dumps(m)},{json.dumps(v, ensure_ascii=False, separators=(',', ':'))});\n"
@@ -370,7 +405,7 @@ def _highlights(b):
     out = f"""
 <section class="card front lead"><h3 class="label">Most covered · {lead['coverage']['total']} outlets</h3>
 <h2>{link(lead)}</h2>{_bar(lead['coverage'])}
-<p style="margin:0">{escape(lead['summary'])}</p>{f'<p style="margin:10px 0 0">{_blind_tag(lead["coverage"])}</p>' if lead['coverage']['blindspot'] else ''}</section>"""
+<p style="margin:0">{escape(_lede(lead))}</p>{f'<p style="margin:10px 0 0">{_blind_tag(lead["coverage"])}</p>' if lead['coverage']['blindspot'] else ''}</section>"""
     missed = [s for s in stories if s["coverage"]["blindspot"] and s is not lead][:3]
     if missed:
         lis = "".join(f'<li>{link(s)}<div class="why">Mostly missed by {s["coverage"]["blindspot"]}-leaning outlets · '
@@ -405,14 +440,14 @@ aria-label="Search every report" autocomplete="off" data-months="{escape(json.du
 <div class="card" style="margin-top:8px">
   <p style="margin-top:0">Every morning this pulls the latest stories from about thirty news outlets, from left to right,
   groups articles that cover the same event, and shows how much of the coverage came from each side. A language model
-  running locally writes a neutral summary of each story, lists the key facts with the outlets that
-  report them, and compares how left- and right-leaning outlets framed it. Stories one side mostly ignored are
+  running locally tells each story from what outlets across the spectrum agree on, names the outlets
+  that report it, and compares how left- and right-leaning outlets framed it. Stories one side mostly ignored are
   flagged as <b>blindspots</b>. Nothing is sent to a cloud service.</p>
   <ol class="steps">
     <li><b>Collect</b>Headlines and full text from ~30 RSS feeds.</li>
     <li><b>Group</b>Articles about the same event become one story.</li>
     <li><b>Measure</b>Left / center / right share of coverage.</li>
-    <li><b>Summarise</b>Neutral summary, common ground, cited facts, and framing.</li>
+    <li><b>Summarise</b>The story as outlets agree on it, then how each side framed it.</li>
   </ol>
   <p style="margin:14px 0 0;font-size:14px"><a href="about.html">How it works, in detail →</a></p>
 </div>"""
@@ -538,19 +573,17 @@ are picked evenly from left, center and right so the model sees every side. It g
 of each, labeled with the outlet's name and lean. It's instructed to use only those articles, never its own
 background knowledge, and to write in neutral language. It returns, in a fixed format:</p>
 <ul>
-<li>a plain, neutral <b>headline</b> and a 3–4 sentence <b>summary</b>;</li>
-<li>a second paragraph of <b>background</b>, when the articles hold more detail;</li>
-<li>up to three points of <b>common ground</b>: things outlets on different sides all report or accept;</li>
-<li>3–5 <b>key facts</b>, each naming the outlets that report it;</li>
+<li>a plain, neutral <b>headline</b>;</li>
+<li>the <b>story</b> itself, built from what outlets across the spectrum agree on: usually two paragraphs, and up to four
+when the articles hold enough detail. Claims that only one side reports are attributed or left to the framing;</li>
+<li>the outlets that report the story's core facts;</li>
 <li>how <b>left-leaning</b> and <b>right-leaning</b> outlets framed the story, and <b>what differs</b> between them;</li>
-<li>a short version written for listening, used for the audio script.</li>
 </ul>
 
 <h2><span class="num">6</span>Checking the model's work</h2>
 <p>Small models make mistakes, so the program doesn't take the output on trust. Any outlet the model cites
-for a key fact that isn't actually part of the story is removed, and a fact left with no real source is dropped.
-A point of common ground is kept only if the outlets cited for it really span the spectrum: at least two
-leanings, including every partisan side that covered the story.
+that isn't actually part of the story is removed. A story is labelled <b>What outlets agree on</b> only if the
+outlets cited for it really span the spectrum: both left- and right-leaning outlets report its core facts. Otherwise it's labelled <b>What's reported</b>, with a note saying why.
 If a side had no articles in the story, the program discards whatever the model wrote about that side's framing.
 Every story links to all of its original articles, grouped by lean, so any claim can be checked at the source.</p>
 
@@ -641,8 +674,11 @@ def script(b):
         cov = s["coverage"]
         label = _ORD[i] if i < len(_ORD) else str(i + 1)
         paras.append(f"Story {label}. {_speakable(s['headline'])}.")
-        spoken = s.get("spoken") or " ".join(x for x in (s["summary"], s.get("background")) if x)
-        paras.extend(_speakable(p) for p in re.split(r"\n\s*\n", spoken) if p.strip())
+        if s.get("story"):
+            paras.extend(_speakable(p) for p in s["story"])
+        else:
+            spoken = s.get("spoken") or " ".join(x for x in (s["summary"], s.get("background")) if x)
+            paras.extend(_speakable(p) for p in re.split(r"\n\s*\n", spoken) if p.strip())
         if s.get("common_ground"):
             pts = [_speakable(g["point"]).rstrip(".") + "." for g in s["common_ground"]]
             if len(pts) == 1:

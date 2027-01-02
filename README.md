@@ -25,7 +25,7 @@ Open `site/index.html`. Every run rebuilds the whole site from the saved JSON, s
 | `search/YYYY-MM.js` | Search text for that month's stories; the front page loads these when someone searches |
 | `archive.html` | Every report by month, newest first |
 | `reports/YYYY-MM-DD.html` | One report per day, with older/newer links. Re-running on the same day replaces that day |
-| `reports/YYYY-MM-DD.json` | Everything structured: per story headline, summary, background, `common_ground` (points outlets across the spectrum agree on), cited key facts, left/right framing, differences, a `spoken` version, coverage, blindspot, sources with URLs |
+| `reports/YYYY-MM-DD.json` | Everything structured: per story headline, `story` (2–4 paragraphs built from what outlets across the spectrum agree on, read on the page and in the podcast), `reported_by` (outlets behind its core facts), `agreed` (whether those span the spectrum), left/right framing, differences, coverage, blindspot, sources with URLs. Reports before 2027-01-02 use the older summary/background/common ground/key facts layout, which still renders |
 | `reports/YYYY-MM-DD.script.txt` | Plain text written for text-to-speech |
 
 `--rebuild-site` re-renders the HTML without running the pipeline (after a design or name change).
@@ -62,11 +62,11 @@ table of contents, no URLs. `speech.py` spells every number out as words, becaus
 - If Instapod isn't running, nothing is recorded and `.venv/bin/python podcast.py` sends it later.
 - `ALIGNED_PODCAST=0 ./run.sh` skips it; `podcast.py --dry-run` previews; `INSTAPOD_URL` changes the server.
 
-For a richer show later (two hosts, per-segment voices), the JSON has `stories[].spoken`,
+For a richer show later (two hosts, per-segment voices), the JSON has `stories[].story`,
 `left_framing` and `right_framing` per story.
 
 ## Caveats
 
-Small local models occasionally slip on details (e.g. a date). Key facts only list outlets
-the story actually has (invented sources are filtered out), but the facts themselves aren't
+Small local models occasionally slip on details (e.g. a date). Cited outlets are limited to
+the ones the story actually has (invented sources are filtered out), but the facts themselves aren't
 verified. Paywalled sites fall back to the RSS teaser.

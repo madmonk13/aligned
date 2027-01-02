@@ -53,6 +53,11 @@ header p{margin:0;color:var(--muted)}
 .ground::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;border-radius:8px 0 0 8px;background:linear-gradient(var(--left),var(--center),var(--right))}
 .ground h4{margin:0 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
 .ground ul{margin:0;padding-left:18px}.ground li{font-size:15px;margin:2px 0}
+.agreed{margin:14px 0;padding:2px 0 2px 16px;position:relative}
+.agreed::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;border-radius:4px;background:var(--line)}
+.agreed.span::before{background:linear-gradient(var(--left),var(--center),var(--right))}
+.agreed h4{margin:0 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.agreed p{margin:0 0 10px}.agreed p.cite{font-size:13px;margin:0}
 .muted{color:var(--muted)}
 h3.label{margin:18px 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
 .srcgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px 14px;font-size:14px}
@@ -152,14 +157,14 @@ aria-label="Search every report" autocomplete="off" data-months="[&quot;2027-01&
 <div class="card" style="margin-top:8px">
   <p style="margin-top:0">Every morning this pulls the latest stories from about thirty news outlets, from left to right,
   groups articles that cover the same event, and shows how much of the coverage came from each side. A language model
-  running locally writes a neutral summary of each story, lists the key facts with the outlets that
-  report them, and compares how left- and right-leaning outlets framed it. Stories one side mostly ignored are
+  running locally tells each story from what outlets across the spectrum agree on, names the outlets
+  that report it, and compares how left- and right-leaning outlets framed it. Stories one side mostly ignored are
   flagged as <b>blindspots</b>. Nothing is sent to a cloud service.</p>
   <ol class="steps">
     <li><b>Collect</b>Headlines and full text from ~30 RSS feeds.</li>
     <li><b>Group</b>Articles about the same event become one story.</li>
     <li><b>Measure</b>Left / center / right share of coverage.</li>
-    <li><b>Summarise</b>Neutral summary, common ground, cited facts, and framing.</li>
+    <li><b>Summarise</b>The story as outlets agree on it, then how each side framed it.</li>
   </ol>
   <p style="margin:14px 0 0;font-size:14px"><a href="about.html">How it works, in detail →</a></p>
 </div></div><script>(function(){
