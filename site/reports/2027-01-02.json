@@ -1,0 +1,1489 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T05:42:49",
+  "model": "qwen3.5",
+  "embed_model": "tfidf",
+  "articles_considered": 645,
+  "outlets": 29,
+  "stories": [
+    {
+      "id": 1,
+      "headline": "California Supreme Court rejects Newsom request to commute hundreds of death sentences",
+      "story": [
+        "The California Supreme Court rejected Governor Gavin Newsom's request to commute the death sentences of hundreds of prisoners on Thursday. The court ruled that it could not recommend clemency for the majority of inmates because the state constitution requires at least four justices to approve such a move for those convicted of multiple felonies. Only three justices voted in favor of the recommendation, leaving Newsom unable to clear the requested cases before he leaves office in January.",
+        "Newsom announced that he will proceed with commuting the sentences of 167 inmates who were convicted of only one felony, as he does not need court approval for those cases. He stated that these actions are not pardons or forgiveness but reflect his conviction that the power to deliberately take human life should not be possessed by any government. The governor expressed frustration with the court's decision, noting that a minority of justices determined the outcome of the request.",
+        "The court issued its letter after a hearing on December 14, where justices questioned the limits of the governor's authority and whether prisoners receiving clemency would die in prison. Newsom had originally sought to replace all existing death sentences with life imprisonment without the possibility of parole for the entire population of 548 inmates on California's death row."
+      ],
+      "left_framing": "Left-leaning outlets emphasized the moral argument behind Newsom's plan, highlighting his belief that the death penalty risks wrongful convictions and that human decency requires ending executions. They focused on his statement regarding justice and human decency while noting his intent to commute single-felony cases regardless of the court's ruling.",
+      "right_framing": "Right-leaning outlets emphasized the legal failure of Newsom's plan, describing it as a 'leftist governor' move that drew widespread criticism. They focused on the court blocking the attempt to clear the largest death row in the Western Hemisphere and highlighted the constitutional requirement for judicial approval which the court denied.",
+      "differences": "Right-leaning sources stressed the scale of the death row as the largest in the Western Hemisphere and characterized Newsom's effort as a desperate obsession with granting clemency to killers. Left-leaning sources focused more on the moral reasoning behind the request, including arguments about wrongful convictions and the need for human decency within an imperfect legal system.",
+      "reported_by": [
+        "NPR",
+        "CBS News",
+        "Breitbart",
+        "NBC News",
+        "Newsweek",
+        "Fox News",
+        "Al Jazeera",
+        "The Hill"
+      ],
+      "agreed": true,
+      "coverage": {
+        "left": 6,
+        "center": 3,
+        "right": 6,
+        "total": 15,
+        "blindspot": null
+      },
+      "first_seen": 1798772775.0,
+      "sources": [
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+          "published": 1798780930.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "California Supreme Court rejects Newsom\u2019s request to commute all death sentences",
+          "url": "https://www.nbcnews.com/news/us-news/newsoms-bid-commute-death-sentences-fails-california-supreme-court-rcna617317",
+          "published": 1798772775.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "California Supreme Court Blocks Newsom's Plan to Commute Hundreds of Death Row Sentences",
+          "url": "https://www.breitbart.com/law-and-order/2027/01/01/california-supreme-court-blocks-newsoms-plan-commute-hundreds-death-row-sentences/",
+          "published": 1798822391.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "California Supreme Court blocks Newsom's death row clemency push",
+          "url": "https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push",
+          "published": 1798775678.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "California high court rejects Newsom's request on death row commutations",
+          "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/",
+          "published": 1798775441.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "California Supreme Court blocks Newsom\u2019s bid to commute all death sentences",
+          "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences",
+          "published": 1798778877.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "California Supreme Court rejects Newsom bid to commute hundreds of death sentences",
+          "url": "https://www.washingtonexaminer.com/news/justice/4849548/california-supreme-court-rejects-newsom-commute-death-row/",
+          "published": 1798777623.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "California supreme court blocks Newsom\u2019s mass commutations for death row inmates",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
+          "published": 1798839165.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Gavin Newsom Commutes 167 Death Sentences After Supreme Court Blow",
+          "url": "https://www.newsweek.com/newsoms-death-row-plan-dealt-last-minute-blow-before-governors-exit-12908065",
+          "published": 1798778025.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "\u2018Countermand The Will Of The Voters\u2019: State Supreme Court Rejects Newsom\u2019s Plan To Commute Death Sentences",
+          "url": "https://dailycaller.com/2027/01/01/california-supreme-court-judges-justices-recused-vacant-gavin-newsom-plan-mass-commute-death-row-convicts",
+          "published": 1798826662.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "California high court rejects Gov. Newsom's request to commute hundreds of death row sentences",
+          "url": "https://www.washingtontimes.com/news/2026/dec/31/california-high-court-rejects-gov-newsoms-request-commute-hundreds/",
+          "published": 1798775940.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Newsom to commute 167 death sentences after California Supreme Court rejects clemency request",
+          "url": "https://thehill.com/homenews/state-watch/6311735-newsom-commutes-death-sentences/",
+          "published": 1798825310.0
+        },
+        {
+          "outlet": "Washington Post",
+          "bias": -0.74,
+          "side": "left",
+          "title": "California Supreme Court rejects Newsom\u2019s plans to empty death row",
+          "url": "https://www.washingtonpost.com/nation/2027/01/01/california-supreme-court-rejects-newsoms-plans-empty-death-row/",
+          "published": 1798819924.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Newsom Finds Another Way To Spare Death Row Killers In His Final Days In Office",
+          "url": "https://www.dailywire.com/news/newsom-finds-another-way-to-spare-death-row-killers-in-his-final-days-in-office",
+          "published": 1798804242.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "California Supreme Court Rejects Newsom\u2019s Request to Clear Death Row",
+          "url": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
+          "published": 1798775900.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "headline": "US and Israel launch joint strikes on Iran amid renewed conflict",
+      "story": [
+        "The United States and Israel launched a coordinated military strike against multiple targets in Iran, marking the resumption of major combat operations after months of relative calm. President Donald Trump confirmed the attack via social media, describing it as a missile, aerial, and drone assault involving forces rarely seen in the modern era. Israeli officials stated that the operation targeted military commanders, missile launch sites, and air defense systems across central and western Iran. Explosions were reported in Tehran, Mashhad, Isfahan, and other cities by Iranian state media.",
+        "The strikes occurred shortly after President Trump met with his national security team on Friday, less than 48 hours before Democrats are set to assume control of Congress. Israeli military sources identified the operation as 'Operation True Alliance' and indicated that Supreme Leader Mojtaba Khamenei was among those targeted in Mashhad, though his fate remains unconfirmed by independent verification. Iranian leaders have vowed a crushing response, with parliament speaker Mohammad Bagher Ghalibaf promising devastating blows against the attackers.",
+        "President Trump cited recently declassified intelligence regarding Iran's nuclear program and alleged threats to American officials as justification for the attack, stating he had an absolute duty to act. He warned that any Iranian retaliation targeting regional energy infrastructure would result in the simultaneous obliteration of those elements. A U.S. defense official noted that B-1 strategic bombers flew secretly from the United States for more than 15 hours to participate in the mission."
+      ],
+      "left_framing": "Left-leaning outlets emphasized the context of stalled diplomacy and the potential for regional escalation, noting that the conflict had subsided into a stalemate since summer. They highlighted warnings from Trump regarding energy infrastructure and reported on Iranian state media claims about specific casualties without confirming them independently.",
+      "right_framing": "Right-leaning outlets focused heavily on the targeting of Supreme Leader Mojtaba Khamenei, describing the operation as an assassination attempt against a terror regime. They stressed Trump's claims that Iran was plotting to assassinate American politicians and develop chemical weapons, including plans to disperse aerosolized fentanyl.",
+      "differences": "Right-leaning sources reported specific details about an alleged assassination plot involving Khamenei and claims of chemical weapon development, which left-leaning and center outlets mentioned only as part of Trump's stated justifications without independent verification. Left-leaning outlets noted the timing relative to the upcoming Democratic-controlled Congress and the failure of diplomatic efforts more prominently than their counterparts.",
+      "reported_by": [
+        "Deutsche Welle",
+        "BBC News",
+        "Breitbart",
+        "Al Jazeera",
+        "CBS News",
+        "Daily Caller",
+        "The Guardian",
+        "Axios"
+      ],
+      "agreed": true,
+      "coverage": {
+        "left": 3,
+        "center": 4,
+        "right": 6,
+        "total": 13,
+        "blindspot": null
+      },
+      "first_seen": 1798823807.0,
+      "sources": [
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "US, Israel launch strikes on Iran, Trump and Israeli military say",
+          "url": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf",
+          "published": 1798843560.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "U.S., Israel Launch Major Strikes Against Iran \u2014 Supreme Leader Reportedly Targeted",
+          "url": "https://www.breitbart.com/politics/2027/01/01/u-s-israel-launch-major-strikes-against-iran-supreme-leader-reportedly-targeted/",
+          "published": 1798846159.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "US and Israel attack Iran again: What we know so far",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+          "published": 1798864553.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "US, Israel Resume Major Strikes Against Iran",
+          "url": "https://dailycaller.com/2027/01/01/us-israel-renew-strikes-iran-operation-true-alliance-mojtaba-khamenei-targeted",
+          "published": 1798849349.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials",
+          "url": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials",
+          "published": 1798852300.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "U.S., Israel Launch Major New Strikes Against Iran",
+          "url": "https://www.dailywire.com/news/breaking-u-s-israel-launch-major-new-strikes-against-iran",
+          "published": 1798823807.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "published": 1798882412.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+          "published": 1798856090.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "U.S., Israel resume major attacks on Iran after 10 months of war",
+          "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+          "published": 1798884933.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Trump says there\u2019s a \u201850-50, maybe 70-30\u2019 chance Khamenei is dead",
+          "url": "https://nypost.com/2027/01/01/world-news/trump-says-theres-a-50-50-maybe-70-30-chance-khamenei-is-dead/",
+          "published": 1798862553.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "US, Israel Launch Major Strikes on Iran",
+          "url": "https://www.newsmax.com/newsfront/donald-trump-gadi-eisenkot-israel/2027/01/01/id/1281379",
+          "published": 1798841328.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "U.S. and Israel launch major strikes against Iran",
+          "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+          "published": 1798871271.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Live updates: Trump will address US strikes against Iran in morning briefing",
+          "url": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/",
+          "published": 1798861144.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "headline": "Propane stove explosion on NYC truck injures eight people",
+      "story": [
+        "Eight people were injured after a box truck exploded in downtown Manhattan around 11:30 a.m. on Friday, officials said. The blast occurred in the East Village neighborhood near East 10th Street and shattered windows of nearby apartment buildings while scattering debris across the street. New York City Fire Department Assistant Chief David Simms confirmed that five people were rushed to local hospitals with injuries ranging from minor to severe.",
+        "Police investigations indicate the explosion was accidental and caused by a propane tank attached to a makeshift stove inside the truck. The individual operating the stove is currently in police custody, though officials have not released their identity or background details. Mayor Zohran Mamdani expressed gratitude toward emergency services workers and wished quick recoveries for the injured victims.",
+        "Firefighters deployed approximately 130 units to the scene within four minutes of the incident, which was reported as a major technical rescue response. Inspectors are currently canvassing neighborhood buildings to check for structural damage caused by the blast and flying debris."
+      ],
+      "left_framing": "Left-leaning outlets emphasized the accidental nature of the incident and included specific details about the number of injured individuals by severity level. They also highlighted the swift response time of emergency crews and the mayor's direct statements regarding the event.",
+      "right_framing": "Right-leaning outlets focused on the chaotic scene and described the event as New Year's Day chaos while noting the injuries and hospitalizations. One source mentioned that officials did not immediately release the identity of the truck owner who was transported to a hospital in stable condition.",
+      "differences": "Most outlets agree on the accidental cause involving a propane stove, but right-leaning sources stressed the chaotic atmosphere and delayed identification of the suspect, while left-leaning sources provided more granular data on injury severity and emergency response metrics.",
+      "reported_by": [
+        "NBC News",
+        "CBS News",
+        "The Daily Wire",
+        "The Guardian",
+        "BBC News",
+        "Washington Times",
+        "New York Times",
+        "The Hill"
+      ],
+      "agreed": true,
+      "coverage": {
+        "left": 4,
+        "center": 3,
+        "right": 3,
+        "total": 10,
+        "blindspot": null
+      },
+      "first_seen": 1798807804.0,
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Eight injured after truck explodes in New York City, fire official says",
+          "url": "https://www.nbcnews.com/news/us-news/three-hospitalized-truck-explodes-new-york-city-rcna617370",
+          "published": 1798824777.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Man charged in NYC truck explosion that injured 8, sources say",
+          "url": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/",
+          "published": 1798855053.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Truck explosion in New York City injures eight people",
+          "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+          "published": 1798835919.0
+        },
+        {
+          "outlet": "The Daily Wire",
+          "bias": 1.45,
+          "side": "right",
+          "title": "New Year\u2019s Day Chaos In NYC As Truck Explodes, Several People Injured",
+          "url": "https://www.dailywire.com/news/new-years-day-chaos-in-nyc-as-truck-explodes-several-people-injured",
+          "published": 1798807804.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Propane tank believed to have caused truck explosion that injured 8 in New York City",
+          "url": "https://thehill.com/homenews/state-watch/6311905-multiple-people-hurt-after-vehicle-explodes-in-new-york-city-fdny/",
+          "published": 1798829943.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Manhattan explosion linked to makeshift stove on truck injures eight",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+          "published": 1798838429.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Box Truck Explosion in NYC Leaves 8 Injured",
+          "url": "https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html",
+          "published": 1798839973.0
+        },
+        {
+          "outlet": "Washington Post",
+          "bias": -0.74,
+          "side": "left",
+          "title": "A box truck explosion in New York City injures eight people",
+          "url": "https://www.washingtonpost.com/nation/2027/01/01/box-truck-explosion-new-york-city-injures-several-people/",
+          "published": 1798834579.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Propane tank on truck's makeshift stove blamed for NYC explosion that injured 8",
+          "url": "https://www.washingtontimes.com/news/2027/jan/1/propane-tank-trucks-makeshift-stove-blamed-nyc-explosion-injured/",
+          "published": 1798837217.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Several Injured After Box Truck Apparently Explodes In Manhattan",
+          "url": "https://dailycaller.com/2027/01/01/new-york-truck-explosion-new-years-day-manhattan-homeless",
+          "published": 1798827326.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "headline": "U.S. and Israel launch strikes on Iran using Mother of All Bombs",
+      "story": [
+        "The United States and Israel launched coordinated military strikes against Iran, with U.S. Central Command confirming the deployment of a GBU-43 Massive Ordnance Air Blast bomb, commonly known as the 'Mother of All Bombs,' on an Iranian island used by the Islamic Revolutionary Guard Corps. This marks the first reported combat use of the weapon since its deployment against ISIS in Afghanistan in April 2017. The strikes were part of a renewed offensive aimed at targets threatening regional neighbors and commercial shipping transiting the Strait of Hormuz.",
+        "Multiple outlets reported that U.S. forces dropped the nearly 22,000-pound bomb from a C-130 cargo plane during the initial hour of Operation Epic Fury, accompanied by Tomahawk missile launches from Navy destroyers. Video footage released by CENTCOM showed the weapon deploying from the rear ramp of the aircraft and thermal imagery of the resulting explosion on the island. Iranian state media reported explosions in multiple locations across the country, including Tehran and Qom, citing casualties but leaving details on civilian status unclear.",
+        "President Donald Trump stated that the conflict is far from over and warned that the campaign would continue for a long time regardless of the outcome. While U.S. officials targeted an IRGC presence on an island in the Persian Gulf, some reports indicated separate strikes against underground facilities linked to Iran's nuclear program. Iranian Foreign Minister Abbas Araghchi reported the death of Saeed Jalili, a representative of the supreme leader, following the attacks."
+      ],
+      "left_framing": "Left-leaning outlets emphasized the humanitarian impact of the strikes, noting reports of casualties in Iranian cities and questioning whether the victims were civilians. They also highlighted the strategic significance of targeting shipping lanes in the Strait of Hormuz.",
+      "right_framing": "Right-leaning outlets focused on the dramatic escalation of the conflict under President Trump, describing the use of the MOAB as a decisive blow against Iran's nuclear ambitions. They stressed that the campaign is intended to last until the threat is neutralized.",
+      "differences": "Right-leaning sources reported claims about strikes on underground nuclear facilities and the death of specific Iranian officials, while left-leaning outlets focused more on civilian casualties and regional shipping threats.",
+      "reported_by": [
+        "NPR",
+        "The Hill",
+        "Washington Examiner",
+        "Al Jazeera",
+        "Newsweek",
+        "Fox News",
+        "Axios",
+        "Breitbart"
+      ],
+      "agreed": true,
+      "coverage": {
+        "left": 2,
+        "center": 3,
+        "right": 4,
+        "total": 9,
+        "blindspot": null
+      },
+      "first_seen": 1798847326.0,
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "\u2018Mother of All Bombs\u2019 used on Iran for first time in new year strikes",
+          "url": "https://www.washingtonexaminer.com/policy/defense/4849940/us-mother-of-all-bombs-moab-iran-first-time/",
+          "published": 1798858582.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "'Mother of all bombs\u2019 unleashed on Iran as Trump warns conflict is far from over",
+          "url": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over",
+          "published": 1798860567.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "US military drops \u2018Mother of All Bombs\u2019 for first time against Iran",
+          "url": "https://thehill.com/policy/defense/6312471-us-mother-all-bombs-iran-irgc/",
+          "published": 1798860002.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Video Shows US \u2018Mother of All Bombs\u2019 Strike on Iran: What Is the GBU-43?",
+          "url": "https://www.newsweek.com/video-shows-us-mother-of-all-bombs-strike-on-iran-what-is-the-gbu-43-12912543",
+          "published": 1798864553.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "U.S. Drops \u2018Mother of All Bombs\u2019 on Iran for First Time \u2014 Pickaxe Mountain Nuclear Site Reportedly Struck",
+          "url": "https://www.breitbart.com/politics/2027/01/01/u-s-drops-mother-ofall-bombs-iran-first-time-pickaxe-mountain/",
+          "published": 1798860152.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "The U.S. and Israel have launched new strikes against Iran",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+          "published": 1798847326.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "What to know about the \"Mother of All Bombs\" the U.S. dropped on Iran",
+          "url": "https://www.axios.com/2027/01/02/us-iran-island-moab-c130",
+          "published": 1798857871.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "US Drops 'Mother of All Bombs' on Iran for First Time",
+          "url": "https://www.newsmax.com/newsfront/moab-iran-mother-of-all-bombs/2027/01/01/id/1281398",
+          "published": 1798853487.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Three reasons the US used the \u2018Mother of All Bombs\u2019 on Iran",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran",
+          "published": 1798879727.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "headline": "California Governor Joins Federal School Choice Program Hours Before Deadline",
+      "story": [
+        "Governor Gavin Newsom opted California into the federal Federal Scholarship Tax Credit program just hours before the January 1 deadline for state participation. The decision marks a split among Democratic governors, with several other states choosing to opt out of the initiative. Newsom sent a letter to Treasury Secretary Scott Bessent confirming the state's advance election to participate under Section 25F of the Internal Revenue Code.",
+        "The program allows individual taxpayers to claim a nonrefundable federal income tax credit of up to $1,700 for donations to approved scholarship-granting organizations. Newsom stated in his correspondence that if California stays out, those dollars would go to students in other states rather than benefiting local children. He emphasized that the state's participation aligns with previous decisions to work with the Trump administration and insisted no state education funding will be diverted to private schools.",
+        "While Newsom reaffirmed his longstanding opposition to school vouchers, he argued that California's kids need access to contributions from their own neighbors. Several Democratic governors, including Maryland's Wes Moore and Illinois' JB Pritzker, rejected the program due to concerns about siphoning money from public education or a lack of clear guidance for protecting public schools. The government estimates the controversial program will cost around $26 billion annually by 2030."
+      ],
+      "left_framing": "Left-leaning outlets emphasized that several Democratic governors rejected the program due to fears it would erode public education or siphon funds from public schools. They highlighted concerns about a lack of clear guidance for protecting public institutions and noted the potential annual cost of $26 billion.",
+      "right_framing": "Right-leaning outlets focused on Newsom's decision to join the program just hours before the deadline, framing it as a victory for families regardless of party affiliation. They highlighted his insistence that no state funds are diverted and praised the move as beneficial for children across California.",
+      "differences": "Left-leaning sources stressed the controversy among Democrats and specific objections from other governors regarding public school funding, while right-leaning sources emphasized Newsom's timing and his assurance that taxpayer dollars would not be diverted.",
+      "reported_by": [
+        "New York Times",
+        "The Hill",
+        "Washington Examiner",
+        "ABC News",
+        "Daily Caller",
+        "Washington Post",
+        "Fox News",
+        "Newsmax"
+      ],
+      "agreed": true,
+      "coverage": {
+        "left": 3,
+        "center": 1,
+        "right": 5,
+        "total": 9,
+        "blindspot": null
+      },
+      "first_seen": 1798759885.0,
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Newsom opts California into Trump\u2019s education tax program",
+          "url": "https://www.washingtonexaminer.com/policy/education/4849531/newsom-california-trump-education-tax-program/",
+          "published": 1798775245.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Newsom Opts Into Trump School Choice Program Just Hours Before Deadline",
+          "url": "https://dailycaller.com/2027/01/01/newsom-trump-school-choice-program-deadline-california",
+          "published": 1798823325.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "California Gov Gavin Newsom opts state into Trump's federal scholarship tax credit program",
+          "url": "https://www.foxnews.com/politics/california-gov-gavin-newsom-opts-state-trump-federal-scholarship-tax-credit-program",
+          "published": 1798768240.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Newsom opts California schools into federal program dividing Democrats",
+          "url": "https://thehill.com/homenews/state-watch/6312037-california-opts-trump-federal-education-credits/",
+          "published": 1798838911.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Newsom Opts California Into Federal School Choice Program",
+          "url": "https://www.newsmax.com/newsfront/gavin-newsom-california-education/2026/12/31/id/1281309",
+          "published": 1798759885.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Newsom opts California into federal school choice program dividing Democrats",
+          "url": "https://www.washingtontimes.com/news/2026/dec/31/newsom-opts-california-federal-school-choice-program-dividing/",
+          "published": 1798762972.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Newsom Opts California Into Trump\u2019s Federal School Choice Program",
+          "url": "https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html",
+          "published": 1798766195.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Millions of kids in these states won't receive Trump's school choice tax credit",
+          "url": "https://abcnews.com/Politics/millions-kids-left-trumps-school-choice-tax-credit/story?id=139269979",
+          "published": 1798798006.0
+        },
+        {
+          "outlet": "Washington Post",
+          "bias": -0.74,
+          "side": "left",
+          "title": "How Democratic governors split on the new voucher-style federal tax credit",
+          "url": "https://www.washingtonpost.com/education/2027/01/01/democratic-governors-sharply-split-federal-tax-credit-program-schools/",
+          "published": 1798801200.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "headline": "Trump directs federal agencies to enforce Cold War-era law against Cuba ties",
+      "story": [
+        "President Donald Trump issued a memorandum directing federal agencies to determine if individuals and organizations involved with the Cuban government can be prosecuted under the 1954 Communist Control Act. The directive was sent to the attorney general, the secretary of state, the national security adviser, and heads of intelligence agencies including the CIA. Trump stated the order aims to prevent extremist or seditious organizations from conspiring with the Cuban regime or seeking to overthrow the US government.",
+        "The move follows recent military strikes by the United States on a naval shipyard in Havana that Trump described as targeting an offensive drone and missile program. While the White House defended the action as legal enforcement against subversion, free speech advocates and legal experts expressed concern over potential constitutional violations. The memorandum does not name specific individuals or organizations but instructs officials to prioritize enforcement consistent with applicable law.",
+        "Reports indicate that the administration is considering applying the law to groups such as the Democratic Socialists of America following their criticism of the strikes on Cuba. Trump has characterized the legislation as bipartisan and noted its original intent during the early Cold War era under President Eisenhower. Skeptics argue the law was designed for a different historical context and may not withstand modern legal scrutiny regarding free speech protections."
+      ],
+      "left_framing": "Left-leaning outlets emphasized the potential violation of First Amendment rights and described the law as a tool for chilling dissent or scoring political points against domestic left-wing movements.",
+      "right_framing": "Right-leaning outlets highlighted the bipartisan nature of the legislation, framed it as necessary national security enforcement against subversion, and distinguished between protected speech and illegal conspiracy with a foreign adversary.",
+      "differences": "Left-leaning sources stressed concerns about free speech violations and political motivation, while right-leaning sources focused on legal authority and national security justifications without mentioning specific domestic targets like the Democratic Socialists of America.",
+      "reported_by": [
+        "Deutsche Welle",
+        "Newsweek",
+        "Breitbart",
+        "Al Jazeera",
+        "The Hill",
+        "Fox News",
+        "The Guardian",
+        "Axios"
+      ],
+      "agreed": true,
+      "coverage": {
+        "left": 3,
+        "center": 3,
+        "right": 3,
+        "total": 9,
+        "blindspot": null
+      },
+      "first_seen": 1798760672.0,
+      "sources": [
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Trump revives anti-communist Cold War law",
+          "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-rdf",
+          "published": 1798783800.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+          "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba",
+          "published": 1798769905.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Trump Invokes Eisenhower's Communist Control Act Against Cuba Regime Ties",
+          "url": "https://www.breitbart.com/politics/2026/12/31/trump-invokes-eisenhowers-communist-control-act-against-cuba-regime-ties/",
+          "published": 1798768619.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+          "published": 1798765347.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "Trump turns sights on Cuba's communist allies in America, invoking decades-old Cold War law",
+          "url": "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law",
+          "published": 1798763330.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Trump Invokes Cold War-Era Law Targeting Cuba as Free-Speech Debate Emerges",
+          "url": "https://www.newsweek.com/trump-invokes-cold-war-era-law-targeting-cuba-as-free-speech-debate-emerges-12907909",
+          "published": 1798776975.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Trump directs officials to use anti-communist law against those \u2018involved\u2019 with Cuban regime",
+          "url": "https://thehill.com/homenews/administration/6311182-trump-invokes-communist-control-act-cuba/",
+          "published": 1798763612.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Trump administration probes supporters of Cuban government, citing controversial anti-communist law",
+          "url": "https://www.washingtontimes.com/news/2026/dec/31/trump-administration-probes-supporters-cuban-government-citing/",
+          "published": 1798763156.0
+        },
+        {
+          "outlet": "Axios",
+          "bias": -0.49,
+          "side": "center",
+          "title": "Trump revives a Red Scare law that sought to outlaw an American political party",
+          "url": "https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare",
+          "published": 1798760672.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "headline": "JetBlue Flight Lands With Collapsed Nose Gear, Closing Florida Airport",
+      "story": [
+        "A JetBlue flight landed at Fort Lauderdale-Hollywood International Airport with its nose gear collapsed, prompting an emergency evacuation and a temporary airport closure. Passengers and crew evacuated the Airbus A320 using emergency slides after the aircraft slid partially off the runway. Five passengers were transported to a hospital following the incident, while airport officials confirmed the facility remained closed until further notice.",
+        "The flight originated from Cartagena, Colombia, and declared an emergency due to a reported mechanical issue with the landing gear. Pilots informed air traffic control of a hydraulic problem that prevented the nose gear from deploying before touchdown around 4:50 p.m. The Federal Aviation Administration issued a ground stop for investigation, while JetBlue stated that safety was its top priority.",
+        "Airport operations resumed on the south runway after the initial closure, though the north runway remained shut. Video footage showed the aircraft tilted nose-down on the tarmac with emergency vehicles surrounding it. The airline noted that this specific aircraft had previously made a notable emergency landing in Los Angeles over two decades ago."
+      ],
+      "left_framing": "Left-leaning outlets emphasized the sequence of events, noting the hydraulic issue reported by pilots and the subsequent evacuation via slides. They highlighted that five passengers required hospital transport while maintaining a neutral tone regarding the severity of injuries.",
+      "right_framing": "Right-leaning outlets focused heavily on the dramatic nature of the landing, describing it as a 'crash-landing' or 'rocky' event with flames erupting beneath the plane. They stressed the visual impact of the aircraft sliding off the runway and compared the incident to a famous fiery landing involving the same aircraft two decades prior.",
+      "differences": "Right-leaning sources emphasized the dramatic visuals, describing the landing as a crash with flames and comparing it to a historic 2005 incident involving the same plane. Left-leaning and center outlets provided a more procedural account of the hydraulic failure and evacuation without using sensational language or drawing historical comparisons.",
+      "reported_by": [
+        "ABC News",
+        "CBS News",
+        "Fox News",
+        "The Guardian",
+        "Breitbart",
+        "NBC News",
+        "New York Post",
+        "New York Times"
+      ],
+      "agreed": true,
+      "coverage": {
+        "left": 4,
+        "center": 1,
+        "right": 3,
+        "total": 8,
+        "blindspot": null
+      },
+      "first_seen": 1798843343.0,
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "JetBlue flight evacuated on runway at Florida airport after nose gear collapse while landing",
+          "url": "https://www.foxnews.com/us/jetblue-flight-evacuated-runway-florida-airport-after-landing-gear-collapse-landing",
+          "published": 1798843343.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "JetBlue plane makes emergency landing at FLL after hydraulic issue",
+          "url": "https://www.cbsnews.com/news/fort-lauderdale-airport-jetblue-flight-emergency-landing-jan-1-2027/",
+          "published": 1798866219.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "JetBlue flight lands with collapsed nose gear, temporarily closing airport",
+          "url": "https://abcnews.com/US/fort-lauderdale-airport-closes-after-planes-nose-gear/story?id=139302080",
+          "published": 1798853467.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
+          "published": 1798849074.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Ground stop ordered after JetBlue flight crash lands at Florida airport",
+          "url": "https://www.nbcnews.com/news/us-news/ground-stop-ordered-jetblue-flight-crash-lands-florida-airport-rcna617413",
+          "published": 1798845544.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "JetBlue Flight Makes Emergency Landing Without Front Gear in Fort Lauderdale, Airport Closed",
+          "url": "https://www.breitbart.com/pre-viral/2027/01/01/jetblue-flight-makes-emergency-landing-fort-lauderdale/",
+          "published": 1798851577.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "JetBlue plane that slid down Florida runway on its nose was also involved in famous fiery 2005 landing",
+          "url": "https://nypost.com/2027/01/02/us-news/jetblue-plane-that-slid-down-florida-runway-on-its-nose-in-fiery-scene-was-also-involved-in-famous-2005-emergency-landing/",
+          "published": 1798869719.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+          "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+          "published": 1798875093.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "headline": "Powerful winter storm brings rain, tornadoes and flood warnings to California",
+      "story": [
+        "A powerful winter storm battered California on New Year's Day with torrential rains causing widespread flooding, mudslides, and snow accumulation measured in feet rather than inches. The National Weather Service warned of significant urban flooding and wind damage as the system moved through the region. Officials confirmed that tornadoes touched down in Altadena and Oxnard, while heavy rainfall forced the postponement of the Rose Bowl Game and the 138th Rose Parade.",
+        "The storm system intensified on Friday morning, with Los Angeles area residents bracing for up to 10 inches of rain and wind gusts reaching 60 mph. An EF-0 tornado struck Oxnard at 6:18 a.m., damaging multiple homes in the Oxnard Shores Mobile Home Park without causing injuries, while a separate tornado hit Altadena on Thursday with winds near 75 mph. Los Angeles Mayor Nithya Raman urged residents to stay off roads and warned of a widespread city response to the damage, which included over 600 downed trees and numerous mudslide reports.",
+        "In San Bernardino County, flash flood emergencies were declared as landslides shut mountain highways and fire crews conducted rescues in Riverside. The unprecedented disruption to New Year's festivities saw officials move both the Rose Parade and the Texas vs. Wake Forest college football game to Saturday. Emergency shelters accommodated several hundred homeless residents, and authorities distributed hotel vouchers while tens of thousands remained without electricity."
+      ],
+      "left_framing": "Left-leaning outlets emphasized the human impact of the storm, highlighting the displacement of homeless residents, the unprecedented postponement of major cultural events like the Rose Parade, and the specific dangers faced by communities in Altadena and Malibu.",
+      "right_framing": "Right-leaning outlets focused on the frequency of tornadoes, noting a second twister hit within two days, and detailed the structural damage to mobile homes and the severity of the flash flood emergency declared in San Bernardino County.",
+      "differences": "Left-leaning sources highlighted the postponement of the Rose Bowl and the accommodation of homeless residents, while right-leaning sources stressed the recurrence of tornadoes and specific details about mobile home park damage.",
+      "reported_by": [
+        "NPR",
+        "CBS News",
+        "Breitbart",
+        "The Guardian",
+        "BBC News",
+        "Washington Times",
+        "NBC News",
+        "Deutsche Welle"
+      ],
+      "agreed": true,
+      "coverage": {
+        "left": 4,
+        "center": 2,
+        "right": 2,
+        "total": 8,
+        "blindspot": null
+      },
+      "first_seen": 1798771931.0,
+      "sources": [
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+          "published": 1798824252.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "California starts new year drenched by powerful winter storm",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
+          "published": 1798831748.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "New Year\u2019s storm takes aim at California, triggering flooding and delaying Rose Bowl",
+          "url": "https://www.nbcnews.com/weather/storms/new-year-starts-california-drenching-rains-blizzard-conditions-mountai-rcna617347",
+          "published": 1798812560.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Massive storm ramps up in Southern California",
+          "url": "https://www.cbsnews.com/news/massive-storm-ramps-up-in-southern-california-jan-1/",
+          "published": 1798862495.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "Severe storm washes out New Year celebrations across California",
+          "url": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-rdf",
+          "published": 1798843080.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+          "published": 1798771931.0
+        },
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "Second Tornado in Two Days Hits Southern California as Storm Floods Region",
+          "url": "https://www.breitbart.com/weather/2027/01/01/southern-california-second-tornado-two-days-oxnard-storm/",
+          "published": 1798861178.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+          "url": "https://www.washingtontimes.com/news/2027/jan/1/new-years-storm-battering-california-drenching-rains-blizzard/",
+          "published": 1798827508.0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "headline": "Trump raises U.S. tariffs on Canadian vehicles and auto parts to 35%",
+      "story": [
+        "President Donald Trump signed a proclamation raising U.S. tariffs on passenger vehicles and auto parts imported from Canada from 25% to 35%. This action escalates an ongoing trade dispute between the two North American neighbors and marks a significant increase in duties following previous negotiations that reportedly stalled. The White House stated the move is intended to protect national security and defend the American automotive industry against what they describe as unfair Canadian practices.",
+        "The new tariffs apply specifically to non-U.S. content within vehicles and parts that previously qualified for preferential treatment under the U.S.-Mexico-Canada Agreement. While the proclamation does not specify an exact start date, officials indicated the measures would take effect after a notice is published in the Federal Register, with some reports suggesting implementation could begin within a week. Canadian Prime Minister Mark Carney criticized the decision as unjustified and announced that Canada is reviewing the measures to determine appropriate retaliatory actions.",
+        "Ontario Premier Doug Ford called for Canada to impose reciprocal 35% tariffs on U.S. vehicles to fight back against the new duties. Legal experts noted that the use of Section 232 of the Trade Expansion Act, which authorizes these tariffs under a national security rationale, may face legal challenges given the deep economic integration between the two countries."
+      ],
+      "left_framing": "Left-leaning outlets emphasized that the tariffs violate trade agreements and could damage North America's deeply integrated automotive sector, with Deutsche Welle noting the move violates US obligations under the trade pact.",
+      "right_framing": "Right-leaning outlets focused on the administration's defense of American workers and national security, with Newsmax and Washington Times framing the action as a necessary response to Canadian unfairness and protectionism.",
+      "differences": "Left-leaning sources highlighted the legal vulnerabilities of the Section 232 justification and the potential harm to the auto industry, while right-leaning sources stressed the administration's commitment to protecting domestic jobs and addressing perceived Canadian exploitation.",
+      "reported_by": [
+        "NPR",
+        "CBS News",
+        "Newsmax",
+        "Deutsche Welle",
+        "BBC News",
+        "Reason",
+        "Newsweek",
+        "Washington Times"
+      ],
+      "agreed": true,
+      "coverage": {
+        "left": 2,
+        "center": 3,
+        "right": 3,
+        "total": 8,
+        "blindspot": null
+      },
+      "first_seen": 1798757449.0,
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+          "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+          "published": 1798770931.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+          "published": 1798757449.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "US raises tariffs on Canadian vehicles, auto parts",
+          "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf",
+          "published": 1798792620.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Trump Raises Tariffs on Canadian Autos to 35&#37;",
+          "url": "https://www.newsmax.com/newsfront/donald-trump-canada-tariffs/2026/12/31/id/1281306",
+          "published": 1798757600.0
+        },
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "published": 1798776627.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Doug Ford Calls for 35% Tariffs on US Cars to 'Fight Back' Against Trump",
+          "url": "https://www.newsweek.com/doug-ford-35-tariffs-us-cars-fight-back-trump-12908326",
+          "published": 1798799041.0
+        },
+        {
+          "outlet": "Reason",
+          "bias": 0.65,
+          "side": "right",
+          "title": "Trump's New 35% Tariffs on Canadian Auto Imports",
+          "url": "https://reason.com/volokh/2027/01/01/trumps-new-35-tariffs-on-canadian-auto-imports/",
+          "published": 1798842227.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+          "url": "https://www.washingtontimes.com/news/2026/dec/31/trump-boosts-tariff-autos-canada-35-25-latest-protectionist-move/",
+          "published": 1798761181.0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "headline": "Chief Justice Roberts warns against threats and calls for mutual respect",
+      "story": [
+        "Chief Justice John Roberts issued an annual year-end report warning that threats directed at Supreme Court justices are unacceptable and urging mutual respect among the branches of government. He distinguished between constructive criticism and intemperate threats, stating that reasoned argument is useful while intimidation shuts down necessary communication. The message comes as Democrats prepare to take control of Congress and propose significant reforms to the court's structure and operations.",
+        "Roberts also highlighted an increased risk profile for judges at all levels, noting that Congress has responded with funding and the executive branch has provided additional security assistance. His report emphasized that each branch must perform its duties effectively in an environment of mutual respect and occasional forbearance. Meanwhile, Democratic lawmakers have vowed to hold hearings on court operations and pursue dramatic changes in response to the conservative majority."
+      ],
+      "left_framing": "Left-leaning outlets emphasized the political context of Roberts' warning, highlighting Democratic plans to expand the court, impose term limits, and investigate leaks. They frequently quoted Roberts' specific language regarding intimidation and framed his call for respect as a response to growing legislative challenges against the conservative majority.",
+      "right_framing": "Right-leaning outlets focused on Roberts' assertion that security needs have been met despite rising risks. One outlet criticized the report's historical framing as outdated and suggested the Chief Justice is unable to generate new thoughts relevant to the current moment.",
+      "differences": "Left-leaning sources stressed the political pressure from Democrats seeking structural reforms, while right-leaning sources highlighted Roberts' claim that security measures are sufficient despite increased risks. One right-leaning outlet uniquely criticized the intellectual content of the report itself, a point not raised by other outlets.",
+      "reported_by": [
+        "The Guardian",
+        "The Hill",
+        "Reason",
+        "NBC News",
+        "Washington Times",
+        "ABC News",
+        "Washington Post",
+        "New York Times"
+      ],
+      "agreed": true,
+      "coverage": {
+        "left": 5,
+        "center": 1,
+        "right": 2,
+        "total": 8,
+        "blindspot": null
+      },
+      "first_seen": 1798758000.0,
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "John Roberts warns of dangers of threats to judges in end-of-year message",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/john-roberts-us-supreme-court-threats",
+          "published": 1798815676.0
+        },
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Chief Justice John Roberts calls for \u2018mutual respect\u2019 in divided Washington",
+          "url": "https://www.nbcnews.com/politics/supreme-court/chief-justice-john-roberts-calls-mutual-respect-divided-washington-rcna617257",
+          "published": 1798758039.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Chief justice urges 'mutual respect' as Democrats prepare to take control of Congress",
+          "url": "https://abcnews.com/Politics/chief-justice-urges-mutual-respect-close-collaboration-democrats/story?id=139289414",
+          "published": 1798766439.0
+        },
+        {
+          "outlet": "Washington Post",
+          "bias": -0.74,
+          "side": "left",
+          "title": "Chief Justice Roberts extols independence as Democrats push Supreme Court changes",
+          "url": "https://www.washingtonpost.com/politics/2026/12/31/chief-justice-roberts-extols-independence-democrats-push-supreme-court-changes/",
+          "published": 1798758000.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Chief Justice Warns of \u2018Inappropriate Political Influence\u2019 Over Supreme Court",
+          "url": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html",
+          "published": 1798758549.0
+        },
+        {
+          "outlet": "Reason",
+          "bias": 0.65,
+          "side": "right",
+          "title": "The 2026 Year End Report",
+          "url": "https://reason.com/volokh/2026/12/31/the-2026-year-end-report/",
+          "published": 1798772055.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Chief justice urges mutual respect among branches heading into 2027",
+          "url": "https://thehill.com/regulation/court-battles/6310444-john-roberts-supreme-court-2026-report/",
+          "published": 1798758000.0
+        },
+        {
+          "outlet": "Washington Times",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Chief Justice Roberts says risks for judges have spiked but security needs have been met",
+          "url": "https://www.washingtontimes.com/news/2026/dec/31/chief-justice-roberts-says-risks-judges-spiked-security-needs-met/",
+          "published": 1798758432.0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "headline": "Rose Bowl postponed to Saturday due to severe weather in Southern California",
+      "story": [
+        "The College Football Playoff quarterfinal between Wake Forest and Texas has been postponed from Friday evening to Saturday at 1 p.m. local time due to severe weather threats in Southern California. Organizers, including the tournament officials, the Tournament of Roses, and local authorities, made this joint decision after significant rainfall and flooding occurred overnight and into Friday morning. Officials stated that safety was paramount for athletes, fans, first responders, and the broader community as another storm band was expected to move through the area shortly before the original kickoff time.",
+        "The postponement marks the first time in Rose Bowl history that the game has been delayed due to weather conditions. While organizers emphasized concerns about strain on emergency services and travel disruptions, stadium officials noted that the playing field itself remained in good condition thanks to drainage systems and ground crew efforts. Evacuation orders were issued for approximately 200 homes in areas vulnerable to mudslides following recent wildfires, with some residents advised to stay away from the stadium.",
+        "Reports indicate that Wake Forest players spent New Year's Day watching a movie instead of playing, while Texas faced similar travel and preparation disruptions. The rescheduled game will be broadcast on ABC, and ticket holders were instructed to retain their passes for the Saturday event."
+      ],
+      "left_framing": "Left-leaning outlets emphasized the historical significance of the postponement as a first for the Rose Bowl and highlighted the broader impact on emergency services and wildfire-prone communities.",
+      "right_framing": "Right-leaning outlets focused on the specific weather forecast details, the El Nino storm context, and included anecdotes about Wake Forest players watching movies or coaching turmoil surrounding the team.",
+      "differences": "Left-leaning sources stressed the unprecedented nature of the delay and community safety impacts, while right-leaning sources provided more granular details on the weather prediction timeline and specific team-related side stories.",
+      "reported_by": [
+        "The Guardian",
+        "CBS News",
+        "Daily Caller",
+        "NPR",
+        "The Hill",
+        "New York Post"
+      ],
+      "agreed": true,
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 2,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1798830443.0,
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Rose Bowl Game postponed to Saturday amid Southern California storm",
+          "url": "https://www.cbsnews.com/news/rose-bowl-game-postponed-southern-california-storm/",
+          "published": 1798858303.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Rose Bowl Game Postponed Until Saturday Due To El Nino Superstorm",
+          "url": "https://dailycaller.com/2027/01/01/rose-bowl-game-postponed-saturday-el-nino-superstorm-college-football",
+          "published": 1798833049.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
+          "url": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding",
+          "published": 1798830443.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+          "published": 1798852426.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Wake Forest going to movies to see \u2018Avengers: Doomsday\u2019 before rescheduled Rose Bowl",
+          "url": "https://nypost.com/2027/01/01/sports/wake-forest-to-see-avengers-doomsday-before-rescheduled-rose-bowl/",
+          "published": 1798861424.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "Rose Bowl game postponed due to Southern California storm",
+          "url": "https://thehill.com/policy/sports-gaming/6311921-rose-bowl-game-postponed-due-to-southern-california-storm/",
+          "published": 1798831645.0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "headline": "Global celebrations mark arrival of 2027 from Pacific islands to Times Square",
+      "story": [
+        "The world ushered in the year 2027 with coordinated celebrations spanning from the Pacific Ocean to major cities across Europe and North America. Kiritimati, a remote atoll in Kiribati, was the first inhabited place on Earth to ring in the new year, followed shortly by New Zealand and Australia. Major urban centers including Auckland, Sydney, Berlin, Paris, London, and New York hosted large public gatherings featuring fireworks, concerts, and traditional ceremonies.",
+        "In New York City, approximately one million people gathered in Times Square for a traditional ball drop despite near-freezing temperatures. Meanwhile, Sydney organizers described their harbor display as the largest-ever fireworks and music show over the Harbour Bridge. In Brazil, hundreds of thousands attended celebrations on Copacabana Beach where some participants dressed in white to honor African-Brazilian religious traditions.",
+        "Security measures were heightened in several locations following recent mass shootings, particularly in Australia where authorities increased precautions after last year's worst mass shooting. While most events proceeded as planned, incoming storms forced the postponement of the Rose Parade in Pasadena on New Year's Day. Officials in Los Angeles urged residents to stay home due to the severe weather conditions."
+      ],
+      "left_framing": "Left-leaning outlets emphasized the global scale of the event, noting specific details about religious traditions in Rio and the chronological sequence from Kiribati to American Samoa.",
+      "right_framing": "Right-leaning sources highlighted heightened security measures following recent mass shootings and noted severe weather disruptions affecting events in Pasadena.",
+      "differences": "",
+      "reported_by": [
+        "Deutsche Welle",
+        "CBS News",
+        "Newsmax",
+        "Al Jazeera",
+        "New York Post",
+        "Fox News"
+      ],
+      "agreed": true,
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 3,
+        "total": 6,
+        "blindspot": null
+      },
+      "first_seen": 1798758136.0,
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "New Year's celebrations ring in 2027 around the world. See the photos.",
+          "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
+          "published": 1798791737.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "World Welcomes 2027 With Fireworks, Tight Security",
+          "url": "https://www.newsmax.com/newsfront/new-years-eve-fireworks-australia/2026/12/31/id/1281307",
+          "published": 1798758136.0
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "bias": -0.62,
+          "side": "left",
+          "title": "New Year's Eve: How the world ushered in 2027",
+          "url": "https://www.dw.com/en/new-year-s-eve-how-the-world-ushered-in-2027/live-80324032?maca=en-rss-en-all-1573-rdf",
+          "published": 1798803780.0
+        },
+        {
+          "outlet": "New York Post",
+          "bias": 1.01,
+          "side": "right",
+          "title": "Happy New Year! See the wildest, brightest ways the world welcomed 2027",
+          "url": "https://nypost.com/2027/01/01/photos/happy-new-year-see-the-wildest-brightest-ways-the-world-welcomed-2027-2/",
+          "published": 1798797679.0
+        },
+        {
+          "outlet": "Al Jazeera",
+          "bias": -0.7,
+          "side": "left",
+          "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
+          "url": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition",
+          "published": 1798783178.0
+        },
+        {
+          "outlet": "Fox News",
+          "bias": 1.45,
+          "side": "right",
+          "title": "World rings in 2027 as celebrations span the globe from the Pacific to Times Square",
+          "url": "https://www.foxnews.com/world/world-rings-2027-celebrations-span-globe-pacific-times-square",
+          "published": 1798773661.0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "headline": "Planning Commission approves Trump DC golf course despite public opposition",
+      "story": [
+        "The National Capital Planning Commission voted 7-4 to approve plans converting East Potomac Park into a championship-level golf course. The vote occurred during a special meeting convened on New Year's Eve by the commission's Trump-appointed chair, Mark Paoletta. Multiple outlets report that this decision came despite overwhelming public comment opposing the project and just before Democrats were set to take control of Congress.",
+        "The approval moves the project forward legally, though a federal judge has temporarily barred construction following lawsuits filed by the District of Columbia and other opponents. While the Trump administration states the course will remain open to the public at a discount, critics argue the process was rushed to avoid scrutiny before the new congressional session begins. The commission also advanced plans for a Lincoln Memorial promenade and other projects during the same meeting.",
+        "Left-leaning outlets emphasized the procedural irregularities of the special meeting and highlighted that the vote allowed the project to proceed just before partisan control of Congress shifted. They noted the active lawsuits and the fear among locals regarding loss of access to the recreational area."
+      ],
+      "left_framing": "Left-leaning outlets focused on the procedural controversy of a special meeting called at year's end to bypass potential Democratic oversight and highlighted the strong public opposition and active legal challenges.",
+      "right_framing": "",
+      "differences": "",
+      "reported_by": [
+        "ABC News",
+        "BBC News",
+        "NPR",
+        "CBS News"
+      ],
+      "agreed": false,
+      "coverage": {
+        "left": 3,
+        "center": 3,
+        "right": 0,
+        "total": 6,
+        "blindspot": "right"
+      },
+      "first_seen": 1798758996.0,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "bias": 0.13,
+          "side": "center",
+          "title": "Board approves Trump's plan to remake DC park into pro-level golf course",
+          "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
+          "published": 1798767976.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "Planning commission approves Trump's D.C. golf course overhaul",
+          "url": "https://www.cbsnews.com/news/trump-ncpc-lincoln-memorial-dc-golf-course-hearing-new-years-eve/",
+          "published": 1798762980.0
+        },
+        {
+          "outlet": "ABC News",
+          "bias": -0.52,
+          "side": "left",
+          "title": "Planning commission approves Trump's DC golf course project despite public opposition",
+          "url": "https://abcnews.com/Politics/wireStory/planning-commission-approves-trumps-dc-golf-project-despite-139291120",
+          "published": 1798786716.0
+        },
+        {
+          "outlet": "NPR",
+          "bias": -0.53,
+          "side": "left",
+          "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+          "published": 1798758996.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "DC planning commission advances Trump\u2019s plans for East Potomac Park golf course, Lincoln Memorial",
+          "url": "https://thehill.com/homenews/administration/6311193-ncpc-approves-trump-golf-course-plans/",
+          "published": 1798763476.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Planning Board Approves Trump Golf Course and Advances Other Prized Projects",
+          "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
+          "published": 1798798058.0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "headline": "Democrats plan to file Trump impeachment articles on Jan. 3",
+      "story": [
+        "Democratic lawmakers announced plans to introduce articles of impeachment against President Donald Trump on Sunday, the first day of the new Congress. Representative Ro Khanna stated he is working with Rep.-elect Angela Gonzales-Torres to bring the measure forward following renewed military strikes against Iran and Cuba. Khanna described these actions as an illegal war that must be stopped and called for cutting off funding for future conflicts in those regions.",
+        "Khanna noted that while they are preparing the articles, Democrats will not immediately present them until there is consensus among the larger caucus. Speaker Designate Hakeem Jeffries indicated that House Democrats intend to advance binding legislation to end the war in Iran as one of their first priorities after being sworn in. The White House did not immediately respond to requests for comment regarding these developments.",
+        "Khanna, who is preparing for a potential presidential run, emphasized that Congress will not remain dormant while military operations continue without consultation. Gonzales-Torres, a freshman Democrat affiliated with the Democratic Socialists of America, will introduce the articles alongside Khanna's efforts."
+      ],
+      "left_framing": "Left-leaning outlets emphasized that Khanna is working with the Democratic caucus to build consensus before presenting the articles, framing the move as a necessary response to unauthorized military actions.",
+      "right_framing": "Right-leaning outlets highlighted Khanna's personal motivation as a potential presidential candidate and characterized the impeachment push as a direct reaction to what they described as illegal wars in Iran and Cuba.",
+      "differences": "Left-leaning sources focused on the procedural aspect of seeking caucus consensus, while right-leaning sources stressed Khanna's political ambitions and labeled the military actions as an illegal war.",
+      "reported_by": [
+        "NBC News",
+        "The Hill",
+        "Daily Caller",
+        "Washington Examiner",
+        "Newsmax"
+      ],
+      "agreed": true,
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 3,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1798846283.0,
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "bias": -0.65,
+          "side": "left",
+          "title": "Rep. Ro Khanna says Trump articles of impeachment will be filed on Jan. 3",
+          "url": "https://www.nbcnews.com/politics/congress/ro-khanna-trump-articles-impeachment-iran-cuba-rcna617428",
+          "published": 1798862443.0
+        },
+        {
+          "outlet": "Daily Caller",
+          "bias": 1.36,
+          "side": "right",
+          "title": "Khanna Calls For Trump Impeachment After Renewed Strikes On Iran",
+          "url": "https://dailycaller.com/2027/01/01/ro-khanna-calls-for-trump-impeachment-after-renewed-strikes-on-iran",
+          "published": 1798856916.0
+        },
+        {
+          "outlet": "Washington Examiner",
+          "bias": 0.94,
+          "side": "right",
+          "title": "Ro Khanna pledges to \u2018introduce articles of impeachment\u2019 against Trump over Iran and Cuba",
+          "url": "https://www.washingtonexaminer.com/news/house/4849917/ro-khanna-articles-of-impeachment-trump-iran-cuba/",
+          "published": 1798857554.0
+        },
+        {
+          "outlet": "The Hill",
+          "bias": -0.02,
+          "side": "center",
+          "title": "House Democrats to introduce Trump impeachment articles Sunday over Iran strikes",
+          "url": "https://thehill.com/the-120/6312330-khanna-gonzales-torres-impeach-trump/",
+          "published": 1798853125.0
+        },
+        {
+          "outlet": "Newsmax",
+          "bias": 1.48,
+          "side": "right",
+          "title": "Rep. Khanna: Trump Impeachment Articles Coming Sunday",
+          "url": "https://www.newsmax.com/newsfront/khanna-trump-impeachment/2027/01/01/id/1281386",
+          "published": 1798846283.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "headline": "Trump Names EPA Chief Lee Zeldin Acting UN Ambassador",
+      "story": [
+        "President Donald Trump announced on Thursday that Lee Zeldin, the administrator of the Environmental Protection Agency, will serve as acting United States ambassador to the United Nations. This appointment takes effect immediately following the departure of Mike Waltz, who is being appointed as the next White House press secretary. Trump stated in a Truth Social post that Zeldin would advocate for peace and stability while ensuring America receives credit for bringing peace through strength.",
+        "Zeldin, a former Republican congressman from New York, was tapped by Trump to lead the EPA in November 2024 and has since overseen significant rollbacks of environmental protections. He previously introduced legislation in January 2017 aimed at suspending U.S. funding to the United Nations until a specific Security Council resolution condemning Israeli settlements was repealed. While Zeldin now promises to hold the UN accountable for taxpayer resources, he did not mention his past legislative efforts or clarify if he still seeks to stop funding during his tenure as ambassador."
+      ],
+      "left_framing": "Left-leaning outlets emphasized the controversy surrounding Zeldin's tenure at the EPA, noting that over 160 environmental and public health organizations called for his resignation due to his role in weakening climate protections. They highlighted the tension between his past actions and his new diplomatic responsibilities.",
+      "right_framing": "Right-leaning outlets focused on Trump's praise of Zeldin as a strong defender of American sovereignty who has championed deregulation and repealed climate change rules. They framed the appointment as a continuation of successful conservative governance without mentioning criticism from environmental groups.",
+      "differences": "Left-leaning sources reported on the backlash from environmental organizations and Zeldin's history of opposing UN funding, while right-leaning sources highlighted his regulatory achievements and Trump's endorsement without addressing the controversy.",
+      "reported_by": [
+        "The Guardian",
+        "CBS News",
+        "Breitbart",
+        "New York Times",
+        "Newsweek"
+      ],
+      "agreed": true,
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 1,
+        "total": 5,
+        "blindspot": null
+      },
+      "first_seen": 1798757290.0,
+      "sources": [
+        {
+          "outlet": "Breitbart",
+          "bias": 1.56,
+          "side": "right",
+          "title": "President Trump Taps EPA's Lee Zeldin as Acting UN Ambassador",
+          "url": "https://www.breitbart.com/politics/2026/12/31/president-trump-taps-epa-lee-zeldin-acting-un-ambassador/",
+          "published": 1798767658.0
+        },
+        {
+          "outlet": "The Guardian",
+          "bias": -0.81,
+          "side": "left",
+          "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+          "published": 1798757290.0
+        },
+        {
+          "outlet": "CBS News",
+          "bias": 0.17,
+          "side": "center",
+          "title": "EPA chief Lee Zeldin named acting U.S. ambassador to U.N.",
+          "url": "https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/",
+          "published": 1798760205.0
+        },
+        {
+          "outlet": "New York Times",
+          "bias": -0.84,
+          "side": "left",
+          "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
+          "url": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
+          "published": 1798775480.0
+        },
+        {
+          "outlet": "Newsweek",
+          "bias": 0.28,
+          "side": "center",
+          "title": "Trump's New UN Ambassador Once Tried to Cut Off US Funding to the UN",
+          "url": "https://www.newsweek.com/trumps-new-un-ambassador-once-tried-to-cut-off-us-funding-to-the-un-12907956",
+          "published": 1798775461.0
+        }
+      ]
+    }
+  ]
+}
